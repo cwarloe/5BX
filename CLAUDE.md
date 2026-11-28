@@ -5,9 +5,9 @@ material into another one.
 
 ## Photographic production release labels (2026-11-28)
 
-The **entire photographed 5BX workout-video project** is in **v1.x testing**. The working baseline is **v1.0**; the two newer Mark identity-sheet trials are **v1.1 TEST** and **v1.2 TEST**. **Version 2 is reserved for a new finished workout video accepted by Charles and posted to his YouTube channel.** Until that event, no still, cue card, renderer PR, internal MP4 or generated experiment qualifies as a v2 release. See [VERSIONING.md](VERSIONING.md), [AGENTS.md](AGENTS.md), and the [Mark identity trial ledger](sprites/docs/MARK_IDENTITY_VERSION_LEDGER.md).
+The **entire photographed 5BX workout-video project** is in **v1.x testing**. The working video baseline is **v1.0**. **Mark v1.5G is the CURRENT APPROVED IDENTITY MASTER**, owner-selected 2026-11-28: [white-studio production file](https://drive.google.com/file/d/1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu/view), SHA-256 `e1bd9294b87812031d5a5d225245082d650b61c63f80474b40689872868a07fa`. Mark v1.0 is prior approved identity history/fallback (Drive `1vXGKbPXsN3nmsJ5GHP4J802ql9Wg4R0c`), and v1.1–v1.5F remain unapproved tests. **Version 2 is reserved for a new finished workout video accepted by Charles and posted to his YouTube channel.** Until that event, no still, cue card, renderer PR, internal MP4 or generated experiment qualifies as a v2 release. See [VERSIONING.md](VERSIONING.md), [AGENTS.md](AGENTS.md), and the [Mark identity trial ledger](sprites/docs/MARK_IDENTITY_VERSION_LEDGER.md).
 
-Historical `v2` and `v3` suffixes in raw asset filenames are provenance identifiers, not release claims. Preserve file IDs and hashes while updating current labels. **No video generation** is authorized by the version-renaming request alone.
+Before any new generation, apply the [mandatory identity attachment and GitHub/Drive preflight gates](AGENTS.md): attach actual v1.5G master AND approved white exercise-specific pose/card input. Never use track assets or provider history as input. Only Charles may approve another master. Historical `v2` and `v3` suffixes in raw asset filenames are provenance identifiers, not release claims. Preserve file IDs and hashes while updating current labels. **No video generation** is authorized by the version-renaming request alone.
 
 ## Layout
 
