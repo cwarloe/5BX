@@ -1,0 +1,146 @@
+{
+ "label": "v1.6 TEST (review only, not approved)",
+ "render": {
+  "stills": {
+   "A_ground": "stills/02_POSE_SCISSOR_A_NEAR_LEG_FORWARD_WHITE.png",
+   "A_air": "stills/03_POSE_SCISSOR_A_NEAR_LEG_FORWARD_AIRBORNE_WHITE.png",
+   "A_land": "stills/04_POSE_SCISSOR_A_NEAR_LEG_FORWARD_LANDING_WHITE.png",
+   "B_ground": "stills/02_POSE_SCISSOR_B_FAR_LEG_FORWARD_WHITE.png",
+   "B_air": "stills/03_POSE_SCISSOR_B_FAR_LEG_FORWARD_AIRBORNE_WHITE.png",
+   "B_land": "stills/04_POSE_SCISSOR_B_FAR_LEG_FORWARD_LANDING_WHITE.png"
+  },
+  "jumps": 10,
+  "period_s": 1.2,
+  "hop_m": 0.1016,
+  "airtime_s": 0.2878,
+  "airtime_frames": 6.91,
+  "takeoff_speed_mps": 1.412,
+  "px_per_m": 371.6,
+  "frames": 326,
+  "fps": 24,
+  "scales": {
+   "A_ground": 0.645,
+   "A_air": 0.6966,
+   "A_land": 0.6414,
+   "B_ground": 0.6376,
+   "B_air": 0.6808,
+   "B_land": 0.6285
+  },
+  "compare": {
+   "top": "hops_compare_equal_hold.mp4",
+   "bottom": "hops_compare_physics.mp4"
+  }
+ },
+ "measured_physics": {
+  "px_per_m": 374.2,
+  "median_g": 9.28,
+  "flights": [
+   {
+    "start_frame": 42,
+    "end_frame": 46,
+    "frames": 5,
+    "airtime_s": 0.208,
+    "pelvis_rise_m": 0.022,
+    "g_apparent": 9.17,
+    "fit_r2": 0.995,
+    "speedup": 1.03
+   },
+   {
+    "start_frame": 71,
+    "end_frame": 75,
+    "frames": 5,
+    "airtime_s": 0.208,
+    "pelvis_rise_m": 0.036,
+    "g_apparent": 9.3,
+    "fit_r2": 0.994,
+    "speedup": 1.03
+   },
+   {
+    "start_frame": 100,
+    "end_frame": 104,
+    "frames": 5,
+    "airtime_s": 0.208,
+    "pelvis_rise_m": 0.011,
+    "g_apparent": 9.06,
+    "fit_r2": 0.999,
+    "speedup": 1.04
+   },
+   {
+    "start_frame": 129,
+    "end_frame": 132,
+    "frames": 4,
+    "airtime_s": 0.167,
+    "pelvis_rise_m": 0.023,
+    "g_apparent": 9.49,
+    "fit_r2": 0.991,
+    "speedup": 1.02
+   },
+   {
+    "start_frame": 157,
+    "end_frame": 161,
+    "frames": 5,
+    "airtime_s": 0.208,
+    "pelvis_rise_m": 0.029,
+    "g_apparent": 9.25,
+    "fit_r2": 0.997,
+    "speedup": 1.03
+   },
+   {
+    "start_frame": 186,
+    "end_frame": 190,
+    "frames": 5,
+    "airtime_s": 0.208,
+    "pelvis_rise_m": 0.044,
+    "g_apparent": 9.51,
+    "fit_r2": 0.999,
+    "speedup": 1.02
+   },
+   {
+    "start_frame": 215,
+    "end_frame": 219,
+    "frames": 5,
+    "airtime_s": 0.208,
+    "pelvis_rise_m": 0.017,
+    "g_apparent": 9.31,
+    "fit_r2": 1.0,
+    "speedup": 1.03
+   },
+   {
+    "start_frame": 244,
+    "end_frame": 248,
+    "frames": 5,
+    "airtime_s": 0.208,
+    "pelvis_rise_m": 0.029,
+    "g_apparent": 9.18,
+    "fit_r2": 0.996,
+    "speedup": 1.03
+   },
+   {
+    "start_frame": 273,
+    "end_frame": 276,
+    "frames": 4,
+    "airtime_s": 0.167,
+    "pelvis_rise_m": 0.009,
+    "g_apparent": 8.59,
+    "fit_r2": 1.0,
+    "speedup": 1.07
+   },
+   {
+    "start_frame": 301,
+    "end_frame": 305,
+    "frames": 5,
+    "airtime_s": 0.208,
+    "pelvis_rise_m": 0.051,
+    "g_apparent": 9.43,
+    "fit_r2": 1.0,
+    "speedup": 1.02
+   }
+  ],
+  "note": "gravity_check counts only frames with both feet >8 px clear of the floor, so it sees ~5 of the ~7 airborne frames; the parabola fit is what matters."
+ },
+ "measured_equal_hold": {
+  "median_airtime_s": 1.208,
+  "median_g": 0.01,
+  "note": "the 'air' pose is held for a third of the beat at floor level: no arc"
+ }
+}
