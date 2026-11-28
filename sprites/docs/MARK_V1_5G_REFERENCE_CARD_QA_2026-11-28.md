@@ -7,7 +7,7 @@ Status: **v1.x still-image testing only. No new video generation authorized.** A
 - **Mandatory identity image for every new image/Flow/Grok generation:** [approved Mark v1.5G white-studio master](https://drive.google.com/file/d/1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu/view), SHA-256 `e1bd9294b87812031d5a5d225245082d650b61c63f80474b40689872868a07fa`.
 - Character: ordinary 12–13-year-old middle-school boy; same face and soft jaw, pale/freckled skin, modest loose curls with natural scissor-cut taper (not a skin fade), slim-to-average untoned body, flat stomach, torso not abbreviated, no muscular deltoids, right-wrist black band, medium-blue tank, charcoal shorts, gray lace-lock shoes with muted yellow accent. See `AGENTS.md` and `specs/bright-boy-workbench/requirements.md` on `main`.
 - **Do not** condition new output on old outdoor track/grass images, rejected videos, gym renders, or any test card in place of the approved master. White studio only. No videos in this work batch.
-- Review root: [Drive reference-card review pack](https://drive.google.com/drive/folders/1JYl_0NLtCc-NY8YrBFwVn6xRyQtjWEzf). Its folder names deliberately separate owner-positive *form* feedback, unapproved candidates, and rejected diagnostics.
+- Review root: [Drive reference-card review pack](https://drive.google.com/drive/folders/1JYl_0NLtCc-NY8YrBFwVn6xRyQtjWEzf). Its folders deliberately separate [owner-kept supplemental ground references, **not the master**](https://drive.google.com/drive/folders/1DrUGDeu3o2NDsgyqfq1Cu4a-bvBpbzxE), owner-positive *form* feedback, unapproved candidates, and rejected diagnostics.
 
 ## Review inventory
 
