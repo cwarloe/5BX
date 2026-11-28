@@ -17,6 +17,10 @@ For newly produced files, use the stable asset-ID naming rule below. Dated
 `YYYY-MM-DD_<source>_<what-it-is>.<ext>` names identify historical transfer
 bundles; keep the original names of extracted production assets unchanged.
 
+## Current photographic production version labels
+
+Charles's 2026-11-28 direction: **everything photographic remains project v1.x testing**. [Versioning rules](VERSIONING.md) pin the current v1.0 baseline, v1.1 and v1.2 identity-sheet trials, and the condition for a future v2 release (new finished video accepted and posted to YouTube). This applies to review cards, stills, prototypes and engineering PRs. Old `_v2`/`_v3` source filenames below are historical local revisions, **not project v2**; preserve their IDs, hashes and working import paths. The [current white Chart 1 photo review pack](https://drive.google.com/drive/folders/1jBsNenSx5MrMLxEuYxcu_KyI9sEDf6A1) distinguishes approved identity inputs from QA-pending storyboard items and generated candidates.
+
 ## Name new assets consistently; keep the old ones working
 
 The **stable identity** is the existing sprite-library asset ID (for example
