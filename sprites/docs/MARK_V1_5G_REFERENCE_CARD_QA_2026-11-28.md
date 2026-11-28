@@ -1,6 +1,6 @@
 # Mark v1.5G — Chart 1 reference-card review (2026-11-28)
 
-Status: **v1.x still-image testing only. No new video generation authorized.** A positive comment on a movement pose does not approve facial identity or an exercise asset for production.
+Status: **v1.x still-image testing only. No new video generation authorized.** A positive comment on a movement pose does not approve facial identity or an exercise asset for production. On November 28, Charles explicitly chose to **keep both floor close-ups** as supplemental references because their views help show exercise movement; this is not a change to the approved identity master.
 
 ## Source of truth
 
@@ -15,8 +15,8 @@ Status: **v1.x still-image testing only. No new video generation authorized.** A
 | --- | --- | --- | --- |
 | Six-panel identity detail sheet | CANDIDATE | [Drive](https://drive.google.com/file/d/1NYendDT2eh8oqk5scMSYV5jqlyydwoIG/view) | Front/side/rear, face, shoes, wristband; compare shoelock color to master. |
 | Two standing full side profiles + supine + prone | CANDIDATE | [Drive](https://drive.google.com/file/d/1xrvvTTrXwxc4zbnKOr0AaeyevwyNPy_P/view) | Specifically created to expose age/head drift in floor orientation. |
-| Supine face/shoulder close study | CANDIDATE | [Drive](https://drive.google.com/file/d/1-CeBZ48mXgHFgivgNj8m5W0aZYDsAKaG/view) | Check facial shape, neck, and soft shoulders while fully reclined. |
-| Prone face/shoulder close study | CANDIDATE | [Drive](https://drive.google.com/file/d/1P6gxdaBYSg8cf7OVeTarp5VLT-HF85Oh/view) | Check same age/face against master; head only slightly raised. |
+| Supine face/shoulder close study | **OWNER-KEEP: approved supplemental pose reference; NOT identity master** | [Drive](https://drive.google.com/file/d/1-CeBZ48mXgHFgivgNj8m5W0aZYDsAKaG/view) | Use for reclined camera angle, youthful face/neck/shoulder QA. Continue comparing to master. |
+| Prone face/shoulder close study | **OWNER-KEEP: approved supplemental pose reference; NOT identity master** | [Drive](https://drive.google.com/file/d/1P6gxdaBYSg8cf7OVeTarp5VLT-HF85Oh/view) | Use for prone low three-quarter view and age QA; continue checking upper-arm maturity against master. |
 | EX01 Toe touching, four phases | CANDIDATE, positive overhead-bend feedback | [Drive](https://drive.google.com/file/d/1bFgxwygXDjXuzSY6jB4x_cxtZ9pVw0Xb/view) | Arms-overhead stretch and mild backward bend are close to booklet. |
 | EX02 Partial sit-up, four phases | OWNER-POSITIVE FORM; identity QA pending | [Drive](https://drive.google.com/file/d/1Kmg2vULnbINByGuQZ1OH0pYHGe-KjuSE/view) | Shoulders clearly leave floor, but no near-90° sit-up. Preserve. |
 | EX03 Alternate prone leg raise, four phases | OWNER-POSITIVE FORM; identity QA pending | [Drive](https://drive.google.com/file/d/1tMymknCFy9IdA0zA3dR8VvusrSew0kgG/view) | Opposite legs alternate and the camera angle makes movement visible. Preserve. |
@@ -37,7 +37,8 @@ Two earlier single running stills with excessively high knees were also inspecte
 2. Compare enlarged face/ear/eye/nose/jaw/hair with the master, and reject older high-school age read, elongated face, bulky shoulders, defined arms, torso shortening, long legs, wrong right wristband, shoe lace loops, and broken foot contact. Do not assert a measured age or body-fat percentage from a picture.
 3. For EX05A, generate genuinely separate **left-foot planted/right-foot raised** and **right-foot planted/left-foot raised** stills, naming the moving shoe by anatomical side in the prompt and checking it manually. A convincing isolated running image is not proof of alternation. The foot lift is modest (~4 inches) and the moving knee must bend naturally; no track-athlete stride, sprint, high-knee drill, stiff rear leg, or athletic arm flex.
 4. For EX05B, independently verify leading-leg exchange and both feet/shoes; until then do not label a scissor card production-ready.
-5. Once identity and movement receive explicit approval, create high-resolution single stills for each accepted pose and a production cue card. Reserve **project v2** for a Charles-accepted new video posted to YouTube.
+5. **Immediate next still-image lane:** extract/render high-resolution **individual** poses for owner-positive EX02 and EX03 first, then EX01 overhead/bend and EX04 knee push-up. Compare each single still with the approved master and the relevant floor close-up as secondary pose guidance; only promote after QA. Do not let a good-looking contact sheet conceal errors in a single pose. Then solve EX05A actual left/right leg alternation and EX05B leading-leg exchange as separate problems.
+6. Once identity and movement receive explicit approval, create production cue cards. Reserve **project v2** for a Charles-accepted new video posted to YouTube.
 
 ## Existing visual direction
 
