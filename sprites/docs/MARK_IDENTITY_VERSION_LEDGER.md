@@ -1,6 +1,6 @@
 # Mark identity trial crosswalk within project v1.x (Chart 1)
 
-Updated: 2026-11-28. Charles's project-wide direction: all photographic 5BX work remains in the **v1.x testing series**, with Mark 1.0 / 1.1 / 1.2 / 1.3 as sequential identity-reference experiments within it. **No project v2 exists yet; v2 is reserved for a successful new workout video accepted by Charles and posted to YouTube.** See [project VERSIONING.md](../../VERSIONING.md).
+Updated: 2026-11-28. Charles's project-wide direction: all photographic 5BX work remains in the **v1.x testing series**, with Mark 1.0 / 1.1 / 1.2 / 1.3 / 1.4 as sequential identity-reference experiments within it. **No project v2 exists yet; v2 is reserved for a successful new workout video accepted by Charles and posted to YouTube.** See [project VERSIONING.md](../../VERSIONING.md).
 
 ## Current identity lineage
 
@@ -10,15 +10,16 @@ Updated: 2026-11-28. Charles's project-wide direction: all photographic 5BX work
 | **Mark 1.1** | **TEST / NOT APPROVED** | [Candidate 01](https://drive.google.com/file/d/12GuDMoqt0uA9CYBR4OXRg7dllPn1QrPv/view) · [exact prompt and QA note](https://drive.google.com/file/d/1Jcs_dTdPOwVKFZE8Dvs48H5cTgG43Bxi/view) | First 12–13-year-old softer-build reference sheet; mild tummy/shirt billow and shoe-lace complexity; legacy label `V3_CANDIDATE` | `129664de0a802d8403d3a9963e14b44ad40aabfd7e2cded3ae5146931443452e` |
 | **Mark 1.2** | **TEST / NOT APPROVED** | [Candidate 02, flat torso](https://drive.google.com/file/d/1X0NqlNHJzR5wg5H8zU9HT0TrBW-Na_kQ/view) · [exact prompt and QA note](https://drive.google.com/file/d/1tXbslsKTcB0cT5Rc4xwFSjfeGe6SmrAQ/view) | Slim-to-average build, flatter stomach and straighter shirt/posture; visually close to target but may look slightly young; shoe laces still need QA; legacy label `V3_CANDIDATE_02` | `87f69c34a602173bcb2033702d1767af56b9ef516f8f147c9b0ec69138fc41b3` |
 | **Mark 1.3** | **TEST / NOT APPROVED** | [Candidate 03, subtle proportions + shoe cleanup](https://drive.google.com/file/d/1q99_47DPe_U98jx194kCWGZKhisQXBS1/view) · [prompt and QA](https://drive.google.com/file/d/140dA9nc61q1otRZ12Fiiuc3_lcSvcmYJ/view) | Controlled edit of v1.2 flat-torso sheet using v1.0 approved identity as a second image input; slightly fuller cheek/arms, near-5% head scale request, lace bows eliminated; minor top-lace details merit owner review | `e8ac1fcf9ad3702750f46615666999424373b4e5747dfca3cad3e132a22c987e` |
+| **Mark 1.4** | **TEST / NOT APPROVED** | [Candidate 04, lace-lock shoes](https://drive.google.com/file/d/1yVcRO0WAO9ySdx2Vj8h6Smfaugb8p-eg/view) · [prompt and QA](https://drive.google.com/file/d/1ixlnFYgSMGAOPKlbpEDxH3TdlaAND9zx/view) | Shoe-only edit of v1.3: low-profile dark lace locks at the top tongue crossings, muted-yellow laces and off-white worn soles; identical character and flat torso retained. Owner review pending | `8d9ba359c76547f0a671b078e8ec97dbb5d57015ea66ab28da9a6031513f1138` |
 
 [Drive folder containing all experimental sheets and their prompts](https://drive.google.com/drive/folders/1b_e26lzCK53HBJT0WjZ3Gw4rO81R6oNd).
 
-**Current latest experiment:** Mark **v1.3 TEST** is now generated and awaiting Charles's review; it does not supersede the approved v1.0 image. Future controlled trials should increment to v1.4 only if Charles directs. **No video generation occurred.**
+**Current latest experiment:** Mark **v1.4 TEST** lace-lock shoe edit is now generated alongside v1.3 for Charles's comparison; it does not supersede the approved v1.0 image. Future controlled trials should increment to v1.5 only if Charles directs. **No video generation occurred.**
 
 ## Version-label rules
 
-1. **v1.x is the overall photographic workout project's testing series.** These Mark-sheet labels record the identity work at v1.0, v1.1, v1.2 and v1.3. Historical photo-batch numbers, cue-card source revisions, and implementation cache versions remain separate provenance fields, not a claim that the overall project has reached v2.
-2. Always include **status** next to the label: `v1.0 Mark identity input APPROVED` versus `v1.1 TEST` and `v1.2 TEST`; **v1.3 TEST** remains review-only. A larger number does not imply approval or a successful new video.
+1. **v1.x is the overall photographic workout project's testing series.** These Mark-sheet labels record the identity work at v1.0, v1.1, v1.2, v1.3 and v1.4. Historical photo-batch numbers, cue-card source revisions, and implementation cache versions remain separate provenance fields, not a claim that the overall project has reached v2.
+2. Always include **status** next to the label: `v1.0 Mark identity input APPROVED` versus `v1.1 TEST` and `v1.2 TEST`; **v1.3/v1.4 TEST** remain review-only. A larger number does not imply approval or a successful new video.
 3. The Drive **file ID and SHA-256**, not the human-facing title, pin the actual image bytes. Relabel metadata without replacing bytes or changing IDs; historical exact prompts may still mention old titles. Treat `V2 white master` as the legacy alias for `Mark 1.0`.
 4. Old `v2`/`v3` names attached to unrelated cue-card assets, 2026-11-25 photo experiments, marker diagnostics and rejected takes remain historical artifact revisions. Do not mass rename them to Mark 1.x or imply they were generated from Mark 1.1/1.2/1.3.
 5. Different people need separate identity files and hashes under the active **project v1.x** test, not the same Mark reference identity. Track the persona separately from the project release number.
@@ -26,7 +27,7 @@ Updated: 2026-11-28. Charles's project-wide direction: all photographic 5BX work
 ## Active production and promotion rule
 
 - **The only approved input remains Mark 1.0**, Drive file ID `1vXGKbPXsN3nmsJ5GHP4J802ql9Wg4R0c` and SHA-256 above. Feed the actual four-view white image into **every** Flow/Grok/image generation and retry alongside the current approved white exercise-specific pose references. An exact prompt or image from a prior video does not replace either input.
-- Mark 1.1, 1.2 and 1.3 are visual review candidates only. Neither should enter approved cue cards, pose-still production, or video reference chains until Charles explicitly chooses a replacement and the traveler/AGENTS gate is updated in the same change.
+- Mark 1.1, 1.2, 1.3 and 1.4 are visual review candidates only. Neither should enter approved cue cards, pose-still production, or video reference chains until Charles explicitly chooses a replacement and the traveler/AGENTS gate is updated in the same change.
 - Use **pure white studio** source images, ordinary middle-school anatomy, no athlete/gymnast drift. The outdoor track/grass/tree assets remain **banned** as generator inputs; the gym is deferred.
 - Preserve each exact prompt, source ID and hash, output ID and hash, side-profile/face/shoes/limb QA, and an owner accept/reject decision. Never silently discard the previous baseline.
 
