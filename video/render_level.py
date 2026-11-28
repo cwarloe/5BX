@@ -34,7 +34,8 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
-from level_plan import ClipInfo, Segment, load_data, plan_level, total_seconds  # noqa: E402
+from level_plan import ClipInfo, Segment, ex5_plan, load_data, plan_level, total_seconds  # noqa: E402
+import youtube_pack as yt  # noqa: E402
 
 W, H, FPS = 1280, 720, 24
 OLIVE = (52, 69, 44)
@@ -62,6 +63,15 @@ def sha256(path: Path) -> str:
 
 
 # ---------- clips ----------
+
+def resolve(spec: dict, clips_dir: str | None) -> dict:
+    """Point a level_clips entry at another video_finish output folder (e.g. out_white for the white studio)."""
+    if not clips_dir:
+        return spec
+    d = Path(clips_dir)
+    d = d if d.is_absolute() else ROOT / d
+    return dict(spec, file=str(d / Path(spec["file"]).name), report=str(d / Path(spec["report"]).name))
+
 
 def clip_info(name: str, spec: dict) -> ClipInfo:
     """cycle_frames = frames in the file / loop repeats reported by video_finish."""
@@ -94,7 +104,7 @@ def text_w(d, s, f):
 
 
 def overlay(title: str, tip: str, remaining: int | None, total: float, counter: str,
-            banner: str, footer: str) -> tuple[np.ndarray, np.ndarray]:
+            banner: str, footer: str, goal: str = "") -> tuple[np.ndarray, np.ndarray]:
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     # title panel, top left
@@ -124,12 +134,18 @@ def overlay(title: str, tip: str, remaining: int | None, total: float, counter: 
         d.rounded_rectangle((24, H - 104, 24 + cw, H - 34), 16, fill=CREAM + (240,), outline=ORANGE + (255,), width=4)
         d.text((48, H - 96), counter, font=f, fill=INK)
         counter_right = 24 + cw
+    # goal / pace pill, just above the counter: the number to shoot for
+    if goal:
+        f = font(22)
+        gw = text_w(d, goal, f) + 32
+        d.rounded_rectangle((24, H - 148, 24 + gw, H - 112), 12, fill=OLIVE + (225,))
+        d.text((40, H - 144), goal, font=f, fill=CREAM)
     # alert banner, centre
     if banner:
         f = font(34)
         bw = text_w(d, banner, f) + 60
-        x0 = W - 24 - bw   # bottom right, clear of the standing figure's head
-        y0 = H - 104 if x0 > counter_right + 16 else H - 184   # step up a row if it would touch the counter
+        x0 = W - 24 - bw   # top right, under the countdown ring: clear of standing AND floor exercises
+        y0 = 160           # (bottom right covered the knee push-up and leg raise bodies)
         d.rounded_rectangle((x0, y0, x0 + bw, y0 + 70), 16, fill=ORANGE + (240,))
         d.text((x0 + 30, y0 + 10), banner, font=f, fill=CREAM)
     d.text((W - 24 - text_w(d, footer, font(13, False)), H - 26), footer, font=font(13, False), fill=(90, 90, 80, 200))
@@ -173,9 +189,12 @@ def git_rev() -> str:
         return "unknown"
 
 
-def render(chart: int, level: str, out: Path, pacing: str, max_speed: float, plan_only: bool) -> dict:
+def render(chart: int, level: str, out: Path, pacing: str, max_speed: float, plan_only: bool,
+           clips_dir: str | None = None, music: str | None = None, music_db: float = -18.0,
+           music_credit: str | None = None) -> dict:
     data = load_data()
     clips_cfg = json.loads((HERE / "level_clips.json").read_text())
+    clips_cfg["clips"] = {k: resolve(v, clips_dir) for k, v in clips_cfg["clips"].items()}
     cards = json.loads((HERE / "level_cards.json").read_text())
     order = clips_cfg["order"]
     infos = {k: clip_info(k, clips_cfg["clips"][k]) for k in set(order)}
@@ -198,14 +217,25 @@ def render(chart: int, level: str, out: Path, pacing: str, max_speed: float, pla
         "warnings": warnings,
         "status": "REVIEW render, not approved",
     }
+    ch = yt.chapters(segs, data, chart, level, cards)
+    cue_list = yt.cues(segs, data, chart, level, cards)
+    record["chapters"] = [[round(t, 2), name] for t, name in ch]
+    record["cues"] = yt.cue_sheet(cue_list)
     if plan_only:
         return record
+    base = out.with_suffix("")
+    Path(f"{base}.chapters.txt").write_text(yt.chapters_text(ch))
+    Path(f"{base}.srt").write_text(yt.srt(cue_list))
+    Path(f"{base}.description.md").write_text(yt.description(data, chart, level, cards, ch, music_credit))
+    Path(f"{base}.cues.json").write_text(json.dumps(yt.cue_sheet(cue_list), indent=1))
+    p5 = ex5_plan(data, chart, level)
 
     footer = f"5BX CHART {chart}  ·  LEVEL {level}  ·  REVIEW RENDER"
+    silent = out.with_name(out.stem + ".silent.mp4") if music else out
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24",
                            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264",
                            "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-                           "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
+                           "-movflags", "+faststart", str(silent)], stdin=subprocess.PIPE)
     loaded: dict[str, Clip] = {}
 
     def get(name: str) -> Clip:
@@ -282,12 +312,19 @@ def render(chart: int, level: str, out: Path, pacing: str, max_speed: float, pla
             if s.kind == "jumps" and s.seconds - t <= 2 and not (nxt and nxt.kind == "hold"):
                 banner = "BACK TO RUNNING"
             remaining = max(0, math.ceil(s.timer_start - t - 1e-6))
-            key = (e["title"], e["tip"], remaining, s.timer_total, counter, banner)
+            if s.exercise == 5 and s.kind in ("run", "done"):
+                goal = f"PACE ~{round(p5['cadence'])} STEPS / MIN"
+            elif s.exercise == 5:
+                goal = f"{p5['count']} JUMPS, THEN RUN"
+            else:
+                secs = int(s.timer_total)
+                goal = f"GOAL {s.count_total} IN {secs // 60}:{secs % 60:02}"
+            key = (e["title"], e["tip"], remaining, s.timer_total, counter, banner, goal)
             if key not in cache:
                 if len(cache) > 12:   # overlays change about once a second; keep memory flat
                     for k in [k for k in cache if k[0] != "card"][:6]:
                         del cache[k]
-                cache[key] = overlay(e["title"], e["tip"], remaining, s.timer_total, counter, banner, footer)
+                cache[key] = overlay(e["title"], e["tip"], remaining, s.timer_total, counter, banner, footer, goal)
             (y0, y1, x0, x1), pre, inv = cache[key]
             out_f = frame.copy()
             region = out_f[y0:y1, x0:x1].astype(np.float32)
@@ -299,8 +336,30 @@ def render(chart: int, level: str, out: Path, pacing: str, max_speed: float, pla
 
     ff.stdin.close()
     ff.wait()
+    if music:
+        add_music(silent, Path(music), out, segs, music_db)
+        silent.unlink()
+        record["inputs"][str(music)] = sha256(Path(music))
+        record["music"] = {"file": str(music), "level_db": music_db, "credit": music_credit}
     record["output"] = {"file": str(out), "sha256": sha256(out), "frames": frame_no}
     return record
+
+
+def add_music(video: Path, music: Path, out: Path, segs: list[Segment], level_db: float):
+    """Loop a music bed under the whole video: fade in 2 s, fade out 4 s, 6 dB quieter during cards
+    (where the narrator talks). Level is in dB below the track's own level; -18 suits a voice on top."""
+    total = total_seconds(segs)
+    t, cards = 0.0, []
+    for s in segs:
+        if s.kind == "card":
+            cards.append(f"between(t,{t:.2f},{t + s.seconds:.2f})")
+        t += s.seconds
+    duck = "+".join(cards) or "0"
+    af = (f"volume={level_db}dB,volume='if({duck},0.5,1)':eval=frame,"
+          f"afade=t=in:d=2,afade=t=out:st={max(0, total - 4):.2f}:d=4,atrim=0:{total:.2f}")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video), "-stream_loop", "-1", "-i", str(music),
+                    "-filter_complex", f"[1:a]{af}[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy",
+                    "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out)], check=True)
 
 
 def main():
@@ -313,13 +372,18 @@ def main():
     ap.add_argument("--pacing", choices=["spread", "front"], default="spread")
     ap.add_argument("--max-speed", type=float, default=1.6)
     ap.add_argument("--plan-only", action="store_true")
+    ap.add_argument("--clips-dir", help="video_finish output folder to use instead of level_clips paths "
+                                       "(e.g. tools/video_finish/out_white for the white studio)")
+    ap.add_argument("--music", help="music bed (any audio file); looped, faded, ducked under cards")
+    ap.add_argument("--music-db", type=float, default=-18.0, help="music level change in dB (default -18)")
+    ap.add_argument("--music-credit", help="credit line for the description (licence text)")
     a = ap.parse_args()
     data = load_data()
     levels = data["levelOrder"] if a.all else [a.level]
     for lv in levels:
         out = Path(a.out) if (a.out and not a.all) else Path(a.out_dir) / f"5bx_c{a.chart}_{lv}.mp4"
         out.parent.mkdir(parents=True, exist_ok=True)
-        rec = render(a.chart, lv, out, a.pacing, a.max_speed, a.plan_only)
+        rec = render(a.chart, lv, out, a.pacing, a.max_speed, a.plan_only, a.clips_dir, a.music, a.music_db, a.music_credit)
         if a.plan_only:
             print(json.dumps(rec, indent=1))
         else:

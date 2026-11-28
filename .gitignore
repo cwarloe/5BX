@@ -11,3 +11,4 @@ video/.work/
 # tools/video_finish working files and review renders (review MP4s go to Drive, not Git)
 tools/video_finish/work/
 tools/video_finish/out/
+tools/video_finish/out_white/

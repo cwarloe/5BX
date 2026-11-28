@@ -177,6 +177,35 @@ python3 video/render_level.py --chart 1 --level A+ --plan-only        # timeline
 python3 -m unittest discover -s video/tests
 ```
 
+**White studio (current direction):** build the loops without the cut-out model, then point the renderer at them:
+
+```bash
+python3 tools/video_finish/video_finish.py all --white --work tools/video_finish/work --out tools/video_finish/out_white
+python3 video/render_level.py --chart 1 --all --clips-dir tools/video_finish/out_white --out-dir out/ \
+    --music music/bed.mp3 --music-credit "Track by Artist (licence)"
+```
+
+`--white` levels the studio backdrop to pure white with a smooth per-pixel fit (Flow/Grok backdrops are darker in
+the corners, which showed as a grey box on a white canvas) and feathers the frame edge. Size and position are the
+same as the gym version, so changing rooms later changes nothing else.
+
+**Every render also writes** (next to the MP4):
+
+| File | What it is |
+|---|---|
+| `.chapters.txt` | YouTube chapters, ready to paste. The first is 0:00 and each lasts at least 10 s (YouTube's rules); the 5 s opening folds into exercise 1 |
+| `.srt` | Captions: what the narrator will say (cards, 3-2-1, Go, halfway, ten seconds, scissor warnings, back to running), not every count |
+| `.description.md` | Ready-to-paste description: today's targets from the data, chapters, how to move up a level, credits and the music credit |
+| `.cues.json` | Timed narration cue sheet; the ids follow the voice line list (`card_1`, `cue_321`, `steps_75`…) for the recording step |
+
+**On screen:** a small pill above the counter gives the number to aim for: `GOAL 18 IN 1:00` for exercises 1–4
+and `PACE ~80 STEPS / MIN` for the run (from the same plan as the app). Alert banners sit top right under the
+timer, clear of standing and floor exercises.
+
+**Music:** `--music` loops any audio file under the whole video. It fades in over 2 s and out over 4 s, and is
+6 dB quieter during cards, where the narrator talks. `--music-db` sets the level (default -18 dB). Only use
+tracks whose licence allows YouTube monetisation, and put the credit in `--music-credit`.
+
 - **Numbers come only from `data/5bx-charts.json`:** seconds per exercise, reps and steps per level, the
   jump rule, and the app's cadence floor/ceiling and transition seconds. Exercise 5 uses the same plan as
   `app.js` (`Metro.plan`): a jump set after every full 75-step block except the one that finishes the target.
