@@ -3,6 +3,12 @@
 Everything 5BX lives in this repo. Do not start a new 5BX repo or copy 5BX
 material into another one.
 
+## Photographic production release labels (2026-11-28)
+
+The **entire photographed 5BX workout-video project** is in **v1.x testing**. The working baseline is **v1.0**; the two newer Mark identity-sheet trials are **v1.1 TEST** and **v1.2 TEST**. **Version 2 is reserved for a new finished workout video accepted by Charles and posted to his YouTube channel.** Until that event, no still, cue card, renderer PR, internal MP4 or generated experiment qualifies as a v2 release. See [VERSIONING.md](VERSIONING.md), [AGENTS.md](AGENTS.md), and the [Mark identity trial ledger](sprites/docs/MARK_IDENTITY_VERSION_LEDGER.md).
+
+Historical `v2` and `v3` suffixes in raw asset filenames are provenance identifiers, not release claims. Preserve file IDs and hashes while updating current labels. **No video generation** is authorized by the version-renaming request alone.
+
 ## Layout
 
 | Path | What it is |
