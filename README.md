@@ -20,6 +20,10 @@ npm start          # serves this directory on http://localhost:8080/
 
 > **Moved.** 5BX used to live in `cwarloe/classic-games-portal` under `/5bx/`. It's its own repo now. If you installed it to a home screen from the old URL, that install points at the old path — install again from the new one.
 
+## Photographic production status
+
+**Current project release series: v1.x (testing).** v1.0 is the existing white-studio prototype baseline, and v1.1/v1.2 are incremental Mark identity tests. **Project v2 is not reached until Charles accepts a new finished workout video and posts it to YouTube.** The historical `V2` tag on the approved white Mark reference is an old asset name, not a current project release. [Version policy and crosswalk](VERSIONING.md) · [Approved identity and generation gate](AGENTS.md).
+
 ## Files
 
 | File | What it is |
