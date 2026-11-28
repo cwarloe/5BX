@@ -1,6 +1,6 @@
-# Mark identity trials — version ledger (Chart 1)
+# Mark identity trial crosswalk within project v1.x (Chart 1)
 
-Updated: 2026-11-28. Owner direction: reset the **active Mark identity sheet** labels to **1.0 / 1.1 / 1.2** because these are still character-development tests, not final releases.
+Updated: 2026-11-28. Charles's project-wide direction: all photographic 5BX work remains in the **v1.x testing series**, with Mark 1.0 / 1.1 / 1.2 as sequential identity-reference experiments within it. **No project v2 exists yet; v2 is reserved for a successful new workout video accepted by Charles and posted to YouTube.** See [project VERSIONING.md](../../VERSIONING.md).
 
 ## Current identity lineage
 
@@ -12,15 +12,15 @@ Updated: 2026-11-28. Owner direction: reset the **active Mark identity sheet** l
 
 [Drive folder containing both experimental sheets and their prompts](https://drive.google.com/drive/folders/1b_e26lzCK53HBJT0WjZ3Gw4rO81R6oNd).
 
-**Next experiment:** If Charles supplies another variant prompt, label its first submitted image **Mark 1.3**; do not infer or invent missing instructions.
+**Next experiment:** If Charles supplies another variant prompt, label its submitted image as the next **project v1.3 Mark identity test**. Do not infer or invent missing instructions. **Do not generate video as part of this numbering update.**
 
 ## Version-label rules
 
-1. The **version is for the Mark identity-reference lineage**, independent of GitHub application release versions, historic photo-batch numbers, exercise cue-card revisions, generated video take numbers, and other people.
-2. Always include **status** next to the label: `Mark 1.0 APPROVED` versus `Mark 1.1 TEST`, `Mark 1.2 TEST`. A larger number is not necessarily better or approved.
+1. **v1.x is the overall photographic workout project's testing series.** These Mark-sheet labels record the identity work at v1.0, v1.1 and v1.2. Historical photo-batch numbers, cue-card source revisions, and implementation cache versions remain separate provenance fields, not a claim that the overall project has reached v2.
+2. Always include **status** next to the label: `v1.0 Mark identity input APPROVED` versus `v1.1 TEST` and `v1.2 TEST`. A larger number does not imply approval or a successful new video.
 3. The Drive **file ID and SHA-256**, not the human-facing title, pin the actual image bytes. Relabel metadata without replacing bytes or changing IDs; historical exact prompts may still mention old titles. Treat `V2 white master` as the legacy alias for `Mark 1.0`.
 4. Old `v2`/`v3` names attached to unrelated cue-card assets, 2026-11-25 photo experiments, marker diagnostics and rejected takes remain historical artifact revisions. Do not mass rename them to Mark 1.x or imply they were generated from Mark 1.1/1.2.
-5. Separate people get a separate identity lineage beginning at their own 1.0. Do not merge another person's photos into Mark's reference library.
+5. Different people need separate identity files and hashes under the active **project v1.x** test, not the same Mark reference identity. Track the persona separately from the project release number.
 
 ## Active production and promotion rule
 
@@ -36,3 +36,5 @@ The photo review pack predates this numbering change and separates `APPROVED IDE
 ## Operational notes
 
 This document is the current identity-version crosswalk. It supersedes active display labels that call the white approved master `V2` or the new tests `V3`; it **does not rewrite historical run logs or their literal filenames**. Update this ledger and the Chart 1 Drive traveler on every approved identity change.
+
+**Project release gate:** Internal stills, cards, PRs, workprints and even an approved reference remain v1.x. Only Charles's acceptance of the new finished workout video followed by posting it to YouTube justifies v2. See [VERSIONING.md](../../VERSIONING.md).
