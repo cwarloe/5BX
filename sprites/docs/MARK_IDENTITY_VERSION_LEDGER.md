@@ -1,6 +1,6 @@
 # Mark identity trial crosswalk within project v1.x (Chart 1)
 
-Updated: 2026-11-28. Charles's project-wide direction: all photographic 5BX work remains in the **v1.x testing series**, with Mark 1.0 / 1.1 / 1.2 / 1.3 / 1.4 / 1.5A-B-C-D as sequential identity-reference experiments within it. **No project v2 exists yet; v2 is reserved for a successful new workout video accepted by Charles and posted to YouTube.** See [project VERSIONING.md](../../VERSIONING.md).
+Updated: 2026-11-28. Charles's project-wide direction: all photographic 5BX work remains in the **v1.x testing series**, with Mark 1.0 / 1.1 / 1.2 / 1.3 / 1.4 / 1.5A-B-C-D-E as sequential identity-reference experiments within it. **No project v2 exists yet; v2 is reserved for a successful new workout video accepted by Charles and posted to YouTube.** See [project VERSIONING.md](../../VERSIONING.md).
 
 ## Current identity lineage
 
@@ -15,15 +15,16 @@ Updated: 2026-11-28. Charles's project-wide direction: all photographic 5BX work
 | **Mark 1.5B** | **TEST / NOT APPROVED** | [Halfway face blend](https://drive.google.com/file/d/1alqw19a9WjRdco7e_aNXAsp7E72ag589/view) · [three-way prompt and QA](https://drive.google.com/file/d/1MVoCX23eAokJAUXlyITAGW0PFKv165pW/view) | Independent edit of v1.4: target about half v1.4 / half approved v1.0 face; looser waves, tapered nape, unchanged shoes/body. Actual face variation subtle | `93a0dd9c4c71fec2f67385d4eda17c82287f179ccb0d3854103204916b6f3b37` |
 | **Mark 1.5C** | **TEST / NOT APPROVED** | [Approved-face-leaning age 13](https://drive.google.com/file/d/1r4r3ptyJoHw5N0T73zwK-sjtb9KBEMC2/view) · [three-way prompt and QA](https://drive.google.com/file/d/1MVoCX23eAokJAUXlyITAGW0PFKv165pW/view) | Independent edit of v1.4: face primarily from approved v1.0 softened to 13; wavy, less bulky nape hair; flat torso and lace-lock shoes unchanged. Actual face variation subtle | `4bc3ab27400b35305b442939dd6925bf79b12c4f393d198315ce787610144311` |
 | **Mark 1.5D** | **TEST / NOT APPROVED** | [Wildcard: natural tapered haircut on B](https://drive.google.com/file/d/1jUK05cfOvBwRiF2RAFpEM1e6yPErvR2t/view) · [exact prompt and QA](https://drive.google.com/file/d/1LFkjl8yDsU6z8ZPJQyySeU75s8gvGZO8/view) | Hair-only edit of v1.5B: retain B face and all body/shoe details, reduce styled crown bulk and puffy nape, leave natural loose waves and tidy ear/neck taper. Owner comparison pending | `4ec659867e446c2ed68c97c5283fe7d31c7978ce0c66a084c333f1662f042308` |
+| **Mark 1.5E** | **TEST / NOT APPROVED** | [Modern high-fade haircut on D](https://drive.google.com/file/d/190TjsFpPSJQNclWoQx6PIdeSi5-t4_IP/view) · [exact prompt and QA](https://drive.google.com/file/d/1jzr7On4o8QJ-maCTjCrT6HRkIAVqTsQ0/view) | Hair-only edit of v1.5D: contemporary high fade around ears and nape, modest messy wavy top. Face/body/lace-lock shoes remain visually stable; slightly older style read, pending Charles's review | `3bf8f7ff5e8a00cd4c60f24844d22efa99b5bd41eacdd27d60a12f6bc3224eac` |
 
 [Drive folder containing all experimental sheets and their prompts](https://drive.google.com/drive/folders/1b_e26lzCK53HBJT0WjZ3Gw4rO81R6oNd).
 
-**Current latest experiment:** Mark **v1.5A/B/C TEST** are three independent face/hair comparisons on the v1.4 lace-lock base; **v1.5D TEST** is a hair-only wildcard refinement of B. All await Charles's selection; it does not supersede the approved v1.0 image. Any future variant requires Charles's direction. **No video generation occurred.**
+**Current latest experiment:** Mark **v1.5A/B/C TEST** are three independent face/hair comparisons on the v1.4 lace-lock base; **v1.5D TEST** is a natural-hair wildcard refinement of B; **v1.5E TEST** is a modern high-fade haircut on D. All await Charles's selection; it does not supersede the approved v1.0 image. Any future variant requires Charles's direction. **No video generation occurred.**
 
 ## Version-label rules
 
-1. **v1.x is the overall photographic workout project's testing series.** These Mark-sheet labels record the identity work at v1.0, v1.1, v1.2, v1.3, v1.4 and v1.5A/B/C/D. Historical photo-batch numbers, cue-card source revisions, and implementation cache versions remain separate provenance fields, not a claim that the overall project has reached v2.
-2. Always include **status** next to the label: `v1.0 Mark identity input APPROVED` versus `v1.1 TEST` and `v1.2 TEST`; **v1.3/v1.4/v1.5A-B-C-D TEST** remain review-only. A larger number does not imply approval or a successful new video.
+1. **v1.x is the overall photographic workout project's testing series.** These Mark-sheet labels record the identity work at v1.0, v1.1, v1.2, v1.3, v1.4 and v1.5A/B/C/D/E. Historical photo-batch numbers, cue-card source revisions, and implementation cache versions remain separate provenance fields, not a claim that the overall project has reached v2.
+2. Always include **status** next to the label: `v1.0 Mark identity input APPROVED` versus `v1.1 TEST` and `v1.2 TEST`; **v1.3/v1.4/v1.5A-B-C-D-E TEST** remain review-only. A larger number does not imply approval or a successful new video.
 3. The Drive **file ID and SHA-256**, not the human-facing title, pin the actual image bytes. Relabel metadata without replacing bytes or changing IDs; historical exact prompts may still mention old titles. Treat `V2 white master` as the legacy alias for `Mark 1.0`.
 4. Old `v2`/`v3` names attached to unrelated cue-card assets, 2026-11-25 photo experiments, marker diagnostics and rejected takes remain historical artifact revisions. Do not mass rename them to Mark 1.x or imply they were generated from Mark 1.1/1.2/1.3.
 5. Different people need separate identity files and hashes under the active **project v1.x** test, not the same Mark reference identity. Track the persona separately from the project release number.
@@ -31,7 +32,7 @@ Updated: 2026-11-28. Charles's project-wide direction: all photographic 5BX work
 ## Active production and promotion rule
 
 - **The only approved input remains Mark 1.0**, Drive file ID `1vXGKbPXsN3nmsJ5GHP4J802ql9Wg4R0c` and SHA-256 above. Feed the actual four-view white image into **every** Flow/Grok/image generation and retry alongside the current approved white exercise-specific pose references. An exact prompt or image from a prior video does not replace either input.
-- Mark 1.1, 1.2, 1.3, 1.4 and 1.5A/B/C/D are visual review candidates only. None should enter approved cue cards, pose-still production, or video reference chains until Charles explicitly chooses a replacement and the traveler/AGENTS gate is updated in the same change.
+- Mark 1.1, 1.2, 1.3, 1.4 and 1.5A/B/C/D/E are visual review candidates only. None should enter approved cue cards, pose-still production, or video reference chains until Charles explicitly chooses a replacement and the traveler/AGENTS gate is updated in the same change.
 - Use **pure white studio** source images, ordinary middle-school anatomy, no athlete/gymnast drift. The outdoor track/grass/tree assets remain **banned** as generator inputs; the gym is deferred.
 - Preserve each exact prompt, source ID and hash, output ID and hash, side-profile/face/shoes/limb QA, and an owner accept/reject decision. Never silently discard the previous baseline.
 
