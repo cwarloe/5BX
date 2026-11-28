@@ -1,0 +1,46 @@
+{
+ "_about": "Thresholds for tools/clip_qa. Change a value here, not in the code. Each says where it came from.",
+ "sample_fps": 6,
+ "analysis_width": 480,
+ "background": {
+  "min_channel": 235,
+  "max_spread": 6,
+  "border_fraction": 0.04,
+  "about": "Studio white: every channel at least 235 and channels within 6 of each other (neutral). Measured 2026-11-28: v1.5G master 254-255 neutral; v1.4 250-253; Grok B test sheet (245,243,250) read lavender-gray against the cue-card panels, so spread 7 fails."
+ },
+ "subject": {
+  "diff_from_background": 28,
+  "about": "A pixel belongs to Mark when its largest channel difference from the background colour is over 28. Gray shoes (~200) still count; the soft floor shadow (~15-20 below white) does not."
+ },
+ "framing": {
+  "head_top_margin": 0.02,
+  "feet_bottom_margin": 0.01,
+  "side_margin": 0.005,
+  "max_bad_frame_fraction": 0.0,
+  "about": "Hands may leave the frame; the head (hair) and feet may not. Margins are fractions of frame height/width. Same rule as tools/video_finish ('head and hair always inside the frame')."
+ },
+ "proportion": {
+  "heads_tall_min": 6.6,
+  "heads_tall_max": 7.4,
+  "standing_min_aspect": 2.2,
+  "about": "Front or side standing frames only (silhouette at least 2.2x taller than wide). Heads tall = silhouette height / (hair top to chin). Target 6.75-7.3 from claude/Mark_Target_Spec.md; v1.5G master measures about 7.3; the v1.0 master measured about 7.4-7.8 and read 14-15. Hair volume makes this +-0.3, so the band is 6.6-7.4."
+ },
+ "belly": {
+  "max_protrusion_frac": 0.012,
+  "about": "Side view, Mark facing right: how far the tank's front edge at the belly sticks out past its edge at the chest, as a fraction of body height. Measured 2026-11-28 on 570 px figures: v1.5G 2 px (0.4%), v1.0 4 px (0.7%), rev 1 paunch 9 px (1.6%)."
+ },
+ "outfit": {
+  "tank_rgb": [57, 151, 225],
+  "shorts_rgb": [81, 79, 78],
+  "max_rgb_distance": 45,
+  "about": "Median colours sampled from the v1.5G master front view (SHA-256 e1bd9294...). A shift over 45 (Euclidean RGB) flags drift like the paler shirt / gray-blue shorts seen in the 2026-11-25 Flow pilots."
+ },
+ "jumps": {
+  "spike_over_median": 4.0,
+  "about": "A frame-to-frame change more than 4x the clip's median change is a cut, glitch or teleport."
+ },
+ "loop": {
+  "min_cycle_seconds": 1.0,
+  "about": "Loop finding reuses tools/video_finish find_loop and its joint thresholds (smooth < 1.5, visible > 3)."
+ }
+}
