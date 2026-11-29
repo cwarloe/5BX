@@ -29,10 +29,10 @@ Each phase is an independent, full-resolution photo. `P01`–`P04` follow the cu
 | EX01 | P02 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
 | EX01 | P03 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
 | EX01 | P04 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
-| EX02 | P01 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX02 | P01 | [TEST_ONLY P01 start (1672×941)](https://drive.google.com/file/d/1YeAE1sxYJIV8IlY8m4zjtRxBpotoL-4f/view) | GENERATED TEST, **NOT APPROVED**. Supine start; check face, shoes, floor contact. Drive `1YeAE1sxYJIV8IlY8m4zjtRxBpotoL-4f`. |
 | EX02 | P02 | [TEST_ONLY P02 (1672×941)](https://drive.google.com/file/d/11DoSd0XnE_WW63-YPixvzqdra-yVN4Tj/view) | GENERATED TEST, **NOT APPROVED**. Likeness generally good; muted-yellow lace-lock tabs look slightly prominent. Check shoes, face, shoulder lift and age at full size. File ID `11DoSd0XnE_WW63-YPixvzqdra-yVN4Tj`. |
 | EX02 | P03 | [TEST_ONLY P03 hold (1672×941)](https://drive.google.com/file/d/1OsWP-iUZlpC8IEaNX_tjG4xd3DBCXOY1/view) | GENERATED TEST, **NOT APPROVED**. Partial sit-up modest hold; check face, shoulder height, shoes, identity. Drive `1OsWP-iUZlpC8IEaNX_tjG4xd3DBCXOY1`. |
-| EX02 | P04 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX02 | P04 | **REUSE [P01 source](https://drive.google.com/file/d/1YeAE1sxYJIV8IlY8m4zjtRxBpotoL-4f/view)** | TEST mapping only; return-to-start uses exact P01 bytes, **no separate P04 image was generated**. Check whether loop return matches source-card pose and framing before approval. |
 | EX03 | P01 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
 | EX03 | P02 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
 | EX03 | P03 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
@@ -41,6 +41,8 @@ Each phase is an independent, full-resolution photo. `P01`–`P04` follow the cu
 | EX04 | P02 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
 | EX04 | P03 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
 | EX04 | P04 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+
+**EX02 source-to-slot mapping:** P01 = supine start, P02 = modest lift, P03 = held lift, P04 = *same exact P01 file* for the return. Three unique TEST photos map to four phase slots. The P04 row is a reference to P01, not an independent generated asset.
 
 EX02 working folder: [TEST_ONLY high-resolution singles](https://drive.google.com/drive/folders/1Z1t1P3vGNJ6syab4gb09fP_6ZFvGnQ6F). Add subsequent singles only after verifying their exact Drive file IDs and QA; do not infer paths or mark an entire set approved from one plausible frame.
 
