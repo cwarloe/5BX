@@ -1,6 +1,6 @@
 # EX05B — owner's numbered pose taxonomy (35 candidates)
 
-**Status: OWNER CLASSIFICATION, NOT RELEASE APPROVAL.** Charles spoke these pose descriptions on 2026-11-28. They replace the assistant's incorrect near/far guesses on the first review sheet. Mark v1.5G white studio remains the identity master. No old track actor images may be used.
+**Status: OWNER CLASSIFICATION + SELECTED E STILL SEQUENCE, NOT VIDEO RELEASE APPROVAL.** Charles spoke these pose descriptions on 2026-11-28. They replace the assistant's incorrect near/far guesses on the first review sheet. Mark v1.5G white studio remains the identity master. No old track actor images may be used.
 
 [**Updated one-page numbered image card (same Drive file, revised in place)**](https://drive.google.com/file/d/1JuK8L-Mf029su86wehD3Ebe22rQiPDUZ/view). The image pixels and number mapping are unchanged. Labels now match the table below.
 
@@ -56,7 +56,7 @@ Do not prioritize exact transition appearance at this stage. Charles said that a
 
 ## Latest D versus E owner comparison (2026-11-28)
 
-Charles provisionally preferred D, then requested an alternate with #31 in the opposite-lead stance. This is a **comparison, not owner approval**.
+Charles first preferred D, then compared E and explicitly selected **E** on 2026-11-28. The test images are selected for a first video-generation pass; the finished video is not yet approved.
 
 - **D:** #28 → #05 → #24 → #05 → #28 (foreground lead to background lead, then back).
 - **E:** #31 → #05 → #28 → #05 → #31 (background lead to foreground lead, then back).
@@ -64,3 +64,14 @@ Charles provisionally preferred D, then requested an alternate with #31 in the o
 - [D only](https://drive.google.com/file/d/1eHBd_uZDt166zl2f4TQ7tacKUH2Jncn6/view) · [E only](https://drive.google.com/file/d/1RM1XbVSt-SK79hZbKRfzXw8Gw_FfN7B2/view) · [sequence contact](https://drive.google.com/file/d/1sISfzCgH82pPI_c5ci3gJQlgvkL7ya61/view)
 
 Visual QA: #31 is much closer to the user's one-shoe-length compact stance than #24. E may therefore be preferable for simple ten-count scissors. The jump is still a static 480p test. Evaluate actor consistency and both directional leg changes before selecting a video-generation reference.
+
+## Owner-selected E native inputs (2026-11-28)
+
+**E is selected:** #31 → #05 → #28 → #05 → #31. Do not keep comparing D and E by default.
+
+- [Three source-native white-background PNGs, contact sheet, flipbook and handoff memo](https://drive.google.com/drive/folders/14BEoGqt6rC544paemJlsYyB_YxLYo-aG)
+- [Five-position native contact sheet](https://drive.google.com/file/d/122yIdT-OTx7_CsbkkgKREW5_4XmL8jrY/view)
+- [Native source deterministic flipbook](https://drive.google.com/file/d/1tqVDtYY9OlMo68D_-3MsMo_3h-V14v3y/view)
+- [Prompt, exact native file IDs and video gate](EX05B_E_NATIVE_KEYFRAMES_HANDOFF_2026-11-28.md)
+
+Use #31 for P01/P05 and #05 for P02/P04. Only three unique native stills are needed for five positions. #31 and #28 were recovered from original high-resolution images. A dedicated #05 low hop was generated with the approved white Mark v1.5G master attached. Do not substitute the older four-up panel crop or the 480p comparison source. Look for any actor age/build/hair/shoe drift in a video test and reject poor results. **No new Grok/Flow video has been made under this selection.**
