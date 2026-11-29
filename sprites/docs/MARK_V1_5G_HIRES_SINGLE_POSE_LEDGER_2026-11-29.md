@@ -74,6 +74,20 @@ EX02 working folder: [TEST_ONLY high-resolution singles](https://drive.google.co
 
 See the [historical three-attempt EX05 diagnostic record](MARK_V1_5G_EX05_THREE_ATTEMPTS_2026-11-28.md); its earlier observations remain historical rather than a verdict on the corrected target. Preserve tests; do not promote rejected pixels as identity reference inputs.
 
+## EX05 current four-keyframe selection — mixed-source approach (Nov 28)
+
+**Current one-page visual selection:** [four frames](https://drive.google.com/file/d/197bCLpO3FItsgA4ZN277tCBaT3AEs7uS/view). **Motion tests:** [four-frame 480p static flipbook](https://drive.google.com/file/d/1tWxQOEnM1pUOlPhgTonQG4VaAS6hvUe6/view), [optional five-keyframe static flipbook with feet-together center hop](https://drive.google.com/file/d/1_8NfW1I1fOxMU2V1prtmRF4Ahv7do7l3/view), and [six-frame run 29–34 flipbook](https://drive.google.com/file/d/1G31e_sSF1vL8LGkbD18cJI0IVkbiylc4/view). [EX05 TEST folder](https://drive.google.com/drive/folders/1KxUN2ZbYkvbgrErBrSUcAnMuhb9f7x3x). All are TEST ONLY, not AI-generated motion or owner-approved production.
+
+| Selected phase | Current file | Native resolution | QA |
+| --- | --- | --- | --- |
+| S1 near-leading grounded | [low-res crop](https://drive.google.com/file/d/1p1Je5Yjp8OthgLNiCjdUlszQasp1bp6J/view) | Contact-sheet crop | Pose selected for the flipbook; regenerate as a native high-res single with the v1.5G master. |
+| S2 near-leading airborne | [low-res crop](https://drive.google.com/file/d/13_fyQmpe89xS3dwlzQmXtHlmnHejvyY-/view) | Contact-sheet crop | Low hop selected; regenerate as an independent high-res single. |
+| S3 background-leading airborne | [new single](https://drive.google.com/file/d/1B1ubb-a8Foj9NBAa6yM3B693QOyL7hZ-/view) | 1024×1536 | Native high-res TEST. Short stance and counter-swing; face, age, shoes and exact leg depth still need QA. |
+| S4 background-leading grounded | [new single](https://drive.google.com/file/d/1pQ4bMgZlQMYRaXxBPtjG3HtSOlFg8kQ0/view) | 1024×1536 | Native high-res TEST. Foreground/right wristband arm leads while near leg trails; stance shortened after owner feedback. QA pending. |
+| Optional center-hop key | [low-res crop](https://drive.google.com/file/d/14WEGTQZRbo-w8L9hutGMLlJWlWdpUXUC/view) | Contact-sheet crop | Both feet nearly together in a small airborne transition. Not one of the four core frames. |
+
+**Workflow lesson:** A single 2×2 pose card repeatedly duplicated the same leading leg, even when the prompt named the opposite leg. Separately generating the opposite-leg pose, with an explicit **foreground right leg BACK / background left leg FORWARD** and **foreground wristband arm FORWARD / background left arm BACK**, produced a more readable alternate family. Initial attempts also made a walking stride; the owner corrected it to a small schoolboy scissor step, roughly a shoe length. Pick the best frames from separate cards and singles. Do not spend generations perfecting a multi-pose sheet. The real deliverable is a set of sharp independent high-res keyframes with a valid loop, each conditioned on the approved white v1.5G master. Keep old athletic/track images out of new identity conditioning.
+
 ## Brief QA record for each new single
 
 1. Record `exercise`, `phase`, actual pixel size, Drive file ID, SHA-256, source card ID and the exact submitted prompt/model.
