@@ -6,7 +6,8 @@
   "scripts": {
     "start": "node server.js",
     "test": "node tests/run.js",
-    "test:probes": "node tests/probes/state-and-timing.js"
+    "test:probes": "node tests/probes/state-and-timing.js",
+    "test:generation-preflight": "node tests/generation-preflight.test.js"
   },
   "license": "MIT",
   "devDependencies": {
