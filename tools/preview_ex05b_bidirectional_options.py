@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render four EX05B three-still hop comparisons from the numbered Drive sheet.
+"""Render four EX05B five-still bidirectional hop previews from the Drive sheet.
 
 No video model is involved. The original source IDs and the three-frame order
 remain visible in the output. The sheet contains the selected still pixels.
@@ -97,7 +97,7 @@ def main():
     assert sheet.size == (5418, 6858), f"Unexpected input geometry: {sheet.size}"
     singles = {}
     combined = []
-    # Each selected 5-key round-trip sequence is looped four times, exactly in user order.
+    # Each five-frame round-trip is repeated four times, in the given order.
     # Pose hold = 8 frames / 24 fps = one third of a second.
     for index, (code, kind, seq) in enumerate(OPTIONS):
         poses = {n: extract_pose(sheet, n) for n in seq}
