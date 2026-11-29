@@ -107,34 +107,60 @@
       ]
     },
     "05A_run_in_place": {
-      "status": "v1.x TEST | six native 1672x941 inputs | 31-32 and 34-29 video seam QA",
+      "status": "v1.x TEST | owner-delegated six-phase low-jog contact for first video test | motion and loop QA required",
       "folder_id": "1_MWX3u34BqT91A0peNQsBeJ9a1mX5-AZ",
-      "contact_id": "1x8plR8UfntTx6P9r4UXamgXTZxhoHhzq",
-      "flipbook_id": "17lOUWCYq4PUXXy6mHoJs2AuGt4GZoPwb",
+      "contact_id": "1A50_9ZFTiVh8Lnp__sn8ZFIpCSORV1re",
+      "contact_sha256": "331eacdab29994808c3884cf8e77b118bd981ee1bb0c7d7180b5173e897e59f6",
+      "contact_dimensions": [2688, 1512],
+      "legacy_contact_id": "1x8plR8UfntTx6P9r4UXamgXTZxhoHhzq",
+      "legacy_flipbook_id": "17lOUWCYq4PUXXy6mHoJs2AuGt4GZoPwb",
       "frames": [
+        {
+          "phase": "six-phase low jog contact, single video pose attachment",
+          "id": "1A50_9ZFTiVh8Lnp__sn8ZFIpCSORV1re"
+        }
+      ],
+      "source_frames": [
         {
           "phase": "29 near heel recovery",
           "id": "1OhjygeaEnSSYqk3waQq9oY0ZXhOk7ZpT"
         },
         {
-          "phase": "30 near knee",
-          "id": "1UqosJ2Ge3l3TX5Ls-z5teD_sDTG0NwwR"
+          "phase": "R1 replaces 30: far/right foot low behind, near planted",
+          "id": "1rK0j7CEfnS3BrrPV4EPQeqb6G9wnxMXZ"
         },
         {
           "phase": "31 near foot placement",
           "id": "16-AH84Q-07NymX7lur63JlgCAv2FQIoL"
         },
         {
-          "phase": "32 far heel recovery",
-          "id": "1dUtjcbp-FbMfVDM5ZDIjMvKuJXnVAImd"
+          "phase": "R2 replaces 32: both feet planted, centered mid-stance",
+          "id": "1qmkS4Wl8mCjW5_VCqjgTlVdTE_fONpMk"
         },
         {
-          "phase": "33 far knee high",
-          "id": "1YsoZBMbUzaav_FEAiW_gwuMuFqU_4mUM"
+          "phase": "R3 replaces 33: far/right foot low forward, near planted",
+          "id": "1bR04zg3vVRg8ffvbRfHZPtwC6XTRAKiT"
         },
         {
           "phase": "34 far knee descends",
           "id": "13TCUBE_aPY8qfMuCIILHTwFeBqnFCO6R"
+        }
+      ],
+      "rejected_movement_examples": [
+        {
+          "former_slot": 30,
+          "id": "1UqosJ2Ge3l3TX5Ls-z5teD_sDTG0NwwR",
+          "reason": "excessive rear foot lift"
+        },
+        {
+          "former_slot": 32,
+          "id": "1dUtjcbp-FbMfVDM5ZDIjMvKuJXnVAImd",
+          "reason": "excessive rear foot lift"
+        },
+        {
+          "former_slot": 33,
+          "id": "1YsoZBMbUzaav_FEAiW_gwuMuFqU_4mUM",
+          "reason": "high-knee pose inappropriate for Chart 1"
         }
       ]
     },
