@@ -33,10 +33,10 @@ Each phase is an independent, full-resolution photo. `P01`–`P04` follow the cu
 | EX02 | P02 | [TEST_ONLY P02 improved lace-lock ALT A](https://drive.google.com/file/d/1PfidzLSFtfR2uN8nO9WyZW0aPMsA322z/view) | **CURRENT PREFERRED TEST, NOT APPROVED**. Smaller, more integrated muted-yellow lace-lock tabs; check identity and shoulder lift. [Earlier P02 alternative](https://drive.google.com/file/d/11DoSd0XnE_WW63-YPixvzqdra-yVN4Tj/view) is retained for QA history, not deleted or promoted. |
 | EX02 | P03 | [TEST_ONLY P03 hold (1672×941)](https://drive.google.com/file/d/1OsWP-iUZlpC8IEaNX_tjG4xd3DBCXOY1/view) | GENERATED TEST, **NOT APPROVED**. Partial sit-up modest hold; check face, shoulder height, shoes, identity. Drive `1OsWP-iUZlpC8IEaNX_tjG4xd3DBCXOY1`. |
 | EX02 | P04 | **REUSE [P01 source](https://drive.google.com/file/d/1YeAE1sxYJIV8IlY8m4zjtRxBpotoL-4f/view)** | TEST mapping only; return-to-start uses exact P01 bytes, **no separate P04 image was generated**. Check whether loop return matches source-card pose and framing before approval. |
-| EX03 | P01 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
-| EX03 | P02 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
-| EX03 | P03 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
-| EX03 | P04 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX03 | P01 | [TEST_ONLY low (1672×941)](https://drive.google.com/file/d/1aJgSUY5FEJ1p12Uuu81tXVPPvPEv6dyM/view) | GENERATED TEST, **NOT APPROVED**. Low prone starting pose; QA age, head, shoes and contact. |
+| EX03 | P02 | [TEST_ONLY raised (1672×941)](https://drive.google.com/file/d/19rVd7wDdiWUiItAhrBy7uKt8T3giBmxz/view) | GENERATED TEST, **NOT APPROVED**. One-leg raise; compare leg identity and soft shoulders. May look similar to P04. |
+| EX03 | P03 | [TEST_ONLY low (1672×941)](https://drive.google.com/file/d/15HpJcFrQyETM6-qfFIvmRpE5bxG0I8My/view) | GENERATED TEST, **NOT APPROVED**. Low intermediate phase; check hair and downward-foot geometry. |
+| EX03 | P04 | [TEST_ONLY raised (1672×941)](https://drive.google.com/file/d/1oPXSYuCQ4BSweLr0ERoKSLjl8NnCWfLQ/view) | GENERATED TEST, **NOT APPROVED**. Opposite raised phase; inspect side/depth against P02 before use. |
 | EX04 | P01 | [TEST_ONLY low position (1672×941)](https://drive.google.com/file/d/1hrWYXnSJoWynyaXiysGGiJEjKbDqck62/view) | GENERATED TEST, **NOT APPROVED**. Check hands/knees, head/shoulders and footwear. |
 | EX04 | P02 | [TEST_ONLY high position (1672×941)](https://drive.google.com/file/d/15nbYpYJ3EkyczUQoiZBnZQsvd7LWsVeK/view) | GENERATED TEST, **NOT APPROVED**. Check loaded shoulders and age read. |
 | EX04 | P03 | [TEST_ONLY mid position (1672×941)](https://drive.google.com/file/d/1ciJTxw_GNBMwAnxlOy1if0Ft-zFILBaZ/view) | GENERATED TEST, **NOT APPROVED**. Check floor contact, face/hair drift and arm softness. |
@@ -48,6 +48,8 @@ Each phase is an independent, full-resolution photo. `P01`–`P04` follow the cu
 
 **EX01 first-pass pack:** [one-page four-phase high-res contact sheet](https://drive.google.com/file/d/1PGBajC0JhGGru48QZmJ0lzJVtDRijaWB/view) and [four test slots](https://drive.google.com/drive/folders/1lftTofMPLwBv6UAKe3mxfFnh1sD5IDWe). All single images are **1024×1536**; P03 is byte-identical P01 recovery, not a new render. No significant observed age/muscle drift, but P04 arch is slightly stronger than source and shoes vary subtly. **QA / owner lock pending**.
 
+**EX03 first-pass pack:** [four-phase contact sheet (JPEG)](https://drive.google.com/file/d/1Dy60bBoMQotfOG5Vc_rLd-Bv7ClIBJjk/view) and [four 1672×941 TEST_ONLY singles](https://drive.google.com/drive/folders/1gzuDxEOT46BaCWXtYycFNZMhrr5ZnUJ4). Charles confirmed the *original card's* leg alternation. The new P02 and P04 raised stills still look similar, so check leg ownership visually; hair is slightly fuller. **Individual still identity/form QA pending**, no approval.
+
 **EX04 first-pass pack:** [four-phase high-res contact sheet](https://drive.google.com/file/d/1WEocHkIqgjJH6iEsgltj99NVVf8tTZmB/view), [480p 12-second **still-frame** flipbook](https://drive.google.com/file/d/1b5vJTFQsm2Jfy6CONMK6QcMmAdLoFgSt/view) and [four individual tests](https://drive.google.com/drive/folders/1_esEsTpivfjlpu76luMLwcmzzVLwknNq). All four are 1672×941; identity inputs are the approved v1.5G master and current white pose card. **QA HOLD / NOT APPROVED:** slight face/hair/shoulder age drift, yellow lace-lock tabs and shoe-floor contact need review. Exact prompts still need an archived link. The MP4 joins stills only; it is **not AI-generated video**.
 
 EX02 working folder: [TEST_ONLY high-resolution singles](https://drive.google.com/drive/folders/1Z1t1P3vGNJ6syab4gb09fP_6ZFvGnQ6F). Add subsequent singles only after verifying their exact Drive file IDs and QA; do not infer paths or mark an entire set approved from one plausible frame.
@@ -56,7 +58,7 @@ EX02 working folder: [TEST_ONLY high-resolution singles](https://drive.google.co
 
 | Sequence | 480p TEST | Status |
 | --- | --- | --- |
-| EX05A run | [preview](https://drive.google.com/file/d/1KP0cYu0q5OY3rSVBWkJWwc4d-Aas74u1/view) | **HOLD.** Must show separate near- and far-leg steps, not two views of the same lifted foot. Do not promote candidate stills. |
+| EX05A run | [preview](https://drive.google.com/file/d/1KP0cYu0q5OY3rSVBWkJWwc4d-Aas74u1/view) | **HOLD.** Three new far-leg tests also failed near/far swap. [Diagnostic ZIP](https://drive.google.com/file/d/1ZL1dE211g_zxeyZbOWjVYNllWY9gQqCC/view); retain for diagnosis only. Do not promote candidate stills. |
 | EX05B scissor | [preview](https://drive.google.com/file/d/1DuWPePpFldv6AXAV0-FE2pTG4phYWomh/view) | **HOLD.** Near/far leading foot must exchange. Six later retries failed. Use a proven human/3D leg-pose source for geometry. |
 | EX05 transition | [handoff preview](https://drive.google.com/file/d/1Mk9076Cne0v1SAWCZdcvCKzImF3kpJck/view) | TEST ONLY. Checks run-to-scissor change and camera/scale; not a production transition. |
 
