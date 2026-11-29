@@ -46,7 +46,7 @@ Each phase is an independent, full-resolution photo. `P01`–`P04` follow the cu
 
 **EX02 contact-sheet caveat:** This [original four-slot high-res contact sheet](https://drive.google.com/file/d/1vpG2Tn3mRDkNCJHnCVH5HXEea9K07o-Z/view) shows P01 start, P02 lift, P03 hold and P04 returning via P01. **TEST ONLY / QA PENDING**. The contact sheet still shows the *older* P02 with bulky yellow lace-lock tabs. The preferred ALT A is linked in the P02 row and must replace that slot in a revised contact sheet after QA. Check face, movement and shoes in the individual PNGs before any promotion.
 
-**EX01 first-pass pack:** [four uploaded test slots](https://drive.google.com/drive/folders/1lftTofMPLwBv6UAKe3mxfFnh1sD5IDWe). P03 is a duplicate/copy of the P01 overhead image, not a fresh generation. P04 bend may be stronger than the source; **QA pending**.
+**EX01 first-pass pack:** [one-page four-phase high-res contact sheet](https://drive.google.com/file/d/1PGBajC0JhGGru48QZmJ0lzJVtDRijaWB/view) and [four test slots](https://drive.google.com/drive/folders/1lftTofMPLwBv6UAKe3mxfFnh1sD5IDWe). All single images are **1024×1536**; P03 is byte-identical P01 recovery, not a new render. No significant observed age/muscle drift, but P04 arch is slightly stronger than source and shoes vary subtly. **QA / owner lock pending**.
 
 **EX04 first-pass pack:** [four uploaded tests](https://drive.google.com/drive/folders/1_esEsTpivfjlpu76luMLwcmzzVLwknNq). Camera and posture look usable, but minor hair, face, shoulders and lace tabs need **identity QA**. No acceptance yet.
 
