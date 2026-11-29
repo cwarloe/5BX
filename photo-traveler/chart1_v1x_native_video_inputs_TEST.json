@@ -184,7 +184,14 @@
       "EX05A loop joins 31-32 and 34-29",
       "run-scissor transitions",
       "audio, timing and cue-card integration"
-    ]
+    ],
+    "video_provider_attempt_2026_11_28": {
+      "exercise": "05B_small_scissors",
+      "status": "BLOCKED; NO VIDEO GENERATED",
+      "handoff": "sprites/docs/CHART1_EX05B_VIDEO_PROVIDER_HANDOFF_2026-11-28.md",
+      "flow": "FAILED: unusual activity warning and reCAPTCHA connection problem",
+      "grok": "NOT SUBMITTED: two required images attached and prompt entered, Submit disabled"
+    }
   },
   "identity_supplemental_floor_references": {
     "scope": "secondary pose/age-drift QA only; never replace required Mark v1.5G identity master",
