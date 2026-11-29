@@ -1,0 +1,66 @@
+# Mark v1.5G — Chart 1 high-resolution single-pose ledger
+
+**Updated:** 2026-11-29. **Status: v1.x TEST ONLY.** This records high-resolution *still photographs*, not video. None of the new singles below is approved for production until its own QA and the card/480p preview review pass. No new generated-video work is authorized by this ledger.
+
+## Source and gate
+
+- **Identity:** [current approved Mark v1.5G four-view WHITE master](https://drive.google.com/file/d/1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu/view), Drive `1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu`, SHA-256 `e1bd9294b87812031d5a5d225245082d650b61c63f80474b40689872868a07fa`. Attach the actual image to **each** still generation and retry. It is the identity authority.
+- **Pose source:** the current white exercise card for each row below. The card controls movement geometry only; it does not replace Mark's master.
+- **Owner-positive source cards:** EX01–EX04 have positive *form* feedback, not completed identity or single-frame approval. [Card QA ledger](MARK_V1_5G_REFERENCE_CARD_QA_2026-11-28.md).
+- **480p preview:** make/recheck the [low-res still-frame flipbooks](CHART1_480P_FLIPBOOK_QA_2026-11-28.md) while still photos are refined. A flipbook is a TEST, not generated motion or a finished workout video.
+- **Do not use:** outdoor track/grass sources, rejected frames, old actor screenshots or provider memory. White studio only. Keep Mark about 13, with a soft untoned build, natural scissor-cut hair taper, gray lace-lock shoes and a right-wrist band.
+
+## Source cards and 480p reviews
+
+| Exercise | Source sequence card | 480p flipbook | Open QA |
+| --- | --- | --- | --- |
+| 01 Toe touch | [card](https://drive.google.com/file/d/1bFgxwygXDjXuzSY6jB4x_cxtZ9pVw0Xb/view) | [preview](https://drive.google.com/file/d/1RjDFNfTQHDyuf4Ek7yEoQrOB2IM7-Wyn/view) | Owner-positive form; check bend-to-start order |
+| 02 Partial sit-up | [card](https://drive.google.com/file/d/1Kmg2vULnbINByGuQZ1OH0pYHGe-KjuSE/view) | [preview](https://drive.google.com/file/d/1W4IydEI--hzrZXwSyk58yxheGzdjQeTx/view) | Owner-positive form; confirm age in supine/curl |
+| 03 Alternate prone leg raise | [card](https://drive.google.com/file/d/1tMymknCFy9IdA0zA3dR8VvusrSew0kgG/view) | [preview](https://drive.google.com/file/d/1Rd6aMowGMZw_EffN5hGUGTRWTGTHxSmN/view) | Owner-positive form; 480p preview needs leg-alternation review |
+| 04 Kneeling push-up | [card](https://drive.google.com/file/d/12XiagqMlNHubUTsBW2KV_P5AFx62-uV8/view) | [preview](https://drive.google.com/file/d/1QjMua-m2ycj3z1g42V1PR_zLScfjAFFP/view) | Owner-positive form; check hands, knees, feet, age |
+
+## Individual high-resolution images
+
+Each phase is an independent, full-resolution photo. `P01`–`P04` follow the current card's **reading order** (top left, top right, bottom left, bottom right). A blank link means no verified new v1.5G single has been entered in this ledger; it does **not** imply an older archived still is approved.
+
+| Exercise | Phase | New high-res single | Status / next QA |
+| --- | --- | --- | --- |
+| EX01 | P01 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX01 | P02 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX01 | P03 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX01 | P04 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX02 | P01 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX02 | P02 | [TEST_ONLY P02 (1672×941)](https://drive.google.com/file/d/11DoSd0XnE_WW63-YPixvzqdra-yVN4Tj/view) | GENERATED TEST, **NOT APPROVED**. Likeness generally good; muted-yellow lace-lock tabs look slightly prominent. Check shoes, face, shoulder lift and age at full size. File ID `11DoSd0XnE_WW63-YPixvzqdra-yVN4Tj`. |
+| EX02 | P03 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX02 | P04 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX03 | P01 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX03 | P02 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX03 | P03 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX03 | P04 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX04 | P01 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX04 | P02 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX04 | P03 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX04 | P04 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+
+EX02 working folder: [TEST_ONLY high-resolution singles](https://drive.google.com/drive/folders/1Z1t1P3vGNJ6syab4gb09fP_6ZFvGnQ6F). Add subsequent singles only after verifying their exact Drive file IDs and QA; do not infer paths or mark an entire set approved from one plausible frame.
+
+## Exercise 5: keep diagnostic-only
+
+| Sequence | 480p TEST | Status |
+| --- | --- | --- |
+| EX05A run | [preview](https://drive.google.com/file/d/1KP0cYu0q5OY3rSVBWkJWwc4d-Aas74u1/view) | **HOLD.** Must show separate near- and far-leg steps, not two views of the same lifted foot. Do not promote candidate stills. |
+| EX05B scissor | [preview](https://drive.google.com/file/d/1DuWPePpFldv6AXAV0-FE2pTG4phYWomh/view) | **HOLD.** Near/far leading foot must exchange. Six later retries failed. Use a proven human/3D leg-pose source for geometry. |
+| EX05 transition | [handoff preview](https://drive.google.com/file/d/1Mk9076Cne0v1SAWCZdcvCKzImF3kpJck/view) | TEST ONLY. Checks run-to-scissor change and camera/scale; not a production transition. |
+
+See the [three-attempt EX05 failure record](MARK_V1_5G_EX05_THREE_ATTEMPTS_2026-11-28.md). Keep all rejects for diagnosis; never reattach them as new identity inputs.
+
+## Brief QA record for each new single
+
+1. Record `exercise`, `phase`, actual pixel size, Drive file ID, SHA-256, source card ID and the exact submitted prompt/model.
+2. Inspect **face and hair** (age, freckles, jaw, eyes, scissor taper), body (unchanged torso/legs, no deltoids), outfit, wristband on the **right** only, and both shoes/lace locks.
+3. Inspect the exercise phase: grounded contacts, correct near/far leg, realistic joints, toe/arch clearance in prone views and shoulders visibly lifted for EX02. The full **head must stay in frame**; raised hands may pass above frame if the exercise needs it.
+4. Check native sharpness. Do not treat enlargement of a blurry crop as a fresh high-resolution single.
+5. Update status as `TEST_ONLY`, `QA PASS / OWNER REVIEW`, `HOLD`, or `REJECT`. A QA pass is **not** owner production approval. After card + 480p feedback is resolved, select a production still and record the owner's decision separately.
+6. Continue EX01–EX04 still work while EX05 remains on HOLD. No video production in this task.
+
+**File naming:** `TEST_ONLY__EX02_P02_PARTIAL_SITUP_LIFT__MARK_v1.5G__YYYY-MM-DD.png` for a new test. Keep old filenames and hashes unchanged. Never label an unreviewed generated still `APPROVED` or `FINAL`.
