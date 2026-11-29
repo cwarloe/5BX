@@ -28,6 +28,18 @@ Date: November 28, 2026 (Denver). Status: **All six attempts are diagnostics. No
 - The face, hair, clothes, and shoes stayed reasonably close to Mark v1.5G.
 - Small color marks helped expose a false success: the model can change a stripe without moving the correct leg.
 
+## Age drift - what we observed
+
+Some Exercise 5 retries look older than the approved Mark master. The jaw or brow can look harder. The shoulders and arms can look stronger. **Every retry in this batch used the approved v1.5G master again.** We did not feed one generated retry into the next.
+
+Possible causes, **not proven facts**:
+
+- The older white pose cards may pull the body toward an older or more athletic look.
+- A new camera angle and a hard leg pose force the model to rebuild the body.
+- A long prompt may not preserve every identity detail while the model tries to fix the legs.
+
+Use this check after each image: same face shape and freckles, same hair taper, soft jaw, narrow shoulders, plain untoned arms, flat torso, same shoes and right wristband. Reject age drift even if the foot pose looks good. Use a verified pose source for geometry. Keep the approved v1.5G master as the identity source. Do not use rejected pixels as reference input.
+
 ## What to try next
 
 1. Use a real, simple pose source that already shows the correct left/right leg positions. A short human demonstration or a controlled 3D rig may be better than text or a stick diagram.
