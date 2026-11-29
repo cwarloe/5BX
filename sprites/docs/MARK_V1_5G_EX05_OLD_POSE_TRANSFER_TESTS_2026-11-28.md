@@ -38,3 +38,11 @@ For **all** tests: attach actual v1.5G master. Identity comes only from it: ordi
 3. The most useful new material is A1 for camera/hands/anchor and A5 for the missing compressed and airborne transition positions.
 4. Build the future movement card from individually reviewed poses. Before approval, check left/right lead, feet, soft build, age, wristband and shoe closures in **every** frame. Mark each trial as TEST_ONLY until these pass.
 5. Do not promote these tests to the approved storyboard or identity references without explicit review.
+
+## Owner direction: practical scissor cue (later on 2026-11-28)
+
+The purpose is a simple **10-hop break during running in place**. The child should make small hops and change which foot leads. There is no need to match a precise 90-degree arm angle or reconstruct undocumented film frames. The old booklet illustrations appear closer to about 45 degrees; they are a general guide, not a strict pose specification. Do not add elaborate movement or high athletic jumps.
+
+**Acceptable still reference:** youthful and consistent Mark; one readable start stance; a low intermediate hop with feet closer; a readable changed-foot/recovery stance; natural relaxed hands roughly 45 degrees and safe-looking normal joint movement. Use a short cue, such as **“10 gentle hops — switch the lead foot with each hop.”** Do not demand biomechanical perfection across every generated in-between still. Flag obvious impossible anatomy or a clearly unchanged lead foot, but stop making repeated full-card attempts solely to optimize exact pose geometry.
+
+The next practical deliverable is a short cue card built from A1's natural anchor stances and A5's compressed/airborne intermediate frames, marked TEST until reviewed. Keep exercise instruction proportional to its role between running segments.
