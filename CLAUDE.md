@@ -11,7 +11,13 @@ Before any new generation, apply the [mandatory identity attachment and GitHub/D
 
 ## Photographic pose/keyframe rule (Charles, 2026-11-28)
 
-A pose contact sheet is **only a low-resolution selection tool**. Never require one four- or five-panel generation to be perfect. Generate separate small pose variants, crop and mix the winners, place them in temporal order, then test with a 480p still-frame flipbook. When the **poses** work, render each chosen phase as an independent native high-resolution still using the actual approved v1.5G WHITE master plus that pose reference. Preserve traceable source IDs, identity QA, right wristband and lace-lock shoes. Do not upscale a crop and call it high-res. Keep the newest best TEST frames visible in the film storyboard with HIGH-RES PENDING status until replaced. See the mandatory [AGENTS.md pose-selection workflow](AGENTS.md) and the [current EX05 four-frame flipbook](https://drive.google.com/file/d/1tWxQOEnM1pUOlPhgTonQG4VaAS6hvUe6/view). Older white v1 images can guide motion geometry only; never reuse the older Mark identity.
+A pose contact sheet is **only a low-resolution selection tool**. Never require one four- or five-panel generation to be perfect. Generate separate small pose variants, crop and mix the winners, place them in temporal order, then test with a 480p still-frame flipbook. When the **poses** work, render each chosen phase as an independent native high-resolution still using the actual approved v1.5G WHITE master plus that pose reference. Preserve traceable source IDs, identity QA, right wristband and lace-lock shoes. Do not upscale a crop and call it high-res. Keep the newest best TEST frames visible in the film storyboard with HIGH-RES PENDING status until replaced. See the mandatory [AGENTS.md pose-selection workflow](AGENTS.md) and the [current owner-selected E native still flipbook](https://drive.google.com/file/d/1tqVDtYY9OlMo68D_-3MsMo_3h-V14v3y/view). Older white v1 images can guide motion geometry only; never reuse the older Mark identity.
+
+## Current selected EX05A/EX05B image inputs (2026-11-28)
+
+- **EX05A running:** [six native 1672×941 stills](https://drive.google.com/drive/folders/1_MWX3u34BqT91A0peNQsBeJ9a1mX5-AZ), frames 29–34. Video model must bridge 31→32 and 34→29. See [handoff](sprites/docs/EX05A_RUN_NATIVE_SIX_FRAME_HANDOFF_2026-11-28.md).
+- **EX05B scissors:** Charles selected [E = #31→#05→#28→#05→#31](https://drive.google.com/drive/folders/14BEoGqt6rC544paemJlsYyB_YxLYo-aG). Three native PNGs cover five slots. See [handoff](sprites/docs/EX05B_E_NATIVE_KEYFRAMES_HANDOFF_2026-11-28.md).
+- [Canonical machine-readable video input manifest](photo-traveler/chart1_v1x_native_video_inputs_TEST.json) and [single-page film storyboard](photo-traveler/chart1-storyboard.html) control the current frame IDs. Old four-frame and six-frame experimental card links in archived QA documents are history only.
 
 ## Layout
 
