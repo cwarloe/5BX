@@ -48,7 +48,7 @@ Each phase is an independent, full-resolution photo. `P01`–`P04` follow the cu
 
 **EX01 first-pass pack:** [one-page four-phase high-res contact sheet](https://drive.google.com/file/d/1PGBajC0JhGGru48QZmJ0lzJVtDRijaWB/view) and [four test slots](https://drive.google.com/drive/folders/1lftTofMPLwBv6UAKe3mxfFnh1sD5IDWe). All single images are **1024×1536**; P03 is byte-identical P01 recovery, not a new render. No significant observed age/muscle drift, but P04 arch is slightly stronger than source and shoes vary subtly. **QA / owner lock pending**.
 
-**EX04 first-pass pack:** [four uploaded tests](https://drive.google.com/drive/folders/1_esEsTpivfjlpu76luMLwcmzzVLwknNq). Camera and posture look usable, but minor hair, face, shoulders and lace tabs need **identity QA**. No acceptance yet.
+**EX04 first-pass pack:** [four-phase high-res contact sheet](https://drive.google.com/file/d/1WEocHkIqgjJH6iEsgltj99NVVf8tTZmB/view), [480p 12-second **still-frame** flipbook](https://drive.google.com/file/d/1b5vJTFQsm2Jfy6CONMK6QcMmAdLoFgSt/view) and [four individual tests](https://drive.google.com/drive/folders/1_esEsTpivfjlpu76luMLwcmzzVLwknNq). All four are 1672×941; identity inputs are the approved v1.5G master and current white pose card. **QA HOLD / NOT APPROVED:** slight face/hair/shoulder age drift, yellow lace-lock tabs and shoe-floor contact need review. Exact prompts still need an archived link. The MP4 joins stills only; it is **not AI-generated video**.
 
 EX02 working folder: [TEST_ONLY high-resolution singles](https://drive.google.com/drive/folders/1Z1t1P3vGNJ6syab4gb09fP_6ZFvGnQ6F). Add subsequent singles only after verifying their exact Drive file IDs and QA; do not infer paths or mark an entire set approved from one plausible frame.
 
