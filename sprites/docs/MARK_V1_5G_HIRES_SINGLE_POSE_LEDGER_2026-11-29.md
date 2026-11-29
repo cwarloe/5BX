@@ -67,10 +67,12 @@ EX02 working folder: [TEST_ONLY high-resolution singles](https://drive.google.co
 | Sequence | 480p TEST | Status |
 | --- | --- | --- |
 | EX05A run | [preview](https://drive.google.com/file/d/1KP0cYu0q5OY3rSVBWkJWwc4d-Aas74u1/view) | **HOLD.** Three new far-leg tests also failed near/far swap. [Diagnostic ZIP](https://drive.google.com/file/d/1ZL1dE211g_zxeyZbOWjVYNllWY9gQqCC/view); retain for diagnosis only. Do not promote candidate stills. |
-| EX05B scissor | [preview](https://drive.google.com/file/d/1DuWPePpFldv6AXAV0-FE2pTG4phYWomh/view) | **HOLD.** Near/far leading foot must exchange. Six later retries failed. Use a proven human/3D leg-pose source for geometry. |
+| EX05B scissor | [preview](https://drive.google.com/file/d/1DuWPePpFldv6AXAV0-FE2pTG4phYWomh/view) | **TEST/HOLD.** Earlier B1–B4 used an incorrect target leg order, not proof that the image model could not swap legs. A corrected inverse 3D rig produced plausible B5, but the resulting three-quarter photo does not unambiguously prove the anatomical swap. No production promotion. |
 | EX05 transition | [handoff preview](https://drive.google.com/file/d/1Mk9076Cne0v1SAWCZdcvCKzImF3kpJck/view) | TEST ONLY. Checks run-to-scissor change and camera/scale; not a production transition. |
 
-See the [three-attempt EX05 failure record](MARK_V1_5G_EX05_THREE_ATTEMPTS_2026-11-28.md). Keep all rejects for diagnosis; never reattach them as new identity inputs.
+**EX05B corrected anatomy diagnosis (Nov 29):** Read the [complete corrected B1–B5 report](https://drive.google.com/file/d/1A9w1nn4AlcuUV5kO3oYn1twKZQ_Wp72-/view), [B4/B5 side-by-side](https://drive.google.com/file/d/1hUzKCkJN6ybv5lW67_MKm8j4yMl98LUg/view), [correct inverse 3D rig](https://drive.google.com/file/d/1iWph_uBm5wGGeK9B0L5bQYxL-o5xI1WZ/view), and [B5 standalone TEST](https://drive.google.com/file/d/1CFx3Y5_cBu_TR1w8GRif5oN5TSqOXTyf/view). Earlier target near/right-rear, far/left-front was geometrically similar to A5, so earlier B1–B4 apparent failures cannot support a conclusion that the model resisted a true opposite lead. Corrected near/right-front, far/left-back B5 is plausible, **but anatomical swap remains unverified** in photo at current angle. Keep B4 and B5 for comparison; improve QA camera or matched human pose before approving any leg-swap claim.
+
+See the [historical three-attempt EX05 diagnostic record](MARK_V1_5G_EX05_THREE_ATTEMPTS_2026-11-28.md); its earlier observations remain historical rather than a verdict on the corrected target. Preserve tests; do not promote rejected pixels as identity reference inputs.
 
 ## Brief QA record for each new single
 
