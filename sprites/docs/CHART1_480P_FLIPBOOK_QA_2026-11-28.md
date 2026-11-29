@@ -38,3 +38,15 @@ For Exercise 5A, 5B, or the combined run/scissors handoff, use `--exercise EX05A
 6. Only after this may a separate authorized Flow/Grok job use the selected references. Final video approval remains Charles's decision.
 
 This is an inexpensive, repeatable QA gate, not a request for biomechanical perfection. Keep the short cue-card transition for the current cut. A future production version may use the accepted loop's exact final frame plus the next exercise start frame to test image-guided video extension.
+
+## Rolling workflow: work on steps 1, 2 and 3 together
+
+**Owner direction, 2026-11-28:** Treat card drafting, flipbook creation, and visual QA as a short overlapping loop.
+
+- **1 — Card:** Draft the main poses. Once the sequence is plausible, keep refining individual stills.
+- **2 — Flipbook:** At that point, build the 480p preview **immediately, while step 1 is still active**. Do not wait for a perfect card. Link the still card and MP4 side by side.
+- **3 — Review and correction:** Charles reviews the card and animation together. Evaluate pose accuracy, identity, and motion at the same time. Apply feedback in either direction and rerender the cheap preview when useful.
+- Begin the next exercise's card and preview in parallel when its references are ready. Do not make two competing approved masters or mix historical track assets into the work.
+- Lock the selected poses for high-resolution PNGs only after the combined card + flipbook QA. Video generation still needs its own preflight and owner review gate.
+
+This reduces turnaround time and makes early feedback useful before high-resolution or video credits are spent.
