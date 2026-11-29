@@ -7,7 +7,7 @@
 ## Current Exercise 5 status — owner update, 2026-11-28
 
 - **EX05B scissors:** Charles selected **E: #31 → #05 → #28 → #05 → #31**. This supersedes the older S1–S4 HOLD and earlier B1–B5 anatomy trials below. [Exact three native PNGs and native flipbook](https://drive.google.com/drive/folders/14BEoGqt6rC544paemJlsYyB_YxLYo-aG); [GitHub handoff](EX05B_E_NATIVE_KEYFRAMES_HANDOFF_2026-11-28.md). #31/#28 were recovered at original high resolution; #05 was rendered singly from Mark v1.5G identity and the chosen pose. **Selected for a first video test, not an approved exercise video.**
-- **EX05A run:** storyboard poses 29–34 are accessible, but **29–31 are older low-resolution video-extracted PNGs**, whereas 32–34 are larger generated PNGs. A complete native high-resolution six-pose source set is **not yet verified**. This is the outstanding image-prep gap before claiming *all* Chart 1 inputs are video ready.
+- **EX05A run:** all six storyboard poses **29–34 now have native 1672×941 PNGs**. The first three were independently regenerated from Mark v1.5G white master plus white 720p pose-only stills; 32–34 are existing native white stills. [Run six-frame contact](https://drive.google.com/file/d/1x8plR8UfntTx6P9r4UXamgXTZxhoHhzq/view), [native flipbook](https://drive.google.com/file/d/17lOUWCYq4PUXXy6mHoJs2AuGt4GZoPwb/view), [all files](https://drive.google.com/drive/folders/1_MWX3u34BqT91A0peNQsBeJ9a1mX5-AZ), [provenance/prompt/QA](EX05A_RUN_NATIVE_SIX_FRAME_HANDOFF_2026-11-28.md). The full source-image set is now filed for a **first video test**; validate 31→32 and 34→29 loop seams and identity in actual generated motion.
 
 ## Source and gate
 
