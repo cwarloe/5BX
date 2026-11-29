@@ -44,6 +44,8 @@ Each phase is an independent, full-resolution photo. `P01`–`P04` follow the cu
 
 **EX02 source-to-slot mapping:** P01 = supine start, P02 = modest lift, P03 = held lift, P04 = *same exact P01 file* for the return. Three unique TEST photos map to four phase slots. The P04 row is a reference to P01, not an independent generated asset.
 
+**EX02 quick review:** [four-slot high-res contact sheet](https://drive.google.com/file/d/1vpG2Tn3mRDkNCJHnCVH5HXEea9K07o-Z/view) shows P01 start, P02 lift, P03 hold and P04 returning via P01. **TEST ONLY / QA PENDING**. The P02 yellow lace-lock tabs are a little bulky. Check face, movement and shoes in the individual PNGs before any promotion.
+
 EX02 working folder: [TEST_ONLY high-resolution singles](https://drive.google.com/drive/folders/1Z1t1P3vGNJ6syab4gb09fP_6ZFvGnQ6F). Add subsequent singles only after verifying their exact Drive file IDs and QA; do not infer paths or mark an entire set approved from one plausible frame.
 
 ## Exercise 5: keep diagnostic-only
