@@ -2,6 +2,8 @@
 
 Status: **v1.x still-image testing only. No new video generation authorized.** A positive comment on a movement pose does not approve facial identity or an exercise asset for production. On November 28, Charles explicitly chose to **keep both floor close-ups** as supplemental references because their views help show exercise movement; this is not a change to the approved identity master.
 
+**High-resolution single-pose tracker (Nov 29):** [EX01–EX04 phase-by-phase ledger with 480p links and per-file QA](MARK_V1_5G_HIRES_SINGLE_POSE_LEDGER_2026-11-29.md). The first verified EX02 P02 1672×941 PNG is **TEST ONLY, not approved**; the lace-lock tabs need a closer look. Do not infer approval for the other 15 phase slots.
+
 **EX05A/EX05B retry result (Nov 28):** Three distinct still-image attempts were made for each unfinished sequence. None proved the required leg swap. Keep both on HOLD. [Read the short result and exact prompts](MARK_V1_5G_EX05_THREE_ATTEMPTS_2026-11-28.md). The one-page [visual sequence traveler](https://drive.google.com/file/d/1TO8TIbd2Ad2wpDS5HQL_w_HE5uqjMLAM/view) shows all current cards and their status.
 
 ## Source of truth
