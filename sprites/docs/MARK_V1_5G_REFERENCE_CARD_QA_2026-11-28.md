@@ -11,6 +11,8 @@ Status: **v1.x still-image testing only. No new video generation authorized.** A
 - **Do not** condition new output on old outdoor track/grass images, rejected videos, gym renders, or any test card in place of the approved master. White studio only. No videos in this work batch.
 - Review root: [Drive reference-card review pack](https://drive.google.com/drive/folders/1JYl_0NLtCc-NY8YrBFwVn6xRyQtjWEzf). Its folders deliberately separate [owner-kept supplemental ground references, **not the master**](https://drive.google.com/drive/folders/1DrUGDeu3o2NDsgyqfq1Cu4a-bvBpbzxE), owner-positive *form* feedback, unapproved candidates, and rejected diagnostics.
 
+**Latest owner review (Nov 28):** Charles says Exercise 1, 2, 3, and 4 cards look great. Mark these as owner-positive **form** feedback only. Identity and high-resolution single-pose QA remain open. Some Exercise 5 retries still age him; see the [age drift note and three-attempt record](MARK_V1_5G_EX05_THREE_ATTEMPTS_2026-11-28.md).
+
 ## Review inventory
 
 | Asset | Review status | Link | Notes |
@@ -19,10 +21,10 @@ Status: **v1.x still-image testing only. No new video generation authorized.** A
 | Two standing full side profiles + supine + prone | CANDIDATE | [Drive](https://drive.google.com/file/d/1xrvvTTrXwxc4zbnKOr0AaeyevwyNPy_P/view) | Specifically created to expose age/head drift in floor orientation. |
 | Supine face/shoulder close study | **OWNER-KEEP: approved supplemental pose reference; NOT identity master** | [Drive](https://drive.google.com/file/d/1-CeBZ48mXgHFgivgNj8m5W0aZYDsAKaG/view) | Use for reclined camera angle, youthful face/neck/shoulder QA. Continue comparing to master. |
 | Prone face/shoulder close study | **OWNER-KEEP: approved supplemental pose reference; NOT identity master** | [Drive](https://drive.google.com/file/d/1P6gxdaBYSg8cf7OVeTarp5VLT-HF85Oh/view) | Use for prone low three-quarter view and age QA; continue checking upper-arm maturity against master. |
-| EX01 Toe touching, four phases | CANDIDATE, positive overhead-bend feedback | [Drive](https://drive.google.com/file/d/1bFgxwygXDjXuzSY6jB4x_cxtZ9pVw0Xb/view) | Arms-overhead stretch and mild backward bend are close to booklet. |
+| EX01 Toe touching, four phases | OWNER-POSITIVE FORM; identity QA pending | [Drive](https://drive.google.com/file/d/1bFgxwygXDjXuzSY6jB4x_cxtZ9pVw0Xb/view) | Arms-overhead stretch and mild backward bend are close to booklet. |
 | EX02 Partial sit-up, four phases | OWNER-POSITIVE FORM; identity QA pending | [Drive](https://drive.google.com/file/d/1Kmg2vULnbINByGuQZ1OH0pYHGe-KjuSE/view) | Shoulders clearly leave floor, but no near-90° sit-up. Preserve. |
 | EX03 Alternate prone leg raise, four phases | OWNER-POSITIVE FORM; identity QA pending | [Drive](https://drive.google.com/file/d/1tMymknCFy9IdA0zA3dR8VvusrSew0kgG/view) | Opposite legs alternate and the camera angle makes movement visible. Preserve. |
-| EX04 Knee push-up, four phases | CANDIDATE | [Drive](https://drive.google.com/file/d/12XiagqMlNHubUTsBW2KV_P5AFx62-uV8/view) | Still needs body proportion, foot and hand checks. |
+| EX04 Knee push-up, four phases | OWNER-POSITIVE FORM; identity QA pending | [Drive](https://drive.google.com/file/d/12XiagqMlNHubUTsBW2KV_P5AFx62-uV8/view) | Still needs body proportion, foot and hand checks. |
 | EX05A Run near-leg-only four panels | CANDIDATE / NEEDS FIX | [Drive](https://drive.google.com/file/d/13vGW7qODQWZnhqzsjwNa6ARp-2SAQoKc/view) | Distinct raised leg not yet trustworthy. Check age and natural knee bend. |
 | EX05A Run far-leg-only four panels | CANDIDATE / NEEDS FIX | [Drive](https://drive.google.com/file/d/1nq_bK9noJqfwVq9FRxcv46HCWrioJNuh/view) | User saw stiff leg in 3/4 poses and some older-looking body drift. |
 | EX05A Original combined four-panel | REJECT | [Drive](https://drive.google.com/file/d/1rYgFVrSzmXw00Atd17TryMK4dnsIoz7W/view) | Same moving leg repeated; cannot prove alternating steps. |
