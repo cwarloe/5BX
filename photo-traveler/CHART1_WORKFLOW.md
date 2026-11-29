@@ -1,41 +1,45 @@
-# Chart 1 photographic video workflow
+# Chart 1: pose traveler to film storyboard (v1.x)
 
-The [interactive Chart 1 traveler](chart1.html) is the working station. Each exercise's Drive folder keeps one current gym prompt, the selected reference card(s), every distinct high-resolution white pose PNG, and the usable motion clips together. Retired visual candidates sit one level down in `archive`.
+This is the current photographic workflow. All new stills are **TEST ONLY** until Charles accepts them. Project v2 remains reserved for an accepted workout video posted to YouTube.
 
-## The production flow
+## Two review tools, two different jobs
+
+| Tool | Use it for | Images on screen |
+| --- | --- | --- |
+| [Pose decision traveler](chart1.html) | Compare pose cards and attempts, check 480p movement previews, record SELECTED / TEST / HOLD / REJECT decisions and prompts. | Small, low-resolution thumbnails. |
+| [11-minute film storyboard](chart1-storyboard.html) | Review the **intended finished workout** in order: selected individual poses, cards, timer, loop points, transitions, and clear gaps. | The actual chosen high-resolution PNG files displayed as thumbnails. Each frame opens its source PNG. |
+
+**Mandatory handoff:** When a chosen high-resolution pose is created, corrected, or replaced, update its image, position, link, and visible status **in the film storyboard in the same work session**. Updating a folder or text ledger alone is incomplete. The storyboard is the single place Charles should need for production review.
+
+## Still-image production steps
 
 ```mermaid
 flowchart TD
-    A["Select card and ordered high-res PNGs"] --> B{"Existing white motion usable?"}
-    B -->|"Yes"| C["Reuse the actual motion and camera"]
-    B -->|"Not yet"| D["Generate a short white motion proof"]
-    D --> C
-    C --> E["Use same references and motion with CFC gym"]
-    E --> F{"Movement and static room hold?"}
-    F -->|"Repair gym take"| E
-    F -->|"Yes"| G["Choose three repetitions and invisible seam"]
-    G --> H["Extend length, add editable overlay, review"]
+  A["Check latest GitHub and Drive instructions"] --> B["Choose low-res pose sequence"]
+  B --> C["Make 480p still-frame flipbook"]
+  C --> D{"Movement looks usable?"}
+  D -->|No| B
+  D -->|Yes| E["Generate individual high-res PNGs"]
+  E --> F["Check Mark identity and anatomy"]
+  F --> G["Update film storyboard and QA ledger"]
 ```
 
-1. **Reference packet.** Use the current card(s) in visual sequence. A start or end image may repeat on a card; the individual PNG packet contains each major distinct pose. For scissor hops, keep the two marked near/far-leading cards along with the six-phase sheet, so the physical leg identity is clear.
-2. **White motion proof.** Keep a working source video when it already exists. Reuse its movement, timing, apparent size and camera angle. Only generate a new proof when the video itself needs one. The scissor slot is the current example.
-3. **Gym pass.** Attach the same reference photos and proven white motion when supported; change the setting to the supplied static Charles Fit Club gym. Standing moves appear nearer the camera in front of the mat; floor moves happen on the mat at a smaller fixed scale. Keep the green walls, logo and room geometry identical through the take.
-4. **Video finishing.** Inspect the rendered gym video for stable identity, shoes, anatomy, orientation, camera, and background. Choose three or more good repetitions, find matching first/last poses for an unobtrusive loop, then extend to the desired workout segment. Add the HTML-rendered white-stencil exercise name/tip top-left and circular timer top-right only after the gym-integrated clip is sound.
-5. **QA and handoff.** Preserve the original and the review edit. Label each as source, review/workprint or accepted; a useful asset is not automatically owner-approved. Return the gym MP4 through the traveler's handoff.
+1. **Preflight.** Check GitHub main HEAD, commits, open PRs, `AGENTS.md`, `CLAUDE.md`, the current Drive traveler, and the locked white-studio Mark v1.5G master. Do not use historical track/outdoor or rejected actor images for generation.
+2. **Pose decision.** Use the smallest useful card and a disposable 480p still-frame flipbook. Keep the chosen phase order, including needed near/far leg motion, contacts, and loop ends. Record rejected approaches.
+3. **High-res still.** Generate each distinct pose as its own PNG. Attach the real [approved Mark v1.5G master](https://drive.google.com/file/d/1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu/view) and the current white pose image to every generation. Small source thumbnails are pose guides, not high-resolution deliveries. Reuse an identical still at two sequence slots when that avoids needless drift.
+4. **QA.** Check face and hair, ordinary soft middle-school build, pale skin, right wristband, lace-lock shoes, grounded hands/feet, movement direction, and scene/framing. Keep a short TEST / APPROVED / HOLD reason.
+5. **Storyboard handoff.** Put **all selected high-res sequence slots** on the [film storyboard](chart1-storyboard.html) with a direct PNG link, exact exercise/phase, source version, and visible QA label. Do not make Charles open a separate folder for each exercise to see the production order. Update the [high-res image ledger](../sprites/docs/MARK_V1_5G_HIRES_SINGLE_POSE_LEDGER_2026-11-29.md) and Drive traveler at the same time.
+6. **Later video gate.** Do not start Grok/Flow generation just because stills exist. Wait for authorization to produce a new workout take; keep finished footage subject to Charles's acceptance. When authorized, use white backgrounds first. Cue title/tip belongs upper left and countdown upper right. The olive/orange/cream scheme belongs on cue cards; the deferred gym has a cream back wall without a permanent logo.
 
-## Current Chart 1 motion readiness
+## Current still-image state (November 28, 2026)
 
-| Movement | Selected visual packet | White motion | Next generation |
-|---|---|---|---|
-| 1 · Toe touch | Four-phase card, 3 high-res PNGs | Original Flow + 3-cycle edit usable | Gym pass; successful side-view video governs angle over front-facing stills |
-| 2 · Head-only partial sit-up | Four-phase card, 3 high-res PNGs | Recovered white Mark clip, constrained 8.5-second 3-rep salvage workprint | Gym pass from head-only segment; source's later full sit-up/flip excluded |
-| 3 · Alternating prone leg raise | Five-phase source-frame card, 5 high-res PNGs | Original Flow and 22.5-second review edit | Gym pass using exact source framing; verify physical leg alternation before final acceptance |
-| 4 · Kneeling push-up | Four-phase card, 3 high-res PNGs | Original white Flow + 3-cycle edit usable | Gym pass on foreground mat |
-| 5A · Run in place | Four-phase card, 3 high-res PNGs | White 3-cycle review usable | Gym pass standing in front of mat |
-| 5B · Gentle scissor hops | Corrected six-phase card, 2 marked leading-leg cards, 6 high-res PNGs | Older bounce/run-like clip **not** a valid split-leg exchange | Generate the new **white motion proof** from the clean 00B prompt, then a gym pass |
+| Exercise | High-res storyboard slots | Current gate |
+| --- | --- | --- |
+| 01 · Toe touch | P01–P04; P03 reuses the P01 image | TEST ONLY; bend and shoes need identity QA |
+| 02 · Partial sit-up | P01–P04; P04 reuses P01; P02 shoe-lock ALT A preferred | TEST ONLY; modest shoulder lift, not a full sit-up |
+| 03 · Alternate leg raise | P01–P04; original owner-positive card preserved | TEST ONLY; check subtle swap in high-res frames |
+| 04 · Knee push-up | P01–P04; P04 face/shoe ALT A preferred | TEST ONLY; check age, shoulder contour, contacts |
+| 05A · Run | No promoted high-res opposite-leg set | HOLD; diagnostic attempts archived |
+| 05B · Scissor hops | No promoted high-res opposite-leg exchange set | HOLD; corrected B5 is a test, not verified |
 
-## Prompt provenance
-
-A prompt labeled **gym pass** is a prepared next-run prompt. It is not necessarily the verbatim text of the older successful white Flow generation. The original Flow project/video governs motion where exact historical prompt text was not saved. The successful white kneeling-push-up video-to-video wording is preserved in the exercise's recipe; its full Flow model settings remain unrecorded.
-
-The current copyable prompts and exact media links are in the [traveler](chart1.html). The older generated art remains recoverable under the exercise's shallow `archive` folder.
+The previous gym-first work plan was historical. Do not treat its green-wall descriptions, head-only sit-up, old source images, or gym prompts as current instructions. The [GitHub production guide](../AGENTS.md) and [Drive working traveler](https://docs.google.com/document/d/1sD75o09rmUlNDMB11AbnP9AaPde9OViS/edit) control new work.
