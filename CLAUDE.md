@@ -9,6 +9,10 @@ The **entire photographed 5BX workout-video project** is in **v1.x testing**. Th
 
 Before any new generation, apply the [mandatory identity attachment and GitHub/Drive preflight gates](AGENTS.md): attach actual v1.5G master AND approved white exercise-specific pose/card input. Never use track assets or provider history as input. Only Charles may approve another master. Historical `v2` and `v3` suffixes in raw asset filenames are provenance identifiers, not release claims. Preserve file IDs and hashes while updating current labels. **No video generation** is authorized by the version-renaming request alone.
 
+## Photographic pose/keyframe rule (Charles, 2026-11-28)
+
+A pose contact sheet is **only a low-resolution selection tool**. Never require one four- or five-panel generation to be perfect. Generate separate small pose variants, crop and mix the winners, place them in temporal order, then test with a 480p still-frame flipbook. When the **poses** work, render each chosen phase as an independent native high-resolution still using the actual approved v1.5G WHITE master plus that pose reference. Preserve traceable source IDs, identity QA, right wristband and lace-lock shoes. Do not upscale a crop and call it high-res. Keep the newest best TEST frames visible in the film storyboard with HIGH-RES PENDING status until replaced. See the mandatory [AGENTS.md pose-selection workflow](AGENTS.md) and the [current EX05 four-frame flipbook](https://drive.google.com/file/d/1tWxQOEnM1pUOlPhgTonQG4VaAS6hvUe6/view). Older white v1 images can guide motion geometry only; never reuse the older Mark identity.
+
 ## Layout
 
 | Path | What it is |
