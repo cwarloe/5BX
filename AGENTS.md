@@ -44,6 +44,14 @@ The team has learned a great deal from experiments. The productive habit now is 
 
 ## Production path
 
+**Visual traveler and film storyboard are different tools (Charles clarification, 2026-11-28):**
+
+- **Visual traveler:** Use small, low-resolution pose thumbnails and 480p flipbooks to compare attempts, choose movement phases, and track SELECTED, TEST, HOLD, or REJECT decisions. Keep prompts, reference IDs, and reasons in the related QA record. The traveler is a decision tool, not the finished visual sequence.
+- **11-minute film storyboard:** [Chart 1 film storyboard](photo-traveler/chart1-storyboard.html) is the **single pane of glass** for production review. As soon as individual high-resolution stills exist, show **each selected sequence slot on the page** in actual exercise order, including deliberate frame reuses. Show the exact high-res PNG as a thumbnail, link directly to the source file, and label approval state. Include cue cards, titles/tips at upper left, timer at upper right, loops and transitions. Mark any missing Exercise 5 movement plainly as HOLD. Do not substitute a folder link or a low-resolution pose card for a high-resolution frame.
+- **Handoff rule:** Whenever a chosen pose is regenerated or an alternative becomes preferred, update the film storyboard frame mapping and visible status **in the same work session** as the traveler/ledger update. Keep TEST assets out of the APPROVED set until Charles accepts them. Do not imply that storyboard inclusion is release approval. The whole photographic project stays v1.x until an accepted new video is posted to YouTube.
+
+The top of the film storyboard must remain usable on a phone without opening each exercise folder. A one-page overview is a convenience, not a replacement for the actual on-page high-resolution frame previews.
+
 **Low-resolution pose preview gate (Charles, 2026-11-28):** Before making high-resolution pose PNGs or commissioning new video, stitch the selected current WHITE exercise card into a short **480p still-frame flipbook** with `tools/preview_chart1_flipbook.py`. Make one for every Chart 1 exercise. Check pose order, alternating limbs, body/camera scale, face/hair identity, and obvious hard changes. Record the direct MP4 link and pass/hold in the traveler. Correct useful stills first and rerun. This is a cheap local QA video made from photographs, **not** a generated exercise video or an approval. See [Chart 1 480p flipbook QA](sprites/docs/CHART1_480P_FLIPBOOK_QA_2026-11-28.md).
 
 **Overlap steps 1–3 (Charles, 2026-11-28):** Do not wait for the whole reference card to be final before starting its flipbook. As soon as the pose sequence is plausible, make a 480p preview while card fixes continue. Share the card and preview together so Charles can respond to both. Use both feedback streams during motion/identity QA, then revise the card and regenerate the preview as needed. Work on the next exercise in parallel when references are ready. Only the **high-resolution PNG and generated-video promotion gates** wait for the combined review; a low-res preview is always a disposable TEST, not a final video.
@@ -77,3 +85,4 @@ Protect private source media and treat publication as a separate, explicitly acc
   - `python3 -m photo_motion.privacy_preflight --cached --check`
 
 These checks support reliable engineering handoffs; the creative production decisions still require human judgment, momentum, and a finished video.
+
