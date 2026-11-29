@@ -1,0 +1,54 @@
+# Exercise 5 transition handoff and traveler — v1.x TESTING
+
+Updated 2026-11-28. This note is a future production aid. **Do not generate video from it now.** Do not rename any asset version 2 until a new finished video is accepted and posted.
+
+## Current plan
+
+Keep the production simple. Between 75 two-count running-in-place steps and 10 scissor hops, show a short cue card with the next starting pose. Do not require a seamless animated exercise-to-exercise transition for the current release.
+
+The working [one-page transition traveler](https://drive.google.com/file/d/1Rylbrgh-qhROeAnvDHbKU9zJbYXQrIFQ/view) shows the card and both optional four-step changeovers. The [transition test folder](https://drive.google.com/drive/folders/1-69E-DOlS6F_m-BJIxxqJe8k77E0qSBy) holds individual images. Every image is **TEST ONLY**.
+
+## Four storyboard anchor images
+
+| ID | Meaning | Current image | PNG status |
+| --- | --- | --- | --- |
+| A | Last frame of run before scissors | [High-detail A](https://drive.google.com/file/d/1U84tN-IfP0BwMKxeIdt3Ylt7YiVsWeZL/view) | Generated as a square still; not yet approved or framed for video |
+| B | First scissor stance after run | [High-detail B](https://drive.google.com/file/d/1D0QQH2HMjztGOdfmudyAfFxmiw1cGB2f/view) | Generated as a square still; not yet approved or framed for video |
+| C | Last scissor stance before run | [Source crop C](https://drive.google.com/file/d/1J6bD4-_cwElzD3fzfIpHlzyT_chJHVi_/view) | Needs individual high-resolution generation if used |
+| D | First running stance after scissors | [Source crop D](https://drive.google.com/file/d/1xoabLIcgYeWxACCqkhz4bkHvE4jr4IMZ/view) | Needs individual high-resolution generation if used |
+
+Pairs: **A → B** for run to scissors; **C → D** for scissors to run.
+
+Reference sequence cards: [Run → scissors](https://drive.google.com/file/d/12SN1ORTbzyptbD_E6k-jsBDNqTnVt4ZF/view) and [Scissors → run](https://drive.google.com/file/d/1QoaH_zmW9UD6dyDi33MpVRS7LrI2J_SM/view). A simple [scissor cue card](https://drive.google.com/file/d/1bG43CiN5EuqTH8VDau0Pz7s4p8Ggwnol/view) uses olive, orange and cream. None are approved final assets.
+
+## Traveler and storyboard rule
+
+Every storyboard row should show:
+1. Source still or current master ID, plus exact image link.
+2. State: **GENERATED TEST**, **SELECTED FOR PNG**, or **APPROVED**. Never confuse these.
+3. Whether a separate full-resolution PNG is required.
+4. For any transition: the **last frame before it**, **first frame after it**, and which two anchor images define it.
+5. Camera view, Mark scale, white background, and any continuity note.
+
+An approved reference card does not automatically mean its individual full-resolution photos have been generated or approved. Keep both states visible.
+
+## Optional future video workflow
+
+This is for a later continuous-video version, **not the current release**:
+
+1. Generate and review the repeatable exercise motion.
+2. Choose the exact **last frame of that loop** before writing a transition prompt. A guessed generic end pose is not enough.
+3. Choose the next activity's first approved frame.
+4. If Grok or Flow supports the needed image-guided extend operation, extend from that exact ending frame for roughly 4–6 seconds toward the next pose. Keep the same Mark, camera, light, screen-right direction, outfit, and scale. Let feet, knees, arms, and momentum change gradually.
+5. Inspect the seam, hand/foot anatomy, age drift, and final frame. Reject a hidden hard cut or sudden camera change. Record the actual accepted last frame and resulting next start frame.
+6. If this path is not clean, use the simple cue card. No exercise-to-exercise video transition is required today.
+
+### Future prompt seed — run to scissors
+
+> Extend the accepted final running frame toward approved scissor starting frame B over a short, natural changeover. Mark slows his easy jog, lowers the raised foot, brings his feet near each other, opens his relaxed arms outward about 45 degrees for balance, then makes a small split stance. Keep the same youthful Mark from the approved v1.5G white master, the same fixed 35–45-degree three-quarter camera, white background, full-body scale, shoes, wristband, clothing and lighting. No hard cut, body teleport, extra limb, adult physique, track, jump stunt or new camera.
+
+### Future prompt seed — scissors to run
+
+> Extend the accepted last scissor frame C toward approved first running frame D. Mark finishes a small hop, lets his feet gather under him, folds his arms gradually from relaxed balance to easy running elbows, then starts a comfortable jog-in-place step. Preserve the same boy, white studio, camera, scale, contact shadow, face, shoes and right wristband. The movement should flow, not cut or transform suddenly.
+
+Use these as prompts only after the correct actual final loop frame and next start image are known. A loop's true ending determines what comes next.
