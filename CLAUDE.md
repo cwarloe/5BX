@@ -78,3 +78,7 @@ each final exercise video, and historical motion/safety, avatar identity,
 paid usage, private-data access and public release decisions retain their
 separate approval boundaries. A passing test or an agent's assertion cannot
 stand in for the owner decision.
+
+## Executable preflight is mandatory
+
+Before **each** paid generation or retry, read [`tools/GENERATION_PREFLIGHT.md`](tools/GENERATION_PREFLIGHT.md), refresh the current repo/Drive sources, inspect image content, and run `node tools/generation-preflight.js --plan <local-plan.json> --receipt <receipt.json>`. **Do not submit without a PASS** for the exact approved Mark master, ordered exercise images, verified source hashes, current commit and reviewed prompt. Old Drive folders and filename matches are not approval. Keep the receipt and a separate post-generation QA outcome; Charles alone approves finished videos. If exact source bytes are unavailable, stop instead of bypassing the check.

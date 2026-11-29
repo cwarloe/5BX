@@ -111,3 +111,7 @@ Protect private source media and treat publication as a separate, explicitly acc
 
 These checks support reliable engineering handoffs; the creative production decisions still require human judgment, momentum, and a finished video.
 
+
+## Mandatory executable generation gate (2026-11-29)
+
+**STOP: No PASS receipt, no paid Flow/Grok/image generation.** Run [`tools/generation-preflight.js`](tools/generation-preflight.js) using [the documented plan](tools/GENERATION_PREFLIGHT.md) before each individual paid generation or retry. It compares exact file IDs and ordered exercise slots with the current canonical manifest; requires the actual approved Mark master, checks source-file SHA-256 bytes (pinned for EX05B), current reviewed Git commit, traveler/PR review, and visual inspection attestation. It fails closed on old/unknown references, including plausible-looking filename matches. A previous PASS cannot be reused after the manifest or HEAD changes. Keep its JSON receipt with the prompt and output QA. Use exact unique input images for repeated pose slots. The receipt is a **preflight**, not owner approval or a substitute for checking actual attachments in the provider UI. If the runtime cannot read original file bytes, stop and obtain them; do not waive the hash check or rely on image titles. Do not trust older generated Flow/Grok history as identity or pose sources.
