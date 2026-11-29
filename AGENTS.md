@@ -44,6 +44,9 @@ The team has learned a great deal from experiments. The productive habit now is 
 
 ## Production path
 
+**Low-resolution pose preview gate (Charles, 2026-11-28):** Before making high-resolution pose PNGs or commissioning new video, stitch the selected current WHITE exercise card into a short **480p still-frame flipbook** with `tools/preview_chart1_flipbook.py`. Make one for every Chart 1 exercise. Check pose order, alternating limbs, body/camera scale, face/hair identity, and obvious hard changes. Record the direct MP4 link and pass/hold in the traveler. Correct useful stills first and rerun. This is a cheap local QA video made from photographs, **not** a generated exercise video or an approval. See [Chart 1 480p flipbook QA](sprites/docs/CHART1_480P_FLIPBOOK_QA_2026-11-28.md).
+
+
 1. **Recover and reuse:** Find the card, individual high-resolution poses, clean exact prompts, raw video, and any three-repetition loop already created.
 2. **Complete the useful reference packet:** A card can contain as many major phases as the exercise needs; create individual high-resolution poses for genuine gaps. Maintain Mark's identity, believable anatomy and joints, clear direction, shoes, and consistent scene intent.
 3. **Generate or recover motion:** Use the best available Flow/Grok references and practical video settings. Approximately three coherent repetitions give the editor room to select a natural cycle.
