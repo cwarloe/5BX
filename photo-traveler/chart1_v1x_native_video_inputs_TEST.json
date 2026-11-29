@@ -185,5 +185,25 @@
       "run-scissor transitions",
       "audio, timing and cue-card integration"
     ]
+  },
+  "identity_supplemental_floor_references": {
+    "scope": "secondary pose/age-drift QA only; never replace required Mark v1.5G identity master",
+    "owner_kept_folder_id": "1DrUGDeu3o2NDsgyqfq1Cu4a-bvBpbzxE",
+    "full_body_both_sides_supine_prone": {
+      "drive_id": "1xrvvTTrXwxc4zbnKOr0AaeyevwyNPy_P",
+      "status": "CANDIDATE",
+      "use": "compare age and proportions in lying poses, not an approved primary identity"
+    },
+    "supine_closeup": {
+      "drive_id": "1-CeBZ48mXgHFgivgNj8m5W0aZYDsAKaG",
+      "status": "OWNER-KEEP supplemental pose reference",
+      "use": "EX02 reclined face, neck, shoulders and age drift QA"
+    },
+    "prone_closeup": {
+      "drive_id": "1P6gxdaBYSg8cf7OVeTarp5VLT-HF85Oh",
+      "status": "OWNER-KEEP supplemental pose reference",
+      "use": "EX03 and EX04 prone/low face, neck, shoulders, camera and age drift QA"
+    },
+    "input_rule": "Always attach approved v1.5G master AND white exercise pose to generation. Add relevant floor supplemental where reference capacity permits; if no slot, compare independently during QA or prepare a deterministic combined white reference. Never replace master."
   }
 }
