@@ -53,3 +53,14 @@ Do not claim that an image switches legs based on a prompt or an arm shift. Use 
 - [Bidirectional 20-frame comparison contact](https://drive.google.com/file/d/13hq8Dw5TArjotU0xHZ6UzQ0ldt6VEp1f/view).
 
 Do not prioritize exact transition appearance at this stage. Charles said that a convincing lead exchange matters more than this preview's hard still joins. Once the still sequence is selected, a motion model can bridge it. No generated video is approved by this taxonomy.
+
+## Latest D versus E owner comparison (2026-11-28)
+
+Charles provisionally preferred D, then requested an alternate with #31 in the opposite-lead stance. This is a **comparison, not owner approval**.
+
+- **D:** #28 → #05 → #24 → #05 → #28 (foreground lead to background lead, then back).
+- **E:** #31 → #05 → #28 → #05 → #31 (background lead to foreground lead, then back).
+- [15.33-second D-versus-E video with break card](https://drive.google.com/file/d/18o5vl61A5bqPYssxfgvgUh2pjmDxEbSY/view)
+- [D only](https://drive.google.com/file/d/1eHBd_uZDt166zl2f4TQ7tacKUH2Jncn6/view) · [E only](https://drive.google.com/file/d/1RM1XbVSt-SK79hZbKRfzXw8Gw_FfN7B2/view) · [sequence contact](https://drive.google.com/file/d/1sISfzCgH82pPI_c5ci3gJQlgvkL7ya61/view)
+
+Visual QA: #31 is much closer to the user's one-shoe-length compact stance than #24. E may therefore be preferable for simple ten-count scissors. The jump is still a static 480p test. Evaluate actor consistency and both directional leg changes before selecting a video-generation reference.
