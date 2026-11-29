@@ -65,22 +65,48 @@
 .studio-prompt{width:100%;min-height:170px;resize:vertical;border:1px solid #b9c4b4;border-radius:6px;padding:11px;background:white;font:14px/1.42 system-ui,sans-serif}
 @media(max-width:700px){.studio-grid,.studio-checks{grid-template-columns:1fr}}
 @media print{.studio-grid{grid-template-columns:1fr 1fr}.studio-checks{grid-template-columns:repeat(3,1fr)}details#first-test{display:none}}
+/* High-resolution sequence is the primary traveler. Every frame remains visible. */
+.hires-board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.hires-chapter{grid-column:1/-1;border-top:3px solid #b65c2d;padding-top:11px;margin-top:9px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:baseline}
+.hires-chapter h3{margin:0;color:#29432d;font-size:1.14rem}
+.hires-chapter span{font-size:.78rem;color:#65715e}
+.hires-frame{min-width:0;background:white;border:1px solid #c6cfba;border-radius:8px;overflow:hidden}
+.hires-photo{position:relative;display:block;aspect-ratio:16/9;background:#fff;border-bottom:1px solid #e3e6dc}
+.hires-photo img{display:block;width:100%;height:100%;object-fit:contain}
+.hires-phase{position:absolute;top:7px;left:7px;background:#29432dec;color:#fff;font-weight:850;font-size:.72rem;padding:3px 7px;border-radius:4px}
+.hires-desc{padding:9px 10px 11px;font-size:.8rem;line-height:1.3}
+.hires-desc strong{display:block;color:#253d29;font-size:.88rem}
+.hires-desc a{color:#325f42;font-weight:750}
+.hires-tag{display:inline-block;background:#fcf0d5;color:#7d4c15;border:1px solid #d8b778;border-radius:4px;padding:2px 5px;font-weight:850;font-size:.66rem;margin:6px 0 5px}
+.hires-note{display:block;color:#657260;min-height:2.6em;margin-bottom:6px}
+.hires-hold{grid-column:1/-1;background:#fff2dc;border:2px dashed #bd8b46;padding:14px;border-radius:7px;color:#6a4b26}
+.hires-hold strong{display:block;font-size:1rem}
+.hires-hold a{color:#744424;font-weight:750}
+@media(max-width:900px){.hires-board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.hires-board{grid-template-columns:1fr}}
+@media print{.hires-board{grid-template-columns:repeat(4,minmax(0,1fr))}.hires-frame{break-inside:avoid}.hires-chapter{break-after:avoid}.hires-tag{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 </style>
 </head>
 <body>
 <header class="mast"><div class="wrap">
   <div class="brand">Charles Fit Club · Pick a mission. Show up.</div>
   <h1>Chart 1 · The complete 11-minute storyboard</h1>
-  <p>Old-school production boards, left to right and top to bottom. The current prototype uses the existing white-studio motion footage for all five exercises. The gym compositions remain as deferred design references, not a requirement for the white prototype. The full sequence, loop cues, scissor exchanges, and cards remain in one place.</p>
-  <nav class="mast-links"><a href="https://cwarloe.github.io/5BX/photo-traveler/chart1.html">Open visual traveler</a><a href="https://cwarloe.github.io/5BX/photo-traveler/chart1-storyboard.html">Open latest GitHub storyboard</a><a href="https://github.com/cwarloe/5BX/blob/main/data/5bx-charts.json">Original Chart 1 timing and counts</a><a href="https://drive.google.com/drive/folders/1PgxwrzJxRksHS8nKYxURzpG86bl0VoxY">Chart 1 assets</a><a href="https://drive.google.com/file/d/11-qZjVdIGFykAHoyeBRGyXNKGj2OmT2y/view">Current scissor card</a></nav>
+  <p>One storyboard and one review path. The new high-resolution individual white-studio poses appear first, in exercise order. The timed film sequence, cue cards, loop cues, and Exercise 5 gaps follow on this same page. The studio/gym exploration is deferred.</p>
+  <nav class="mast-links"><a href="#hires-traveler">Review high-res poses</a><a href="#boards">See timed film sequence</a><a href="https://drive.google.com/file/d/1hFRbfCXKujQ0h5eociyPFcXqWYwLPAOy/view">One-page image overview</a><a href="https://github.com/cwarloe/5BX/blob/main/data/5bx-charts.json">Original timing and counts</a><a href="https://drive.google.com/drive/folders/1PgxwrzJxRksHS8nKYxURzpG86bl0VoxY">Chart 1 working assets</a></nav>
 </div></header>
 <main class="wrap">
-  <section class="hint"><strong>Current production choice · white-studio prototype first (November 27, 2026).</strong> Preserve the six existing three-repetition clips for toe touch, partial sit-up, alternating leg raise, kneeling push-up, running in place, and scissor jumps. The first <a href="https://drive.google.com/file/d/1KJ7toN0nFKI56IAgl7ZWxCwwP-tiBKem/view" target="_blank" rel="noopener">playable 11:30 white-studio workprint</a> contains 11:00 of movement plus 30 seconds of cards, with title/tip and circular countdown treatment. The integrated gym is postponed until after motion, scale, and loop review. The leg-raise clip still has a grayer studio background and needs a finishing decision; no footage is represented as fully QA-approved.</section>
+  <section class="hint"><strong>v1.x TESTING · Mark v1.5G · November 28, 2026.</strong> The 16 sequence slots below now point to the new individual high-resolution PNGs, not cropped contact sheets or old track/athletic images. They cover Exercises 1–4 using 14 unique stills, plus two exact frame reuses. All are <strong>TEST ONLY / identity QA pending</strong>, not final approved production images. Exercise 5 remains on HOLD for controlled leg-position work. No new video generation is authorized by this storyboard update. The earlier <a href="https://drive.google.com/file/d/1KJ7toN0nFKI56IAgl7ZWxCwwP-tiBKem/view" target="_blank" rel="noopener">white-studio workprint</a> is historical review footage, not proof these PNGs are final.</section>
   <section class="topband" aria-label="Production totals">
     <div class="metric"><b>11:00</b><span>Exact movement time</span></div>
     <div class="metric"><b>11:30</b><span>Proposed full playback with cards and ending</span></div>
     <div class="metric"><b>5</b><span>Exercises; final exercise has two movements</span></div>
     <div class="metric"><b id="frame-total">—</b><span>Storyboard panels, counting transitions</span></div>
+  </section>
+  <section class="panel" id="hires-traveler">
+    <h2>High-resolution sequence · review every frame here</h2>
+    <p>This is the working image traveler. Read left to right, top to bottom. Each photo opens its exact full-resolution Drive PNG. <strong>TEST ONLY</strong> means generated and in the storyboard, not accepted for production. Two repeated poses reuse the exact same image to avoid character drift.</p>
+    <div class="hires-board" id="hires-board"></div>
+    <p class="hint">For fast overview, use the <a href="https://drive.google.com/file/d/1hFRbfCXKujQ0h5eociyPFcXqWYwLPAOy/view">one-page contact sheet</a>. For a simple movement check, use the <a href="https://drive.google.com/file/d/18tJJKs9Do3l00y5qywwfrSDOa8VVNlg0/view">15-second 480p still flipbook</a>. Both show the same EX01–EX04 selections. The next section keeps the cue cards, timing, and editorial transitions on this same storyboard.</p>
   </section>
   <section class="panel">
     <h2>Master timing · exercise clock</h2>
@@ -107,20 +133,50 @@
   <div class="storyhead"><div><h2>Shot-by-shot boards</h2><p>All panels below are ordered sequentially; the repetition blocks show where an edited loop fills the allotted time.</p></div><span class="chapter-note">PRE-PRODUCTION · ORDER REVIEW</span></div>
   <div class="storyboard" id="boards"></div>
   <dialog id="frame-dialog"><div class="dialog-head"><strong id="dialog-title">Video frame preview</strong><button type="button" id="dialog-close">Close</button></div><div id="dialog-stage"></div></dialog>
-  <section class="warning"><strong>Motion QA still open:</strong> The alternating-leg-raise sequence now displays five white-background rerenders of the approved Flow frames: first lift, both-feet-down bridge, second lift, and return. Original gray Flow stills remain in the exercise folder as motion authority; physical leg identity still needs confirmation in motion. The scissor stills use synchronized six-phase near/far-leading cards; the existing scissor video is not yet accepted as a true leg exchange. Running phases 04–06 are new white-background candidates showing far-leg heel recovery, a higher forward knee and that same knee descending. Check far-leg identity and smooth continuity in video before calling the loop approved. This storyboard is a committed intended sequence, not certified motion.</section>
+  <section class="warning"><strong>Motion QA still open:</strong> Exercises 1–4 now display the actual v1.5G high-res TEST stills in the frame sequence above and below. The original Exercise 3 card has owner-confirmed subtle leg alternation; the newly generated single PNGs still need a close check. Exercise 4 P04 and Exercise 2 P02 use preferred TEST alternatives with cleaner shoes, not final approval. Exercise 5 remains HOLD: no high-res leg-exchange sequence is promoted. The scissor diagnostic found that four early tests had incorrect target geometry; the corrected B5 candidate is promising but not unambiguous. This is an intended sequence, not certified exercise motion or a finished video.</section>
   <section class="panel"><h2>Editorial decisions captured here</h2><p><strong>Current white-first prototype:</strong> Existing white-studio motion clips and the white pose references are the visual authority; do not replace them with gym renders during this phase. Preserve a consistent child-sized physical scale without arbitrary enlargement per pose. Raised arms may crop above frame while the head remains visible. Exercise/interstitial cards and the title/tip and timer are separate editable overlays, not baked into original motion videos. Dark-green titles and tips appear top-left on white, the circular countdown top-right, and small frame numbers bottom-right for storyboard review only.</p><p><strong>Deferred gym exploration:</strong> The earlier small cream-wall studio and revised toe-touch gym composite remain linked above as future options. They are not dependencies for the current cut. If revisited later, check the room for jitter using its blind, wall edges, racks, and floor weights. The 2/1/1/1/6 exercise timing comes from the 5BX source, and scissor bursts are triggered by <em>counted steps</em>; a prototype placement in seconds is illustrative rather than a certified count.</p></section>
   <footer class="footer">White pose masters, the selected running references, and <a href="https://drive.google.com/file/d/1iMFAxa1Uctf7L2rz3iiRj6sr6ExE2T1Z/view">the supplied running source video</a> are together in the <a href="https://drive.google.com/drive/folders/1iP3t0UICbsi_46wegAp6xBk90wVjef-A">Exercise 5 working folder</a>. The <a href="https://drive.google.com/file/d/11-qZjVdIGFykAHoyeBRGyXNKGj2OmT2y/view">current six-phase scissor card</a>, <a href="https://drive.google.com/file/d/1baNY4NnYAqGIgreNJHzAU3tQwbBFL25V/view">near-leading card</a>, and <a href="https://drive.google.com/file/d/1y-9d3KCd2lxPt2n7y92grUVTyOR0Ioti/view">far-leading card</a> are built from the same six PNGs. The clean gym, gym toe-touch test, and five-pose comparison are in the Chart 1 assets hub. <a href="https://github.com/cwarloe/5BX/blob/main/photo-traveler/chart1-storyboard.html">GitHub source</a> and the Drive HTML copy are this storyboard's current versions. Reference thumbnails may require Google sign-in. This planning storyboard is not a finished video or movement-form certification.</footer>
 </main>
 <script>
 "use strict";
 const data={
- toe:{start:"1hxrn--x0LzU0xtnHjL-UPJGCfYDFLpXN",fold:"1BpqZCpKeCUM3LjJNIcolFDN4tWdc8C24",back:"1hULGlrZk8mI0Hn3l1JvMc0kzMREf23nn"},
- sit:{rest:"1qg0TX6bZh_8BwT6vnhdUdXn_zXhI70ii",early:"1_SZThyzbBwZIglMmZZnBt7C5EN-zeT5Z",peak:"1tJSMcB20Bc-kO1NOH4VBe_FS2zDPleiI"},
- leg:{rest:"1cCQWiPSa_y8dUSSpL4nm4yuEAHQuJGtR",first:"1NyeHqwydfBvfBV5M9F9UnUpLfZa4ml3A",bridge:"1Jn2WFXW3FoyGYyyce_1bd6qnIwKSfjlc",second:"1GlyiUBbQWzzWN9tqGriwcPuTAMV2T6sP",end:"1mzmyDnXvMSturkF8-miavLMHqyv6t391"},
- knee:{up:"106cIL2p0kORGoUVJNRsfmkK3QLhY6Mm6",half:"1ifjSapFYXwm0bBMCYaNPQxVZLzWpNneE",down:"1hx_XYAVvVf4mo9pjkymjscSykBwoXPO4"},
+ toe:{start:"1-M7F0g_gFv_GiA37ozr2UyIT14lZ2NWm",fold:"1SeSuwo_gkd5O6IOI5ng97ipPknynRJeI",recover:"16spoowyVttDSz6CBg2gRGJvm0UU2-wBf",back:"1rQaBmS_J2Bpq8J9AoYTQ08obH2LpG_WP"},
+ sit:{rest:"1YeAE1sxYJIV8IlY8m4zjtRxBpotoL-4f",early:"1PfidzLSFtfR2uN8nO9WyZW0aPMsA322z",peak:"1OsWP-iUZlpC8IEaNX_tjG4xd3DBCXOY1"},
+ leg:{rest:"1aJgSUY5FEJ1p12Uuu81tXVPPvPEv6dyM",first:"19rVd7wDdiWUiItAhrBy7uKt8T3giBmxz",bridge:"15HpJcFrQyETM6-qfFIvmRpE5bxG0I8My",second:"1oPXSYuCQ4BSweLr0ERoKSLjl8NnCWfLQ",end:"1aJgSUY5FEJ1p12Uuu81tXVPPvPEv6dyM"},
+ knee:{down:"1hrWYXnSJoWynyaXiysGGiJEjKbDqck62",up:"15nbYpYJ3EkyczUQoiZBnZQsvd7LWsVeK",half:"1ciJTxw_GNBMwAnxlOy1if0Ft-zFILBaZ",return:"1wc68TIvIauwVjF8RIImv_mHvKgZ51UhK"},
  run:{heel:"1paEPR1bg0-_KiZfw9I3deCcN6IgRM8Te",knee:"1CgtdW1xEL56UCDcLEnsEW-ivzYeGXTQj",plant:"1JI92nMorLpJnb-0WBkD19keeJCd9it4k",oppositeHeel:"1qr1SjERro0uLiuaBUFgKxgwHN_JX3mLa",oppositeKnee:"1lWKrdTCZ-jJqWNf0z63pGo6k7pOOPM74",oppositePlant:"1e3YtwdnkAkT602o_w1VfNdoaMH4cG3Uv"},
  sc:{near:"19by811IBOKMOyz6nBWGdgOp__uIPTV9_",nearAir:"13tKHD6LK9CfKuXwQ5Dz17KAC840T6A6v",farLand:"1WnS4BLa1jBATfXy45J-KcLw_scnsWNNO",far:"1ZAZcKd7eU4UEWK6f9qyHLFlzfxKzWdm0",farAir:"1p-mPHiT6jraViSZZfrgsR9zSuL5TAlZR",nearLand:"1RkKLOzVtqW-VSMdCzdDAgawbMKLA0ML3"}
 };
+const highResSequence=[
+ {heading:"01 · TOE TOUCH / BACK STRETCH",note:"Four slots; phase 03 is an exact duplicate of phase 01.",frames:[
+  ["P01","Arms overhead","1-M7F0g_gFv_GiA37ozr2UyIT14lZ2NWm","Full-body stretch; soft arms."],
+  ["P02","Forward fold","1SeSuwo_gkd5O6IOI5ng97ipPknynRJeI","Hands toward floor, modest reach."],
+  ["P03","Return overhead","16spoowyVttDSz6CBg2gRGJvm0UU2-wBf","Byte-identical reuse of P01; no new pose drift."],
+  ["P04","Gentle backward bend","1rQaBmS_J2Bpq8J9AoYTQ08obH2LpG_WP","Bend slightly deeper than guide; review."]
+ ]},
+ {heading:"02 · PARTIAL SIT-UP",note:"Four slots; P04 reuses P01. The shoe-lock cleanup is the preferred test P02.",frames:[
+  ["P01","Supine start","1YeAE1sxYJIV8IlY8m4zjtRxBpotoL-4f","Head and shoulders on floor."],
+  ["P02","Lift shoulders","1PfidzLSFtfR2uN8nO9WyZW0aPMsA322z","Cleaner muted-yellow lace locks; no full sit-up."],
+  ["P03","Hold small curl","1OsWP-iUZlpC8IEaNX_tjG4xd3DBCXOY1","Shoulders up; legs straight."],
+  ["P04","Lower to start","1YeAE1sxYJIV8IlY8m4zjtRxBpotoL-4f","Same exact file as P01 for a clean seam."]
+ ]},
+ {heading:"03 · ALTERNATE LEG RAISE",note:"Charles confirmed that the legs alternate subtly on the source card. Preserve the sequence.",frames:[
+  ["P01","Both legs down","1aJgSUY5FEJ1p12Uuu81tXVPPvPEv6dyM","Prone, head turned right."],
+  ["P02","First leg raised","19rVd7wDdiWUiItAhrBy7uKt8T3giBmxz","One shoe lifts; age and foot shape check."],
+  ["P03","Both legs return","15HpJcFrQyETM6-qfFIvmRpE5bxG0I8My","Grounded bridge; slight shoe overlap."],
+  ["P04","Other leg raised","1oPXSYuCQ4BSweLr0ERoKSLjl8NnCWfLQ","Very subtle difference; high-res QA pending."]
+ ]},
+ {heading:"04 · KNEELING PUSH-UP",note:"Four frames. P04 is the improved face and lace-lock ALT A; original retained for A/B.",frames:[
+  ["P01","Low position","1hrWYXnSJoWynyaXiysGGiJEjKbDqck62","Knees and hands planted."],
+  ["P02","Press high","15nbYpYJ3EkyczUQoiZBnZQsvd7LWsVeK","Arms extended; shoulder softness check."],
+  ["P03","Mid-level","1ciJTxw_GNBMwAnxlOy1if0Ft-zFILBaZ","Controlled transition; heel contact check."],
+  ["P04","Return low · ALT A","1wc68TIvIauwVjF8RIImv_mHvKgZ51UhK","Cleaner lace lock and younger face."]
+ ]}
+];
+function renderHighResTraveler(){
+ const sections=highResSequence.map(group=>`<div class="hires-chapter"><h3>${group.heading}</h3><span>${group.note}</span></div>${group.frames.map(([phase,title,id,note])=>`<article class="hires-frame"><a class="hires-photo" target="_blank" rel="noopener" href="https://drive.google.com/file/d/${id}/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=${id}&sz=w1000" alt="${group.heading} ${phase}: ${title}" onerror="this.alt+=' (thumbnail unavailable; open original)'"><span class="hires-phase">${phase}</span></a><div class="hires-desc"><strong>${title}</strong><span class="hires-tag">TEST ONLY · QA PENDING</span><span class="hires-note">${note}</span><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/${id}/view">Open high-res PNG ↗</a></div></article>`).join("")}`).join("");
+ document.getElementById("hires-board").innerHTML=sections+`<div class="hires-chapter"><h3>05A + 05B · RUN / SCISSOR HOPS</h3><span>HOLD · no selected high-res singles</span></div><div class="hires-hold"><strong>Exercise 5 remains an open movement-sequence gap.</strong>Show only confirmed high-res winners here once the near/far leg positions are visually verified. The timed film storyboard below retains provisional white exercise cards to explain intended run/scissor transitions, not as approved stills. <a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1ZL1dE211g_zxeyZbOWjVYNllWY9gQqCC/view">Run diagnostic archive</a> · <a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1hUzKCkJN6ybv5lW67_MKm8j4yMl98LUg/view">Scissor B4/B5 review</a>.</div>`;
+}
 const levels={"D-":[2,3,4,2,100],"D":[3,4,5,3,145],"D+":[4,5,6,3,175],"C-":[6,7,8,4,205],"C":[7,8,10,5,235],"C+":[8,9,12,6,260],"B-":[10,11,13,7,280],"B":[12,12,14,8,305],"B+":[14,13,15,9,320],"A-":[16,15,16,11,335],"A":[18,17,17,12,375],"A+":[20,18,18,13,400]};
 const durations={1:"00:10–02:10 · 2:00",2:"02:14–03:14 · 1:00",3:"03:18–04:18 · 1:00",4:"04:22–05:22 · 1:00",5:"05:26–11:26 · 6:00"};
 const hudNames={1:"TOE TOUCH",2:"PARTIAL SIT-UP",3:"ALTERNATING LEG RAISE",4:"KNEELING PUSH-UP",5:"RUN IN PLACE"};
@@ -144,6 +200,7 @@ const scaleByPose={
 };
 function stageFraming(s){
  const e=s.exercise;
+ if(e>=1&&e<=4)return `--actor-scale:1;--actor-origin:50% 50%;--actor-shift:0%;--actor-y:0%`;
  const scissor=e===5&&/^5B/.test(s.meta||"");
  const base=e===1?1.2:e===2?0.70:e===3?1:e===4?0.78:scissor?0.88:1.02;
  const origin=e===1||e===5?"50% 100%":e===2?"50% 78%":e===3?"50% 85%":"50% 89%";
@@ -165,32 +222,32 @@ function render(level){
  slate("01 · TOE TOUCH","Editable exercise title and tip; 4 seconds before timer starts.","00:06–00:10 · exercise card","BEND COMFORTABLY");
  photo("01 · Starting stretch","Feet planted, arms raised. Start/restart keyframe.",data.toe.start,"Timed workout · 2:00","TOE TOUCH");
  photo("02 · Forward fold","Bend from hips; hands move toward floor.",data.toe.fold,"Movement phase 2");
- photo("03 · Return upright","Use original arms-up pose as midpoint, without making a new image.",data.toe.start,"Movement phase 3");
+  photo("03 · Return upright","The high-resolution recovery file reuses the exact P01 image bytes, which keeps identity stable.",data.toe.recover,"Movement phase 3");
  photo("04 · Gentle back stretch","Small controlled extension, then return to upright.",data.toe.back,"Movement phase 4");
  photo("05 · Return to start","Same upright frame prepares the next repetition.",data.toe.start,"Movement phase 5");
  rep("LOOP THE COMPLETE CYCLE",`${r1} counted movements at ${level}; repeat clean three-rep footage as needed across the allotted 2:00. The source video, not the front-facing card, governs final camera angle.`,"02:00 exercise window");
  chapter("EXERCISE 2 · PARTIAL SIT-UP",durations[2]);
- slate("02 · PARTIAL SIT-UP","Editable card; 4 seconds. Only a head/shoulder lift.","02:10–02:14 · exercise card","SEE YOUR HEELS");
+  slate("02 · PARTIAL SIT-UP","Editable card; 4 seconds. Clear but modest shoulder lift.","02:10–02:14 · exercise card","SEE YOUR HEELS");
  photo("01 · Lie flat","Head on viewer-left, shoes on right, arms at sides.",data.sit.rest,"Timed workout · 1:00","PARTIAL SIT-UP");
- photo("02 · Raise head","Small head-and-upper-shoulder movement; legs remain straight.",data.sit.early,"Movement phase 2");
+  photo("02 · Lift head and shoulders","Both shoulders clearly rise, but this is not a full sit-up. Clean lace-lock ALT A is the preferred test.",data.sit.early,"Movement phase 2 · test ALT A");
  photo("03 · Peak of partial raise","Look toward heels; no seated/full sit-up.",data.sit.peak,"Movement phase 3");
  photo("04 · Lower to mat","Return gently to the exact start frame.",data.sit.rest,"Movement phase 4");
- rep("LOOP THE HEAD RAISE",`${r2} counted movements at ${level}; reuse the constrained head-lift portion, not the later full-sit-up section of old footage.`,"01:00 exercise window");
+  rep("LOOP THE PARTIAL SIT-UP",`${r2} counted movements at ${level}; use the modest shoulder-curl motion and return to the exact P01 rest image.`,"01:00 exercise window");
  chapter("EXERCISE 3 · ALTERNATING SINGLE-LEG RAISE",durations[3]);
  slate("03 · ALTERNATING RAISE","Editable card; 4 seconds. One leg rises at a time.","03:14–03:18 · exercise card","OTHER FOOT STAYS DOWN");
  photo("01 · Both feet down","Prone start. Keep both legs grounded.",data.leg.rest,"Timed workout · 1:00","ALTERNATING LEG RAISE");
  photo("02 · First leg rises","Only one leg lifts; other shoe remains in floor contact.",data.leg.first,"Movement phase 2");
  photo("03 · Bridge: BOTH down","The raised leg comes fully down before the opposite leg begins.",data.leg.bridge,"Movement phase 3 · key bridge");
- photo("04 · Other leg rises","The opposite physical leg should lift, with first leg down. Confirm identity in the finished video.",data.leg.second,"Movement phase 4 · QA check");
+  photo("04 · Other leg rises","Owner confirmed the original leg exchange is subtle but correct. Verify the subtle near/far difference survives the high-res rendering.",data.leg.second,"Movement phase 4 · high-res QA pending");
  photo("05 · Both feet down","The end returns to original floor contact.",data.leg.end,"Movement phase 5");
  rep("LOOP THE TWO-LEG PAIR",`${r3} counted movements at ${level}; one full alternate pair includes both grounded bridge and end. Verify real near/far leg identity.`,"01:00 exercise window");
  chapter("EXERCISE 4 · KNEELING PUSH-UP",durations[4]);
  slate("04 · KNEELING PUSH-UP","Editable card; 4 seconds. Knees stay planted; model the hard press upward.","04:18–04:22 · exercise card","PRESS UP WITH CONTROL");
- photo("01 · Arms extended","Start high on hands and knees.",data.knee.up,"Timed workout · 1:00","KNEELING PUSH-UP");
- photo("02 · Lower to the mat","Descend smoothly from the extended-arm position. The lowering phase can be relatively simple.",data.knee.down,"Movement phase 2 · down");
- photo("03 · Press halfway UP","This intermediate pose is on the difficult upward press, not the descent. Knees and palms stay anchored, trunk aligned; small independent foot adjustments are natural.",data.knee.half,"Movement phase 3 · effort / form");
- photo("04 · Finish the press","Extend the arms fully from halfway up. Keep knees down and hips aligned as the body rises.",data.knee.up,"Movement phase 4 · top");
- rep("LOOP THE FULL PUSH-UP",`${r4} counted movements at ${level}; intended order: high → low → halfway UP → high. Concentrate motion QA on the press, not the descent.`,"01:00 exercise window");
+  photo("01 · Low knee push-up","Starting lower pose from the current approved four-phase card; knees and palms anchored.",data.knee.down,"Timed workout · 1:00","KNEELING PUSH-UP");
+  photo("02 · Press up","Extend arms while keeping knees planted; check soft, youthful shoulder contours.",data.knee.up,"Movement phase 2 · high");
+  photo("03 · Lower halfway","Move back toward the floor through a modest intermediate position.",data.knee.half,"Movement phase 3 · half");
+  photo("04 · Return low · ALT A","Preferred revised P04 has a younger-looking face and cleaner shoe closures; original retained for A/B.",data.knee.return,"Movement phase 4 · test ALT A");
+  rep("LOOP THE KNEE PUSH-UP",`${r4} counted movements at ${level}; selected storyboard order: low → high → halfway → low. The high-res stills remain TEST ONLY until identity and contact QA pass.`,"01:00 exercise window");
  chapter("EXERCISE 5 · RUN IN PLACE + SCISSOR JUMPS",durations[5]);
  slate("05 · RUN + SCISSORS","One editable card introduces both movements; 4 seconds.","05:22–05:26 · exercise card","10 HOPS EVERY 75 STEPS");
  let left=steps,block=0;
@@ -240,7 +297,9 @@ function render(level){
     visual=`<div class="visual">${label}<div class="slate-type">${wording}</div><div class="mission-brand"><mark>CFC</mark>CHARLES FIT CLUB</div></div>`;
   }else if(s.kind==="repeat")visual=`<div class="visual">${label}<b>↻</b><small>EDITED REPEAT / LOOP</small></div>`;
   else visual=`<div class="visual">${label}<b>75 → 10</b><small>STEPS → SCISSOR HOPS</small></div>`;
-  return `<article class="shot ${s.kind} ${s.kind==="slate"&&id==="01"?"title-slate":""}">${visual}<div class="shot-text"><div class="meta">${s.meta||""}</div><h3>${s.title}</h3><p>${s.desc}</p>${s.image?`<a target="_blank" rel="noopener" href="https://drive.google.com/file/d/${encodeURIComponent(s.image)}/view">Open white reference ↗</a>`:""}<button type="button" class="preview-btn" data-frame="${id}">View video frame</button></div></article>`
+  const status=s.kind==="photo"?`<span class="hires-tag">${s.exercise<=4?"HIGH-RES TEST · QA PENDING":"EX05 PROVISIONAL · HOLD"}</span>`:"";
+  const linkLabel=s.exercise<=4?"Open this high-res PNG ↗":"Open provisional white reference ↗";
+  return `<article class="shot ${s.kind} ${s.kind==="slate"&&id==="01"?"title-slate":""}">${visual}<div class="shot-text"><div class="meta">${s.meta||""}</div><h3>${s.title}</h3><p>${s.desc}</p>${status}${s.image?`<a target="_blank" rel="noopener" href="https://drive.google.com/file/d/${encodeURIComponent(s.image)}/view">${linkLabel}</a>`:""}<button type="button" class="preview-btn" data-frame="${id}">Enlarge frame</button></div></article>`
  }).join("");
  document.getElementById("frame-total").textContent=shots.filter(s=>s.kind!=="chapter").length;
 }
@@ -256,8 +315,10 @@ document.getElementById("boards").addEventListener("click",e=>{
  document.getElementById("frame-dialog").showModal();
 });
 document.getElementById("dialog-close").addEventListener("click",()=>document.getElementById("frame-dialog").close());
-document.getElementById("print").addEventListener("click",()=>window.print());
+ document.getElementById("print").addEventListener("click",()=>window.print());
+ renderHighResTraveler();
 render("D-");
 </script>
 </body>
 </html>
+
