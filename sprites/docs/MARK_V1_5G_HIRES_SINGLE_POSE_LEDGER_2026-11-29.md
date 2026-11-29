@@ -16,7 +16,7 @@
 | --- | --- | --- | --- |
 | 01 Toe touch | [card](https://drive.google.com/file/d/1bFgxwygXDjXuzSY6jB4x_cxtZ9pVw0Xb/view) | [preview](https://drive.google.com/file/d/1RjDFNfTQHDyuf4Ek7yEoQrOB2IM7-Wyn/view) | Owner-positive form; check bend-to-start order |
 | 02 Partial sit-up | [card](https://drive.google.com/file/d/1Kmg2vULnbINByGuQZ1OH0pYHGe-KjuSE/view) | [preview](https://drive.google.com/file/d/1W4IydEI--hzrZXwSyk58yxheGzdjQeTx/view) | Owner-positive form; confirm age in supine/curl |
-| 03 Alternate prone leg raise | [card](https://drive.google.com/file/d/1tMymknCFy9IdA0zA3dR8VvusrSew0kgG/view) | [preview](https://drive.google.com/file/d/1Rd6aMowGMZw_EffN5hGUGTRWTGTHxSmN/view) | Owner-positive form; 480p preview needs leg-alternation review |
+| 03 Alternate prone leg raise | [card](https://drive.google.com/file/d/1tMymknCFy9IdA0zA3dR8VvusrSew0kgG/view) | [preview](https://drive.google.com/file/d/1Rd6aMowGMZw_EffN5hGUGTRWTGTHxSmN/view) | Owner confirmed leg alternation is correct. Poses ready for high-res still work; identity QA remains open |
 | 04 Kneeling push-up | [card](https://drive.google.com/file/d/12XiagqMlNHubUTsBW2KV_P5AFx62-uV8/view) | [preview](https://drive.google.com/file/d/1QjMua-m2ycj3z1g42V1PR_zLScfjAFFP/view) | Owner-positive form; check hands, knees, feet, age |
 
 ## Individual high-resolution images
@@ -31,7 +31,7 @@ Each phase is an independent, full-resolution photo. `P01`–`P04` follow the cu
 | EX01 | P04 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
 | EX02 | P01 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
 | EX02 | P02 | [TEST_ONLY P02 (1672×941)](https://drive.google.com/file/d/11DoSd0XnE_WW63-YPixvzqdra-yVN4Tj/view) | GENERATED TEST, **NOT APPROVED**. Likeness generally good; muted-yellow lace-lock tabs look slightly prominent. Check shoes, face, shoulder lift and age at full size. File ID `11DoSd0XnE_WW63-YPixvzqdra-yVN4Tj`. |
-| EX02 | P03 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
+| EX02 | P03 | [TEST_ONLY P03 hold (1672×941)](https://drive.google.com/file/d/1OsWP-iUZlpC8IEaNX_tjG4xd3DBCXOY1/view) | GENERATED TEST, **NOT APPROVED**. Partial sit-up modest hold; check face, shoulder height, shoes, identity. Drive `1OsWP-iUZlpC8IEaNX_tjG4xd3DBCXOY1`. |
 | EX02 | P04 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
 | EX03 | P01 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
 | EX03 | P02 | — | NOT LINKED — generate/verify; identity and movement QA pending. |
