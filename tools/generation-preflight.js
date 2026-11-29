@@ -1,0 +1,104 @@
+#!/usr/bin/env node
+/**
+ * Fail-closed 5BX paid-generation preflight.
+ * Pure Node.js (no dependencies). Never uploads files or starts a generation.
+ */
+'use strict';
+const fs = require('node:fs');
+const path = require('node:path');
+const crypto = require('node:crypto');
+const cp = require('node:child_process');
+
+const root = path.resolve(__dirname, '..');
+const manifestPath = path.join(root, 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json');
+const lockedScissors = {
+  '1KPg1BpbJKJ63gxj6zWDyVM9Cv7mvIaBl': '79c40ac06c52e7f3a74031c2d63cb240ef7813b4d6c26e67a1c2326f6cf399c8',
+  '1UiBAkRttCAbWcwvEErEVoBZM4SPqsm5q': '6e53f7167c2d7a115697e48e00f8061ebdc55caac3dca427ab6dc7d9d80c03ac',
+  '1h_IDXEh0XLp00FYqM9dU9YZRZ3vx-tpq': '82273d8ff91a96ebfc53118267227cc5f6d7080f15c517fc9b3284b025796c59'
+};
+function sha256(file) {
+  return crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+}
+function git(args) {
+  return cp.execFileSync('git', args, { cwd: root, encoding: 'utf8', stdio: ['ignore','pipe','pipe'] }).trim();
+}
+function assert(ok, reason, errors) { if (!ok) errors.push(reason); }
+function main() {
+  const args = process.argv.slice(2);
+  const idx = args.indexOf('--plan');
+  if (idx < 0 || !args[idx + 1]) {
+    console.error('Usage: node tools/generation-preflight.js --plan path/to/local-plan.json [--receipt path/to/receipt.json]');
+    process.exit(2);
+  }
+  const planPath = path.resolve(args[idx + 1]);
+  const receiptIdx = args.indexOf('--receipt');
+  const receiptPath = receiptIdx >= 0 && args[receiptIdx+1] ? path.resolve(args[receiptIdx+1]) : null;
+  const errors = [];
+  let plan, manifest, actualHead = '';
+  try { plan = JSON.parse(fs.readFileSync(planPath, 'utf8')); } catch(e) { console.error('FAIL: cannot read plan: ' + e.message); process.exit(1); }
+  try { manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8')); } catch(e) { console.error('FAIL: cannot read canonical manifest: ' + e.message); process.exit(1); }
+  try { actualHead = git(['rev-parse','HEAD']); } catch(e) { errors.push('Current Git commit cannot be verified'); }
+  assert(typeof plan.repo_head === 'string' && /^[a-f0-9]{40}$/.test(plan.repo_head), 'A full 40-character reviewed repo_head is required', errors);
+  assert(actualHead && plan.repo_head === actualHead, 'Plan repo_head differs from current HEAD; refresh review', errors);
+  assert(plan.exercise && Object.hasOwn(manifest.exercises, plan.exercise), 'Unknown exercise in canonical manifest', errors);
+  assert(plan.identity_master_drive_id === manifest.identity_master.drive_id, 'Identity is not approved Mark v1.5G Drive ID', errors);
+  assert(plan.identity_master_sha256 === manifest.identity_master.sha256, 'Identity SHA does not match approved master', errors);
+  assert(plan.identity_attached_as_image === true, 'Approved identity must be attached as an actual image', errors);
+  assert(typeof plan.prompt === 'string' && plan.prompt.trim().length >= 20, 'Exact generation prompt is missing', errors);
+  assert(['Flow','Grok'].includes(plan.provider), 'Provider must be Flow or Grok', errors);
+  assert(typeof plan.model === 'string' && plan.model.trim(), 'Model is missing', errors);
+  assert(plan.visual_review?.white_background === true, 'White-background visual QA not affirmed', errors);
+  assert(plan.visual_review?.correct_mark === true, 'Mark identity visually unverified', errors);
+  assert(plan.visual_review?.correct_pose_order === true, 'Pose order visually unverified', errors);
+  assert(typeof plan.visual_review?.reviewer === 'string' && plan.visual_review.reviewer.trim(), 'Visual reviewer missing', errors);
+  assert(plan.latest_traveler_reviewed === true && plan.open_prs_reviewed === true, 'Traveler and open PRs must be checked', errors);
+  const exercise = manifest.exercises[plan.exercise];
+  const expected = exercise?.frames?.map(f => f.id) || [];
+  const actual = plan.pose_drive_ids || [];
+  assert(Array.isArray(actual) && JSON.stringify(actual) === JSON.stringify(expected), 'Pose IDs or order do not match current manifest (repeated slots count)', errors);
+  assert(Array.isArray(plan.attached_pose_drive_ids) && JSON.stringify(plan.attached_pose_drive_ids) === JSON.stringify([...new Set(expected)]), 'Actual attached pose images must match unique canonical IDs in sequence order', errors);
+  assert(plan.pose_attached_as_images === true, 'Pose attachments must be actual images, not text URLs', errors);
+  // SHA-check locally supplied sources; these checks are mandatory for EX05B because their original hashes are pinned.
+  const files = plan.local_source_files || {};
+  for (const [id, expectedHash] of [[manifest.identity_master.drive_id, manifest.identity_master.sha256], ...Object.entries(plan.exercise === '05B_small_scissors' ? lockedScissors : {})]) {
+    const sourcePath = files[id];
+    assert(typeof sourcePath === 'string' && sourcePath.length > 0, 'Missing local original for SHA verification: ' + id, errors);
+    if (typeof sourcePath === 'string' && sourcePath) {
+      try { assert(sha256(path.resolve(sourcePath)) === expectedHash, 'SHA mismatch for source: ' + id, errors); }
+      catch(e) { errors.push('Unable to hash source ' + id + ': ' + e.message); }
+    }
+  }
+  // For all other inputs, require an actual local file plus an explicitly reviewed hash.
+  for (const id of [...new Set(expected)]) {
+    if (plan.exercise === '05B_small_scissors') continue;
+    const sourcePath = files[id];
+    const statedHash = plan.source_sha256?.[id];
+    assert(typeof statedHash === 'string' && /^[a-f0-9]{64}$/.test(statedHash), 'Missing reviewer-supplied source SHA: ' + id, errors);
+    if (!sourcePath) errors.push('Missing local source image: ' + id);
+    else {
+      try { assert(sha256(path.resolve(sourcePath)) === statedHash, 'SHA mismatch for source: ' + id, errors); }
+      catch(e) { errors.push('Unable to hash source ' + id + ': ' + e.message); }
+    }
+  }
+  const receipt = {
+    status: errors.length ? 'FAIL' : 'PASS',
+    generated_at: new Date().toISOString(),
+    repo_head: actualHead,
+    manifest: 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json',
+    exercise: plan.exercise,
+    identity_master_drive_id: manifest.identity_master.drive_id,
+    pose_drive_ids: expected,
+    provider: plan.provider,
+    model: plan.model,
+    prompt_sha256: crypto.createHash('sha256').update(String(plan.prompt || '')).digest('hex'),
+    visual_reviewer: plan.visual_review?.reviewer || null,
+    errors
+  };
+  if (receiptPath) {
+    fs.mkdirSync(path.dirname(receiptPath), {recursive:true});
+    fs.writeFileSync(receiptPath, JSON.stringify(receipt,null,2)+'\n');
+  }
+  console.log(JSON.stringify(receipt,null,2));
+  process.exit(errors.length ? 1 : 0);
+}
+main();
