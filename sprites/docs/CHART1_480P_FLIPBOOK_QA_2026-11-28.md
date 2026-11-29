@@ -16,6 +16,8 @@ Start with the [32-second full Chart 1 review](https://drive.google.com/file/d/1
 | 05B Scissor hops | [EX05B](https://drive.google.com/file/d/1DuWPePpFldv6AXAV0-FE2pTG4phYWomh/view) | [new six-phase anchors, TEST](https://drive.google.com/file/d/1Z-32MjU5NkybtqRb0EPAwdLGHYg5eqbT/view) + [new intermediate strip](https://drive.google.com/file/d/1s5QcZ3eBV8HLXr1jt-62AjYic3Y3DgQ9/view) | Natural 45-degree arms and modest hop. Frame sequence still does not clearly prove a change of lead foot. Do not demand perfect athletic form for a simple 10-hop cue. |
 | 05 Run → scissors → run | [Handoff](https://drive.google.com/file/d/1Mk9076Cne0v1SAWCZdcvCKzImF3kpJck/view) | [transition traveler](https://drive.google.com/file/d/1Rylbrgh-qhROeAnvDHbKU9zJbYXQrIFQ/view) | Four-pose handoffs show how arms/feet change. Source camera/scale can jump at the join; use a brief cue card in the current version. |
 
+**New EX04 per-pose high-res preview (Nov 29):** [12-second 480p still-frame flipbook](https://drive.google.com/file/d/1b5vJTFQsm2Jfy6CONMK6QcMmAdLoFgSt/view) from [four high-res TEST_ONLY singles](https://drive.google.com/drive/folders/1_esEsTpivfjlpu76luMLwcmzzVLwknNq). This is a fresh preview of the individual 1672×941 tests, separate from the earlier four-panel card preview in the table. **QA HOLD:** check age, hair, shoulders, lace-lock tabs, and shoe floor contact. No generated motion and no video production approval.
+
 ## Repeatable preflight
 
 Use [`tools/preview_chart1_flipbook.py`](../../tools/preview_chart1_flipbook.py). Requirements: Python 3, Pillow, ffmpeg.
