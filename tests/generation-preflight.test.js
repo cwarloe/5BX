@@ -40,7 +40,8 @@ try {
   assert.match(run({repo_head:'0'.repeat(40)}),/differs from current HEAD/);
   assert.match(run({visual_review:{white_background:false}}),/White-background/);
   assert.match(run({latest_traveler_reviewed:false}),/Traveler and open PRs/);
-  console.log('PASS: seven unsafe preflight cases rejected');
+  assert.match(run({provider:''}),/Actual image\/video provider name/);
+  console.log('PASS: eight unsafe preflight cases rejected');
 } finally {
   fs.rmSync(dir,{recursive:true,force:true});
 }

@@ -38,6 +38,13 @@ function main() {
   try { plan = JSON.parse(fs.readFileSync(planPath, 'utf8')); } catch(e) { console.error('FAIL: cannot read plan: ' + e.message); process.exit(1); }
   try { manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8')); } catch(e) { console.error('FAIL: cannot read canonical manifest: ' + e.message); process.exit(1); }
   try { actualHead = git(['rev-parse','HEAD']); } catch(e) { errors.push('Current Git commit cannot be verified'); }
+  let committedManifestHash = '';
+  try {
+    const committedManifest = cp.execFileSync('git', ['show', 'HEAD:photo-traveler/chart1_v1x_native_video_inputs_TEST.json'], {cwd:root});
+    committedManifestHash = crypto.createHash('sha256').update(committedManifest).digest('hex');
+    assert(sha256(manifestPath) === committedManifestHash,
+      'Canonical manifest differs from reviewed HEAD; commit it and refresh review', errors);
+  } catch(e) { errors.push('Cannot verify canonical manifest against reviewed HEAD: ' + e.message); }
   assert(typeof plan.repo_head === 'string' && /^[a-f0-9]{40}$/.test(plan.repo_head), 'A full 40-character reviewed repo_head is required', errors);
   assert(actualHead && plan.repo_head === actualHead, 'Plan repo_head differs from current HEAD; refresh review', errors);
   assert(plan.exercise && Object.hasOwn(manifest.exercises, plan.exercise), 'Unknown exercise in canonical manifest', errors);
@@ -45,7 +52,8 @@ function main() {
   assert(plan.identity_master_sha256 === manifest.identity_master.sha256, 'Identity SHA does not match approved master', errors);
   assert(plan.identity_attached_as_image === true, 'Approved identity must be attached as an actual image', errors);
   assert(typeof plan.prompt === 'string' && plan.prompt.trim().length >= 20, 'Exact generation prompt is missing', errors);
-  assert(['Flow','Grok'].includes(plan.provider), 'Provider must be Flow or Grok', errors);
+  assert(typeof plan.provider === 'string' && plan.provider.trim().length > 0,
+    'Actual image/video provider name is required', errors);
   assert(typeof plan.model === 'string' && plan.model.trim(), 'Model is missing', errors);
   assert(plan.visual_review?.white_background === true, 'White-background visual QA not affirmed', errors);
   assert(plan.visual_review?.correct_mark === true, 'Mark identity visually unverified', errors);
@@ -85,6 +93,7 @@ function main() {
     generated_at: new Date().toISOString(),
     repo_head: actualHead,
     manifest: 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json',
+    manifest_sha256: committedManifestHash,
     exercise: plan.exercise,
     identity_master_drive_id: manifest.identity_master.drive_id,
     pose_drive_ids: expected,
