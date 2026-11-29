@@ -1,0 +1,25 @@
+name: Generation preflight guard
+
+on:
+  push:
+    paths:
+      - 'tools/generation-preflight.js'
+      - 'tests/generation-preflight.test.js'
+      - 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json'
+      - '.github/workflows/generation-preflight.yml'
+  pull_request:
+    paths:
+      - 'tools/generation-preflight.js'
+      - 'tests/generation-preflight.test.js'
+      - 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json'
+      - '.github/workflows/generation-preflight.yml'
+
+jobs:
+  fail-closed-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run test:generation-preflight
