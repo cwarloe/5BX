@@ -2,6 +2,8 @@
 
 Status: **v1.x still-image testing only. No new video generation authorized.** A positive comment on a movement pose does not approve facial identity or an exercise asset for production. On November 28, Charles explicitly chose to **keep both floor close-ups** as supplemental references because their views help show exercise movement; this is not a change to the approved identity master.
 
+**EX05A/EX05B retry result (Nov 28):** Three distinct still-image attempts were made for each unfinished sequence. None proved the required leg swap. Keep both on HOLD. [Read the short result and exact prompts](MARK_V1_5G_EX05_THREE_ATTEMPTS_2026-11-28.md). The one-page [visual sequence traveler](https://drive.google.com/file/d/1TO8TIbd2Ad2wpDS5HQL_w_HE5uqjMLAM/view) shows all current cards and their status.
+
 ## Source of truth
 
 - **Mandatory identity image for every new image/Flow/Grok generation:** [approved Mark v1.5G white-studio master](https://drive.google.com/file/d/1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu/view), SHA-256 `e1bd9294b87812031d5a5d225245082d650b61c63f80474b40689872868a07fa`.
