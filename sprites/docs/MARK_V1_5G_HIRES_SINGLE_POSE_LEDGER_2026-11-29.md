@@ -4,6 +4,11 @@
 
 **OPEN FIRST — all four high-res exercise photo tests:** [single-page EX01–EX04 contact sheet (3272×2138)](https://drive.google.com/file/d/1hFRbfCXKujQ0h5eociyPFcXqWYwLPAOy/view) and [15-second 480p static photo flipbook](https://drive.google.com/file/d/18tJJKs9Do3l00y5qywwfrSDOa8VVNlg0/view). [Review Pack folder](https://drive.google.com/drive/folders/1jBsNenSx5MrMLxEuYxcu_KyI9sEDf6A1). These use EX02 P02 ALT A and EX04 P04 ALT A, are **TEST_ONLY / QA PENDING**, and are not generated motion or a production video. Review against the white v1.5G master before any lock.
 
+## Current Exercise 5 status — owner update, 2026-11-28
+
+- **EX05B scissors:** Charles selected **E: #31 → #05 → #28 → #05 → #31**. This supersedes the older S1–S4 HOLD and earlier B1–B5 anatomy trials below. [Exact three native PNGs and native flipbook](https://drive.google.com/drive/folders/14BEoGqt6rC544paemJlsYyB_YxLYo-aG); [GitHub handoff](EX05B_E_NATIVE_KEYFRAMES_HANDOFF_2026-11-28.md). #31/#28 were recovered at original high resolution; #05 was rendered singly from Mark v1.5G identity and the chosen pose. **Selected for a first video test, not an approved exercise video.**
+- **EX05A run:** storyboard poses 29–34 are accessible, but **29–31 are older low-resolution video-extracted PNGs**, whereas 32–34 are larger generated PNGs. A complete native high-resolution six-pose source set is **not yet verified**. This is the outstanding image-prep gap before claiming *all* Chart 1 inputs are video ready.
+
 ## Source and gate
 
 - **Identity:** [current approved Mark v1.5G four-view WHITE master](https://drive.google.com/file/d/1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu/view), Drive `1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu`, SHA-256 `e1bd9294b87812031d5a5d225245082d650b61c63f80474b40689872868a07fa`. Attach the actual image to **each** still generation and retry. It is the identity authority.
@@ -74,7 +79,7 @@ EX02 working folder: [TEST_ONLY high-resolution singles](https://drive.google.co
 
 See the [historical three-attempt EX05 diagnostic record](MARK_V1_5G_EX05_THREE_ATTEMPTS_2026-11-28.md); its earlier observations remain historical rather than a verdict on the corrected target. Preserve tests; do not promote rejected pixels as identity reference inputs.
 
-## EX05 current four-keyframe QA — one-shoe-length study (Nov 28)
+## HISTORICAL / SUPERSEDED — EX05 S1–S4 four-keyframe study
 
 **One-page review:** [four native stills](https://drive.google.com/file/d/18pqyk9VnDPqwiMl08LJBD_AI6vY42CSF/view). **Static motion tests:** [four-frame 480p flipbook](https://drive.google.com/file/d/1fwnRv0DgvYJjNzEVhvA3ImYpOWUby1uf/view), [optional five-keyframe center-hop test](https://drive.google.com/file/d/1_pAFnVJC1xh_P13Wimn-VNi2z25b3WBV/view), [six-frame run 29–34](https://drive.google.com/file/d/1G31e_sSF1vL8LGkbD18cJI0IVkbiylc4/view). [EX05 TEST folder](https://drive.google.com/drive/folders/1KxUN2ZbYkvbgrErBrSUcAnMuhb9f7x3x). All are TEST ONLY; no generated motion and no owner acceptance.
 
