@@ -52,3 +52,14 @@ This is for a later continuous-video version, **not the current release**:
 > Extend the accepted last scissor frame C toward approved first running frame D. Mark finishes a small hop, lets his feet gather under him, folds his arms gradually from relaxed balance to easy running elbows, then starts a comfortable jog-in-place step. Preserve the same boy, white studio, camera, scale, contact shadow, face, shoes and right wristband. The movement should flow, not cut or transform suddenly.
 
 Use these as prompts only after the correct actual final loop frame and next start image are known. A loop's true ending determines what comes next.
+
+## Mandatory identity gate for individual PNG generation
+
+The transition traveler uses **pose candidates**, not final identity references. Some generated stills have extra-tight curls, excessive hair volume, or slight face/age changes. These are known defects, even where the motion pose is useful.
+
+For **every** new individual high-resolution PNG:
+1. Attach the current approved Mark v1.5G white-studio master (Drive ID `1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu`) as an actual image reference. Do not rely on words, a source-card crop, or a remembered description instead.
+2. Use the selected storyboard image **only** for joint positions, camera, scale, light and framing. It must not override the approved boy's face, haircut or body.
+3. Require the master’s soft youthful face and lighter, natural loose curls. Keep the sides and back short with a gentle scissor-cut taper, ear tops visible, no high skin fade, no bulky or tight ringlets, and no fluffy neckline.
+4. Compare the resulting **face and hair directly with the master**, plus age/build, right wristband, lace-lock shoes and full-body proportions. Mark failed details as TEST ONLY and rerun just that still, without rebuilding an entire movement card.
+5. Log the exact master ID, pose image ID, prompt, result link and QA state in the traveler. Only a passed high-resolution PNG may enter a video generation handoff.
