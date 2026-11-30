@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make low-resolution Chart 1 QA flipbooks from four/six-panel still cards.
+"""Make low-resolution Chart 1 QA flipbooks from ordered stills or legacy cards.
 
 This is a still-image animatic. It does not synthesize motion or call video AI.
 """
@@ -8,6 +8,9 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
+import json
+import math
 import subprocess
 import tempfile
 from pathlib import Path
@@ -96,11 +99,88 @@ def sequence_card(card, label, seconds: float = 0.30):
     ]
 
 
+def positive_hold(value: object, name: str) -> float:
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        raise ValueError(f"{name} must be a number of seconds")
+    seconds = float(value)
+    if not math.isfinite(seconds) or not 0.05 <= seconds <= 5.0:
+        raise ValueError(f"{name} must be between 0.05 and 5 seconds")
+    return seconds
+
+
+def positive_cycles(value: object) -> int:
+    if isinstance(value, bool) or not isinstance(value, int) or not 1 <= value <= 30:
+        raise ValueError("cycles must be an integer from 1 through 30")
+    return value
+
+
+def custom_sequence(args: argparse.Namespace):
+    """Return image tuples and a matching list of immutable source evidence.
+
+    The JSON path is relative to the sequence file. A repeated image path is
+    deliberately reopened without creating or inventing another keyframe.
+    """
+    if args.sequence_file:
+        config_path = args.sequence_file.resolve()
+        config = json.loads(config_path.read_text(encoding="utf-8"))
+        if not isinstance(config, dict):
+            raise ValueError("sequence file must contain a JSON object")
+        raw_poses = config.get("poses")
+        base = config_path.parent
+        title = config.get("title", args.label or "CHART 1 / POSE SELECTION")
+        cycles = positive_cycles(args.cycles if args.cycles is not None else config.get("cycles", 1))
+        default_hold = positive_hold(
+            args.hold_seconds if args.hold_seconds is not None else config.get("hold_seconds", 0.3),
+            "hold_seconds",
+        )
+    else:
+        raw_poses = [{"image": str(path), "id": f"P{i:02d}"} for i, path in enumerate(args.frame, 1)]
+        base = Path.cwd()
+        title = args.label or "CHART 1 / POSE SELECTION"
+        cycles = positive_cycles(args.cycles if args.cycles is not None else 1)
+        default_hold = positive_hold(args.hold_seconds if args.hold_seconds is not None else 0.3, "hold_seconds")
+
+    if not isinstance(title, str) or not title.strip():
+        raise ValueError("title must be nonempty text")
+    if not isinstance(raw_poses, list) or not 1 <= len(raw_poses) <= 100:
+        raise ValueError("poses must be a list of 1 through 100 entries")
+    if len(raw_poses) * cycles > 1000:
+        raise ValueError("sequence exceeds 1000 pose instances; shorten it for QA")
+
+    stills = []
+    source_evidence = []
+    for ordinal, pose in enumerate(raw_poses, 1):
+        if not isinstance(pose, dict) or not isinstance(pose.get("image"), str):
+            raise ValueError(f"pose {ordinal}: expected an image filename")
+        path = (base / pose["image"]).resolve()
+        if path.suffix.lower() != ".png":
+            raise ValueError(f"pose {ordinal}: source must be an individual PNG: {path}")
+        if not path.is_file():
+            raise ValueError(f"pose {ordinal}: source PNG not found: {path}")
+        pose_id = pose.get("id", f"P{ordinal:02d}")
+        note = pose.get("note", pose_id)
+        if not isinstance(pose_id, str) or not pose_id.strip() or not isinstance(note, str):
+            raise ValueError(f"pose {ordinal}: id and note must be text")
+        seconds = positive_hold(pose.get("hold_seconds", default_hold), f"pose {ordinal} hold_seconds")
+        with Image.open(path) as source:
+            still = source.convert("RGB")
+        evidence = {"pose_id": pose_id, "source_file": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
+        stills.append((still, title, note, seconds, f"{pose_id}:{path.name}"))
+        source_evidence.append(evidence)
+
+    frames = stills * cycles
+    rows = source_evidence * cycles
+    return frames, rows
+
+
 def make_movie(args: argparse.Namespace) -> None:
     global W, H
     H = args.height
     W = round(H * 16 / 9 / 2) * 2
-    if args.exercise in {"EX01", "EX02", "EX03", "EX04"}:
+    source_evidence = None
+    if args.sequence_file or args.frame:
+        frames, source_evidence = custom_sequence(args)
+    elif args.exercise in {"EX01", "EX02", "EX03", "EX04"}:
         if not args.card:
             raise ValueError("--card is required for EX01 through EX04")
         frames = sequence_card(split_grid(args.card, 2, 2), args.exercise)
@@ -142,7 +222,9 @@ def make_movie(args: argparse.Namespace) -> None:
             render(frame, stage, note, index).save(image_path, optimize=True)
             lines.append(f"file '{image_path.as_posix()}'\n")
             lines.append(f"duration {seconds:.4f}\n")
-            rows.append((index, f"{elapsed:.3f}", f"{elapsed + seconds:.3f}", stage, note, source))
+            evidence = source_evidence[index - 1] if source_evidence else {}
+            rows.append((index, f"{elapsed:.3f}", f"{elapsed + seconds:.3f}", stage, note, source,
+                         evidence.get("pose_id", ""), evidence.get("source_file", ""), evidence.get("sha256", "")))
             elapsed += seconds
             last_file = image_path
         # ffmpeg concat format holds the last frame only if it appears again.
@@ -153,7 +235,7 @@ def make_movie(args: argparse.Namespace) -> None:
                 "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
                 "-safe", "0", "-f", "concat", "-i", str(concat),
                 "-vf", f"fps={FPS},format=yuv420p", "-c:v", "libx264",
-                "-crf", "19", "-preset", "medium", "-movflags", "+faststart",
+                "-crf", "19", "-preset", "medium", "-movflags", "+faststart", "-t", f"{elapsed:.4f}",
                 str(args.output),
             ],
             check=True,
@@ -161,7 +243,7 @@ def make_movie(args: argparse.Namespace) -> None:
 
     with manifest.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.writer(handle)
-        writer.writerow(("frame", "start_s", "end_s", "stage", "pose_note", "source_panel"))
+        writer.writerow(("frame", "start_s", "end_s", "stage", "pose_note", "source_panel", "pose_id", "source_file", "source_sha256"))
         writer.writerows(rows)
     print(f"MP4: {args.output}")
     print(f"Manifest: {manifest}")
@@ -172,11 +254,23 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--exercise", choices=("EX01", "EX02", "EX03", "EX04", "EX05A", "EX05B", "EX05_ALL"), default="EX05_ALL")
     parser.add_argument("--height", type=int, choices=(480, 720), default=480)
+    sources = parser.add_mutually_exclusive_group()
+    sources.add_argument("--sequence-file", type=Path, help="JSON with ordered individual PNG poses; paths relative to JSON")
+    sources.add_argument("--frame", type=Path, action="append", help="individual PNG in sequence order; repeat option to reuse a pose")
+    parser.add_argument("--cycles", type=int, help="repeat complete source sequence (default: JSON value or 1)")
+    parser.add_argument("--hold-seconds", type=float, help="default time to hold each PNG (default: JSON value or 0.3s)")
+    parser.add_argument("--label", help="title for command-line --frame sequences")
     parser.add_argument("--card", type=Path)
     for key in ("run", "enter", "scissor", "intermediate", "leave"):
         parser.add_argument(f"--{key}", type=Path)
     parser.add_argument("--output", type=Path, required=True)
-    make_movie(parser.parse_args())
+    args = parser.parse_args()
+    if (args.sequence_file or args.frame) and (args.card or any(getattr(args, key) for key in ("run", "enter", "scissor", "intermediate", "leave"))):
+        parser.error("--sequence-file and --frame cannot be mixed with legacy card options")
+    try:
+        make_movie(args)
+    except (OSError, ValueError, json.JSONDecodeError) as error:
+        parser.error(str(error))
 
 
 if __name__ == "__main__":
