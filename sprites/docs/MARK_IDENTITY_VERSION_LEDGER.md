@@ -22,7 +22,9 @@ Updated: 2026-11-29. Charles's project-wide direction: all photographic 5BX work
 
 [Drive folder containing all experimental sheets and their prompts](https://drive.google.com/drive/folders/1b_e26lzCK53HBJT0WjZ3Gw4rO81R6oNd).
 
-**Owner selection update (2026-11-29):** Charles officially named the current visual identity **Mark v1.6**, now checked into GitHub with the current high-resolution single images and both reference cards. Earlier **Mark v1.5G** was the approved production input on 2026-11-28 and remains technically pinned in the preflight until traveler/manifest migration. **Do not use v1.6 for paid Flow/Grok production before that coordinated update.**\n\n**Historical owner selection (2026-11-28):** Charles promoted **Mark v1.5G** to the **current approved production identity**. v1.0 stays previously approved/superseded and available for historical comparison/fallback. v1.1–v1.4 and v1.5A–F remain TEST / NOT APPROVED. The test-source v1.5G file remains in the experiments folder, while the identical approved copy lives in the active Chart 1 folder. No other variant has implicit approval. **No new video generation was authorized or performed.**
+**Owner selection update (2026-11-29):** Charles officially named the current visual identity **Mark v1.6**, now checked into GitHub with the current high-resolution single images and both reference cards. Earlier **Mark v1.5G** was the approved production input on 2026-11-28 and remains technically pinned in the preflight until traveler/manifest migration. **Do not use v1.6 for paid Flow/Grok production before that coordinated update.**
+
+**Historical owner selection (2026-11-28):** Charles promoted **Mark v1.5G** to the **current approved production identity**. v1.0 stays previously approved/superseded and available for historical comparison/fallback. v1.1–v1.4 and v1.5A–F remain TEST / NOT APPROVED. The test-source v1.5G file remains in the experiments folder, while the identical approved copy lives in the active Chart 1 folder. No other variant has implicit approval. **No new video generation was authorized or performed.**
 
 ## Version-label rules
 
