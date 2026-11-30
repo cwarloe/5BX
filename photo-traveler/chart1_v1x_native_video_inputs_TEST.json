@@ -2,17 +2,23 @@
   "project": "5BX Chart 1 photographic",
   "version": "v1.x TEST",
   "purpose": "Canonical video-input source IDs; stills are test inputs, not approved finished footage",
-  "refreshed_on": "2026-11-28",
+  "refreshed_on": "2026-11-29",
   "identity_master": {
-    "name": "Mark v1.5G approved white studio",
-    "drive_id": "1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu",
-    "sha256": "e1bd9294b87812031d5a5d225245082d650b61c63f80474b40689872868a07fa",
-    "required_as_actual_image_input": true
+    "name": "Mark v1.6 approved light-grey look — full-body front A pose",
+    "version": "Mark v1.6",
+    "drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+    "github_path": "photo-traveler/reference/mark-v1.6/01_front_a_pose.png",
+    "sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe",
+    "required_as_actual_image_input": true,
+    "identity_detail_drive_id": "1v0QctLge1fa5_PZ13A3_CpHIVC8Jyqog",
+    "face_closeup_drive_id": "15l1dKUJrBRACdrW4_PRL_mhTGH2pBS41",
+    "source_folder_id": "1xzHuwdO87S4oAdRJXaAGaqjtevJset31"
   },
   "safety_rules": [
+    "Use the current Mark v1.6 light-grey coaches-shorts/blue-shoes master as an ACTUAL image attachment for every new pose or video retry",
+    "Use clean white exercise-specific pose/reference; older pre-v1.6 frames are FORM HISTORY only and are not current identity inputs",
+    "Keep wearer-left-front CFC, blue slanted pocket-opening stripe, matching blue shoes with yellow lace locks, youthful ordinary middle-school proportions",
     "No outdoor track/gym or old video actor input",
-    "Use approved master on every new image/video generation and retry",
-    "Mark is an ordinary untoned 13-year-old middle-school boy",
     "No project v2 label until owner accepts new workout video on YouTube"
   ],
   "storyboard": "https://cwarloe.github.io/5BX/photo-traveler/chart1-storyboard.html",
@@ -38,7 +44,9 @@
           "phase": "P04 slight backward bend",
           "id": "1rQaBmS_J2Bpq8J9AoYTQ08obH2LpG_WP"
         }
-      ]
+      ],
+      "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
+      "requires_v16_frame_refresh": true
     },
     "02_partial_situp": {
       "status": "v1.x TEST | native images available | age/shoulder QA required",
@@ -61,7 +69,9 @@
           "id": "1YeAE1sxYJIV8IlY8m4zjtRxBpotoL-4f",
           "note": "exact P01 reuse"
         }
-      ]
+      ],
+      "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
+      "requires_v16_frame_refresh": true
     },
     "03_alternate_prone_leg_raise": {
       "status": "v1.x TEST | native images available | subtle left-right leg QA required",
@@ -82,7 +92,9 @@
           "phase": "P04 other leg raised",
           "id": "1oPXSYuCQ4BSweLr0ERoKSLjl8NnCWfLQ"
         }
-      ]
+      ],
+      "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
+      "requires_v16_frame_refresh": true
     },
     "04_kneeling_pushup": {
       "status": "v1.x TEST | native images available | age/contact QA required",
@@ -104,14 +116,19 @@
           "id": "1wc68TIvIauwVjF8RIImv_mHvKgZ51UhK",
           "note": "preferred ALT A"
         }
-      ]
+      ],
+      "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
+      "requires_v16_frame_refresh": true
     },
     "05A_run_in_place": {
       "status": "v1.x TEST | owner-delegated six-phase low-jog contact for first video test | motion and loop QA required",
       "folder_id": "1_MWX3u34BqT91A0peNQsBeJ9a1mX5-AZ",
       "contact_id": "1A50_9ZFTiVh8Lnp__sn8ZFIpCSORV1re",
       "contact_sha256": "331eacdab29994808c3884cf8e77b118bd981ee1bb0c7d7180b5173e897e59f6",
-      "contact_dimensions": [2688, 1512],
+      "contact_dimensions": [
+        2688,
+        1512
+      ],
       "legacy_contact_id": "1x8plR8UfntTx6P9r4UXamgXTZxhoHhzq",
       "legacy_flipbook_id": "17lOUWCYq4PUXXy6mHoJs2AuGt4GZoPwb",
       "frames": [
@@ -162,7 +179,9 @@
           "id": "1YsoZBMbUzaav_FEAiW_gwuMuFqU_4mUM",
           "reason": "high-knee pose inappropriate for Chart 1"
         }
-      ]
+      ],
+      "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
+      "requires_v16_frame_refresh": true
     },
     "05B_small_scissors": {
       "status": "OWNER-SELECTED E STILL SEQUENCE | v1.x TEST | first video generation eligible",
@@ -197,7 +216,9 @@
           "phase": "P05 #31 same file",
           "id": "1KPg1BpbJKJ63gxj6zWDyVM9Cv7mvIaBl"
         }
-      ]
+      ],
+      "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
+      "requires_v16_frame_refresh": true
     }
   },
   "gate": {
@@ -205,11 +226,14 @@
     "ai_video_generated_for_this_packet": false,
     "owner_video_approval": false,
     "pending": [
-      "Age/face/shoe continuity through AI motion",
+      "Regenerate or explicitly verify exercise-specific native keyframes against Mark v1.6, preserving approved movement mechanics",
+      "Update 11-minute storyboard and per-exercise QA links together with chosen high-res v1.6 frames",
+      "Resolve Flow organization: archive historical material separately, new active project for Mark v1.6, no deletions",
       "EX03 leg alternation in full resolution",
       "EX05A loop joins 31-32 and 34-29",
       "run-scissor transitions",
-      "audio, timing and cue-card integration"
+      "audio, timing and cue-card integration",
+      "Check Mark v1.6 face, shoe, age and outfit continuity through AI motion"
     ],
     "video_provider_attempt_2026_11_28": {
       "exercise": "05B_small_scissors",
@@ -217,9 +241,107 @@
       "handoff": "sprites/docs/CHART1_EX05B_VIDEO_PROVIDER_HANDOFF_2026-11-28.md",
       "flow": "FAILED: unusual activity warning and reCAPTCHA connection problem",
       "grok": "NOT SUBMITTED: two required images attached and prompt entered, Submit disabled"
-    }
+    },
+    "mark_v16_identity_sources_uploaded": true,
+    "mark_v16_active_source_selected": true,
+    "current_exercise_pose_packet_v16_ready": false,
+    "paid_video_generation_allowed": false,
+    "block_reason": "Existing EX01–EX05 video frame IDs are pre-Mark v1.6 and must be individually regenerated/verified with the new master before paying for motion. Flow project/library separation not yet verified."
   },
   "identity_supplemental_floor_references": {
+    "scope": "Current Mark v1.6 floor/source identity; not a motion-accepted keyframe packet",
+    "partial_situp_flat": {
+      "drive_id": "13Broo4HlT5DpWFxy6ryamlUxkc_KXGWH",
+      "github_path": "photo-traveler/reference/mark-v1.6/06_partial_situp_start.png",
+      "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa"
+    },
+    "partial_situp_small_lift": {
+      "drive_id": "1btIFybqZdm1L8OuE8ua4B8H8SDg6CLb0",
+      "github_path": "photo-traveler/reference/mark-v1.6/06_partial_situp_small_lift_companion.png",
+      "sha256": "58f935768f86b0b972c16e91e91706d892a27c15c4e184cd75e8f95f0aa65be2"
+    },
+    "prone_floor_start": {
+      "drive_id": "109IDtjt8fcqfAesEUsDB-F5PjXYlZklI",
+      "github_path": "photo-traveler/reference/mark-v1.6/07_prone_back_extension_start.png",
+      "sha256": "215405ea3084cbc6f6a6aa8210f740e6054b0e16487d6a1d846fafcbf070f7c1"
+    },
+    "kneeling_pushup_up": {
+      "drive_id": "1WOuYB3U-_P1k_ckCo3Sa3wWWK4LPURof",
+      "github_path": "photo-traveler/reference/mark-v1.6/09_modified_knee_pushup_start.png",
+      "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93"
+    },
+    "input_rule": "For NEW poses, attach actual Mark v1.6 front master plus white exercise-specific pose, and when room permits 00_four_panel_detail / 05_face_master_closeup. Never attach v1.5G as primary. Floor images are anatomy/identity anchors; #7 is a prone start, not a license to animate a bilateral back extension instead of EX03 alternating straight-leg raises."
+  },
+  "legacy_identity_master": {
+    "name": "Mark v1.5G approved white studio",
+    "drive_id": "1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu",
+    "sha256": "e1bd9294b87812031d5a5d225245082d650b61c63f80474b40689872868a07fa",
+    "required_as_actual_image_input": true,
+    "status": "HISTORICAL_1.5G_DO_NOT_ATTACH_FOR_NEW_MARK_1.6_GENERATION"
+  },
+  "identity_current_assets": {
+    "00_nine_pose_reference.png": {
+      "drive_id": "18oJt5XP-b485a-ds-nh-xZb4G5cgVRAL",
+      "github_path": "photo-traveler/reference/mark-v1.6/00_nine_pose_reference.png",
+      "sha256": "8aa527b82a1eab989a97735ab6afa10b2c85ccd8c141251cca209400a6c1a730"
+    },
+    "00_four_panel_detail.png": {
+      "drive_id": "1v0QctLge1fa5_PZ13A3_CpHIVC8Jyqog",
+      "github_path": "photo-traveler/reference/mark-v1.6/00_four_panel_detail.png",
+      "sha256": "ccc123f904709f2ae9336affeaa42c736636a3beb16290269129e82ed5c4c2c0"
+    },
+    "01_front_a_pose.png": {
+      "drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+      "github_path": "photo-traveler/reference/mark-v1.6/01_front_a_pose.png",
+      "sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe"
+    },
+    "02_three_quarter_45deg.png": {
+      "drive_id": "1dUkIzM0pKUDhCv0B3PoQuZZKZ77dL0K3",
+      "github_path": "photo-traveler/reference/mark-v1.6/02_three_quarter_45deg.png",
+      "sha256": "813ce5d9ee2820a176802e975dafb866be6fe083efa54f398089b9365cd7911e"
+    },
+    "03_right_side_90deg.png": {
+      "drive_id": "1zxubVFtw9UhWfUKVJn8e3Gkt3SlCG5mz",
+      "github_path": "photo-traveler/reference/mark-v1.6/03_right_side_90deg.png",
+      "sha256": "41b530a45d86f99688d07240acc551d1c90cc89874ae1adf8f93486f5bc9c916"
+    },
+    "04_rear_full_body.png": {
+      "drive_id": "1k9fSqqRiB-U780h4xYxIwftryW-Fbi7Z",
+      "github_path": "photo-traveler/reference/mark-v1.6/04_rear_full_body.png",
+      "sha256": "26a74f7cff3b25b59c3ebb6dfb76b8406255d9696840c5d5061da5077895d4c4"
+    },
+    "05_face_master_closeup.png": {
+      "drive_id": "15l1dKUJrBRACdrW4_PRL_mhTGH2pBS41",
+      "github_path": "photo-traveler/reference/mark-v1.6/05_face_master_closeup.png",
+      "sha256": "c2344b39fee56d968b5752e6e608fa1d91f0e5cfcf222fc555d0e3e59d6a41db"
+    },
+    "06_partial_situp_start.png": {
+      "drive_id": "13Broo4HlT5DpWFxy6ryamlUxkc_KXGWH",
+      "github_path": "photo-traveler/reference/mark-v1.6/06_partial_situp_start.png",
+      "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa"
+    },
+    "06_partial_situp_small_lift_companion.png": {
+      "drive_id": "1btIFybqZdm1L8OuE8ua4B8H8SDg6CLb0",
+      "github_path": "photo-traveler/reference/mark-v1.6/06_partial_situp_small_lift_companion.png",
+      "sha256": "58f935768f86b0b972c16e91e91706d892a27c15c4e184cd75e8f95f0aa65be2"
+    },
+    "07_prone_back_extension_start.png": {
+      "drive_id": "109IDtjt8fcqfAesEUsDB-F5PjXYlZklI",
+      "github_path": "photo-traveler/reference/mark-v1.6/07_prone_back_extension_start.png",
+      "sha256": "215405ea3084cbc6f6a6aa8210f740e6054b0e16487d6a1d846fafcbf070f7c1"
+    },
+    "08_scissor_step_start.png": {
+      "drive_id": "1AbdDap28dVSteASgP7EtFxWGB7Vrl9O9",
+      "github_path": "photo-traveler/reference/mark-v1.6/08_scissor_step_start.png",
+      "sha256": "c36656337cf59223849bfe3ffc9842cbd98092c155935da606a5c5911481a0c3"
+    },
+    "09_modified_knee_pushup_start.png": {
+      "drive_id": "1WOuYB3U-_P1k_ckCo3Sa3wWWK4LPURof",
+      "github_path": "photo-traveler/reference/mark-v1.6/09_modified_knee_pushup_start.png",
+      "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93"
+    }
+  },
+  "legacy_v15g_floor_supplementals": {
     "scope": "secondary pose/age-drift QA only; never replace required Mark v1.5G identity master",
     "owner_kept_folder_id": "1DrUGDeu3o2NDsgyqfq1Cu4a-bvBpbzxE",
     "full_body_both_sides_supine_prone": {
