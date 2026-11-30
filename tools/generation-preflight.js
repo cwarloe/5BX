@@ -109,8 +109,8 @@ function main() {
         }
       }
     }
-    // Optional pose-only reference from an earlier PASS still in this exercise.
-    // It can guide geometry; it never replaces the current approved identity.
+    // Optional pose-only reference from an earlier PASS still or full low-res
+    // selection card in this exercise. Never treat its crop as native high-res.
     if (plan.supplemental_candidate) {
       const s = plan.supplemental_candidate;
       assert(s.role === 'pose_only_edit_target', 'Supplemental candidate must be pose-only', errors);
@@ -124,7 +124,8 @@ function main() {
       try {
         const prior = JSON.parse(fs.readFileSync(path.resolve(s.parent_receipt), 'utf8'));
         assert(prior.status === 'PASS' && prior.identity_master_drive_id === manifest.identity_master.drive_id
-          && prior.exercise === plan.exercise && prior.generation_mode === 'mark_v16_pose_candidate',
+          && prior.exercise === plan.exercise
+          && ['mark_v16_pose_candidate', 'mark_v16_pose_selection_card'].includes(prior.generation_mode),
         'Supplemental candidate lacks same-exercise v1.6 PASS provenance', errors);
       } catch(e) { errors.push('Cannot verify supplemental candidate receipt: ' + e.message); }
     }
