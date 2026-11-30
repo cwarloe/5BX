@@ -1,6 +1,6 @@
 # Chart 2 photographic — Mark v1.6 START / v1.x TEST
 
-Date: 2026-11-30. **No generated Chart 2 movement video or owner-approved clip is claimed by this document.** This is the Chart 2 source/movement inventory and card work order. The first low-res v1.6 EX05B cards are recorded below. Chart 1 video generation is a separate Claude handoff; do not change its sources or gate here.
+Date: 2026-11-30. **No generated Chart 2 movement video or owner-approved clip is claimed by this document.** This is the Chart 2 source/movement inventory and card work order. All five low-res v1.6 exercise pose-selection cards and silent 480p still-cut diagnostics are now linked below, with provisional artwork QA and remaining gates. Chart 1 video generation is a separate Claude handoff; do not change its sources or gate here.
 
 ## Source audit
 
@@ -38,10 +38,21 @@ This is a **fresh white-studio Mark v1.6** production. The sequence/slot lock is
 
 ## First-card evidence — latest as of 2026-11-30
 
+**Full five-exercise low-resolution card batch:** The remaining four complete Chart 2 cards were generated from SHA-matched Mark v1.6 source images after their own PASS preflights. Each includes all listed chronological pose phases and was previewed as a **separate silent 480p H.264 hard-cut still diagnostic**. The return cell in each diagnostic deliberately reuses the **exact opening source pixels**. These do NOT establish motion physics, actual video, independent form QA, or owner approval. The four source-card PNGs remain private in Charles's Chart 2 Drive folder.
+
+| Exercise | Private low-res Mark v1.6 selection card | Silent 480p hard-cut check | Specific visual/artwork QA remaining |
+| --- | --- | --- | --- |
+| EX01 center press | [Six-cell card A](https://drive.google.com/file/d/1TyjldITPV5RlFFcEFTt2ULcp_3wLW3gV/view) | [H.264 silent still-cut](https://drive.google.com/file/d/13G6s_KtMwR5xzVcTlo0OEK7w4MyPIUpM/view) | Distinct deeper single center press, mild backbend and complete head/shoes; overhead shoulder width remains modest on visual pass. Independently cross-check v1.6 deltoids before promoting. |
+| EX02 full sit-up | [Five-cell card A](https://drive.google.com/file/d/1cxQSqayu4hMqqThmdpRdHoFBKEAK3T3V/view) | [H.264 silent still-cut](https://drive.google.com/file/d/11YkRrHqoIuC1PnwypRXQeKHM_Ac4gK3R/view) | Full vertical peak and no hand push visible. Far heel contact and 6-inch shoe separation are partly obscured in near-profile; require angle-sensitive downstream QA. |
+| EX03 both-leg extension | [Five-cell card A](https://drive.google.com/file/d/11SUuzSNx6_188A9VGnyM3Q4uceVPyNaQ/view) | [H.264 silent still-cut](https://drive.google.com/file/d/1Gu4-seA52e5w_-jRRbd7Fyj5wXY9XCDL/view) | Two physical blue shoes both visibly elevated at peak; near-profile overlaps much of the legs. Confirm independent leg outlines in native still design. |
+| EX04 standard push-up | [Five-cell card A](https://drive.google.com/file/d/1QezRaXP0LTLBQkWwJmGYRSHiF4W_b8lt/view) | [H.264 silent still-cut](https://drive.google.com/file/d/1-qc4TT5fEpdxVxahtXnBD8dLbg02oE7B/view) | Clear palms/toes-only high plank, both knees off floor, full body/head/shoes. Recheck far elbow and identical shoulder contours at native still stage. |
+
+Exact source/card/video SHA-256 values, prompt text, PASS preflights, asset IDs, observed defects and remaining gates are in [EX01–EX04 batch QA](experiments/2026-11-30-chart2/EX01_EX04_CARD_BATCH_QA.md). The low-res card batch is complete, but **no asset is declared `READY_FOR_REVIEW`, DONE, or ready for publication**. See also the original EX05B pilot below.
+
 EX05B now has **two complete current Mark v1.6 LOW-RES TEST cards**. [Card A](https://drive.google.com/file/d/1FeZLPoA4hyvZrFGn3kNKp83OLQUYvxc0/view) had overlapping panels that made its cropped still-flipbook unusable. [Preferred Card B](https://drive.google.com/file/d/1JueTlvtGFOusYs14G_IecgyHnQdBQDP9/view) has five separated full-body panels with a plausible grounded-astride pose and two airborne phases. [Current 480p hard-cut selection flipbook](https://drive.google.com/file/d/1tyzeWc6ketQjiKZSRbx9LKWcbyNbyLbL/view) uses J01 again for the exact return and seam. These are **stills and a silent hard-cut diagnostic**, not proven or owner-approved exercise motion. [Full SHA-256/prompt/QA and open gates](experiments/2026-11-30-chart2/EX05B_ASTRIDE_PILOT_QA.md); [private Chart 2 review folder](https://drive.google.com/drive/folders/1UiXklO2z1b9deSm6AWVTN3i8L-KipSbG).
 
 ## Gate and state
 
 - Run `node tools/generation-preflight.js --plan <actual-plan> --receipt <receipt>` before **each** card generation. Include `"chart":2`, `generation_mode:"mark_v16_pose_selection_card"`, five exact `card_slots`, source IDs/real local files and current reviewed 40-char Git HEAD. No valid Chart 2 video mode exists yet.
-- **State:** Chart 2 EX05B has two new v1.6 low-res test cards and a 480p diagnostic. EX01–EX04 have not yet generated fresh v1.6 cards. **No new Chart 2 native high-res frames, real exercise motion video, independent video QA, owner approval or publication exists.**
+- **State:** All five Chart 2 exercises have fresh Mark v1.6 low-res test selection cards and silent 480p hard-cut diagnostics. EX05B preferred B and EX01–EX04 card A are tentative selections, not final frame harvests. **No new Chart 2 native high-res frames, real exercise motion video, independent video QA, owner approval or publication exists.**
 - **Next gates:** card generation → actual 5-panel inspection → harvest comparison → 480p still flipbook → individual native still candidates → independent form/motion/identity review → owner decision → video gate, always separately tracked. Never infer the later steps from a PASS receipt.

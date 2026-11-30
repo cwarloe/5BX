@@ -1,0 +1,24 @@
+{
+  "chart": 2,
+  "repo_head": "0bf878d3a19e66401f80deecf3c287407ffd6ec4",
+  "exercise": "c2_03_both_leg_extension",
+  "generation_mode": "mark_v16_pose_selection_card",
+  "output_type": "low_res_pose_selection_card",
+  "card_slots": ["B01_PRONE_START", "B02_BOTH_LEGS_LIFTING", "B03_HEAD_SHOULDERS_BOTH_LEGS_RAISED", "B04_LOWERING", "B05_EXACT_START_RETURN"],
+  "motion_inventory_reviewed": true,
+  "identity_master_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+  "identity_master_sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe",
+  "identity_attached_as_image": true,
+  "reference_drive_ids": ["1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8", "109IDtjt8fcqfAesEUsDB-F5PjXYlZklI"],
+  "reference_attached_as_images": true,
+  "provider": "OpenAI built-in imagegen",
+  "model": "built-in imagegen",
+  "prompt": "Create one LOW-RES PHOTOREALISTIC FIVE-CELL 3-over-2 contact sheet, five separately framed landscape studio photographs, numbered by placement ONLY (top row left/middle/right = phases 1/2/3, bottom row left/right = phases 4/5), no printed labels. Keep clear blank-white borders. This is the SAME real Mark v1.6 in each cell, a plainly built 12-13-year-old boy with natural soft small shoulders and slim arms, NOT muscular. Image reference 1 defines face, build, hair, matching medium-blue sleeveless tank, light-grey notched left-CFC shorts, blue shoes with little yellow lace locks, grey socks, black wristband; reference 2 provides his real PRONE floor pose for continuity. A fixed eye-level slightly elevated SIDE-REAR 25-degree oblique view shows BOTH actual distinct LEGS, both knees and both complete blue shoes separately, while his face profile is visible. All five scenes have the same clean white seamless floor, shadow, camera/scale, and consistent face/hair/clothes/body proportions. Exercise is Chart 2 simultaneous BILATERAL prone back extension with palms placed UNDER HIS OWN THIGHS, and pelvis/hips kept in contact with floor throughout, no extreme arch. Phases: 1 lie prone on stomach, head down, both legs fully grounded, palms tucked under thighs; 2 both physical legs beginning to lift TOGETHER from floor, two shoes each just above floor as head starts to lift; 3 hold moderate extension: head and SHOULDERS/upper chest visibly raised AND BOTH straight physical legs raised with two visible separate knees and shoes off floor at once, pelvis still grounded, hands still under thighs; 4 controlled lowering of shoulders and BOTH LEGS together back toward floor; 5 exact prone start of cell 1, for the actual loop reuse cell 1. This is NOT Chart 1 alternating single-leg raise, not swimming arms, not a seal pose on elbows. Show an unmistakable floor GAP under BOTH shoes in phase 3; do not fuse legs into one, bend knees, float hips, lift just one leg, exaggerate back bend, crop head/shoes, use mats or text. Each pose safely occupies only its own rectangular panel. Single low-resolution still-selection card; not a finished video.",
+  "visual_review": {"white_background": true, "correct_mark": true, "correct_pose_order": true, "reviewer": "5BX workflow; reviewed current v1.6 master, prone anchor and Chart 2 bilateral extension inventory 2026-11-30"},
+  "latest_traveler_reviewed": true,
+  "open_prs_reviewed": true,
+  "local_source_files": {
+    "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8": "photo-traveler/reference/mark-v1.6/01_front_a_pose.png",
+    "109IDtjt8fcqfAesEUsDB-F5PjXYlZklI": "photo-traveler/reference/mark-v1.6/07_prone_back_extension_start.png"
+  }
+}
