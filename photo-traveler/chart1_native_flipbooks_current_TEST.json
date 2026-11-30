@@ -17,9 +17,9 @@
         },
         {
           "phase": "T02",
-          "drive_id": "1eOxq7vw00AKRnQCu7yP4pCsSPV4z-rX-",
-          "file": "EX01_T02_variant_C_RELAXED_REACH_SELECTED_TEST.png",
-          "sha256": "46255af3102ca3a82c9fd86dcecd667d34ed2aa23edc177a8e21c179049cced7"
+          "drive_id": "1LYQzfEohWip47CFuTWfYwY1INHoTNbwj",
+          "file": "EX01_T02_knee_flatback_NATIVE_HIGH_RES_SELECTED_TEST.png",
+          "sha256": "66e0f69590e2992a0920a759fa7f80fb7afb685f7c06a8cab4a41f6b1daae210"
         },
         {
           "phase": "T03",
