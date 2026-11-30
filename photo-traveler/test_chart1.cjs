@@ -62,6 +62,7 @@ vm.runInNewContext(scripts[0][1],{document:{getElementById(){return nativeBoard}
 assert.equal((nativeBoard.innerHTML.match(/class="hires-frame"/g)||[]).length,29,"All 29 current chronological source slots render");
 assert.equal((nativeBoard.innerHTML.match(/class="hires-chapter"/g)||[]).length,6,"Six current movement groups render");
 assert.equal((nativeBoard.innerHTML.match(/HIGH-RES PENDING/g)||[]).length,1,"Exactly one explicitly low-resolution pending native slot");
+assert.match(nativeBoard.innerHTML,/background-image:url\('https:\/\/drive\.google\.com\/thumbnail\?id=1RJQEC5A9jY6_PnZ913Vn8BiGilZIZ08B/,"EX02 S02 preview uses the exact selected low-resolution card, not an older raw study");
 assert.match(nativeBoard.innerHTML,/v16-ex03-l02[^]*?1saCXXHS9wXtct2_mFhNKWrPvnFH1aPKR/,"EX03 L02 uses the new native near-leg source");
 assert.match(nativeBoard.innerHTML,/v16-ex03-l04[^]*?1nv7eDK5EM2WEpYpytJdUHbAyLCjvViOq/,"EX03 L04 uses the new native far-leg source");
 assert.match(storyboard,/combined local reel below is an <strong>earlier low-resolution review snapshot/,"Older combined reel is explicitly archival");
