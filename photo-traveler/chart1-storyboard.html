@@ -301,7 +301,7 @@ const v16CurrentSequence=[
  ]},
  {code:"EX02",name:"Partial straight-leg sit-up",card:"1RJQEC5A9jY6_PnZ913Vn8BiGilZIZ08B",cardName:"Selected four-phase low-res card",flip:"1upNIhG25EqbRj2pMI_selNI44IXV9ZI4",frames:[
   ["S01","Supine rest","1a532qniijP8dO4wAXRrtbwp5z7rCrmqO","Head and shoulders down; straight legs."],
-  ["S02","Small head-and-shoulder curl",null,"LOW-RES preview of second panel from embedded full card. Native single still missing.","lowres"],
+  ["S02","Small head-and-shoulder curl",null,"LOW-RES preview of the second panel in the exact selected full card. Native single still missing.","lowres"],
   ["S03","Upper shoulder lift","1efN4hs6ASEPzoR9Au9TwcN4i9v8IEJ4o","Limited curl, not a full sit-up."],
   ["S04","Return to exact S01","1a532qniijP8dO4wAXRrtbwp5z7rCrmqO","Same PNG bytes as S01.","reuse"]
  ]},
@@ -342,7 +342,7 @@ const v16CurrentSequence=[
   const items=group.frames.map(([phase,title,id,note,status])=>{
    const href=D(id||group.card),pending=status==="lowres";
    const badge=pending?"LOW-RES TEST · HIGH-RES PENDING":status==="candidate"?"NATIVE REUSE · MOTION QA":status==="reuse"?"NATIVE TEST · EXACT REUSE":group.code==="EX03"?"CARD J VERIFIED · NATIVE TEST":"NATIVE TEST · QA PENDING";
-   const visual=pending?`<span role="img" aria-label="Selected S02 low-resolution second panel" class="lowres-slot" style="background-image:url('./assets/mark-v16-review/02-partial-situp.webp');background-position:33.333% 55%"></span>`:`<img loading="lazy" src="https://drive.google.com/thumbnail?id=${id}&sz=w700" alt="${esc(group.code)} ${esc(phase)}: ${esc(title)}" onerror="this.alt+=' (Drive thumbnail unavailable; open original file)'">`;
+   const visual=pending?`<span role="img" aria-label="Selected S02 low-resolution second panel" class="lowres-slot" style="background-image:url('https://drive.google.com/thumbnail?id=${group.card}&amp;sz=w1400');background-position:33.333% 55%"></span>`:`<img loading="lazy" src="https://drive.google.com/thumbnail?id=${id}&sz=w700" alt="${esc(group.code)} ${esc(phase)}: ${esc(title)}" onerror="this.alt+=' (Drive thumbnail unavailable; open original file)'">`;
    const idAttr=`v16-${group.code.toLowerCase()}-${phase.toLowerCase()}`;
    return `<article class="hires-frame" id="${idAttr}"><a class="hires-photo" href="${href}" target="_blank" rel="noopener" aria-label="Open source for ${esc(group.code)} ${esc(phase)}">${visual}<span class="hires-phase">${esc(phase)}</span></a><div class="hires-desc"><strong>${esc(title)}</strong><span class="hires-tag ${pending?"pending":"native"}">${badge}</span><span class="hires-note">${esc(note)}</span><a href="${href}" target="_blank" rel="noopener">Open ${pending?"full low-res card":"exact native PNG"} ↗</a></div></article>`;
   }).join("");
