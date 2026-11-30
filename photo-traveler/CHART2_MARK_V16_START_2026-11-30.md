@@ -1,0 +1,41 @@
+# Chart 2 photographic — Mark v1.6 START / v1.x TEST
+
+Date: 2026-11-30. **No Chart 2 Mark v1.6 photograph, motion video, or owner-approved clip is claimed by this document.** This is the independent Chart 2 source/movement inventory and first low-cost card work order. Chart 1 video generation is a separate Claude handoff; do not change its sources or gate here.
+
+## Source audit
+
+| Source | Finding and use |
+| --- | --- |
+| [Original RCAF booklet](../sprites/docs/CHARTS-2-6.md) and [`data/5bx-charts.json`](../data/5bx-charts.json) | Authoritative Chart 2 movement text. The user's [Drive copy](https://drive.google.com/file/d/1uNWxxrvzIkEkAE5bkUA-M9dZ0G5WNRjF/view) is also available. |
+| [Original NFB 5BX training film](https://collection.nfb.ca/film/5bx_plan_for_physical_fitness) | Period movement context, **not** a Mark image/identity input or proof that a Chart 2 loop has been verified. A [Chart 2 follow-along video](https://www.youtube.com/watch?v=vfbh1VC-RYo) is a separate modern illustration, not authoritative over the booklet. |
+| [Older photographic Chart 2 pilot](../sprites/docs/photo_batches/2026-11-26/CHART2_PILOT_INVENTORY.md) and [independent QA](../sprites/docs/photo_batches/2026-11-26/CHART2_INDEPENDENT_QA.md) | Five old track-background/v2-identity still cards. Read **textual** lessons, but **never attach their pixels** to a v1.6 image generation. They prove neither continuous motion nor finished Chart 2 footage. |
+| [Mark v1.6 current white source pack](reference/mark-v1.6/README.md) | Approved age, face, clothes and full-body white identity anchor; use real PNG bytes with preflight SHA match. Blue sleeveless tank, light-grey shorts, wearer-left-front CFC, blue trainers/yellow locks, natural 12–13-year-old build. |
+| [Chart 1 v1.6 source/QA traveler](chart1_v1x_native_video_inputs_TEST.json) | Identity and exercise-floor source anchors. **Run-in-place** is prescribed identically (four-inch lift) for Chart 2, but Chart 1 running motion remains TEST and must pass independent movement QA before reuse as finished footage. |
+
+## Motion inventory and look lock
+
+This is a **fresh white-studio Mark v1.6** production. The sequence/slot lock is in [`chart2_v1x_pose_inputs_TEST.json`](chart2_v1x_pose_inputs_TEST.json). Only **low-resolution complete exercise selection cards** are eligible for artwork generation now; native high-resolution stills and paid video remain blocked until card harvest, a 480p still-flipbook, independent form/identity QA and the next explicit gate revision. A still-frame flipbook is not a motion video.
+
+1. **EX01 center press:** Astride feet and overhead arms → fold between feet → **one visibly distinct gentle press** → rise overhead → gentle backward stretch → exact start return. Do not substitute the outside-foot presses from Chart 3. Frame both fingertips and shoes.
+2. **EX02 full sit-up:** Supine feet ~6 inches apart → rise without hand support → torso reaches **vertical** with heels planted → lower → exact supine return. This is emphatically not Chart 1's tiny shoulder curl. Right-front 25–30° oblique is preferable to pure profile to check both heels and foot spacing.
+3. **EX03 both-leg back extension:** Prone palms under thighs → both legs lift → head, shoulders, and **both physical legs** visibly raised together → lower → exact prone return. Floor/hip contact remains plausible. Side-rear oblique should expose both knees/shoes; no extreme lumbar arch.
+4. **EX04 standard push-up:** Low palms under shoulders, feet on toes → elbows extend → straight-arm high plank on **palms/toes only** → lower through visible elbow flexion → exact low return. Knees never support weight. Right-front 25–30° oblique must reveal the far elbow; check body line and palms.
+5. **EX05B astride jumps:** Feet together, arms down → **first airborne jump** spreading sideways → grounded astride feet and straight arms **slightly above shoulder height** → **second airborne jump** returning inward → exact feet-together/arms-down landing. These two jumps constitute **one counted repetition**. Full head/shoes and visible floor gap in both airborne panels. Three-quarter-front angle (near front) to show lateral width. Do not substitute Chart 1's fore/aft scissor exchanges.
+
+**EX05A reuse:** After every 75 counted left-foot steps of approximately four-inch low running, perform ten astride repetitions and reenter low running. Entrance/exit are **video-specific future QA**, not static proof. Mark v1.6 low-run source may be recycled when its movement/identity passes.
+
+## Low-resolution card production plan
+
+- **Start with EX05B astride jumps.** Historical pilot #22 had plausible feet but arm height was too low and its return jump was unverified; target those exact two defects with a fresh all-five-slot card. Use only actual `01_front_a_pose.png` and `02_three_quarter_45deg.png` from the approved source pack. Both SHA-256 hashes must match the committed manifest. Keep camera locked for all five panels.
+- Evaluate each panel for distinct first/second airborne jump; physical foot separation, foot contact and return; arms slightly above shoulder height at J03; no adult anatomy, face/shoes/head crop, duplicate logo, outdoor background, or abrupt camera change. A good still can be harvested from any complete card, but **no isolated high-resolution pose** until the entire selected sequence has been inspected in a 480p flipbook.
+- Proceed EX01 → EX02 → EX03 → EX04 from the five complete cards, preserving exact prompts, parent card hashes, reject reasons and all usable source panels. Do not call an image `READY_FOR_REVIEW` based solely on a preflight PASS.
+
+### EX05B first-card exact prompt
+
+> Photorealistic five-panel chronological contact sheet for a low-resolution exercise pose-selection review, on one pure white seamless studio background. Use the attached Mark v1.6 full-body front photograph as the **same real 12–13-year-old boy** throughout, and the attached current 45-degree standing photograph for his same face/blue-and-grey kit. Keep the camera a fixed slight front three-quarter view, camera/scale consistent, full head, fingertips and both shoes visible in every equally-sized panel. Medium-blue tank, light-grey notched athletic shorts with one small CFC mark on his anatomical left front, blue matching running shoes with small yellow lace locks, natural nonmuscular age-appropriate limbs and messy mostly straight brown hair. Five phases left to right: J01 feet together, both soles on the white floor, arms relaxed down; J02 first modest **airborne** hop, both shoes clearly clear the floor, feet moving *sideways apart*, straight arms swinging outward; J03 land feet shoulder-width or a little more apart, both soles grounded, arms straight and angled **slightly above shoulder height** (not level or lower); J04 second distinct **airborne** hop, both shoes off the floor as feet return *sideways toward each other* and arms lower; J05 land in the exact same grounded feet-together arms-down stance as J01. Both jumps are visible; no front-back scissor, no walk or stepping, no track, scenery, mat, props, exaggerated leap, cropped feet, extra limbs or text overlay. Clear physical contact and shadow per grounded panel, air gap under both shoes in the two airborne panels. Output one low-resolution selection sheet only, not a finished workout frame or video.
+
+## Gate and state
+
+- Run `node tools/generation-preflight.js --plan <actual-plan> --receipt <receipt>` before **each** card generation. Include `"chart":2`, `generation_mode:"mark_v16_pose_selection_card"`, five exact `card_slots`, source IDs/real local files and current reviewed 40-char Git HEAD. No valid Chart 2 video mode exists yet.
+- **Current status at document creation:** movement source checked, archived pilot reviewed, v1.6 master identified, card specifications written; **no new Card 2 media or publication approval yet**.
+- **Next gates:** card generation → actual 5-panel inspection → harvest comparison → 480p still flipbook → individual native still candidates → independent form/motion/identity review → owner decision → video gate, always separately tracked. Never infer the later steps from a PASS receipt.
