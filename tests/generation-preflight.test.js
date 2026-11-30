@@ -62,14 +62,24 @@ try {
   };
   const planPath=path.join(dir,'valid-still.json');
   fs.writeFileSync(planPath,JSON.stringify(validStill));
-  const approved=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  const receiptPath=path.join(dir,'source-receipt.json');
+  const approved=cp.spawnSync(process.execPath,[script,'--plan',planPath,'--receipt',receiptPath],{encoding:'utf8'});
   assert.equal(approved.status,0,approved.stdout);
+  const support={role:'pose_only_edit_target',path:path.join(root,source.github_path),
+    sha256:source.sha256,parent_receipt:receiptPath};
+  fs.writeFileSync(planPath,JSON.stringify({...validStill,supplemental_candidate:support}));
+  const editPass=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(editPass.status,0,editPass.stdout);
+  fs.writeFileSync(planPath,JSON.stringify({...validStill,supplemental_candidate:{...support,sha256:'0'.repeat(64)}}));
+  const editBlock=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(editBlock.status,1,'Tampered supplemental candidate must be blocked');
+  assert.match(editBlock.stdout,/Supplemental candidate SHA mismatch/);
   const oldAsset={...validStill,reference_drive_ids:['1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu']};
   fs.writeFileSync(planPath,JSON.stringify(oldAsset));
   const blocked=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
   assert.equal(blocked.status,1,'Historical image must not pass the still-candidate gate');
   assert.match(blocked.stdout,/distinct current Mark v1.6 approved assets/);
-  console.log('PASS: eight unsafe historical cases rejected; v1.6 candidate PASS; old candidate source REJECT');
+  console.log('PASS: historical unsafe plans rejected; v1.6 candidate/edit PASS; tampered edit and old source REJECT');
 } finally {
   fs.rmSync(dir,{recursive:true,force:true});
 }
