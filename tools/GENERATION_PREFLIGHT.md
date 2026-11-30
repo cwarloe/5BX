@@ -57,4 +57,18 @@ The validator checks the actual local bytes against the approved Mark and EX05B 
 
 A PASS is **not** proof of visual quality or final approval. It validates source identity, locally downloaded bytes, sequence, and attested review. The agent must still inspect the actual uploaded images, video results, and the current Drive/GitHub status. Do not mark a receipt PASS by changing a false review field to true without doing the check.
 
+## Mark v1.6 single-pose candidate development (owner-authorized 2026-11-29)
+
+Charles cleared the hold on generating **new Mark v1.6 exercise stills**. The historical EX01–EX05 video frame IDs are not current pose attachments. Use the narrow `generation_mode: "mark_v16_pose_candidate"` option for a new **single, reviewable still**, never for video or a promotion to APPROVED.
+
+Create the same plan fields shown above with these changes:
+
+- `generation_mode: "mark_v16_pose_candidate"`, `output_type: "single_pose_still_candidate"`, `provider: "OpenAI built-in imagegen"`, `model: "built-in imagegen"`.
+- Keep `exercise` set to its actual Chart 1 key and add a short, precise `phase`.
+- Replace old `pose_drive_ids` and `attached_pose_drive_ids` with `reference_drive_ids`: the ordered, distinct Drive IDs of the **current Mark v1.6 reference images** actually supplied to the image tool; set `reference_attached_as_images: true`.
+- `local_source_files` must include the exact current Mark v1.6 identity master **and each referenced current asset**, with their bytes matching the SHA-256 in the committed manifest. No old v1.5G image, provider memory, video-derived image or title-only stand-in can pass.
+- Preserve the usual reviewed HEAD, true visual inspection, latest traveler and PR check, and exact prompt fields. The preflight receipt has `generation_mode: "mark_v16_pose_candidate"`.
+
+This path **does not clear the video gate**: upload, EX-specific anatomy/form QA, verified individual phase stills, coherent storyboard and owner approval are still required before paid video. Never use the candidate preflight to submit a video job.
+
 Test unsafe cases with `node tests/generation-preflight.test.js`.
