@@ -48,7 +48,17 @@
       "name": "Astride jump, two jumps per counted repetition",
       "card_slots": ["J01_FEET_TOGETHER_ARMS_DOWN", "J02_FIRST_JUMP_AIRBORNE_OUTWARD", "J03_LAND_ASTRIDE_ARMS_ABOVE_SHOULDERS", "J04_SECOND_JUMP_AIRBORNE_INWARD", "J05_EXACT_START_RETURN"],
       "required_pose_anchor_files": ["01_front_a_pose.png", "02_three_quarter_45deg.png"],
-      "status": "NOT GENERATED; low-res TEST selection card first",
+      "status": "LOW_RES_CARD_B_PREFERRED_TEST; 480p hard-cut QA provisional; native high-res and actual motion unapproved",
+      "selected_low_res_card": {
+        "drive_id": "1JueTlvtGFOusYs14G_IecgyHnQdBQDP9",
+        "sha256": "2389287b7ee20551566e0aa3b783daa3c93fb0ac1cb372f75adb1331f1037df4",
+        "note": "Five separately harvestable cells; J05 selected as exact reuse of J01, not the independent card panel"
+      },
+      "low_res_480p_still_flipbook": {
+        "drive_id": "1tyzeWc6ketQjiKZSRbx9LKWcbyNbyLbL",
+        "sha256": "d928811b66b6fc8ad491fa0257d89bbe8bf7aa7ed850f4a79bef5efc527fc5d6",
+        "type": "H264_SILENT_HARD_CUT_TEST_NOT_MOTION_VIDEO"
+      },
       "qa": "Two distinct genuine airborne jumps, lateral not front-back spread, arms straight slightly above shoulders on astride landing; J05 byte-identical reuse of J01 after harvest. Run transitions remain video-only QA."
     }
   }
