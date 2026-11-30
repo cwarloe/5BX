@@ -50,6 +50,8 @@ python3 tools/preview_chart1_flipbook.py \
 
 **Before accepting the preview:** check the exact sequence slots against [`MARK_V16_CHART1_MOTION_INVENTORY.md`](../photo-traveler/MARK_V16_CHART1_MOTION_INVENTORY.md), the current Mark v1.6 identity and the source QA ledger. Mark the flipbook TEST, keep it separate from generated exercise video, and update the traveler/storyboard only with its proper source/status.
 
+For **EX03 prone alternating-leg raise**, the reference still may use a deliberately **exaggerated, clearly visible leg lift** so the motion generator sees the raised shoe. This is a conditioning cue, **not** the safe final exercise height; the final video must return to a natural controlled lift without hip/lumbar hyperextension. Verify the actual near/far leg anatomically even when the raised shoe is obvious. See the [production rule](../AGENTS.md#two-card-opposite-first-limb-harvest-charles-2026-11-29).
+
 ## Legacy card layout compatibility
 
 The previous command paths still work: `--exercise EX01 --card four_panel.png --output test.mp4`, as well as `--exercise EX05B --scissor six_panel.png --intermediate three_panel.png --output test.mp4` and `--exercise EX05_ALL` with its other legacy source flags. The legacy parser assumes fixed grid layouts; use the new JSON/`--frame` mode for **five-slot cards or individual mixed-source PNGs**.
