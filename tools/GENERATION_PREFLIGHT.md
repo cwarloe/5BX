@@ -9,7 +9,7 @@
 5. Proceed only when exit status is zero and receipt status is `PASS`. Before submitting, confirm the exact same image files are actually attached in Flow/Grok. Do not substitute another provider asset.
 6. After generation, record model, output URL, credit cost, reference file IDs, prompt, frame-level QA, and owner-approval state. All outputs remain TEST until Charles accepts them.
 
-## Plan format: EX05B
+## Plan format: historical EX05B video example (not current v1.6 input)
 
 Replace `<CURRENT_MAIN_FULL_COMMIT_SHA>` with the reviewed commit SHA. The three unique pose files below are attached in their first-occurrence order even though the logical five-phase sequence repeats two of them.
 
@@ -72,5 +72,29 @@ Create the same plan fields shown above with these changes:
 For a controlled edit of a **previous still candidate**, add `supplemental_candidate` with `role: "pose_only_edit_target"`, absolute `path`, its actual `sha256`, and absolute `parent_receipt` path. The receipt must be a PASS from the same exercise and current identity. Attach the actual v1.6 master and current approved reference images as usual. This preserves candidate provenance without treating an earlier generated boy as the approved identity.
 
 This path **does not clear the video gate**: upload, EX-specific anatomy/form QA, verified individual phase stills, coherent storyboard and owner approval are still required before paid video. Never use the candidate preflight to submit a video job.
+
+## Mark v1.6 low-resolution exercise selection cards
+
+**First make the full exercise cards; then select and verify pose order in 480p flipbooks; only then promote individual native high-res stills.** The [complete motion inventory](../photo-traveler/MARK_V16_CHART1_MOTION_INVENTORY.md) records every required return and the continuous running/scissor handoffs.
+
+Use the still-candidate plan above with these card-specific changes:
+
+- `generation_mode: "mark_v16_pose_selection_card"`
+- `output_type: "low_res_pose_selection_card"`
+- `motion_inventory_reviewed: true` after reading the current inventory
+- `card_slots` must be the complete ordered array below for that exact exercise. The final card must **show every slot**, including intentionally repeated start positions; the list is not a request for each slot to use a different source image.
+- Use `provider: "OpenAI built-in imagegen"`, `model: "built-in imagegen"`, with the exact **actual** Mark v1.6 master image attached, plus verified approved v1.6 reference images. The same SHA, current HEAD, traveler/PR, white background and actual-reference checks still apply. Do not repurpose historical v1.5G footage as current identity.
+- One PASS receipt per **individual card generation or retry**. Treat cards as TEST only; this receipt never unlocks video.
+
+| Exercise key | `card_slots` (exact ordered values) |
+| --- | --- |
+| `01_toe_touch` | `["T01","T02","T03","T04","T05"]` |
+| `02_partial_situp` | `["S01","S02","S03","S04"]` |
+| `03_alternate_prone_leg_raise` | `["L01","L02","L03","L04","L05"]` |
+| `04_kneeling_pushup` | `["K01","K02","K03","K04","K05"]` |
+| `05A_run_in_place` | `["R01","R02","R03","R04","R05","EXIT_TO_SCISSOR","REENTER_FROM_SCISSOR"]` |
+| `05B_small_scissors` | `["ENTER_FROM_RUN","C01","C02","C03","C04","C05","EXIT_TO_RUN"]` |
+
+The toe-touch fold must show **visibly unlocked knees**. T03 and T05 must explicitly return to the **identical T01 pose**. For the knee push-up, the true bottom K03 is **not** the previously generated midrange K02; K05 returns to the identical top K01. L04 must raise the **opposite physical leg** from L02. The EX05A/05B cards must identify the two-way transition after each 75 counted running steps and ten small hops. Running itself is continuous and needs no separately labeled static return pose.
 
 Test unsafe cases with `node tests/generation-preflight.test.js`.

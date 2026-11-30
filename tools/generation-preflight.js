@@ -16,6 +16,14 @@ const lockedScissors = {
   '1UiBAkRttCAbWcwvEErEVoBZM4SPqsm5q': '6e53f7167c2d7a115697e48e00f8061ebdc55caac3dca427ab6dc7d9d80c03ac',
   '1h_IDXEh0XLp00FYqM9dU9YZRZ3vx-tpq': '82273d8ff91a96ebfc53118267227cc5f6d7080f15c517fc9b3284b025796c59'
 };
+const selectionCardSlots = {
+  '01_toe_touch': ['T01','T02','T03','T04','T05'],
+  '02_partial_situp': ['S01','S02','S03','S04'],
+  '03_alternate_prone_leg_raise': ['L01','L02','L03','L04','L05'],
+  '04_kneeling_pushup': ['K01','K02','K03','K04','K05'],
+  '05A_run_in_place': ['R01','R02','R03','R04','R05','EXIT_TO_SCISSOR','REENTER_FROM_SCISSOR'],
+  '05B_small_scissors': ['ENTER_FROM_RUN','C01','C02','C03','C04','C05','EXIT_TO_RUN']
+};
 function sha256(file) {
   return crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
 }
@@ -60,22 +68,32 @@ function main() {
   assert(plan.visual_review?.correct_pose_order === true, 'Pose order visually unverified', errors);
   assert(typeof plan.visual_review?.reviewer === 'string' && plan.visual_review.reviewer.trim(), 'Visual reviewer missing', errors);
   assert(plan.latest_traveler_reviewed === true && plan.open_prs_reviewed === true, 'Traveler and open PRs must be checked', errors);
-  // New 1.6 pose-development images cannot be in the video-frame manifest yet.
-  // They have a separate, narrow still-only gate. This NEVER approves a video.
+  // New 1.6 development artwork cannot be in the video-frame manifest yet.
+  // Still and low-res selection-card gates NEVER approve a video.
   const stillCandidate = plan.generation_mode === 'mark_v16_pose_candidate';
-  assert(!plan.generation_mode || stillCandidate || plan.generation_mode === 'video_input',
+  const selectionCard = plan.generation_mode === 'mark_v16_pose_selection_card';
+  const artworkCandidate = stillCandidate || selectionCard;
+  assert(!plan.generation_mode || artworkCandidate || plan.generation_mode === 'video_input',
     'Unknown generation mode', errors);
   const exercise = manifest.exercises[plan.exercise];
   let expected;
-  if (stillCandidate) {
+  if (artworkCandidate) {
     const approved = Object.fromEntries(Object.values(manifest.identity_current_assets || {})
       .map(asset => [asset.drive_id, asset.sha256]));
     expected = plan.reference_drive_ids;
-    assert(manifest.identity_master.version === 'Mark v1.6', 'Still candidate needs current Mark v1.6 manifest', errors);
-    assert(plan.provider === 'OpenAI built-in imagegen' && plan.output_type === 'single_pose_still_candidate',
-      'Candidate mode is restricted to built-in imagegen single-pose stills, not video', errors);
-    assert(typeof plan.phase === 'string' && plan.phase.trim().length > 2,
-      'Candidate needs a named exercise phase', errors);
+    assert(manifest.identity_master.version === 'Mark v1.6', 'Candidate needs current Mark v1.6 manifest', errors);
+    assert(plan.provider === 'OpenAI built-in imagegen' && plan.model === 'built-in imagegen' &&
+      plan.output_type === (selectionCard ? 'low_res_pose_selection_card' : 'single_pose_still_candidate'),
+      'Candidate mode requires the exact built-in imagegen artwork type; never video', errors);
+    if (selectionCard) {
+      assert(JSON.stringify(plan.card_slots) === JSON.stringify(selectionCardSlots[plan.exercise]),
+        'Selection card must list every ordered motion slot, including returns and run/scissor handoffs', errors);
+      assert(plan.motion_inventory_reviewed === true,
+        'Selection card needs latest complete motion inventory review', errors);
+    } else {
+      assert(typeof plan.phase === 'string' && plan.phase.trim().length > 2,
+        'Candidate needs a named exercise phase', errors);
+    }
     assert(Array.isArray(expected) && expected.length >= 1 && expected.length <= 4
       && expected.every(id => typeof id === 'string' && approved[id])
       && new Set(expected).size === expected.length,
@@ -91,7 +109,7 @@ function main() {
         }
       }
     }
-    // Optional pose-only edit target from an earlier PASS in this same exercise.
+    // Optional pose-only reference from an earlier PASS still in this exercise.
     // It can guide geometry; it never replaces the current approved identity.
     if (plan.supplemental_candidate) {
       const s = plan.supplemental_candidate;
@@ -123,7 +141,7 @@ function main() {
   }
   // SHA-check locally supplied sources; these checks are mandatory for EX05B because their original hashes are pinned.
   const files = plan.local_source_files || {};
-  for (const [id, expectedHash] of [[manifest.identity_master.drive_id, manifest.identity_master.sha256], ...Object.entries(!stillCandidate && plan.exercise === '05B_small_scissors' ? lockedScissors : {})]) {
+  for (const [id, expectedHash] of [[manifest.identity_master.drive_id, manifest.identity_master.sha256], ...Object.entries(!artworkCandidate && plan.exercise === '05B_small_scissors' ? lockedScissors : {})]) {
     const sourcePath = files[id];
     assert(typeof sourcePath === 'string' && sourcePath.length > 0, 'Missing local original for SHA verification: ' + id, errors);
     if (typeof sourcePath === 'string' && sourcePath) {
@@ -133,7 +151,7 @@ function main() {
   }
   // For all other inputs, require an actual local file plus an explicitly reviewed hash.
   for (const id of [...new Set(Array.isArray(expected) ? expected : [])]) {
-    if (stillCandidate) continue;
+    if (artworkCandidate) continue;
     if (plan.exercise === '05B_small_scissors') continue;
     const sourcePath = files[id];
     const statedHash = plan.source_sha256?.[id];
@@ -150,7 +168,7 @@ function main() {
     repo_head: actualHead,
     manifest: 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json',
     manifest_sha256: committedManifestHash,
-    generation_mode: stillCandidate ? 'mark_v16_pose_candidate' : 'video_input',
+    generation_mode: artworkCandidate ? plan.generation_mode : 'video_input',
     exercise: plan.exercise,
     identity_master_drive_id: manifest.identity_master.drive_id,
     pose_drive_ids: expected,

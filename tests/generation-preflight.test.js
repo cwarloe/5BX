@@ -79,7 +79,30 @@ try {
   const blocked=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
   assert.equal(blocked.status,1,'Historical image must not pass the still-candidate gate');
   assert.match(blocked.stdout,/distinct current Mark v1.6 approved assets/);
-  console.log('PASS: historical unsafe plans rejected; v1.6 candidate/edit PASS; tampered edit and old source REJECT');
+  const cardPlan={...validStill,
+    generation_mode:'mark_v16_pose_selection_card',
+    output_type:'low_res_pose_selection_card',
+    card_slots:['L01','L02','L03','L04','L05'],
+    motion_inventory_reviewed:true
+  };
+  delete cardPlan.phase;
+  fs.writeFileSync(planPath,JSON.stringify(cardPlan));
+  const cardPass=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(cardPass.status,0,cardPass.stdout);
+  const missingReturn={...cardPlan,card_slots:['L01','L02','L04','L05']};
+  fs.writeFileSync(planPath,JSON.stringify(missingReturn));
+  const missingReturnBlock=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(missingReturnBlock.status,1);
+  assert.match(missingReturnBlock.stdout,/every ordered motion slot/);
+  fs.writeFileSync(planPath,JSON.stringify({...cardPlan,motion_inventory_reviewed:false}));
+  const missingReview=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(missingReview.status,1);
+  assert.match(missingReview.stdout,/complete motion inventory review/);
+  fs.writeFileSync(planPath,JSON.stringify({...cardPlan,output_type:'single_pose_still_candidate'}));
+  const cardAsStill=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(cardAsStill.status,1);
+  assert.match(cardAsStill.stdout,/exact built-in imagegen artwork type/);
+  console.log('PASS: unsafe video/artwork rejected; v1.6 still/edit/card PASS; missing return, inventory review, and wrong card type REJECT');
 } finally {
   fs.rmSync(dir,{recursive:true,force:true});
 }
