@@ -1,5 +1,7 @@
 # Chart 1 EX05B — first video provider attempt (v1.x TEST)
 
+> **ARCHIVED — superseded 2026-11-30.** Historical video attempts and prompts, not live Mark identity or video inputs. All charts use Mark v1.6 only. [Archive policy](../../photo-traveler/archive/PRE_MARK_V16_ARCHIVE.md).
+
 Date: 2026-11-28 America/Denver. **No new video was generated.** This is an input and provider-state handoff, not a release or owner approval.
 
 ## Exact input packet

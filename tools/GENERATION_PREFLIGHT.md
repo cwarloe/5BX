@@ -13,51 +13,11 @@
 
 Use the normal video plan (no `generation_mode`, or `"video_input"`). `pose_drive_ids` must equal the exercise's manifest `frames[].id` in slot order (repeated return slots included); `attached_pose_drive_ids` lists the unique IDs in first-appearance order. `local_source_files` must give a local copy of the master and every unique frame; each is checked against the SHA-256 pinned in the manifest, so `source_sha256` is not needed for these frames.
 
-## Plan format: historical EX05B video example (not current v1.6 input)
+## Current Mark v1.6 video input rules
 
-Replace `<CURRENT_MAIN_FULL_COMMIT_SHA>` with the reviewed commit SHA. The three unique pose files below are attached in their first-occurrence order even though the logical five-phase sequence repeats two of them.
+Use **only** the current v1.6 per-exercise `frames` from the active [Chart 1 manifest](../photo-traveler/chart1_v1x_native_video_inputs_TEST.json). Supply `repo_head`, `exercise`, exact current Mark identity Drive ID/SHA and actual image attachment, `pose_drive_ids` with **all** frame IDs in slot order (including repeated slots), `attached_pose_drive_ids` with unique IDs in first-occurrence order, `pose_attached_as_images:true`, actual provider/model and full prompt, full true visual/traveler/PR review, and `local_source_files` mapping every frame ID and the master ID to real local image bytes. The preflight independently matches every file against the **committed current v1.6 SHA**. It rejects an unpinned source even if its user-supplied SHA matches.
 
-```json
-{
-  "repo_head": "<CURRENT_MAIN_FULL_COMMIT_SHA>",
-  "exercise": "05B_small_scissors",
-  "identity_master_drive_id": "1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu",
-  "identity_master_sha256": "e1bd9294b87812031d5a5d225245082d650b61c63f80474b40689872868a07fa",
-  "identity_attached_as_image": true,
-  "pose_drive_ids": [
-    "1KPg1BpbJKJ63gxj6zWDyVM9Cv7mvIaBl",
-    "1UiBAkRttCAbWcwvEErEVoBZM4SPqsm5q",
-    "1h_IDXEh0XLp00FYqM9dU9YZRZ3vx-tpq",
-    "1UiBAkRttCAbWcwvEErEVoBZM4SPqsm5q",
-    "1KPg1BpbJKJ63gxj6zWDyVM9Cv7mvIaBl"
-  ],
-  "attached_pose_drive_ids": [
-    "1KPg1BpbJKJ63gxj6zWDyVM9Cv7mvIaBl",
-    "1UiBAkRttCAbWcwvEErEVoBZM4SPqsm5q",
-    "1h_IDXEh0XLp00FYqM9dU9YZRZ3vx-tpq"
-  ],
-  "pose_attached_as_images": true,
-  "provider": "Flow",
-  "model": "Omni 1.2 Flash",
-  "prompt": "Exact prompt sent to the model, at least 20 characters.",
-  "latest_traveler_reviewed": true,
-  "open_prs_reviewed": true,
-  "visual_review": {
-    "white_background": true,
-    "correct_mark": true,
-    "correct_pose_order": true,
-    "reviewer": "Agent or human who actually inspected the images"
-  },
-  "local_source_files": {
-    "1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu": "/absolute/path/to/approved-mark-v1.5G.png",
-    "1KPg1BpbJKJ63gxj6zWDyVM9Cv7mvIaBl": "/absolute/path/to/31-original.png",
-    "1UiBAkRttCAbWcwvEErEVoBZM4SPqsm5q": "/absolute/path/to/05-original.png",
-    "1h_IDXEh0XLp00FYqM9dU9YZRZ3vx-tpq": "/absolute/path/to/28-original.png"
-  }
-}
-```
-
-The validator checks the actual local bytes against the approved Mark and EX05B source hashes. Other exercises require a reviewer-supplied `source_sha256` map of their originals and local source files. Merely asserting that an ID is correct is insufficient.
+The former EX05B v1.5G example and historical frame/floor IDs are retired to the [pre-v1.6 archive](../photo-traveler/archive/PRE_MARK_V16_ARCHIVE.md); no legacy input path remains in the executable gate. Chart 1's v1.x TEST video clearance does not transfer to Charts 2–6.
 
 A PASS is **not** proof of visual quality or final approval. It validates source identity, locally downloaded bytes, sequence, and attested review. The agent must still inspect the actual uploaded images, video results, and the current Drive/GitHub status. Do not mark a receipt PASS by changing a false review field to true without doing the check.
 

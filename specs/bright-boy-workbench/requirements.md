@@ -76,7 +76,7 @@ and experimental pose cards/videos are separate and are not production assets.
    skin, face, hair, or background. Mask-based photographic recoloring is a
    separate future task, not a working capability in this increment.
 3. The photographic boy SHALL retain a plausible 12–13-year-old appearance
-   (approved Mark v1.5G master): fair skin, dark hair with loose soft curls
+   (current approved Mark v1.6 master for all charts): fair skin, mostly straight slightly messy brown hair
    on top and a natural scissor taper on the sides, undeveloped/soft normal proportions,
    no pronounced muscle definition or facial/body hair. Source masters are
    references, not mutable production registrations.

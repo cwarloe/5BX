@@ -1,5 +1,7 @@
 # Mark v1.5G — Chart 1 high-resolution single-pose ledger
 
+> **ARCHIVED — superseded 2026-11-30.** This ledger is historical and not a current generation/selection packet. All charts use Mark v1.6 only. [Archive policy](../../photo-traveler/archive/PRE_MARK_V16_ARCHIVE.md).
+
 **Updated:** 2026-11-29. **Status: v1.x TEST ONLY.** This records high-resolution *still photographs*, not video. None of the new singles below is approved for production until its own QA and the card/480p preview review pass. No new generated-video work is authorized by this ledger.
 
 **OPEN FIRST — all four high-res exercise photo tests:** [single-page EX01–EX04 contact sheet (3272×2138)](https://drive.google.com/file/d/1hFRbfCXKujQ0h5eociyPFcXqWYwLPAOy/view) and [15-second 480p static photo flipbook](https://drive.google.com/file/d/18tJJKs9Do3l00y5qywwfrSDOa8VVNlg0/view). [Review Pack folder](https://drive.google.com/drive/folders/1jBsNenSx5MrMLxEuYxcu_KyI9sEDf6A1). These use EX02 P02 ALT A and EX04 P04 ALT A, are **TEST_ONLY / QA PENDING**, and are not generated motion or a production video. Review against the white v1.5G master before any lock.

@@ -1,5 +1,7 @@
 # Exercise 5B E selected stills — v1.x TEST
 
+> **ARCHIVED — superseded 2026-11-30.** These old Mark appearance inputs may be studied for movement, not reused as current frames. Only current Mark v1.6 manifest frames may enter a new job. [Archive policy](../../photo-traveler/archive/PRE_MARK_V16_ARCHIVE.md).
+
 Charles selected **E** on 2026-11-28: **#31 → #05 → #28 → #05 → #31**. This is a selected still sequence, not a finished AI video.
 
 [Drive packet](https://drive.google.com/drive/folders/14BEoGqt6rC544paemJlsYyB_YxLYo-aG) · [Five-panel native-still traveler](https://drive.google.com/file/d/122yIdT-OTx7_CsbkkgKREW5_4XmL8jrY/view) · [Native source flipbook](https://drive.google.com/file/d/1tqVDtYY9OlMo68D_-3MsMo_3h-V14v3y/view)

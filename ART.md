@@ -19,7 +19,7 @@ bundles; keep the original names of extracted production assets unchanged.
 
 ## Current photographic production version labels
 
-Charles's 2026-11-28 direction: **everything photographic remains project v1.x testing**. [Versioning rules](VERSIONING.md) pin the v1.0 baseline, v1.1–v1.5F identity-sheet trials and **current approved v1.5G four-view master** (Drive `1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu`), and the condition for a future v2 release (new finished video accepted and posted to YouTube). This applies to review cards, stills, prototypes and engineering PRs. Old `_v2`/`_v3` source filenames below are historical local revisions, **not project v2**; preserve their IDs, hashes and working import paths. The [current white Chart 1 photo review pack](https://drive.google.com/drive/folders/1jBsNenSx5MrMLxEuYxcu_KyI9sEDf6A1) distinguishes approved identity inputs from QA-pending storyboard items and generated candidates.
+Charles's latest 2026-11-30 direction: **Mark v1.6 is the only current photographic boy for all Charts 1–6**. [Current v1.6 reference pack](photo-traveler/reference/mark-v1.6/README.md) and [version rules](VERSIONING.md) supersede all pre-v1.6 identity masters and their appearance. The earlier v1.0–v1.5G looks and old test art are retained only in the [archive](photo-traveler/archive/PRE_MARK_V16_ARCHIVE.md), not as alternate or fallback generation inputs. The photographic project still remains **v1.x TEST**; project v2 requires a finished workout video accepted by Charles and posted to YouTube. Historical `_v2`/`_v3` asset suffixes are local revision labels, not project releases; preserve their historical hashes and paths.
 
 ## Name new assets consistently; keep the old ones working
 

@@ -1,5 +1,7 @@
 # Mark v1.5G — Chart 1 reference-card review (2026-11-28)
 
+> **ARCHIVED — superseded 2026-11-30.** Preserve visual QA lessons, not old identity image inputs. All charts use Mark v1.6 only. [Archive policy](../../photo-traveler/archive/PRE_MARK_V16_ARCHIVE.md).
+
 Status: **v1.x still-image testing only. No new video generation authorized.** A positive comment on a movement pose does not approve facial identity or an exercise asset for production. On November 28, Charles explicitly chose to **keep both floor close-ups** as supplemental references because their views help show exercise movement; this is not a change to the approved identity master.
 
 **High-resolution single-pose tracker (Nov 29):** [EX01–EX04 phase-by-phase ledger with 480p links and per-file QA](MARK_V1_5G_HIRES_SINGLE_POSE_LEDGER_2026-11-29.md). The first verified EX02 P02 1672×941 PNG is **TEST ONLY, not approved**; the lace-lock tabs need a closer look. Do not infer approval for the other 15 phase slots.
