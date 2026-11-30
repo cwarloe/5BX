@@ -2,6 +2,8 @@
 
 This is the current photographic workflow. All new stills are **TEST ONLY** until Charles accepts them. Project v2 remains reserved for an accepted workout video posted to YouTube.
 
+**Before selecting or promoting any Mark v1.6 exercise still, use the [complete Chart 1 motion/pose inventory](MARK_V16_CHART1_MOTION_INVENTORY.md).** It lists all chronological slots, including repeated return-to-start positions, visibly unlocked knees during EX01 forward fold, the missing EX03 opposite-leg raise, EX04 true bottom push-up, and the EX05A↔EX05B run/scissor handoffs. A beautiful collection is not complete until these checks are covered on low-res cards and tested in 480p flipbooks.
+
 ## Two review tools, two different jobs
 
 | Tool | Use it for | Images on screen |
