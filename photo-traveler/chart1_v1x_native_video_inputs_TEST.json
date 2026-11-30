@@ -221,6 +221,31 @@
       "requires_v16_frame_refresh": true
     }
   },
+  "mark_v16_pose_candidate_batch": {
+    "created_on": "2026-11-29",
+    "stage": "HIGH_RES_SINGLE_POSE_CANDIDATES__OWNER_REVIEW_PENDING",
+    "owner_authorized": true,
+    "drive_folder_id": "15KrD1UsbLS3PLKGVE-kcevp4RAcxvS2i",
+    "drive_zip_file_id": "1IV4JJj8iihSl63ihat4dJXRCjVKZs7Oj",
+    "library_file_id": "libfile_4a975cef3a0481918ba1bab120b9e1eb",
+    "zip_sha256": "bac93ebef5357cb079589d509714526558b7f9ba819c410d5b73a96281adf4e0",
+    "zip_bytes": 46230894,
+    "bulk_flow_upload_folder": "FLOW_UPLOAD_ONLY",
+    "bulk_flow_png_count": 27,
+    "approved_identity_source_png_count": 12,
+    "exercise_phase_png_count": 15,
+    "qa_rejected_png_count": 4,
+    "flow_import_status": "OWNER_WILL_UPLOAD_AFTER_POSE_REVIEW; NO_MEDIA_IMPORTED_YET",
+    "exercise_status": {
+      "01_toe_touch": "3 new candidate phases; overhead reused for return",
+      "02_partial_situp": "2 existing current v1.6 straight-leg visual anchors",
+      "03_alternate_prone_leg_raise": "P01 prone and P02 one-leg-up available; true opposite-leg P04 unresolved after 3 methods; NOT VIDEO READY",
+      "04_kneeling_pushup": "current v1.6 top plus new low candidate",
+      "05A_run_in_place": "3 new low-jog candidates; opposite support phases visually distinct",
+      "05B_small_scissors": "3 new candidate phases including corrected opposite foot lead"
+    },
+    "handoff_rule": "Use approved master + individually chosen current pose stills after Charles's review; historical pre-v1.6 video IDs remain motion-only; new stills are NOT automatically approved video inputs."
+  },
   "gate": {
     "stills_filed": true,
     "ai_video_generated_for_this_packet": false,
