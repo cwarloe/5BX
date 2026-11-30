@@ -20,13 +20,13 @@ Sources: [Chart 1 booklet transcription](../data/5bx-charts.json), [motion contr
 
 | Sequence | Motion and physical requirement | Candidate/source | Status |
 | --- | --- | --- | --- |
-| T01 | Start: feet comfortably astride, both soles planted, arms overhead. | `01_toe_touch_P01_overhead.png` | CANDIDATE |
-| T02 | Fold forward; fingertips touch floor **between the shoes**, not outside them. Knees may soften. | `01_toe_touch_P02_forward_fold.png` | CANDIDATE; VERIFY floor contact |
+| T01 | Start: feet comfortably astride, both soles planted, arms overhead; knees **relaxed, never locked**. | `01_toe_touch_P01_overhead.png` | CANDIDATE |
+| T02 | Fold forward; fingertips touch floor **between the shoes**, not outside them. **Clearly visible gentle knee bend** avoids locking the knees or stretching unnaturally. | `01_toe_touch_P02_forward_fold.png` | CANDIDATE; VERIFY floor contact and visible knee bend |
 | T03 | Recover fully upright with arms overhead, feet unmoved. | exact T01 image | REUSE |
 | T04 | Small balanced backward/upward reach, without overextending the back. | `01_toe_touch_P04_gentle_backward_reach.png` | CANDIDATE |
 | T05 | Return to the original overhead start. | exact T01 image | REUSE; VERIFY loop |
 
-**Card/flipbook check:** show the forward and backward movements as two *different* directions with a real upright reset. Hands and shoes remain whole in frame. Do not accidentally use the harder outside-foot reach from later charts.
+**Card/flipbook check:** show **all five chronological slots on one card**, including the **same T01 picture in T03 and T05**, captioned "RETURN TO START." The forward and backward movements are two *different* directions with a real upright reset. Show natural flexion at the knees clearly in the forward fold—not a perfectly straight, locked leg and not a squat. Hands and shoes remain whole in frame. Do not accidentally use the harder outside-foot reach from later charts.
 
 ## EX02 — Straight-leg partial sit-up (1 minute)
 
@@ -37,7 +37,7 @@ Sources: [Chart 1 booklet transcription](../data/5bx-charts.json), [motion contr
 | S03 | Partial peak: lift **just far enough to see his heels**, not a full sit-up; lower back remains down. | `02_partial_situp_P02_small_lift.png` | CANDIDATE; VERIFY height and face |
 | S04 | Lower head and shoulders back to the exact flat starting posture. | exact S01 image | REUSE; VERIFY loop |
 
-**Card/flipbook check:** no bent knees, full crunch/sit-up, reaching forward to the knees, or shoulder lift that is too subtle to demonstrate the movement. S02 is a motion phase, not an automatically required extra high-res image.
+**Card/flipbook check:** place S01, S02, S03 and **S04 = same S01 frame** on a chronological card. Label the last slot "RETURN FLAT." No bent knees, full crunch/sit-up, reaching forward to the knees, or shoulder lift that is too subtle to demonstrate the movement. S02 is a motion phase, not an automatically required extra high-res image.
 
 ## EX03 — Prone alternating straight-leg raise (1 minute)
 
@@ -49,7 +49,7 @@ Sources: [Chart 1 booklet transcription](../data/5bx-charts.json), [motion contr
 | L04 | Lift head gently and **the opposite physical leg B**, keeping A down. | **No valid counterpart**; three trials repeated A or failed to lift B clearly. | **MISSING** |
 | L05 | Lower head and leg B to the same prone rest. | exact L01 image | REUSE; VERIFY loop |
 
-**Card/flipbook check:** identify the *same anatomical legs* across all views, not whichever shoe appears screen-left. A moderately high but plausible straight-leg lift is acceptable; normal feet, knees and shoe geometry matter more than exact height. Do not create a bilateral back extension or duplicate the same raised leg.
+**Card/flipbook check:** show L01 → L02 → **L03 = same L01 frame** → L04 → **L05 = same L01 frame**, in that exact order on one card. Identify the *same anatomical legs* across all views, not whichever shoe appears screen-left. A moderately high but plausible straight-leg lift is acceptable; normal feet, knees and shoe geometry matter more than exact height. Do not create a bilateral back extension or duplicate the same raised leg.
 
 ## EX04 — Modified knee push-up (1 minute)
 
@@ -62,7 +62,7 @@ Sources: [Chart 1 booklet transcription](../data/5bx-charts.json), [motion contr
 | K04 | Press up through the same midrange; real elbow extension and weight shift. | reuse K02 as a keyframe if geometry works | REUSE; VIDEO QA |
 | K05 | Finish at K01, fully extended; loop can repeat. | exact K01 image | REUSE; VERIFY loop |
 
-**Card/flipbook check:** shoes and feet remain full-size and anatomically normal; lower legs remain equal length with natural depth/foreshortening. Raised feet are fine and often natural for knee-supported push-ups. A 20–25° right-front camera angle has worked for anatomy. Keep Mark's youthful soft build and do not place CFC on his right leg.
+**Card/flipbook check:** the card must show K01 → K02 → K03 → K04 → **K05 = identical K01 image**, labeled "RETURN TO START." A second copy of the top pose is intentional and essential: without it we have not illustrated a complete push-up. Shoes and feet remain full-size and anatomically normal; lower legs remain equal length with natural depth/foreshortening. Raised feet are fine and often natural for knee-supported push-ups. A 20–25° right-front camera angle has worked for anatomy. Keep Mark's youthful soft build and do not place CFC on his right leg.
 
 ## EX05A — Low stationary run (6 minutes total for exercise 5)
 
@@ -74,7 +74,7 @@ Sources: [Chart 1 booklet transcription](../data/5bx-charts.json), [motion contr
 | R04 | Reverse changeover back toward the initial contact. | reuse R02 **only if** it reads correctly in both directions | REUSE / VIDEO QA |
 | R05 | Return to the same physical left-foot support and framing. | exact R01 image | REUSE; VERIFY loop |
 
-**Card/flipbook check:** this is running **in place**, not forward travel or high-knee sprinting. Shoes actually make alternating floor contact, one physical left-foot contact defines each counted step, and the first/last phase is repeatable. Historical six-still 29–34 motion lessons may help with timing but do not override the v1.6 look.
+**Card/flipbook check:** running **does not need a "return to original pose" instruction on the card**—it is continuous. Show the repeating left/right cadence, then label **"AFTER 75 COUNTED STEPS → SCISSOR HOPS"** at its exit and **"AFTER 10 HOPS → RESUME LOW RUN"** at its reentry. This is running in place, not forward travel or high-knee sprinting. Shoes actually make alternating floor contact, one physical left-foot contact defines each counted step, and the first/last phase is repeatable. Historical six-still 29–34 motion lessons may help with timing but do not override the v1.6 look.
 
 ## EX05B — Ten small scissor hops after each 75 running steps
 
@@ -86,7 +86,7 @@ Sources: [Chart 1 booklet transcription](../data/5bx-charts.json), [motion contr
 | C04 | **Second distinct airborne exchange:** hop again and reverse the same physical legs. | reuse C02 visual if appropriate; motion must be a second jump | REUSE / **VIDEO QA** |
 | C05 | Land back in the original C01 far-lead posture. | exact C01 image | REUSE; VERIFY two exchanges |
 
-**Card/flipbook check:** modest roughly 3–4-inch hops and about a shoe-length fore/aft separation, not dramatic splits. Arms counter-swing naturally and stay compact under Charles's latest direction (the older experimental JSON's shoulder-high straight-arm instruction is superseded here). The historical selected **E = #31 → #05 → #28 → #05 → #31** gives the intended five-slot rhythm, not the current actor identity. Repeat/extend the motion into **ten** recognizable hops per set; each set must show physical left/right lead changes, not a single-hop reverse played as a dissolve.
+**Card/flipbook check:** put an **"ENTER FROM LOW RUN"** label before C01 and **"AFTER 10 HOPS → RESUME LOW RUN"** after C05. This is a repeated small-hop sequence, so it does not require a separate static return-to-start demonstration—but it **does** require both opposite physical lead changes in the loop. Use modest roughly 3–4-inch hops and about a shoe-length fore/aft separation, not dramatic splits. Arms counter-swing naturally and stay compact under Charles's latest direction (the older experimental JSON's shoulder-high straight-arm instruction is superseded here). The historical selected **E = #31 → #05 → #28 → #05 → #31** gives the intended five-slot rhythm, not the current actor identity. Repeat/extend the motion into **ten** recognizable hops per set; each set must show physical left/right lead changes, not a single-hop reverse played as a dissolve.
 
 ## Whole-workout coverage, timing and handoffs
 
@@ -104,7 +104,7 @@ Chart 1's standard time allotments are **2 / 1 / 1 / 1 / 6 minutes** (11 minutes
 
 ## Next gate — keep the good work
 
-- [ ] Make/assemble **six low-resolution movement-selection cards**, using current good images as reference candidates and new small variants only for actual holes. Pick individual panels across cards.
+- [ ] Make/assemble **six low-resolution movement-selection cards** that each show the **complete chronological movement in one view**, including intentionally repeated return frames for EX01–EX04 and explicit EX05A↔EX05B transition labels. Use current good images as reference candidates and new small variants only for actual holes. Pick individual panels across cards.
 - [ ] Resolve **L04** (opposite physical leg) and **K03** (genuine bottom push-up) on low-res cards; then make their selected high-res singles. Check S03 peak and R04/C04 reverse transitions, and add in-betweens only if the flipbook shows a real need.
 - [ ] Build **six 480p still-frame flipbooks** from the selected chronological sequences; verify anatomy, opposite-side contacts, face/age, camera scale, shoe shape and loop seams.
 - [ ] Update the [visual traveler](chart1.html), [11-minute film storyboard](chart1-storyboard.html), and [canonical input manifest](chart1_v1x_native_video_inputs_TEST.json) **together**, with direct selected PNG source IDs and state labels. Do not mark a low-res crop as a native high-res still.
