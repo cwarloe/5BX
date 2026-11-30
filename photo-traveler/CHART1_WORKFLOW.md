@@ -18,16 +18,19 @@ This is the current photographic workflow. All new stills are **TEST ONLY** unti
 ```mermaid
 flowchart TD
   A["Check latest GitHub and Drive instructions"] --> B["Choose low-res pose sequence"]
-  B --> C["Make 480p still-frame flipbook"]
-  C --> D{"Movement looks usable?"}
-  D -->|No| B
+  B --> H["Inventory every existing card panel"]
+  H --> I["Mix and match selected frames"]
+  I --> C["Make 480p still-frame flipbook"]
+  C --> D{"All slots usable?"}
+  D -->|No| J["Keep winners; generate missing options"]
+  J --> H
   D -->|Yes| E["Generate individual high-res PNGs"]
   E --> F["Check Mark identity and anatomy"]
   F --> G["Update film storyboard and QA ledger"]
 ```
 
 1. **Preflight.** Check GitHub main HEAD, commits, open PRs, `AGENTS.md`, `CLAUDE.md`, the current Drive traveler, and the locked white-studio Mark v1.6 master. Do not use historical track/outdoor or rejected actor images for generation.
-2. **Pose decision.** Use the smallest useful card and a disposable 480p still-frame flipbook. Keep the chosen phase order, including needed near/far leg motion, contacts, and loop ends. Record rejected approaches.
+2. **Pose decision and mandatory harvest-and-fill loop.** Retrieve all existing candidates and put every panel on one comparison board. **Two five-panel cards mean ten panels to examine first.** Score each panel against each required slot for correct anatomical movement, stable camera, identity and neighboring motion. Harvest the best matches from **different cards**, reuse exact return/rest images, and assemble the chronological low-res card. Check its 480p still-frame flipbook. **Keep all winners** when a slot is still weak or missing. Then generate a targeted single pose, short option card or another full card—as useful—to fill only the remaining slot(s), add its panels to the bank, and remix. There is no fixed card count. Do not restart an otherwise working exercise or change its established camera merely because an individual card was defective. A diagnostic different-angle study must not enter the selected motion series without Charles's approval. Keep near/far leg motion, contacts, and loop ends correct.
 3. **High-res still.** Generate each distinct pose as its own PNG. Attach the real [approved Mark v1.6 full-body master](https://drive.google.com/file/d/1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8/view), plus the current white exercise pose image, to every new generation. The older native EX01–EX05 frame IDs are mechanics-only history until regenerated/verified against v1.6. Do not spend Flow/Grok credits with mixed-identity inputs. Small source thumbnails are pose guides, not high-resolution deliveries. Reuse an identical still at two sequence slots when that avoids needless drift.
 4. **QA.** Check face and hair, ordinary soft middle-school build, pale skin, right wristband, lace-lock shoes, grounded hands/feet, movement direction, and scene/framing. Keep a short TEST / APPROVED / HOLD reason.
 5. **Storyboard handoff.** Put **all selected high-res sequence slots** on the [film storyboard](chart1-storyboard.html) with a direct PNG link, exact exercise/phase, source version, and visible QA label. Do not make Charles open a separate folder for each exercise to see the production order. Update the [high-res image ledger](../sprites/docs/MARK_V1_5G_HIRES_SINGLE_POSE_LEDGER_2026-11-29.md) and Drive traveler at the same time.
