@@ -2,7 +2,7 @@
   "project": "5BX Chart 1 photographic",
   "version": "v1.x TEST",
   "purpose": "Canonical video-input source IDs; stills are test inputs, not approved finished footage",
-  "refreshed_on": "2026-11-29",
+  "refreshed_on": "2026-11-30",
   "identity_master": {
     "name": "Mark v1.6 approved light-grey look — full-body front A pose",
     "version": "Mark v1.6",
@@ -25,200 +25,422 @@
   "traveler": "https://drive.google.com/file/d/1sD75o09rmUlNDMB11AbnP9AaPde9OViS/view",
   "exercises": {
     "01_toe_touch": {
-      "status": "v1.x TEST | native images available | motion QA required",
+      "status": "v1.x TEST | Mark v1.6 native frames | owner-reviewed 2026-11-30 | video motion QA pending",
       "frames": [
         {
-          "phase": "P01 overhead",
-          "id": "1-M7F0g_gFv_GiA37ozr2UyIT14lZ2NWm"
+          "phase": "T01",
+          "id": "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH",
+          "file": "T01_EX01.png",
+          "sha256": "69310d6ccdbd2c7d144751789886cb0c79140aecc80b97383fc532222bfbaecc"
         },
         {
-          "phase": "P02 fold",
-          "id": "1SeSuwo_gkd5O6IOI5ng97ipPknynRJeI"
+          "phase": "T02",
+          "id": "1LYQzfEohWip47CFuTWfYwY1INHoTNbwj",
+          "file": "EX01_T02_knee_flatback_NATIVE_HIGH_RES_SELECTED_TEST.png",
+          "sha256": "66e0f69590e2992a0920a759fa7f80fb7afb685f7c06a8cab4a41f6b1daae210"
         },
         {
-          "phase": "P03 return overhead",
-          "id": "16spoowyVttDSz6CBg2gRGJvm0UU2-wBf",
-          "note": "byte-identical copy of P01"
+          "phase": "T03",
+          "id": "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH",
+          "file": "T01_EX01.png",
+          "sha256": "69310d6ccdbd2c7d144751789886cb0c79140aecc80b97383fc532222bfbaecc"
         },
         {
-          "phase": "P04 slight backward bend",
-          "id": "1rQaBmS_J2Bpq8J9AoYTQ08obH2LpG_WP"
+          "phase": "T04",
+          "id": "1DqPkZbTRQh_58bfjkmKcolVvV0PN3S23",
+          "file": "T04_EX01.png",
+          "sha256": "49ae7b57d04f7022c05035447fe59854f1b7e6cf83ff3759943dec54ce4f7721"
+        },
+        {
+          "phase": "T05",
+          "id": "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH",
+          "file": "T01_EX01.png",
+          "sha256": "69310d6ccdbd2c7d144751789886cb0c79140aecc80b97383fc532222bfbaecc"
         }
       ],
-      "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
-      "requires_v16_frame_refresh": true
+      "native_flipbook_drive_id": "1HzQIryWjVrCXNS3iBTfT2WO4MqI4qtKo",
+      "stored_frames_identity": "MARK_v1.6_NATIVE_HIGH_RES_TEST",
+      "requires_v16_frame_refresh": false,
+      "historical_pre_v16": {
+        "frames": [
+          {
+            "phase": "P01 overhead",
+            "id": "1-M7F0g_gFv_GiA37ozr2UyIT14lZ2NWm"
+          },
+          {
+            "phase": "P02 fold",
+            "id": "1SeSuwo_gkd5O6IOI5ng97ipPknynRJeI"
+          },
+          {
+            "phase": "P03 return overhead",
+            "id": "16spoowyVttDSz6CBg2gRGJvm0UU2-wBf",
+            "note": "byte-identical copy of P01"
+          },
+          {
+            "phase": "P04 slight backward bend",
+            "id": "1rQaBmS_J2Bpq8J9AoYTQ08obH2LpG_WP"
+          }
+        ],
+        "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
+        "requires_v16_frame_refresh": true,
+        "status_before_v16_promotion": "v1.x TEST | native images available | motion QA required"
+      }
     },
     "02_partial_situp": {
-      "status": "v1.x TEST | native images available | age/shoulder QA required",
+      "status": "v1.x TEST | Mark v1.6 native frames | owner-reviewed 2026-11-30 | video motion QA pending",
       "frames": [
         {
-          "phase": "P01 lie down",
-          "id": "1YeAE1sxYJIV8IlY8m4zjtRxBpotoL-4f"
+          "phase": "S01",
+          "id": "1a532qniijP8dO4wAXRrtbwp5z7rCrmqO",
+          "file": "EX02_S01.png",
+          "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa"
         },
         {
-          "phase": "P02 modest lift",
-          "id": "1PfidzLSFtfR2uN8nO9WyZW0aPMsA322z",
-          "note": "preferred lace-lock ALT A"
+          "phase": "S02",
+          "id": "1QHsRddcH8x6r12WJjuWPRJYXp6EmlugW",
+          "file": "EX02_S02_small_head_curl_NATIVE_HIGH_RES_TEST.png",
+          "sha256": "af67bf0c11ad65f4f61f79bcc7aa384d7b31199a06cd81bf5d84f44b58871e56"
         },
         {
-          "phase": "P03 hold",
-          "id": "1OsWP-iUZlpC8IEaNX_tjG4xd3DBCXOY1"
+          "phase": "S03",
+          "id": "1efN4hs6ASEPzoR9Au9TwcN4i9v8IEJ4o",
+          "file": "EX02_S03.png",
+          "sha256": "58f935768f86b0b972c16e91e91706d892a27c15c4e184cd75e8f95f0aa65be2"
         },
         {
-          "phase": "P04 lower",
-          "id": "1YeAE1sxYJIV8IlY8m4zjtRxBpotoL-4f",
-          "note": "exact P01 reuse"
+          "phase": "S04",
+          "id": "1a532qniijP8dO4wAXRrtbwp5z7rCrmqO",
+          "file": "EX02_S01.png",
+          "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa"
         }
       ],
-      "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
-      "requires_v16_frame_refresh": true
+      "native_flipbook_drive_id": "1KtpZyBbeJyTtxLG8T48monqoK8dQp8WN",
+      "stored_frames_identity": "MARK_v1.6_NATIVE_HIGH_RES_TEST",
+      "requires_v16_frame_refresh": false,
+      "historical_pre_v16": {
+        "frames": [
+          {
+            "phase": "P01 lie down",
+            "id": "1YeAE1sxYJIV8IlY8m4zjtRxBpotoL-4f"
+          },
+          {
+            "phase": "P02 modest lift",
+            "id": "1PfidzLSFtfR2uN8nO9WyZW0aPMsA322z",
+            "note": "preferred lace-lock ALT A"
+          },
+          {
+            "phase": "P03 hold",
+            "id": "1OsWP-iUZlpC8IEaNX_tjG4xd3DBCXOY1"
+          },
+          {
+            "phase": "P04 lower",
+            "id": "1YeAE1sxYJIV8IlY8m4zjtRxBpotoL-4f",
+            "note": "exact P01 reuse"
+          }
+        ],
+        "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
+        "requires_v16_frame_refresh": true,
+        "status_before_v16_promotion": "v1.x TEST | native images available | age/shoulder QA required"
+      }
     },
     "03_alternate_prone_leg_raise": {
-      "status": "v1.x TEST | native images available | subtle left-right leg QA required",
+      "status": "v1.x TEST | Mark v1.6 native frames | owner-reviewed 2026-11-30 | video motion QA pending",
       "frames": [
         {
-          "phase": "P01 low",
-          "id": "1aJgSUY5FEJ1p12Uuu81tXVPPvPEv6dyM"
+          "phase": "L01",
+          "id": "15ya4bwWV0a1lHQWli1MXKA5ZpAiVuVo5",
+          "file": "EX03_L01.png",
+          "sha256": "215405ea3084cbc6f6a6aa8210f740e6054b0e16487d6a1d846fafcbf070f7c1"
         },
         {
-          "phase": "P02 first leg raised",
-          "id": "19rVd7wDdiWUiItAhrBy7uKt8T3giBmxz"
+          "phase": "L02",
+          "id": "1saCXXHS9wXtct2_mFhNKWrPvnFH1aPKR",
+          "file": "EX03_L02.png",
+          "sha256": "1500bbc6a5a7b541c551fa1283461397a0eb8f68ae250c288fd6d9c139796a45"
         },
         {
-          "phase": "P03 both low bridge",
-          "id": "15HpJcFrQyETM6-qfFIvmRpE5bxG0I8My"
+          "phase": "L03",
+          "id": "15ya4bwWV0a1lHQWli1MXKA5ZpAiVuVo5",
+          "file": "EX03_L01.png",
+          "sha256": "215405ea3084cbc6f6a6aa8210f740e6054b0e16487d6a1d846fafcbf070f7c1"
         },
         {
-          "phase": "P04 other leg raised",
-          "id": "1oPXSYuCQ4BSweLr0ERoKSLjl8NnCWfLQ"
+          "phase": "L04",
+          "id": "1nv7eDK5EM2WEpYpytJdUHbAyLCjvViOq",
+          "file": "EX03_L04.png",
+          "sha256": "3500d378f5f7ac730b364304623415fdbba25e4056da6fe61e393ac2ccb65ac5"
+        },
+        {
+          "phase": "L05",
+          "id": "15ya4bwWV0a1lHQWli1MXKA5ZpAiVuVo5",
+          "file": "EX03_L01.png",
+          "sha256": "215405ea3084cbc6f6a6aa8210f740e6054b0e16487d6a1d846fafcbf070f7c1"
         }
       ],
-      "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
-      "requires_v16_frame_refresh": true
+      "native_flipbook_drive_id": "1lXGtgxNwnCe6QP0Oz-nnBV1faXPoVQrC",
+      "stored_frames_identity": "MARK_v1.6_NATIVE_HIGH_RES_TEST",
+      "requires_v16_frame_refresh": false,
+      "historical_pre_v16": {
+        "frames": [
+          {
+            "phase": "P01 low",
+            "id": "1aJgSUY5FEJ1p12Uuu81tXVPPvPEv6dyM"
+          },
+          {
+            "phase": "P02 first leg raised",
+            "id": "19rVd7wDdiWUiItAhrBy7uKt8T3giBmxz"
+          },
+          {
+            "phase": "P03 both low bridge",
+            "id": "15HpJcFrQyETM6-qfFIvmRpE5bxG0I8My"
+          },
+          {
+            "phase": "P04 other leg raised",
+            "id": "1oPXSYuCQ4BSweLr0ERoKSLjl8NnCWfLQ"
+          }
+        ],
+        "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
+        "requires_v16_frame_refresh": true,
+        "status_before_v16_promotion": "v1.x TEST | native images available | subtle left-right leg QA required"
+      }
     },
     "04_kneeling_pushup": {
-      "status": "v1.x TEST | native images available | age/contact QA required",
+      "status": "v1.x TEST | Mark v1.6 native frames | owner-reviewed 2026-11-30 | video motion QA pending",
       "frames": [
         {
-          "phase": "P01 low",
-          "id": "1hrWYXnSJoWynyaXiysGGiJEjKbDqck62"
+          "phase": "K01",
+          "id": "1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt",
+          "file": "EX04_K01.png",
+          "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93"
         },
         {
-          "phase": "P02 high",
-          "id": "15nbYpYJ3EkyczUQoiZBnZQsvd7LWsVeK"
+          "phase": "K02",
+          "id": "1fbcU83CZigbhoz0LpvnShO4vLjFBL2Ym",
+          "file": "EX04_K02.png",
+          "sha256": "e9cc65acdabe9bc26c89f26381059a35b8a5c92137004c62e1b3c89b44f3f29a"
         },
         {
-          "phase": "P03 middle",
-          "id": "1ciJTxw_GNBMwAnxlOy1if0Ft-zFILBaZ"
+          "phase": "K03",
+          "id": "1678yxZ2UGLAq4U8kfXUNXlUM3_AwpNOu",
+          "file": "EX04_K03.png",
+          "sha256": "04c8a69cfa89415dc3e812144b05c26361bb3db5ee28c6149c0d2e45421c4fa8"
         },
         {
-          "phase": "P04 return low",
-          "id": "1wc68TIvIauwVjF8RIImv_mHvKgZ51UhK",
-          "note": "preferred ALT A"
+          "phase": "K04",
+          "id": "1fbcU83CZigbhoz0LpvnShO4vLjFBL2Ym",
+          "file": "EX04_K02.png",
+          "sha256": "e9cc65acdabe9bc26c89f26381059a35b8a5c92137004c62e1b3c89b44f3f29a"
+        },
+        {
+          "phase": "K05",
+          "id": "1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt",
+          "file": "EX04_K01.png",
+          "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93"
         }
       ],
-      "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
-      "requires_v16_frame_refresh": true
+      "native_flipbook_drive_id": "18uQyA6xLpxNbXxL3cS_D8lV6fmwrSm-Y",
+      "stored_frames_identity": "MARK_v1.6_NATIVE_HIGH_RES_TEST",
+      "requires_v16_frame_refresh": false,
+      "historical_pre_v16": {
+        "frames": [
+          {
+            "phase": "P01 low",
+            "id": "1hrWYXnSJoWynyaXiysGGiJEjKbDqck62"
+          },
+          {
+            "phase": "P02 high",
+            "id": "15nbYpYJ3EkyczUQoiZBnZQsvd7LWsVeK"
+          },
+          {
+            "phase": "P03 middle",
+            "id": "1ciJTxw_GNBMwAnxlOy1if0Ft-zFILBaZ"
+          },
+          {
+            "phase": "P04 return low",
+            "id": "1wc68TIvIauwVjF8RIImv_mHvKgZ51UhK",
+            "note": "preferred ALT A"
+          }
+        ],
+        "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
+        "requires_v16_frame_refresh": true,
+        "status_before_v16_promotion": "v1.x TEST | native images available | age/contact QA required"
+      }
     },
     "05A_run_in_place": {
-      "status": "v1.x TEST | owner-delegated six-phase low-jog contact for first video test | motion and loop QA required",
-      "folder_id": "1_MWX3u34BqT91A0peNQsBeJ9a1mX5-AZ",
-      "contact_id": "1A50_9ZFTiVh8Lnp__sn8ZFIpCSORV1re",
-      "contact_sha256": "331eacdab29994808c3884cf8e77b118bd981ee1bb0c7d7180b5173e897e59f6",
-      "contact_dimensions": [
-        2688,
-        1512
-      ],
-      "legacy_contact_id": "1x8plR8UfntTx6P9r4UXamgXTZxhoHhzq",
-      "legacy_flipbook_id": "17lOUWCYq4PUXXy6mHoJs2AuGt4GZoPwb",
+      "status": "v1.x TEST | Mark v1.6 native frames | owner-reviewed 2026-11-30 | video motion QA pending",
       "frames": [
         {
-          "phase": "six-phase low jog contact, single video pose attachment",
-          "id": "1A50_9ZFTiVh8Lnp__sn8ZFIpCSORV1re"
+          "phase": "R01",
+          "id": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze",
+          "file": "EX05A_R01.png",
+          "sha256": "c140dd73408ee57231bf1b1c0685ca5ad9906213117797c0a79600db6bbe9392"
+        },
+        {
+          "phase": "R02",
+          "id": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD",
+          "file": "EX05A_R02.png",
+          "sha256": "6bbf90562367694bf82b282aa6f937e3134ff9a1a33b64fcb81a7f7a0b2f2fb8"
+        },
+        {
+          "phase": "R03",
+          "id": "1-CD5FkaxYIjLDExKfPi18H87GywQxODl",
+          "file": "EX05A_R03.png",
+          "sha256": "fd4f4be88c966ce86c6d70d4921da6d49736a5ff549f30da42bb2f93cfa0f98c"
+        },
+        {
+          "phase": "R04",
+          "id": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD",
+          "file": "EX05A_R02.png",
+          "sha256": "6bbf90562367694bf82b282aa6f937e3134ff9a1a33b64fcb81a7f7a0b2f2fb8"
+        },
+        {
+          "phase": "R05",
+          "id": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze",
+          "file": "EX05A_R01.png",
+          "sha256": "c140dd73408ee57231bf1b1c0685ca5ad9906213117797c0a79600db6bbe9392"
         }
       ],
-      "source_frames": [
-        {
-          "phase": "29 near heel recovery",
-          "id": "1OhjygeaEnSSYqk3waQq9oY0ZXhOk7ZpT"
-        },
-        {
-          "phase": "R1 replaces 30: far/right foot low behind, near planted",
-          "id": "1rK0j7CEfnS3BrrPV4EPQeqb6G9wnxMXZ"
-        },
-        {
-          "phase": "31 near foot placement",
-          "id": "16-AH84Q-07NymX7lur63JlgCAv2FQIoL"
-        },
-        {
-          "phase": "R2 replaces 32: both feet planted, centered mid-stance",
-          "id": "1qmkS4Wl8mCjW5_VCqjgTlVdTE_fONpMk"
-        },
-        {
-          "phase": "R3 replaces 33: far/right foot low forward, near planted",
-          "id": "1bR04zg3vVRg8ffvbRfHZPtwC6XTRAKiT"
-        },
-        {
-          "phase": "34 far knee descends",
-          "id": "13TCUBE_aPY8qfMuCIILHTwFeBqnFCO6R"
-        }
-      ],
-      "rejected_movement_examples": [
-        {
-          "former_slot": 30,
-          "id": "1UqosJ2Ge3l3TX5Ls-z5teD_sDTG0NwwR",
-          "reason": "excessive rear foot lift"
-        },
-        {
-          "former_slot": 32,
-          "id": "1dUtjcbp-FbMfVDM5ZDIjMvKuJXnVAImd",
-          "reason": "excessive rear foot lift"
-        },
-        {
-          "former_slot": 33,
-          "id": "1YsoZBMbUzaav_FEAiW_gwuMuFqU_4mUM",
-          "reason": "high-knee pose inappropriate for Chart 1"
-        }
-      ],
-      "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
-      "requires_v16_frame_refresh": true
+      "native_flipbook_drive_id": "1_8roLQ6SjX_zW55pbkl_fNrTBXqYb6VS",
+      "stored_frames_identity": "MARK_v1.6_NATIVE_HIGH_RES_TEST",
+      "requires_v16_frame_refresh": false,
+      "historical_pre_v16": {
+        "folder_id": "1_MWX3u34BqT91A0peNQsBeJ9a1mX5-AZ",
+        "contact_id": "1A50_9ZFTiVh8Lnp__sn8ZFIpCSORV1re",
+        "contact_sha256": "331eacdab29994808c3884cf8e77b118bd981ee1bb0c7d7180b5173e897e59f6",
+        "contact_dimensions": [
+          2688,
+          1512
+        ],
+        "legacy_contact_id": "1x8plR8UfntTx6P9r4UXamgXTZxhoHhzq",
+        "legacy_flipbook_id": "17lOUWCYq4PUXXy6mHoJs2AuGt4GZoPwb",
+        "frames": [
+          {
+            "phase": "six-phase low jog contact, single video pose attachment",
+            "id": "1A50_9ZFTiVh8Lnp__sn8ZFIpCSORV1re"
+          }
+        ],
+        "source_frames": [
+          {
+            "phase": "29 near heel recovery",
+            "id": "1OhjygeaEnSSYqk3waQq9oY0ZXhOk7ZpT"
+          },
+          {
+            "phase": "R1 replaces 30: far/right foot low behind, near planted",
+            "id": "1rK0j7CEfnS3BrrPV4EPQeqb6G9wnxMXZ"
+          },
+          {
+            "phase": "31 near foot placement",
+            "id": "16-AH84Q-07NymX7lur63JlgCAv2FQIoL"
+          },
+          {
+            "phase": "R2 replaces 32: both feet planted, centered mid-stance",
+            "id": "1qmkS4Wl8mCjW5_VCqjgTlVdTE_fONpMk"
+          },
+          {
+            "phase": "R3 replaces 33: far/right foot low forward, near planted",
+            "id": "1bR04zg3vVRg8ffvbRfHZPtwC6XTRAKiT"
+          },
+          {
+            "phase": "34 far knee descends",
+            "id": "13TCUBE_aPY8qfMuCIILHTwFeBqnFCO6R"
+          }
+        ],
+        "rejected_movement_examples": [
+          {
+            "former_slot": 30,
+            "id": "1UqosJ2Ge3l3TX5Ls-z5teD_sDTG0NwwR",
+            "reason": "excessive rear foot lift"
+          },
+          {
+            "former_slot": 32,
+            "id": "1dUtjcbp-FbMfVDM5ZDIjMvKuJXnVAImd",
+            "reason": "excessive rear foot lift"
+          },
+          {
+            "former_slot": 33,
+            "id": "1YsoZBMbUzaav_FEAiW_gwuMuFqU_4mUM",
+            "reason": "high-knee pose inappropriate for Chart 1"
+          }
+        ],
+        "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
+        "requires_v16_frame_refresh": true,
+        "status_before_v16_promotion": "v1.x TEST | owner-delegated six-phase low-jog contact for first video test | motion and loop QA required"
+      }
     },
     "05B_small_scissors": {
-      "status": "OWNER-SELECTED E STILL SEQUENCE | v1.x TEST | first video generation eligible",
-      "folder_id": "14BEoGqt6rC544paemJlsYyB_YxLYo-aG",
-      "contact_id": "122yIdT-OTx7_CsbkkgKREW5_4XmL8jrY",
-      "flipbook_id": "1tqVDtYY9OlMo68D_-3MsMo_3h-V14v3y",
-      "sequence": [
-        31,
-        5,
-        28,
-        5,
-        31
-      ],
+      "status": "v1.x TEST | Mark v1.6 native frames | owner-reviewed 2026-11-30 | video motion QA pending",
       "frames": [
         {
-          "phase": "P01 #31 background/far lead",
-          "id": "1KPg1BpbJKJ63gxj6zWDyVM9Cv7mvIaBl"
+          "phase": "C01",
+          "id": "1V1SNdwPuh13QkiBMD4IH1_98JCrbptDv",
+          "file": "EX05B_C01.png",
+          "sha256": "b0e1e6482c544ca6e52269fbc1ed4417500132a92e9c4e9756798291e4a5a078"
         },
         {
-          "phase": "P02 #05 low center hop",
-          "id": "1UiBAkRttCAbWcwvEErEVoBZM4SPqsm5q"
+          "phase": "C02",
+          "id": "1DBAXygCclxxyxukoj7DkgUgMLVydX70b",
+          "file": "EX05B_C02.png",
+          "sha256": "df25b72000f0c982ec71ffff269198e81de092b5a9c72d112f20edcc7ee3269c"
         },
         {
-          "phase": "P03 #28 foreground/near lead",
-          "id": "1h_IDXEh0XLp00FYqM9dU9YZRZ3vx-tpq"
+          "phase": "C03",
+          "id": "1ylBwkhSOenVpKgZyqb9a5S2AL8tzXo5f",
+          "file": "EX05B_C03.png",
+          "sha256": "c48e379f3b079f9b0ef191ee4a14f52c8a387409391f4cfafe844fb2370e73d4"
         },
         {
-          "phase": "P04 #05 same file",
-          "id": "1UiBAkRttCAbWcwvEErEVoBZM4SPqsm5q"
+          "phase": "C04",
+          "id": "1DBAXygCclxxyxukoj7DkgUgMLVydX70b",
+          "file": "EX05B_C02.png",
+          "sha256": "df25b72000f0c982ec71ffff269198e81de092b5a9c72d112f20edcc7ee3269c"
         },
         {
-          "phase": "P05 #31 same file",
-          "id": "1KPg1BpbJKJ63gxj6zWDyVM9Cv7mvIaBl"
+          "phase": "C05",
+          "id": "1V1SNdwPuh13QkiBMD4IH1_98JCrbptDv",
+          "file": "EX05B_C01.png",
+          "sha256": "b0e1e6482c544ca6e52269fbc1ed4417500132a92e9c4e9756798291e4a5a078"
         }
       ],
-      "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
-      "requires_v16_frame_refresh": true
+      "native_flipbook_drive_id": "1u8IUbfF90azuVLqNvq_kF6XOxD21IuwW",
+      "stored_frames_identity": "MARK_v1.6_NATIVE_HIGH_RES_TEST",
+      "requires_v16_frame_refresh": false,
+      "historical_pre_v16": {
+        "folder_id": "14BEoGqt6rC544paemJlsYyB_YxLYo-aG",
+        "contact_id": "122yIdT-OTx7_CsbkkgKREW5_4XmL8jrY",
+        "flipbook_id": "1tqVDtYY9OlMo68D_-3MsMo_3h-V14v3y",
+        "sequence": [
+          31,
+          5,
+          28,
+          5,
+          31
+        ],
+        "frames": [
+          {
+            "phase": "P01 #31 background/far lead",
+            "id": "1KPg1BpbJKJ63gxj6zWDyVM9Cv7mvIaBl"
+          },
+          {
+            "phase": "P02 #05 low center hop",
+            "id": "1UiBAkRttCAbWcwvEErEVoBZM4SPqsm5q"
+          },
+          {
+            "phase": "P03 #28 foreground/near lead",
+            "id": "1h_IDXEh0XLp00FYqM9dU9YZRZ3vx-tpq"
+          },
+          {
+            "phase": "P04 #05 same file",
+            "id": "1UiBAkRttCAbWcwvEErEVoBZM4SPqsm5q"
+          },
+          {
+            "phase": "P05 #31 same file",
+            "id": "1KPg1BpbJKJ63gxj6zWDyVM9Cv7mvIaBl"
+          }
+        ],
+        "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
+        "requires_v16_frame_refresh": true,
+        "status_before_v16_promotion": "OWNER-SELECTED E STILL SEQUENCE | v1.x TEST | first video generation eligible"
+      }
     }
   },
   "mark_v16_pose_candidate_batch": {
@@ -270,9 +492,15 @@
     "mark_v16_active_source_selected": true,
     "owner_authorized_mark_v16_pose_development": true,
     "mark_v16_pose_development_hold": false,
-    "current_exercise_pose_packet_v16_ready": false,
-    "paid_video_generation_allowed": false,
-    "block_reason": "Owner cleared the Mark v1.6 production-development hold on 2026-11-29. New pose stills may be generated and reviewed now. The separate video-input gate stays pending until refreshed v1.6 pose files replace historical pre-v1.6 frames and the owner performs the planned bulk Flow upload."
+    "current_exercise_pose_packet_v16_ready": true,
+    "paid_video_generation_allowed": true,
+    "block_reason": "Cleared 2026-11-30 by Charles for v1.x TEST video runs. Each run still requires a PASS receipt and frame-level QA; Charles alone approves finished videos.",
+    "owner_video_test_authorization": {
+      "date": "2026-11-30",
+      "by": "Charles",
+      "scope": "v1.x TEST video generation in Google Flow (and Grok as fallback) using the Mark v1.6 master plus the native frames listed per exercise; every run still needs its own preflight PASS; outputs remain TEST until Charles accepts them",
+      "basis": "Charles reviewed all Mark v1.6 native frames (storyboard / chart1_native_flipbooks_current_TEST.json) and directed a first test run."
+    }
   },
   "identity_supplemental_floor_references": {
     "scope": "Current Mark v1.6 floor/source identity; not a motion-accepted keyframe packet",

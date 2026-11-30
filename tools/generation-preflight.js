@@ -140,9 +140,14 @@ function main() {
     assert(manifest.gate?.paid_video_generation_allowed === true,
       'Paid video generation is on HOLD in canonical manifest', errors);
   }
-  // SHA-check locally supplied sources; these checks are mandatory for EX05B because their original hashes are pinned.
+  // SHA-check locally supplied sources. Frames whose manifest entry pins a sha256 (Mark v1.6 native
+  // frames) are checked against that committed value. Legacy pre-v1.6 EX05B keeps its locked hashes.
   const files = plan.local_source_files || {};
-  for (const [id, expectedHash] of [[manifest.identity_master.drive_id, manifest.identity_master.sha256], ...Object.entries(!artworkCandidate && plan.exercise === '05B_small_scissors' ? lockedScissors : {})]) {
+  const pinnedFrameHashes = Object.fromEntries((exercise?.frames || [])
+    .filter(f => typeof f.sha256 === 'string' && /^[a-f0-9]{64}$/.test(f.sha256)).map(f => [f.id, f.sha256]));
+  const legacyScissors = plan.exercise === '05B_small_scissors' && Object.keys(pinnedFrameHashes).length === 0;
+  for (const [id, expectedHash] of [[manifest.identity_master.drive_id, manifest.identity_master.sha256],
+    ...Object.entries(artworkCandidate ? {} : (legacyScissors ? lockedScissors : pinnedFrameHashes))]) {
     const sourcePath = files[id];
     assert(typeof sourcePath === 'string' && sourcePath.length > 0, 'Missing local original for SHA verification: ' + id, errors);
     if (typeof sourcePath === 'string' && sourcePath) {
@@ -153,7 +158,7 @@ function main() {
   // For all other inputs, require an actual local file plus an explicitly reviewed hash.
   for (const id of [...new Set(Array.isArray(expected) ? expected : [])]) {
     if (artworkCandidate) continue;
-    if (plan.exercise === '05B_small_scissors') continue;
+    if (legacyScissors || Object.hasOwn(pinnedFrameHashes, id)) continue;
     const sourcePath = files[id];
     const statedHash = plan.source_sha256?.[id];
     assert(typeof statedHash === 'string' && /^[a-f0-9]{64}$/.test(statedHash), 'Missing reviewer-supplied source SHA: ' + id, errors);
