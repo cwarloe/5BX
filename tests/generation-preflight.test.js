@@ -34,14 +34,42 @@ function run(overrides) {
 }
 try {
   assert.match(run({}),/Missing local original/);
-  assert.match(run({identity_master_drive_id:'legacy'}),/Identity is not approved/);
+  assert.match(run({identity_master_drive_id:'legacy'}),/Identity is not the current approved/);
   assert.match(run({pose_drive_ids:['old-pose']}),/Pose IDs or order/);
   assert.match(run({attached_pose_drive_ids:[]}),/Actual attached pose images/);
   assert.match(run({repo_head:'0'.repeat(40)}),/differs from current HEAD/);
   assert.match(run({visual_review:{white_background:false}}),/White-background/);
   assert.match(run({latest_traveler_reviewed:false}),/Traveler and open PRs/);
   assert.match(run({provider:''}),/Actual image\/video provider name/);
-  console.log('PASS: eight unsafe preflight cases rejected');
+  const asset = canonical.identity_current_assets;
+  const source = asset['07_prone_back_extension_start.png'];
+  const validStill = {
+    repo_head: head, exercise:'03_alternate_prone_leg_raise',
+    generation_mode:'mark_v16_pose_candidate', output_type:'single_pose_still_candidate',
+    phase:'one straight leg gently raised',
+    identity_master_drive_id:canonical.identity_master.drive_id,
+    identity_master_sha256:canonical.identity_master.sha256,
+    identity_attached_as_image:true,
+    reference_drive_ids:[source.drive_id],reference_attached_as_images:true,
+    provider:'OpenAI built-in imagegen',model:'built-in imagegen',
+    prompt:'Generate a single still with one straight leg lifted, using Mark v1.6.',
+    visual_review:{white_background:true,correct_mark:true,correct_pose_order:true,reviewer:'test'},
+    latest_traveler_reviewed:true,open_prs_reviewed:true,
+    local_source_files:{
+      [canonical.identity_master.drive_id]:path.join(root,canonical.identity_master.github_path),
+      [source.drive_id]:path.join(root,source.github_path)
+    }
+  };
+  const planPath=path.join(dir,'valid-still.json');
+  fs.writeFileSync(planPath,JSON.stringify(validStill));
+  const approved=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(approved.status,0,approved.stdout);
+  const oldAsset={...validStill,reference_drive_ids:['1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu']};
+  fs.writeFileSync(planPath,JSON.stringify(oldAsset));
+  const blocked=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(blocked.status,1,'Historical image must not pass the still-candidate gate');
+  assert.match(blocked.stdout,/distinct current Mark v1.6 approved assets/);
+  console.log('PASS: eight unsafe historical cases rejected; v1.6 candidate PASS; old candidate source REJECT');
 } finally {
   fs.rmSync(dir,{recursive:true,force:true});
 }
