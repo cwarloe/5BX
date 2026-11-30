@@ -91,6 +91,25 @@ function main() {
         }
       }
     }
+    // Optional pose-only edit target from an earlier PASS in this same exercise.
+    // It can guide geometry; it never replaces the current approved identity.
+    if (plan.supplemental_candidate) {
+      const s = plan.supplemental_candidate;
+      assert(s.role === 'pose_only_edit_target', 'Supplemental candidate must be pose-only', errors);
+      assert(typeof s.path === 'string' && typeof s.sha256 === 'string'
+        && /^[a-f0-9]{64}$/.test(s.sha256), 'Supplemental candidate needs exact path and SHA', errors);
+      if (typeof s.path === 'string' && typeof s.sha256 === 'string') {
+        try { assert(sha256(path.resolve(s.path)) === s.sha256,
+          'Supplemental candidate SHA mismatch', errors); }
+        catch(e) { errors.push('Cannot read supplemental candidate: ' + e.message); }
+      }
+      try {
+        const prior = JSON.parse(fs.readFileSync(path.resolve(s.parent_receipt), 'utf8'));
+        assert(prior.status === 'PASS' && prior.identity_master_drive_id === manifest.identity_master.drive_id
+          && prior.exercise === plan.exercise && prior.generation_mode === 'mark_v16_pose_candidate',
+        'Supplemental candidate lacks same-exercise v1.6 PASS provenance', errors);
+      } catch(e) { errors.push('Cannot verify supplemental candidate receipt: ' + e.message); }
+    }
   } else {
     expected = exercise?.frames?.map(f => f.id) || [];
     const actual = plan.pose_drive_ids || [];
