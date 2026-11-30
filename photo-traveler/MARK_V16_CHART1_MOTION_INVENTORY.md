@@ -6,6 +6,21 @@ This is the checklist to prevent a beautiful pose collection from omitting part 
 
 Sources: [Chart 1 booklet transcription](../data/5bx-charts.json), [motion contracts](../photo_motion/CHART1_MOTION_CONTRACTS.md), [pose-selection workflow](CHART1_WORKFLOW.md), [current Mark v1.6 identity](reference/mark-v1.6/README.md), and [November 29 candidate ZIP](https://drive.google.com/file/d/1IV4JJj8iihSl63ihat4dJXRCjVKZs7Oj/view). The earlier v1.5G scissor E sequence and run frames are **motion lessons**, not approved v1.6 character sources.
 
+## Low-resolution card checkpoint — November 29
+
+**All six motion tracks now have low-resolution selection cards, with eight generated variants total.** These are TEST candidates, not six fully approved clips. The [review folder](https://drive.google.com/drive/folders/1xnJWdN60DOLc3NtURuBVN3pIh5lC-9SN) holds the eight image cards, source stills, exact prompt/preflight receipts, SHA-256s, a reviewed-status README, and the [complete card review ZIP with first 480p preview](https://drive.google.com/file/d/1kaC4njXQSgIgUE27qKgMn0BvnZdCqtmG/view).
+
+| Track | Low-res source/study | Selection interpretation | Next gate |
+| --- | --- | --- | --- |
+| EX01 toe touch | `01_toe_touch_card_A.png` | Full five chronological phases and soft-knee fold are present. | Verify repeat positions and assemble 480p preview. |
+| EX02 partial sit-up | `02_partial_situp_card_A.png` | Side-view flat → partial lift → flat reads clearly; keep the side camera. | Check heels, lift size and repeated rest in 480p. |
+| EX03 alternating prone raise | `03_alternate_leg_raise_card_A.png`, `03_alternate_leg_raise_card_B_marker_study.png` | B uses diagnostic red/teal ankle markers to test **anatomical** opposite-leg lifts and a higher camera. A risks same-leg duplication. | Inspect marker continuity; regenerate unmarked opposite-leg still if necessary. **L04 not yet promoted.** |
+| EX04 knee push-up | `04_knee_pushup_card_A.png` | Five phases include a promising genuine bottom. | Check youth/body, planted knees and feet; create selected native K03 after preview. **K03 not yet promoted.** |
+| EX05A low run | `05A_low_run_card_A.png` | Alternating contact phases and both handoff captions are visible. | Verify left/right support and arm counterswing. |
+| EX05B scissors | `05B_scissors_card_A.png`, `05B_scissors_card_B_opposite_leads.png` and a **selected five-slot assembly** | Source images were selected **across cards and existing singles**, instead of trying to perfect one AI-generated sheet. C01/C05 reuse the identical far-lead image; C02/C04 reuse the identical center-hop image; C03 is opposite near-lead. | [480p TEST flipbook](https://drive.google.com/file/d/1offSnyfHWoJKSdPifCTjx4IGadYy6sH0/view) assembled. Review real foot-exchange trajectories only in generated video. |
+
+**Important distinction:** A 480p flipbook is a still-image motion/sequence diagnostic. It cannot prove takeoff, physical leg exchange, proper landing or loop continuity. The EX05B preview is 5.6 seconds with still holds; its time is **not** the 5BX workout duration. The other five previews and the selected high-res native PNGs remain pending. All work stays v1.6 / TEST.
+
 ## Legend and collection count
 
 - **CANDIDATE:** individual v1.6 still exists, but was generated before the low-res card/flipbook selection step. It has **not** passed movement approval.
@@ -104,9 +119,9 @@ Chart 1's standard time allotments are **2 / 1 / 1 / 1 / 6 minutes** (11 minutes
 
 ## Next gate — keep the good work
 
-- [ ] Make/assemble **six low-resolution movement-selection cards** that each show the **complete chronological movement in one view**, including intentionally repeated return frames for EX01–EX04 and explicit EX05A↔EX05B transition labels. Use current good images as reference candidates and new small variants only for actual holes. Pick individual panels across cards.
+- [x] Make **six low-resolution movement-selection card sets**, eight variants covering complete intended chronology, with repeated return slots for EX01–EX04 and EX05A↔EX05B transition labels. **Selection and approval of each individual pose are still pending.**
 - [ ] Resolve **L04** (opposite physical leg) and **K03** (genuine bottom push-up) on low-res cards; then make their selected high-res singles. Check S03 peak and R04/C04 reverse transitions, and add in-betweens only if the flipbook shows a real need.
-- [ ] Build **six 480p still-frame flipbooks** from the selected chronological sequences; verify anatomy, opposite-side contacts, face/age, camera scale, shoe shape and loop seams.
+- [ ] Build **six 480p still-frame flipbooks** from the selected chronological sequences; **EX05B selected still flipbook is complete (1/6), five remain**. Verify anatomy, opposite-side contacts, face/age, camera scale, shoe shape and loop seams.
 - [ ] Update the [visual traveler](chart1.html), [11-minute film storyboard](chart1-storyboard.html), and [canonical input manifest](chart1_v1x_native_video_inputs_TEST.json) **together**, with direct selected PNG source IDs and state labels. Do not mark a low-res crop as a native high-res still.
 - [ ] Only after selection/flipbook QA, promote vetted v1.6 high-res singles to a **new** bulk upload package. Keep the November 29 ZIP as a **candidate archive, not a ready-to-upload motion-complete set**.
 - [ ] After Charles uploads the complete selected assets, run video-specific preflight, inspect physical motion frame by frame, and seek approval before treating a video as final.
