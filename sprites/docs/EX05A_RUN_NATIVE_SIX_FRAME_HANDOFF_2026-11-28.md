@@ -1,5 +1,7 @@
 # Chart 1 / Exercise 5A — six native run keyframes (v1.x TEST)
 
+> **ARCHIVED — superseded 2026-11-30.** These November 28 inputs predate Mark v1.6. Use the current Chart 1 native source manifest for production; this packet is mechanics/provenance history only. [Archive policy](../../photo-traveler/archive/PRE_MARK_V16_ARCHIVE.md).
+
 All six white-background run frames are now available as **native 1672×941 PNGs**. Frames 29–31 were regenerated with approved Mark v1.5G master attached as an image input, and the previous 720p white prototype frame attached for **pose only**. Frames 32–34 are reused existing native white stills. No new AI workout video was generated.
 
 - [Six native singles in one Drive folder](https://drive.google.com/drive/folders/1_MWX3u34BqT91A0peNQsBeJ9a1mX5-AZ)

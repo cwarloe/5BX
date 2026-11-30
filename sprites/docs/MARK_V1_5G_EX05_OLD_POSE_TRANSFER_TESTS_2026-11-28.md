@@ -1,5 +1,7 @@
 # Mark v1.5G — Exercise 5 old-pose transfer tests (2026-11-28)
 
+> **ARCHIVED — superseded 2026-11-30.** All charts now use Mark v1.6 only. Preserve the observations and IDs for history; never use these image inputs for production. [Archive policy](../../photo-traveler/archive/PRE_MARK_V16_ARCHIVE.md).
+
 Status: **TEST ONLY. No Exercise 5 card was approved. No video was made.**
 
 ## Sources and limits

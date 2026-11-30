@@ -11,11 +11,6 @@ const cp = require('node:child_process');
 
 const root = path.resolve(__dirname, '..');
 const manifestPath = path.join(root, 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json');
-const lockedScissors = {
-  '1KPg1BpbJKJ63gxj6zWDyVM9Cv7mvIaBl': '79c40ac06c52e7f3a74031c2d63cb240ef7813b4d6c26e67a1c2326f6cf399c8',
-  '1UiBAkRttCAbWcwvEErEVoBZM4SPqsm5q': '6e53f7167c2d7a115697e48e00f8061ebdc55caac3dca427ab6dc7d9d80c03ac',
-  '1h_IDXEh0XLp00FYqM9dU9YZRZ3vx-tpq': '82273d8ff91a96ebfc53118267227cc5f6d7080f15c517fc9b3284b025796c59'
-};
 const selectionCardSlots = {
   '01_toe_touch': ['T01','T02','T03','T04','T05'],
   '02_partial_situp': ['S01','S02','S03','S04'],
@@ -140,31 +135,22 @@ function main() {
     assert(manifest.gate?.paid_video_generation_allowed === true,
       'Paid video generation is on HOLD in canonical manifest', errors);
   }
-  // SHA-check locally supplied sources. Frames whose manifest entry pins a sha256 (Mark v1.6 native
-  // frames) are checked against that committed value. Legacy pre-v1.6 EX05B keeps its locked hashes.
+  // SHA-check locally supplied sources against the committed Mark v1.6 identity
+  // and frame manifest. Older EX05B inputs have been retired to the archive.
   const files = plan.local_source_files || {};
   const pinnedFrameHashes = Object.fromEntries((exercise?.frames || [])
     .filter(f => typeof f.sha256 === 'string' && /^[a-f0-9]{64}$/.test(f.sha256)).map(f => [f.id, f.sha256]));
-  const legacyScissors = plan.exercise === '05B_small_scissors' && Object.keys(pinnedFrameHashes).length === 0;
+  if (!artworkCandidate) {
+    assert(Array.isArray(exercise?.frames) && exercise.frames.length > 0 &&
+      exercise.frames.every(frame => pinnedFrameHashes[frame.id]),
+    'Every video frame must have an exact current Mark v1.6 SHA pinned in the committed manifest', errors);
+  }
   for (const [id, expectedHash] of [[manifest.identity_master.drive_id, manifest.identity_master.sha256],
-    ...Object.entries(artworkCandidate ? {} : (legacyScissors ? lockedScissors : pinnedFrameHashes))]) {
+    ...Object.entries(artworkCandidate ? {} : pinnedFrameHashes)]) {
     const sourcePath = files[id];
     assert(typeof sourcePath === 'string' && sourcePath.length > 0, 'Missing local original for SHA verification: ' + id, errors);
     if (typeof sourcePath === 'string' && sourcePath) {
       try { assert(sha256(path.resolve(sourcePath)) === expectedHash, 'SHA mismatch for source: ' + id, errors); }
-      catch(e) { errors.push('Unable to hash source ' + id + ': ' + e.message); }
-    }
-  }
-  // For all other inputs, require an actual local file plus an explicitly reviewed hash.
-  for (const id of [...new Set(Array.isArray(expected) ? expected : [])]) {
-    if (artworkCandidate) continue;
-    if (legacyScissors || Object.hasOwn(pinnedFrameHashes, id)) continue;
-    const sourcePath = files[id];
-    const statedHash = plan.source_sha256?.[id];
-    assert(typeof statedHash === 'string' && /^[a-f0-9]{64}$/.test(statedHash), 'Missing reviewer-supplied source SHA: ' + id, errors);
-    if (!sourcePath) errors.push('Missing local source image: ' + id);
-    else {
-      try { assert(sha256(path.resolve(sourcePath)) === statedHash, 'SHA mismatch for source: ' + id, errors); }
       catch(e) { errors.push('Unable to hash source ' + id + ': ' + e.message); }
     }
   }

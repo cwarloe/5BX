@@ -1,5 +1,7 @@
 # 5BX Chart 2 — photographic tests 21–25
 
+> **ARCHIVED — superseded 2026-11-30.** These are older character/track-background cards, not Mark v1.6 production inputs. The exercises and proportions remain useful form lessons. New Chart 2 photographs use v1.6 exclusively. [Archive policy](../../../../photo-traveler/archive/PRE_MARK_V16_ARCHIVE.md).
+
 Date: 2026-11-26 UTC. **Assistant-level still-image reviews, not approved exercise videos or human form approvals.** The same approved v2 blue-tank/charcoal-shorts middle-school character is the appearance authority across tests; original booklet Chart 2 is the movement authority.
 
 ## Mobile-first review
