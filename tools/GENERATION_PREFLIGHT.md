@@ -9,6 +9,10 @@
 5. Proceed only when exit status is zero and receipt status is `PASS`. Before submitting, confirm the exact same image files are actually attached in Flow/Grok. Do not substitute another provider asset.
 6. After generation, record model, output URL, credit cost, reference file IDs, prompt, frame-level QA, and owner-approval state. All outputs remain TEST until Charles accepts them.
 
+## Mark v1.6 video plan (current, 2026-11-30)
+
+Use the normal video plan (no `generation_mode`, or `"video_input"`). `pose_drive_ids` must equal the exercise's manifest `frames[].id` in slot order (repeated return slots included); `attached_pose_drive_ids` lists the unique IDs in first-appearance order. `local_source_files` must give a local copy of the master and every unique frame; each is checked against the SHA-256 pinned in the manifest, so `source_sha256` is not needed for these frames.
+
 ## Plan format: historical EX05B video example (not current v1.6 input)
 
 Replace `<CURRENT_MAIN_FULL_COMMIT_SHA>` with the reviewed commit SHA. The three unique pose files below are attached in their first-occurrence order even though the logical five-phase sequence repeats two of them.
