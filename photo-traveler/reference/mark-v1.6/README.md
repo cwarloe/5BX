@@ -10,6 +10,10 @@
 
 The full-resolution source PNGs are committed beside this README. A fresh clone can inspect the images and use them as actual visual inputs without first retrieving the Drive archive. The two cards are losslessly compressed for normal viewing at their original pixel dimensions; they were written in standard 8-bit PNG for lighter Git checkouts. The ten individual pose/EX02 files are byte-identical to the saved v7 archive.
 
+**Owner-accessible production mirror:** [Mark v1.6 current Drive source folder](https://drive.google.com/drive/folders/1xzHuwdO87S4oAdRJXaAGaqjtevJset31) contains the same 12 PNGs/cards and a mobile-readable source index. **Primary actual-image input** is `01_front_a_pose.png`, Drive ID `1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8`, SHA-256 `1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe`.
+
+**New Google Flow workspace:** [Mark v1.6 CURRENT](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357), with separate empty collections for identity, each Chart 1 exercise and QA/rejects. The preserved older work lives in [Pre-v1.6 Experiments](https://flow.google.com/project/21f1691f-1259-4af7-9061-61f0c5c47e23) and [Early Pose Tests](https://flow.google.com/project/4fe6e628-049a-454a-ad60-5afd49a7ecf9). Nothing was deleted or moved. The existing native exercise-specific keyframes are historical pre-v1.6 motion references until refreshed; do not spend paid video credits using them as current-identity frames.
+
 ## Files and intended use
 
 | File | Role |
