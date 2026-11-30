@@ -37,7 +37,7 @@ assert.ok(listing.includes("1qsoEJseKk2mBahA_vHEKKGNfc8-HLjBd"),"Original eight-
 assert.ok(listing.includes("1FA0bYUeQvd37W9o1Q3zDoZpPgAhP4DE7"),"Existing three-cycle review is linked");
 assert.ok(listing.includes("Find exact source prompt in Flow"),"Grok prompt is not mislabeled as exact Flow provenance");
 assert.ok(!listing.includes("Previous gray-background loop · HOLD"),"Obsolete gray-background hold label removed");
-assert.ok(listing.includes("tousled brown hair"),"Original run prompt is present");
+assert.ok(listing.includes("messy brown hair"),"Historical run/push-up generation prompts remain archived");
 assert.ok(listing.includes("three low, controlled scissor exchanges"),"Scissor proof and gym motion are explicit");
 assert.ok(listing.includes("White-motion proof"),"Scissor-specific white motion proof is copyable");
 assert.ok(listing.includes("11-qZjVdIGFykAHoyeBRGyXNKGj2OmT2y"),"Corrected no-arm-windup six-phase card is primary");
@@ -46,4 +46,23 @@ assert.ok(listing.includes("Archive ·"),"Older diagnostic reference cards are f
 assert.ok(listing.includes("Return" )||listing.includes("Returned Flow"),"Video handoff is visible");
 for(const id of ["toe","situp","leg","knee","five"]) assert.ok(listing.includes(`id="exercise-${id}"`),id+" is linkable");
 assert.equal(get("shared-links").innerHTML.match(/class="link/g).length,4,"Four shared assets");
+assert.match(html,/id="mark-v16-current"/,"Current v1.6 traveler is visible before historical sections");
+for(const id of ["01","02","03","04","05a","05b"]){
+  assert.ok(html.includes(`id="current-ex${id}"`),"Current v1.6 selection packet for "+id);
+}
+assert.match(html,/id="historical-v15"/,"Pre-v1.6 prompts and footage are collapsed in a labeled archive");
+assert.match(html,/S02 native high-res pending/,"Missing EX02 native single is not falsely promoted");
+assert.match(html,/Card J owner-verified/,"Owner-verified EX03 Card J is the active low-res selection");
+
+const storyboard=fs.readFileSync(require("node:path").join(__dirname,"chart1-storyboard.html"),"utf8");
+const scripts=[...storyboard.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+assert.ok(scripts.length>=3,"Current native board and historical storyboard render scripts exist");
+const nativeBoard={innerHTML:""};
+vm.runInNewContext(scripts[0][1],{document:{getElementById(){return nativeBoard}}},{timeout:2500});
+assert.equal((nativeBoard.innerHTML.match(/class="hires-frame"/g)||[]).length,29,"All 29 current chronological source slots render");
+assert.equal((nativeBoard.innerHTML.match(/class="hires-chapter"/g)||[]).length,6,"Six current movement groups render");
+assert.equal((nativeBoard.innerHTML.match(/HIGH-RES PENDING/g)||[]).length,1,"Exactly one explicitly low-resolution pending native slot");
+assert.match(nativeBoard.innerHTML,/v16-ex03-l02[^]*?1saCXXHS9wXtct2_mFhNKWrPvnFH1aPKR/,"EX03 L02 uses the new native near-leg source");
+assert.match(nativeBoard.innerHTML,/v16-ex03-l04[^]*?1nv7eDK5EM2WEpYpytJdUHbAyLCjvViOq/,"EX03 L04 uses the new native far-leg source");
+assert.match(storyboard,/combined local reel below is an <strong>earlier low-resolution review snapshot/,"Older combined reel is explicitly archival");
 console.log("PASS: Chart 1 traveler renders six movement packets, nine copy prompts, selected cards, collapsed archives, clips, and handoff without external data");

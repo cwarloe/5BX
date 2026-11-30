@@ -2,7 +2,13 @@
 
 ## Chart 1 working traveler
 
-**[Open the Chart 1 video production traveler](chart1.html)** for the practical five-exercise, six-movement handoff. Each expandable section links the current source/reference card, individual high-resolution PNGs, clean copyable prompt(s), available white motion proof, and returned-video handoff. Retired diagnostic visual candidates are folded under Archive in the traveler and moved one level down to the exercise's Drive `archive` folder.
+**[Open the current Mark v1.6 29-slot film storyboard](chart1-storyboard.html#v16-native-sequence)** for all six exercise movements in chronological order. Every visible pose opens its exact current source PNG; intentional rest/return slots reuse the same file ID. The only current low-resolution slot is EX02 S02, clearly labeled **HIGH-RES PENDING**. All native singles are **v1.x TEST / QA**, not accepted video frames or finished motion.
+
+**[Open the Mark v1.6 pose-decision traveler](chart1.html#mark-v16-current)** for the six selected full low-resolution exercise cards, per-exercise 480p still flipbooks, native status, direct source links and relevant EX03 generation PASS receipts. Charles verified the complete EX03 Card J low-res side-view source. Its two distinct 2172×724 native lifted-leg sources, near-leg L02 and far-leg L04, are linked in both pages with a [three-pose continuity contact](https://drive.google.com/file/d/1H454HETE3gFIrvbwgoo4OpadrOtt-zEX/view) and [native 480p still flipbook](https://drive.google.com/file/d/1gAopyfuOBGL03cSRh7KT44CmHCY8DQtr/view). Native anatomy/identity/continuity still need QA separately from the owner-verified card.
+
+All current native high-resolution candidate PNGs are in [one Drive folder](https://drive.google.com/drive/folders/1i6eNkFNNI3NhTAGqFCBWrP5dd8rxg3Qu). The [EX03 L02/L04 prompt plans and preflight receipts](https://drive.google.com/drive/folders/1xnJWdN60DOLc3NtURuBVN3pIh5lC-9SN) and [five-slot sequence manifest](https://drive.google.com/file/d/102zAumdRRkwRygMiTpN0RFUsa5tK-m0g/view) preserve exact provenance. An older held EX03 lifted-leg candidate remains in the candidate folder for comparison; it is **not** selected.
+
+The old Mark v1.5G traveler (with proposed gym-pass prompts, older source/reference cards, motion workprints and video handoff inputs) remains in a collapsed **historical** section below the active v1.6 cards. These are diagnostics, not current identity-generation attachments. The historical timed film plan remains under an archive section of the storyboard.
 
 **[See the Chart 1 production workflow diagram](CHART1_WORKFLOW.md)** for the reference → white motion proof → integrated static gym render → three-repetition loop → editable HTML title/timer → QA/review sequence.
 

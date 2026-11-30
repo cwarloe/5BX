@@ -82,6 +82,14 @@
 .hires-hold{grid-column:1/-1;background:#fff2dc;border:2px dashed #bd8b46;padding:14px;border-radius:7px;color:#6a4b26}
 .hires-hold strong{display:block;font-size:1rem}
 .hires-hold a{color:#744424;font-weight:750}
+.hires-tag.native{background:#e5f0e5;color:#275435;border-color:#9dbb9c}
+.hires-tag.pending{background:#fff0d4;color:#834a13;border-color:#dbb77e}
+.v16-native-tools{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0 18px}
+.v16-native-tools a{background:#e7ede2;border:1px solid #b9c9b6;border-radius:6px;padding:8px 11px;color:#31583b;font-size:.83rem;font-weight:760;text-decoration:none}
+.v16-native-tools a:hover{background:#dce8d8}
+.v16-native-board .hires-desc{min-height:146px}
+.hires-photo .lowres-slot{position:absolute;inset:0;display:block;background-repeat:no-repeat;background-color:white;background-size:400% auto}
+.v16-legacy-warning{background:#fff3de;border-left:4px solid #c08a45;padding:10px 13px;border-radius:6px;margin:12px 0;font-size:.84rem}
 @media(max-width:900px){.hires-board{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.hires-board{grid-template-columns:1fr}}
 @media print{.hires-board{grid-template-columns:repeat(4,minmax(0,1fr))}.hires-frame{break-inside:avoid}.hires-chapter{break-after:avoid}.hires-tag{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
@@ -147,39 +155,48 @@
 <header class="mast"><div class="wrap">
   <div class="brand">Charles Fit Club · Pick a mission. Show up.</div>
   <h1>Chart 1 · Mark v1.6 production review</h1>
-  <p>One page to see the complete work: one combined movement preview, all current exercise pose cards, what's usable and what still needs work. The old timed film storyboard is preserved below as an archive. White studio first; gym work is deferred.</p>
-  <nav class="mast-links"><a href="#v16-review">Review current work</a><a href="#v16-cards">See all raw pose cards</a><a href="#v16-history">Historical film storyboard</a><a href="https://github.com/cwarloe/5BX/blob/main/data/5bx-charts.json">Original timing and counts</a></nav>
+  <p>Current selected low-res cards, 29 chronological native/high-res candidate slots with exact source links, motion checks and cue-card/timing history. White studio first; gym work is deferred. All media remains v1.x TEST.</p>
+  <nav class="mast-links"><a href="#v16-native-sequence">Current 29-pose sequence</a><a href="#v16-cards">Low-res selection cards</a><a href="#v16-history">Historical film plan</a><a href="./chart1.html">Pose-decision traveler</a><a href="https://github.com/cwarloe/5BX/blob/main/data/5bx-charts.json">Original timing and counts</a></nav>
 </div></header>
 <main class="wrap">
   <section class="v16-review" id="v16-review" aria-label="Current Mark v1.6 production review">
     <div class="v16-hero">
-      <div class="v16-eyebrow">Charles Fit Club · Chart 1 · November 29, 2026</div>
-      <h2>Watch the work. See the poses. Pick what works.</h2>
-      <p>Current Mark v1.6: medium-blue tank, light-grey notched coaches shorts, blue shoes with small yellow lace locks. All images are <strong>low-resolution TEST pose choices</strong>, not final frames or generated exercise videos. Review them in exercise order without opening a file index. The original raw cards remain unchanged; the stitched flipbook may reuse the exact same selected image crop at several return positions even when the AI-created raw card drew slightly different people or poses there.</p>
-      <div class="v16-flags"><span>5 exercises / 6 movement tracks</span><span>Current raw pose cards on this page</span><span>Opposite-leg raise still under review</span><span>11-minute workout target</span></div>
+      <div class="v16-eyebrow">Charles Fit Club · Chart 1 · November 30, 2026</div>
+      <h2>Current Mark v1.6 · pose-by-pose film review</h2>
+      <p>Medium-blue tank, light-grey notched coaches shorts, blue mesh shoes with small yellow lace locks. The owner verified <strong>EX03 low-resolution Card J</strong>; its native individual renderings are now shown here as TEST sources, with a separate motion/anatomy QA gate. Other exercises have selected high-resolution candidates and one clearly labeled low-resolution fallback. No individual still or static flipbook is an accepted exercise video.</p>
+      <div class="v16-flags"><span>5 exercises / 6 movement tracks</span><span>29 ordered source slots · same-file returns</span><span>EX03 Card J: owner-verified low-res</span><span>Native media: v1.x TEST</span><span>11-minute workout target</span></div>
     </div>
     <div class="v16-content">
+      <h3 id="v16-native-sequence">1 · Current production sequence · every pose in order</h3>
+      <p>The <strong>actual selected single</strong> is visible at each step; tap it for its full source. Identical reset poses link to the <strong>same exact PNG</strong>. A low-resolution S02 placeholder is deliberately marked HIGH-RES PENDING. Native sources remain TEST / continuity QA, not owner-approved release frames. White-background current sources are together in the <a href="https://drive.google.com/drive/folders/1i6eNkFNNI3NhTAGqFCBWrP5dd8rxg3Qu" target="_blank" rel="noopener">shared high-res PNG folder</a>.</p>
+      <div class="v16-native-tools"><a href="https://drive.google.com/drive/folders/1i6eNkFNNI3NhTAGqFCBWrP5dd8rxg3Qu" target="_blank" rel="noopener">All native high-res candidates</a><a href="https://drive.google.com/file/d/1H454HETE3gFIrvbwgoo4OpadrOtt-zEX/view" target="_blank" rel="noopener">EX03 native continuity contact</a><a href="https://drive.google.com/file/d/1gAopyfuOBGL03cSRh7KT44CmHCY8DQtr/view" target="_blank" rel="noopener">EX03 native 480p flipbook</a><a href="https://drive.google.com/file/d/102zAumdRRkwRygMiTpN0RFUsa5tK-m0g/view" target="_blank" rel="noopener">EX03 exact sequence manifest</a></div>
+      <div class="hires-board v16-native-board" id="v16-native-board" aria-label="Twenty-nine chronological Mark v1.6 individual pose source slots"></div>
+      <div class="v16-legacy-warning">The combined local reel below is an <strong>earlier low-resolution review snapshot</strong>. It does not include EX01 Card C or owner-verified EX03 Card J / native singles. The six current per-exercise 480p links are listed with the new frames above. A flipbook cuts between still photos; it does not prove continuous anatomy or motion.</div>
       <div class="v16-reel" id="v16-combined-reel">
-        <div class="v16-reel-caption"><strong>1 · Play all six motion tracks in one reel</strong><span id="v16-reel-description">Corrected 43.7-second Mark v1.6 TEST reel · six exercise tracks in order · stitched stills, not generated motion. Repeated return poses reuse the identical selected start-image crops in EX01, EX02, EX03, EX04 and EX05A; the raw AI-generated cards below stay unaltered. EX01 knee bend and EX03 physical-leg reversal are not yet verified.</span></div>
+        <div class="v16-reel-caption"><strong>2 · Historical six-track low-res flipbook snapshot</strong><span id="v16-reel-description">43.7-second November 29 TEST reel from an earlier set of low-resolution choices, not regenerated motion and not the latest Card C / Card J or native frame mapping. Use the current per-exercise links above for decisions.</span></div>
         <video controls playsinline preload="metadata" src="./assets/mark-v16-review/chart1-six-exercise-review-480p-test.mp4" aria-label="Play all six Chart 1 exercise pose-sequence flipbooks in one review video">Your browser cannot play this review MP4. <a href="./assets/mark-v16-review/chart1-six-exercise-review-480p-test.mp4">Open the video directly</a>.</video>
       </div>
-      <h3 id="v16-cards">2 · Every raw exercise card</h3>
-      <p>These are the <strong>original multi-pose sheets</strong>, shown without cropping away any panels. Enlarging a card stays on this same page. The raw return panels may differ even when the captions say "same start." In the <strong>corrected flipbook</strong>, each intended repeated pose uses the exact same selected PNG crop as its start pose. Good individual panels can be mixed across sheets; no complete generated card needs to be perfect.</p>
+      <h3 id="v16-cards">3 · Low-resolution candidate cards and archive</h3>
+      <p>These are the <strong>original complete multi-pose sheets</strong>, kept unchanged for source comparisons. The latest selections (EX01 Card C and EX03 Card J) are linked explicitly; the embedded earlier studies remain below. Whole-card retries and mixed-panel harvesting occur <em>before</em> native image generation. A raw AI card's return panel may differ even when a selected chronological return reuses the exact source PNG.</p>
       <div class="v16-card-list">
         <article class="v16-motion">
-          <div class="v16-motion-head"><h4>01 · Toe touching / small back reach <span class="v16-test">Form QA HOLD</span></h4><p>Intended: overhead → forward fold with <strong>unlocked, slightly bent knees</strong> → same overhead reset → small back reach → same overhead reset. <strong>The raw fold currently looks too straight-legged.</strong> Repeat images in the corrected flipbook are the exact selected start crop; the raw T03/T05 panels remain as generated.</p></div>
-          <figure><button class="v16-view-btn" type="button" data-image="./assets/mark-v16-review/01-toe-touch.webp" data-title="01 · Toe touching · all five phases"><img loading="lazy" src="./assets/mark-v16-review/01-toe-touch.webp" alt="Full five-pose Mark v1.6 toe-touch and return card"></button><figcaption>All five raw phases · forward-fold soft-knee correction pending; do not promote</figcaption></figure>
+          <div class="v16-motion-head"><h4>01 · Toe touching / small back reach <span class="v16-test">Current Card C · TEST</span></h4><p>Selected <a href="https://drive.google.com/file/d/1NWA4RrzOFhjtmlzArGw_7PPGDkIUHn_P/view" target="_blank" rel="noopener">Card C</a> shows the chosen five-slot soft-knee sequence. Exact-return slots T03/T05 reuse T01. The embedded sheet below is an <strong>older study</strong> with too-straight knees, kept for comparison. <a href="https://drive.google.com/file/d/1rt9XS9piWmxl_QDblgD0gQjhIDlkWsNS/view" target="_blank" rel="noopener">Current 480p selection flipbook</a>.</p></div>
+          <figure><a href="https://drive.google.com/file/d/1NWA4RrzOFhjtmlzArGw_7PPGDkIUHn_P/view" target="_blank" rel="noopener"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1NWA4RrzOFhjtmlzArGw_7PPGDkIUHn_P&sz=w1100" alt="Selected EX01 low-resolution complete five-pose Card C"></a><figcaption>Current Card C · complete low-resolution five-phase selection · owner review of native singles still separate</figcaption></figure>
+          <details><summary>Earlier raw EX01 study (straight-knee concern)</summary><figure><button class="v16-view-btn" type="button" data-image="./assets/mark-v16-review/01-toe-touch.webp" data-title="01 · Earlier five-phase study"><img loading="lazy" src="./assets/mark-v16-review/01-toe-touch.webp" alt="Historical raw toe-touch card with straight-knee concern"></button><figcaption>Historical study only · not the selected Card C</figcaption></figure></details>
         </article>
         <article class="v16-motion">
           <div class="v16-motion-head"><h4>02 · Partial straight-leg sit-up <span class="v16-test">Selection test</span></h4><p>Flat straight legs → slight curl → shoulders lifted → return to the same flat start. Keep the clear side camera. The flipbook repeats the selected S01 crop for S04 rather than using the raw sheet's independently drawn return.</p></div>
           <figure><button class="v16-view-btn" type="button" data-image="./assets/mark-v16-review/02-partial-situp.webp" data-title="02 · Partial sit-up · four phases"><img loading="lazy" src="./assets/mark-v16-review/02-partial-situp.webp" alt="Four-pose Mark v1.6 partial sit-up card with straight legs"></button><figcaption>Four phases · head and shoulders lift, feet remain grounded</figcaption></figure>
         </article>
         <article class="v16-motion v16-motion-wide">
-          <div class="v16-motion-head"><h4>03 · Alternating prone leg raise <span class="v16-test">Anatomy QA HOLD</span></h4><p>Both down → one physical leg lifted → both down → the <em>other</em> physical leg lifted → both down. Multiple low-res sheets intentionally reverse which leg goes first. The flipbook reuses the identical L01 crop for L03/L05. <strong>No card yet proves the opposite anatomical leg lifts.</strong></p></div>
+          <div class="v16-motion-head"><h4>03 · Alternating prone leg raise <span class="v16-test">Card J · owner-verified</span></h4><p><strong>Charles verified the low-resolution Card J.</strong> Preserve its 90° side view, Mark's head to screen right, and five slots L01 rest → L02 near leg → L03 exact rest → L04 far leg → L05 exact rest. Native L02/L04 high-res singles are now rendered as <strong>review candidates</strong>; their physical leg ownership and motion continuity still need native QA. <a href="https://drive.google.com/file/d/1gAopyfuOBGL03cSRh7KT44CmHCY8DQtr/view" target="_blank" rel="noopener">Native 480p sequence</a>.</p></div>
+          <figure><a href="https://drive.google.com/file/d/1lF8gN2Gmb3Wn1DYUBq1H73ZMhHp_0GxH/view" target="_blank" rel="noopener"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1lF8gN2Gmb3Wn1DYUBq1H73ZMhHp_0GxH&sz=w1400" alt="Owner-verified EX03 complete five-slot low-resolution Card J side camera"></a><figcaption>Latest owner-verified Card J · full five-slot side-view source · <a href="https://drive.google.com/file/d/1H454HETE3gFIrvbwgoo4OpadrOtt-zEX/view" target="_blank" rel="noopener">native three-pose contact QA</a></figcaption></figure>
+          <details><summary>Earlier Cards C and D (historical comparisons)</summary>
           <div class="v16-ex03-pairs">
             <figure><button class="v16-view-btn" type="button" data-image="./assets/mark-v16-review/03-alt-leg-c.webp" data-title="03 · Card C · far leg first"><img loading="lazy" src="./assets/mark-v16-review/03-alt-leg-c.webp" alt="Full five-row EX03 Card C with far leg requested first"></button><figcaption>Card C · far/background leg requested first · physical swap not yet proven</figcaption></figure>
             <figure><button class="v16-view-btn" type="button" data-image="./assets/mark-v16-review/03-alt-leg-d.webp" data-title="03 · Card D · near leg first"><img loading="lazy" src="./assets/mark-v16-review/03-alt-leg-d.webp" alt="Full five-row EX03 Card D with near leg requested first"></button><figcaption>Card D · near/foreground leg requested first · physical swap not yet proven</figcaption></figure>
           </div>
+          </details>
           <details><summary>See all four additional EX03 raw card studies</summary>
             <div class="v16-variant-grid">
               <figure><button class="v16-view-btn" type="button" data-image="./assets/mark-v16-review/03-alt-leg-a.webp" data-title="03 · Earlier card A"><img loading="lazy" src="./assets/mark-v16-review/03-alt-leg-a.webp" alt="Earlier alternate-leg-raise five-pose raw selection card"></button><figcaption>Earlier A · likely repeats one physical leg</figcaption></figure>
@@ -211,7 +228,7 @@
           <details><summary>Compare raw scissor card B</summary><figure><button class="v16-view-btn" type="button" data-image="./assets/mark-v16-review/05b-scissors-b.webp" data-title="05B · Raw scissor card B"><img loading="lazy" src="./assets/mark-v16-review/05b-scissors-b.webp" alt="Second raw multi-pose scissor-hop card, opposite leads requested"></button><figcaption>Raw scissor study B · source alternatives</figcaption></figure></details>
         </article>
       </div>
-      <div class="v16-review-foot"><strong>3 · What the current review means.</strong> All six tracks now have raw pose-selection cards. The priority checks are EX01's visibly unlocked knees (the present fold is too straight), EX03's still-unproven opposite anatomical leg, and whether EX04's deepest push-up pose blends naturally into the full motion. The rebuilt flipbook will reuse exact source crops at return positions; the raw generated sheets deliberately remain unchanged for comparison. The existing 11-minute timing and old video edit are retained below. <strong>None of these raw cards is a Flow-generated motion video or owner-approved finished workout.</strong></div>
+      <div class="v16-review-foot"><strong>4 · Current gate.</strong> Low-resolution EX03 Card J is owner-verified; its native raised-leg singles and the other selected native candidate PNGs remain TEST / form and identity review. EX02 S02 still needs a native high-res single. EX05A R04 is a reused native candidate pending direction/transition QA; EX05B reused center-hop phases need motion QA. The existing 11-minute timing and editorial plan are preserved below as historical guidance. <strong>No Flow-generated exercise video, final accepted workout, or project v2 is claimed.</strong></div>
     </div>
   </section>
   <dialog id="v16-image-dialog" aria-label="Expanded raw pose card"><div class="v16-dialog-head"><strong id="v16-dialog-title">Raw exercise card</strong><button type="button" id="v16-dialog-close">Close</button></div><img id="v16-dialog-img" alt="Expanded raw pose card"></dialog>
@@ -270,6 +287,70 @@
   <footer class="footer">Exercise 5 current review: <a href="https://drive.google.com/file/d/18pqyk9VnDPqwiMl08LJBD_AI6vY42CSF/view">one-page four-frame scissor QA sheet</a>, <a href="https://drive.google.com/file/d/1fwnRv0DgvYJjNzEVhvA3ImYpOWUby1uf/view">four-frame 480p static flipbook</a>, <a href="https://drive.google.com/file/d/1_pAFnVJC1xh_P13Wimn-VNi2z25b3WBV/view">five-frame version with center hop</a>, and <a href="https://drive.google.com/file/d/1G31e_sSF1vL8LGkbD18cJI0IVkbiylc4/view">six-frame run flipbook</a>. All are static-still TESTS, not Grok clips. The old S1–S4 scissor sequence is superseded by selected E. The <a href="https://drive.google.com/drive/folders/1KxUN2ZbYkvbgrErBrSUcAnMuhb9f7x3x">EX05 review folder</a> preserves previous attempts; old muscular scissor PNGs are pose guides only. <a href="https://github.com/cwarloe/5BX/blob/main/photo-traveler/chart1-storyboard.html">GitHub source</a> and the Drive HTML copy reflect this review. Reference thumbnails may require Google sign-in. This storyboard is not a finished video or movement-form certification.</footer>
   </details>
 </main>
+<script>
+"use strict";
+// Current Mark v1.6 TEST selection. Keep this separate from the pre-v1.6 film archive below.
+// Each row is [phase, instruction, exact Drive PNG ID (or null for low-res), QA note, status].
+const v16CurrentSequence=[
+ {code:"EX01",name:"Toe touch / small backward reach",card:"1NWA4RrzOFhjtmlzArGw_7PPGDkIUHn_P",cardName:"Selected complete Card C",flip:"1rt9XS9piWmxl_QDblgD0gQjhIDlkWsNS",frames:[
+  ["T01","Arms overhead","1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH","Native start; both shoes planted."],
+  ["T02","Forward fold · softly bent knees","1DRNHOvGFENSdBFuJNj61lWk9vEYNq9jE","Current Card C geometry; review knee softness."],
+  ["T03","Return to exact T01","1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH","Same PNG bytes as T01.","reuse"],
+  ["T04","Small backward reach","1DqPkZbTRQh_58bfjkmKcolVvV0PN3S23","Keep the backward reach modest."],
+  ["T05","Return to exact T01","1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH","Same PNG bytes as T01 and T03.","reuse"]
+ ]},
+ {code:"EX02",name:"Partial straight-leg sit-up",card:"1RJQEC5A9jY6_PnZ913Vn8BiGilZIZ08B",cardName:"Selected four-phase low-res card",flip:"1upNIhG25EqbRj2pMI_selNI44IXV9ZI4",frames:[
+  ["S01","Supine rest","1a532qniijP8dO4wAXRrtbwp5z7rCrmqO","Head and shoulders down; straight legs."],
+  ["S02","Small head-and-shoulder curl",null,"LOW-RES preview of second panel from embedded full card. Native single still missing.","lowres"],
+  ["S03","Upper shoulder lift","1efN4hs6ASEPzoR9Au9TwcN4i9v8IEJ4o","Limited curl, not a full sit-up."],
+  ["S04","Return to exact S01","1a532qniijP8dO4wAXRrtbwp5z7rCrmqO","Same PNG bytes as S01.","reuse"]
+ ]},
+ {code:"EX03",name:"Alternating prone leg raises · 90° side camera",card:"1lF8gN2Gmb3Wn1DYUBq1H73ZMhHp_0GxH",cardName:"Owner-verified full Card J",flip:"1gAopyfuOBGL03cSRh7KT44CmHCY8DQtr",extra:"1H454HETE3gFIrvbwgoo4OpadrOtt-zEX",extraName:"Native three-pose contact QA",frames:[
+  ["L01","Prone rest · both feet down","15ya4bwWV0a1lHQWli1MXKA5ZpAiVuVo5","Head points screen right; approved side-view family."],
+  ["L02","Near physical leg lifted","1saCXXHS9wXtct2_mFhNKWrPvnFH1aPKR","New independent native 2172×724 PNG; leg ownership QA pending."],
+  ["L03","Return to exact L01","15ya4bwWV0a1lHQWli1MXKA5ZpAiVuVo5","Same native PNG as L01.","reuse"],
+  ["L04","Far physical leg lifted","1nv7eDK5EM2WEpYpytJdUHbAyLCjvViOq","New independent native 2172×724 PNG; alternate leg QA pending."],
+  ["L05","Return to exact L01","15ya4bwWV0a1lHQWli1MXKA5ZpAiVuVo5","Same native PNG as L01 and L03.","reuse"]
+ ]},
+ {code:"EX04",name:"Kneeling push-up",card:"1ee9p3PdFsf_VT3jUdfocwK7KYHqcY1XP",cardName:"Selected five-phase low-res card",flip:"1S7o1duUTJLBYr4Md4Z65j8vXViX_fVxS",frames:[
+  ["K01","Top · arms extended","1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt","Knees and hands hold fixed positions."],
+  ["K02","Controlled descent · midway","1fbcU83CZigbhoz0LpvnShO4vLjFBL2Ym","Halfway lowered."],
+  ["K03","Chest near floor · bottom","1678yxZ2UGLAq4U8kfXUNXlUM3_AwpNOu","Review true depth and elbow anatomy."],
+  ["K04","Controlled ascent · midway","1fbcU83CZigbhoz0LpvnShO4vLjFBL2Ym","Reuse K02 native as current transitional test.","reuse"],
+  ["K05","Return to exact K01","1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt","Same native PNG as K01.","reuse"]
+ ]},
+ {code:"EX05A",name:"Low run in place · 75 counted left-foot steps before scissors",card:"1icsyCkbn6h8tqL4xkDkHVgJyekirccau",cardName:"Selected five-phase run card",flip:"1AELHPaKIb5zByx-nBsLvbNedxZ-qoZTB",frames:[
+  ["R01","Compact contact start","11T7KKdY7ekxbnB6normV58MWd_0OQ9ze","Small, steady running-in-place movement."],
+  ["R02","Opposite stepping phase","1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD","Review near/far ownership against adjacent phases."],
+  ["R03","Alternate knee/foot phase","1-CD5FkaxYIjLDExKfPi18H87GywQxODl","Stay within the fixed standing camera."],
+  ["R04","Return stepping phase · candidate reuse","1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD","Reuses R02 as a provisional directional match; moving continuity QA required.","candidate"],
+  ["R05","Return to R01 · then scissor handoff","11T7KKdY7ekxbnB6normV58MWd_0OQ9ze","Same native PNG as R01; 75-step cue controls transition.","reuse"]
+ ]},
+ {code:"EX05B",name:"Ten compact scissor hops · then back to running",card:"122yIdT-OTx7_CsbkkgKREW5_4XmL8jrY",cardName:"Owner-selected E mechanics contact",flip:"1offSnyfHWoJKSdPifCTjx4IGadYy6sH0",frames:[
+  ["C01","#31 · far/background foot leads","1V1SNdwPuh13QkiBMD4IH1_98JCrbptDv","Compact grounded split; current native v1.6 TEST."],
+  ["C02","#05 · center low hop","1DBAXygCclxxyxukoj7DkgUgMLVydX70b","Hop with both feet briefly airborne."],
+  ["C03","#28 · near/foreground foot leads","1ylBwkhSOenVpKgZyqb9a5S2AL8tzXo5f","Physical fore/aft foot lead reverses."],
+  ["C04","#05 · center hop · reuse","1DBAXygCclxxyxukoj7DkgUgMLVydX70b","Same native PNG as C02; opposite-direction motion QA pending.","reuse"],
+  ["C05","#31 · far foot lead · reuse","1V1SNdwPuh13QkiBMD4IH1_98JCrbptDv","Same native PNG as C01; exit returns to EX05A running.","reuse"]
+ ]}
+];
+(function renderV16NativeBoard(){
+ const D=id=>`https://drive.google.com/file/d/${id}/view`;
+ const esc=value=>String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ const groupHtml=v16CurrentSequence.map(group=>{
+  const links=`<a href="${D(group.card)}" target="_blank" rel="noopener">${esc(group.cardName)}</a> · <a href="${D(group.flip)}" target="_blank" rel="noopener">Current 480p still flipbook</a>${group.extra?` · <a href="${D(group.extra)}" target="_blank" rel="noopener">${esc(group.extraName)}</a>`:""}`;
+  const items=group.frames.map(([phase,title,id,note,status])=>{
+   const href=D(id||group.card),pending=status==="lowres";
+   const badge=pending?"LOW-RES TEST · HIGH-RES PENDING":status==="candidate"?"NATIVE REUSE · MOTION QA":status==="reuse"?"NATIVE TEST · EXACT REUSE":group.code==="EX03"?"CARD J VERIFIED · NATIVE TEST":"NATIVE TEST · QA PENDING";
+   const visual=pending?`<span role="img" aria-label="Selected S02 low-resolution second panel" class="lowres-slot" style="background-image:url('./assets/mark-v16-review/02-partial-situp.webp');background-position:33.333% 55%"></span>`:`<img loading="lazy" src="https://drive.google.com/thumbnail?id=${id}&sz=w700" alt="${esc(group.code)} ${esc(phase)}: ${esc(title)}" onerror="this.alt+=' (Drive thumbnail unavailable; open original file)'">`;
+   const idAttr=`v16-${group.code.toLowerCase()}-${phase.toLowerCase()}`;
+   return `<article class="hires-frame" id="${idAttr}"><a class="hires-photo" href="${href}" target="_blank" rel="noopener" aria-label="Open source for ${esc(group.code)} ${esc(phase)}">${visual}<span class="hires-phase">${esc(phase)}</span></a><div class="hires-desc"><strong>${esc(title)}</strong><span class="hires-tag ${pending?"pending":"native"}">${badge}</span><span class="hires-note">${esc(note)}</span><a href="${href}" target="_blank" rel="noopener">Open ${pending?"full low-res card":"exact native PNG"} ↗</a></div></article>`;
+  }).join("");
+  return `<div class="hires-chapter" id="v16-${group.code.toLowerCase()}"><h3>${esc(group.code)} · ${esc(group.name)}</h3><span>${links}</span></div>`+items;
+ }).join("");
+ document.getElementById("v16-native-board").innerHTML=groupHtml;
+})();
+</script>
 <script>
 (()=>{
   const dialog=document.getElementById("v16-image-dialog");
