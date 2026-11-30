@@ -1,0 +1,219 @@
+{
+  "schema": "5bx-chart1-native-flipbook-handoff/v1",
+  "updated": "2026-11-30",
+  "status": "v1.x_TEST_29_slots_all_native_candidates_not_video_approved",
+  "source_of_truth": "photo-traveler/chart1-storyboard.html v16CurrentSequence",
+  "render_method": "tools/preview_chart1_flipbook.py --sequence-file, 854x480, no interpolation",
+  "exercises": {
+    "EX01": {
+      "native_flipbook_drive_id": "1HzQIryWjVrCXNS3iBTfT2WO4MqI4qtKo",
+      "source_csv_drive_id": "1mOXvbCz1QJfvjrvNwTBpeF2fJQ5I8Ibr",
+      "frames": [
+        {
+          "phase": "T01",
+          "drive_id": "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH",
+          "file": "T01_EX01.png",
+          "sha256": "69310d6ccdbd2c7d144751789886cb0c79140aecc80b97383fc532222bfbaecc"
+        },
+        {
+          "phase": "T02",
+          "drive_id": "1eOxq7vw00AKRnQCu7yP4pCsSPV4z-rX-",
+          "file": "EX01_T02_variant_C_RELAXED_REACH_SELECTED_TEST.png",
+          "sha256": "46255af3102ca3a82c9fd86dcecd667d34ed2aa23edc177a8e21c179049cced7"
+        },
+        {
+          "phase": "T03",
+          "drive_id": "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH",
+          "file": "T01_EX01.png",
+          "sha256": "69310d6ccdbd2c7d144751789886cb0c79140aecc80b97383fc532222bfbaecc"
+        },
+        {
+          "phase": "T04",
+          "drive_id": "1DqPkZbTRQh_58bfjkmKcolVvV0PN3S23",
+          "file": "T04_EX01.png",
+          "sha256": "49ae7b57d04f7022c05035447fe59854f1b7e6cf83ff3759943dec54ce4f7721"
+        },
+        {
+          "phase": "T05",
+          "drive_id": "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH",
+          "file": "T01_EX01.png",
+          "sha256": "69310d6ccdbd2c7d144751789886cb0c79140aecc80b97383fc532222bfbaecc"
+        }
+      ]
+    },
+    "EX02": {
+      "native_flipbook_drive_id": "1KtpZyBbeJyTtxLG8T48monqoK8dQp8WN",
+      "source_csv_drive_id": "1SXzRSTvdD0ud98DIyYvt3OxIAT2ptSFn",
+      "frames": [
+        {
+          "phase": "S01",
+          "drive_id": "1a532qniijP8dO4wAXRrtbwp5z7rCrmqO",
+          "file": "EX02_S01.png",
+          "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa"
+        },
+        {
+          "phase": "S02",
+          "drive_id": "1QHsRddcH8x6r12WJjuWPRJYXp6EmlugW",
+          "file": "EX02_S02_small_head_curl_NATIVE_HIGH_RES_TEST.png",
+          "sha256": "af67bf0c11ad65f4f61f79bcc7aa384d7b31199a06cd81bf5d84f44b58871e56"
+        },
+        {
+          "phase": "S03",
+          "drive_id": "1efN4hs6ASEPzoR9Au9TwcN4i9v8IEJ4o",
+          "file": "EX02_S03.png",
+          "sha256": "58f935768f86b0b972c16e91e91706d892a27c15c4e184cd75e8f95f0aa65be2"
+        },
+        {
+          "phase": "S04",
+          "drive_id": "1a532qniijP8dO4wAXRrtbwp5z7rCrmqO",
+          "file": "EX02_S01.png",
+          "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa"
+        }
+      ]
+    },
+    "EX03": {
+      "native_flipbook_drive_id": "1lXGtgxNwnCe6QP0Oz-nnBV1faXPoVQrC",
+      "source_csv_drive_id": "1b48m4RXjEvqXdngB4715FfkMv4a0zQDH",
+      "frames": [
+        {
+          "phase": "L01",
+          "drive_id": "15ya4bwWV0a1lHQWli1MXKA5ZpAiVuVo5",
+          "file": "EX03_L01.png",
+          "sha256": "215405ea3084cbc6f6a6aa8210f740e6054b0e16487d6a1d846fafcbf070f7c1"
+        },
+        {
+          "phase": "L02",
+          "drive_id": "1saCXXHS9wXtct2_mFhNKWrPvnFH1aPKR",
+          "file": "EX03_L02.png",
+          "sha256": "1500bbc6a5a7b541c551fa1283461397a0eb8f68ae250c288fd6d9c139796a45"
+        },
+        {
+          "phase": "L03",
+          "drive_id": "15ya4bwWV0a1lHQWli1MXKA5ZpAiVuVo5",
+          "file": "EX03_L01.png",
+          "sha256": "215405ea3084cbc6f6a6aa8210f740e6054b0e16487d6a1d846fafcbf070f7c1"
+        },
+        {
+          "phase": "L04",
+          "drive_id": "1nv7eDK5EM2WEpYpytJdUHbAyLCjvViOq",
+          "file": "EX03_L04.png",
+          "sha256": "3500d378f5f7ac730b364304623415fdbba25e4056da6fe61e393ac2ccb65ac5"
+        },
+        {
+          "phase": "L05",
+          "drive_id": "15ya4bwWV0a1lHQWli1MXKA5ZpAiVuVo5",
+          "file": "EX03_L01.png",
+          "sha256": "215405ea3084cbc6f6a6aa8210f740e6054b0e16487d6a1d846fafcbf070f7c1"
+        }
+      ]
+    },
+    "EX04": {
+      "native_flipbook_drive_id": "18uQyA6xLpxNbXxL3cS_D8lV6fmwrSm-Y",
+      "source_csv_drive_id": "1aD-2QgoFRFi-lV_O7py8foPsDRSO_HqN",
+      "frames": [
+        {
+          "phase": "K01",
+          "drive_id": "1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt",
+          "file": "EX04_K01.png",
+          "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93"
+        },
+        {
+          "phase": "K02",
+          "drive_id": "1fbcU83CZigbhoz0LpvnShO4vLjFBL2Ym",
+          "file": "EX04_K02.png",
+          "sha256": "e9cc65acdabe9bc26c89f26381059a35b8a5c92137004c62e1b3c89b44f3f29a"
+        },
+        {
+          "phase": "K03",
+          "drive_id": "1678yxZ2UGLAq4U8kfXUNXlUM3_AwpNOu",
+          "file": "EX04_K03.png",
+          "sha256": "04c8a69cfa89415dc3e812144b05c26361bb3db5ee28c6149c0d2e45421c4fa8"
+        },
+        {
+          "phase": "K04",
+          "drive_id": "1fbcU83CZigbhoz0LpvnShO4vLjFBL2Ym",
+          "file": "EX04_K02.png",
+          "sha256": "e9cc65acdabe9bc26c89f26381059a35b8a5c92137004c62e1b3c89b44f3f29a"
+        },
+        {
+          "phase": "K05",
+          "drive_id": "1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt",
+          "file": "EX04_K01.png",
+          "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93"
+        }
+      ]
+    },
+    "EX05A": {
+      "native_flipbook_drive_id": "1_8roLQ6SjX_zW55pbkl_fNrTBXqYb6VS",
+      "source_csv_drive_id": "1JKUsfrBWN5w_70w8jwReP1Hn6KLMUVNq",
+      "frames": [
+        {
+          "phase": "R01",
+          "drive_id": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze",
+          "file": "EX05A_R01.png",
+          "sha256": "c140dd73408ee57231bf1b1c0685ca5ad9906213117797c0a79600db6bbe9392"
+        },
+        {
+          "phase": "R02",
+          "drive_id": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD",
+          "file": "EX05A_R02.png",
+          "sha256": "6bbf90562367694bf82b282aa6f937e3134ff9a1a33b64fcb81a7f7a0b2f2fb8"
+        },
+        {
+          "phase": "R03",
+          "drive_id": "1-CD5FkaxYIjLDExKfPi18H87GywQxODl",
+          "file": "EX05A_R03.png",
+          "sha256": "fd4f4be88c966ce86c6d70d4921da6d49736a5ff549f30da42bb2f93cfa0f98c"
+        },
+        {
+          "phase": "R04",
+          "drive_id": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD",
+          "file": "EX05A_R02.png",
+          "sha256": "6bbf90562367694bf82b282aa6f937e3134ff9a1a33b64fcb81a7f7a0b2f2fb8"
+        },
+        {
+          "phase": "R05",
+          "drive_id": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze",
+          "file": "EX05A_R01.png",
+          "sha256": "c140dd73408ee57231bf1b1c0685ca5ad9906213117797c0a79600db6bbe9392"
+        }
+      ]
+    },
+    "EX05B": {
+      "native_flipbook_drive_id": "1u8IUbfF90azuVLqNvq_kF6XOxD21IuwW",
+      "source_csv_drive_id": "1NP5spZ7-NgrZLfka5sNmve1vHG2LxXcu",
+      "frames": [
+        {
+          "phase": "C01",
+          "drive_id": "1V1SNdwPuh13QkiBMD4IH1_98JCrbptDv",
+          "file": "EX05B_C01.png",
+          "sha256": "b0e1e6482c544ca6e52269fbc1ed4417500132a92e9c4e9756798291e4a5a078"
+        },
+        {
+          "phase": "C02",
+          "drive_id": "1DBAXygCclxxyxukoj7DkgUgMLVydX70b",
+          "file": "EX05B_C02.png",
+          "sha256": "df25b72000f0c982ec71ffff269198e81de092b5a9c72d112f20edcc7ee3269c"
+        },
+        {
+          "phase": "C03",
+          "drive_id": "1ylBwkhSOenVpKgZyqb9a5S2AL8tzXo5f",
+          "file": "EX05B_C03.png",
+          "sha256": "c48e379f3b079f9b0ef191ee4a14f52c8a387409391f4cfafe844fb2370e73d4"
+        },
+        {
+          "phase": "C04",
+          "drive_id": "1DBAXygCclxxyxukoj7DkgUgMLVydX70b",
+          "file": "EX05B_C02.png",
+          "sha256": "df25b72000f0c982ec71ffff269198e81de092b5a9c72d112f20edcc7ee3269c"
+        },
+        {
+          "phase": "C05",
+          "drive_id": "1V1SNdwPuh13QkiBMD4IH1_98JCrbptDv",
+          "file": "EX05B_C01.png",
+          "sha256": "b0e1e6482c544ca6e52269fbc1ed4417500132a92e9c4e9756798291e4a5a078"
+        }
+      ]
+    }
+  }
+}
