@@ -1,7 +1,7 @@
 # Mark v1.6 / Look 1 Light Grey: current reference handoff
 
-**Date:** 2026-11-29 (America/Denver)  
-**Stage:** Official **Mark character version 1.6** (Charles, 2026-11-29), within the **5BX project v1.x TEST** stage. "Revision 7" is the historical internal nine-card asset filename, not the Mark version or a project v2 release.  
+**Date:** 2026-11-29 (America/Denver)
+**Stage:** Official **Mark character version 1.6** (Charles, 2026-11-29), within the **5BX project v1.x TEST** stage. "Revision 7" is the historical internal nine-card asset filename, not the Mark version or a project v2 release.
 **Scope:** Reference images and form QA only. No generated exercise video was tested or accepted in this change.
 
 ## Owner review and result
