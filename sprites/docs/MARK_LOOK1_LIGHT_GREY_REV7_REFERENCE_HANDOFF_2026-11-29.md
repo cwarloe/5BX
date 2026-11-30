@@ -1,18 +1,18 @@
-# Mark Look 1 / Light Grey: reference-card revision 7 handoff
+# Mark v1.6 / Look 1 Light Grey: current reference handoff
 
 **Date:** 2026-11-29 (America/Denver)  
-**Stage:** 5BX project v1.x TEST. "Revision 7" describes this independent nine-card artwork series, **not** a project release or Mark v1.7 identity designation.  
+**Stage:** Official **Mark character version 1.6** (Charles, 2026-11-29), within the **5BX project v1.x TEST** stage. "Revision 7" is the historical internal nine-card asset filename, not the Mark version or a project v2 release.  
 **Scope:** Reference images and form QA only. No generated exercise video was tested or accepted in this change.
 
 ## Owner review and result
 
 Charles preferred the bright medium-blue tank, light neutral-grey coaches' shorts, and blue mesh shoes with yellow lace locks. He requested the four-panel face/footwear detail and corrected the nine-card exercise 2 panel: **PARTIAL SIT-UP with both legs straight**, not a bent-knee crunch. He also corrected the anatomical logo side: the small embroidered italic CFC belongs to Mark's **wearer's left-front shorts hem**, so it must be **invisible** from a right-side camera.
 
-The four-panel close-up card and revised nine-card were visually inspected. Frames 1–5 and 7–9 were copied unchanged from the previous card revision. The new partial sit-up start and small-lift companion were generated from the prior Look 1 front/portrait and bent-knee reference, then both had the incorrect near-side CFC removed. Both corrected frames show straight legs, heels grounded, and matched blue shoes.
+The four-panel close-up card and revised nine-card were visually inspected. Charles then explicitly named this selected character appearance **Mark v1.6** and requested the current hi-res PNGs and both reference cards be committed in Git so a clone is self-contained. Frames 1–5 and 7–9 were copied unchanged from the previous card revision. The new partial sit-up start and small-lift companion were generated from the prior Look 1 front/portrait and bent-knee reference, then both had the incorrect near-side CFC removed. Both corrected frames show straight legs, heels grounded, and matched blue shoes.
 
 ## Reusable files and verified SHA-256
 
-These assets are stored as owner-accessible ChatGPT Library files in the 5BX Workout Videos folder. The original PNGs and the complete ZIP are available independently of this Git commit.
+The exact original PNGs and full ZIP remain in owner-accessible ChatGPT Library for archive. The **current individual high-resolution PNGs plus the two review cards are also checked in directly at [photo-traveler/reference/mark-v1.6/](../../photo-traveler/reference/mark-v1.6/README.md)**. The Git cards use visually equivalent standard 8-bit PNG encoding to reduce repository size; their Git SHA-256 differs from the archival cards below. Source pose PNGs are unchanged. No Git LFS is needed to inspect or use the current references.
 
 | Artifact | Library link | SHA-256 |
 | --- | --- | --- |
@@ -26,6 +26,13 @@ Inside the ZIP:
 - Each individual pose and four exact close-up crops; all reference-card montages assembled without regenerating the figures.
 - Previous independent package: [revision 6 ZIP](https://chatgpt.com/library?file_id=libfile_b553925c02d88191a2afa98951c393d0&account_id=personal). It retains the superseded bent-knee #6 frame for diagnostic history.
 
+## Current browsable images in the repository
+
+- [Nine-pose reference](../../photo-traveler/reference/mark-v1.6/00_nine_pose_reference.png)
+- [Four-panel face, hair and shoe close-up](../../photo-traveler/reference/mark-v1.6/00_four_panel_detail.png)
+- [Straight-leg partial sit-up START](../../photo-traveler/reference/mark-v1.6/06_partial_situp_start.png) and [small UPPER lift](../../photo-traveler/reference/mark-v1.6/06_partial_situp_small_lift_companion.png)
+- [README with all individual pose links](../../photo-traveler/reference/mark-v1.6/README.md)
+
 ## Identity, outfit and anatomy lock
 
 1. Mark looks 12–13: soft middle-school face and untoned body, short sides and slightly messy mostly straight brown hair, no ringlets, perms, shaved fade, facial hair or adult jawline.
@@ -37,8 +44,8 @@ Inside the ZIP:
 
 ## Production compatibility and honest status
 
-**Important:** Existing AGENTS.md, VERSIONING.md and the Chart 1 native-source manifest still designate **Mark v1.5G** (charcoal shorts and grey/yellow shoes) as the approved *mandatory* production identity input. This Look 1 light-grey/blue-shoe reference is a separate, later owner-reviewed appearance set. Its generation used its own previous-revision reference anchors, **not** the pinned v1.5G Drive master. Do not silently replace v1.5G or the Chart 1 EX01–EX05 inputs based on this document alone.
+**Important:** Existing AGENTS.md, VERSIONING.md and the Chart 1 native-source manifest still designate **Mark v1.5G** (charcoal shorts and grey/yellow shoes) as the approved *mandatory* production identity input. Charles now names the Look 1 light-grey/blue-shoe reference **Mark v1.6**, the current visual appearance. That does not automatically synchronize old production-control files. Its generation used its own previous-revision reference anchors, **not** the pinned v1.5G Drive master. Do not silently replace v1.5G or the Chart 1 EX01–EX05 inputs based on this document alone.
 
-Before using these pixels in paid Flow/Grok video generation, reconcile Charles's latest clothing/identity preference with the current v1.5G production lock. Pin exact Drive file IDs and hashes, update the Drive traveler, master/traveler/manifest and storyboard together, and run the existing preflight. The source PNGs above have not been added to Drive by this Git change. A PR merge is documentation integration, **not** video acceptance or a new project version.
+Before using these pixels in paid Flow/Grok video generation, reconcile Charles's latest clothing/identity preference with the current v1.5G production lock. Pin exact Drive file IDs and hashes, update the Drive traveler, master/traveler/manifest and storyboard together, and run the existing preflight. The current source PNGs and cards are committed directly in Git as requested. They have **not** been uploaded to Drive by this Git change. A merge is image-source integration, **not** video acceptance or project v2.
 
 Prompt and edit history is in [the companion EX02 prompt and QA record](MARK_LOOK1_LIGHT_GREY_REV7_EX02_PROMPT_QA_2026-11-29.md).
