@@ -228,7 +228,6 @@
     "pending": [
       "Regenerate or explicitly verify exercise-specific native keyframes against Mark v1.6, preserving approved movement mechanics",
       "Update 11-minute storyboard and per-exercise QA links together with chosen high-res v1.6 frames",
-      "Resolve Flow organization: archive historical material separately, new active project for Mark v1.6, no deletions",
       "EX03 leg alternation in full resolution",
       "EX05A loop joins 31-32 and 34-29",
       "run-scissor transitions",
@@ -246,7 +245,7 @@
     "mark_v16_active_source_selected": true,
     "current_exercise_pose_packet_v16_ready": false,
     "paid_video_generation_allowed": false,
-    "block_reason": "Existing EX01–EX05 video frame IDs are pre-Mark v1.6 and must be individually regenerated/verified with the new master before paying for motion. Flow project/library separation not yet verified."
+    "block_reason": "Historical EX01–EX05 native frame IDs are pre-Mark v1.6; new exercise-specific stills and film storyboard/QA must be verified before paid motion. Flow current/archives are now separated."
   },
   "identity_supplemental_floor_references": {
     "scope": "Current Mark v1.6 floor/source identity; not a motion-accepted keyframe packet",
@@ -360,5 +359,36 @@
       "use": "EX03 and EX04 prone/low face, neck, shoulders, camera and age drift QA"
     },
     "input_rule": "Always attach approved v1.5G master AND white exercise pose to generation. Add relevant floor supplemental where reference capacity permits; if no slot, compare independently during QA or prepare a deterministic combined white reference. Never replace master."
+  },
+  "flow_workspace": {
+    "current": {
+      "project_id": "7da16cfe-a3ea-4c54-b428-f831c73e6357",
+      "url": "https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357",
+      "title": "5BX Chart 1 — Mark v1.6 — CURRENT",
+      "collections": [
+        "00 — Mark 1.6 Identity & Sources",
+        "01 — Toe Touch",
+        "02 — Partial Sit-up",
+        "03 — Alternating Leg Raise",
+        "04 — Knee Push-up",
+        "05A — Run in Place",
+        "05B — Scissor Step",
+        "90 — QA & Rejected Tests"
+      ],
+      "import_status": "EMPTY_NEW_PROJECT; source PNGs remain in Drive and GitHub until deliberate upload"
+    },
+    "history": [
+      {
+        "project_id": "21f1691f-1259-4af7-9061-61f0c5c47e23",
+        "url": "https://flow.google.com/project/21f1691f-1259-4af7-9061-61f0c5c47e23",
+        "title": "5BX Chart 1 — ARCHIVE (Pre-Mark 1.6 Experiments)"
+      },
+      {
+        "project_id": "4fe6e628-049a-454a-ad60-5afd49a7ecf9",
+        "url": "https://flow.google.com/project/4fe6e628-049a-454a-ad60-5afd49a7ecf9",
+        "title": "5BX — ARCHIVE Early Flow Pose Tests (Nov 24)"
+      }
+    ],
+    "preservation": "Projects renamed and a new empty active workspace created; no videos or images moved, copied or deleted. Older links remain valid."
   }
 }
