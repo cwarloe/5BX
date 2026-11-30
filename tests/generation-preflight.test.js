@@ -87,8 +87,18 @@ try {
   };
   delete cardPlan.phase;
   fs.writeFileSync(planPath,JSON.stringify(cardPlan));
-  const cardPass=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  const cardReceiptPath=path.join(dir,'source-card-receipt.json');
+  const cardPass=cp.spawnSync(process.execPath,[script,'--plan',planPath,'--receipt',cardReceiptPath],{encoding:'utf8'});
   assert.equal(cardPass.status,0,cardPass.stdout);
+  fs.writeFileSync(planPath,JSON.stringify({...validStill,
+    supplemental_candidate:{...support,parent_receipt:cardReceiptPath}}));
+  const cardToStill=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(cardToStill.status,0,'Same-exercise low-res card may guide a native still: '+cardToStill.stdout);
+  fs.writeFileSync(planPath,JSON.stringify({...validStill,
+    exercise:'01_toe_touch',supplemental_candidate:{...support,parent_receipt:cardReceiptPath}}));
+  const wrongExerciseCard=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(wrongExerciseCard.status,1,'Another exercise card must not guide a native still');
+  assert.match(wrongExerciseCard.stdout,/same-exercise v1.6 PASS provenance/);
   const missingReturn={...cardPlan,card_slots:['L01','L02','L04','L05']};
   fs.writeFileSync(planPath,JSON.stringify(missingReturn));
   const missingReturnBlock=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
