@@ -1,7 +1,7 @@
-# Mark Look 1 rev 7: EX02 partial sit-up generation and QA
+# Mark v1.6 (Look 1 asset revision 7): EX02 partial sit-up generation and QA
 
 **Date:** 2026-11-29 America/Denver. **Stage:** project v1.x TEST only.
-This log preserves the exact image-model instructions used for the corrective independent EX02 start/upper pose pair. It is not the current v1.5G production-input manifest.
+This log preserves the exact image-model instructions used for the corrective independent EX02 start/upper pose pair, now part of the official Mark v1.6 current reference set. It is not the current v1.5G production-input manifest.
 
 ## Inputs
 
@@ -52,4 +52,4 @@ The new card is composed from exact standalone output images. Corrected #6 conta
 
 **Accepted for reference-card update after the owner's explicit form and logo corrections, not yet accepted as generated motion.** The LIFT frame is a rough upper-limit guide. The video must keep legs straight and show only a modest upper-body movement. Additional age drift and shoe matching need comparison with the selected identity master in any video.
 
-See [revision-7 handoff](MARK_LOOK1_LIGHT_GREY_REV7_REFERENCE_HANDOFF_2026-11-29.md).
+See [Mark v1.6 handoff](MARK_LOOK1_LIGHT_GREY_REV7_REFERENCE_HANDOFF_2026-11-29.md).
