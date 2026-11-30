@@ -243,9 +243,11 @@
     },
     "mark_v16_identity_sources_uploaded": true,
     "mark_v16_active_source_selected": true,
+    "owner_authorized_mark_v16_pose_development": true,
+    "mark_v16_pose_development_hold": false,
     "current_exercise_pose_packet_v16_ready": false,
     "paid_video_generation_allowed": false,
-    "block_reason": "Historical EX01–EX05 native frame IDs are pre-Mark v1.6; new exercise-specific stills and film storyboard/QA must be verified before paid motion. Flow current/archives are now separated."
+    "block_reason": "Owner cleared the Mark v1.6 production-development hold on 2026-11-29. New pose stills may be generated and reviewed now. The separate video-input gate stays pending until refreshed v1.6 pose files replace historical pre-v1.6 frames and the owner performs the planned bulk Flow upload."
   },
   "identity_supplemental_floor_references": {
     "scope": "Current Mark v1.6 floor/source identity; not a motion-accepted keyframe packet",
