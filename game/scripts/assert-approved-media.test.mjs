@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { execFileSync, spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { mkdtemp, mkdir, writeFile, symlink, rm } from "node:fs/promises";
+import { mkdtemp, mkdir, readFile, writeFile, symlink, rm } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -67,7 +67,7 @@ test("historical site reference is allowed only for its exact pinned path and by
     "UNAPPROVED_VIDEO_MEDIA", "historical site exception cannot admit app footage");
   await writeFile(file, Buffer.concat([fakeMp4, Buffer.from("modified")]));
   assert.equal((await inspectPublicMedia({ siteRoots: [root], exceptions }))[0].reason,
-    "HISTORICAL_REFERENCE_BYTES_CHANGED");
+    "APPROVED_MEDIA_BYTES_CHANGED");
 });
 
 test("an unrelated public video is rejected even with historical exception present", async () => {
@@ -122,6 +122,34 @@ test("tracked Pages source allows only an exact synthetic historical reference",
   execFileSync("git", ["add", "--", "new-direct.mp4"], { cwd: root });
   assert.equal((await inspectPublicMedia({ siteSources: [root], exceptions }))[0].reason,
     "UNAPPROVED_VIDEO_MEDIA");
+});
+
+test("real owner-approved v1.6 TEST reel is exact-byte allowed on the public site only", async () => {
+  const root = path.resolve(fileURLToPath(new URL("../..", import.meta.url)));
+  assert.deepEqual(await inspectPublicMedia({ siteSources: [root] }), []);
+  const real = path.join(root, "photo-traveler/assets/mark-v16-review/chart1-six-exercise-review-480p-test.mp4");
+  const fixtureRoot = await fixture();
+  const approvedPath = "photo-traveler/assets/mark-v16-review/chart1-six-exercise-review-480p-test.mp4";
+  const copy = path.join(fixtureRoot, approvedPath);
+  await mkdir(path.dirname(copy), { recursive: true });
+  const approvedBytes = await readFile(real);
+  await writeFile(copy, approvedBytes);
+  assert.deepEqual(await inspectPublicMedia({ siteRoots: [fixtureRoot] }), []);
+  assert.equal((await inspectPublicMedia({ appRoots: [fixtureRoot] }))[0].reason, "UNAPPROVED_VIDEO_MEDIA");
+  await writeFile(copy, Buffer.concat([approvedBytes, Buffer.from("tamper")]));
+  assert.equal((await inspectPublicMedia({ siteRoots: [fixtureRoot] }))[0].reason, "APPROVED_MEDIA_BYTES_CHANGED");
+});
+
+test("newer native reel excluded from Pages source is still forbidden in a Pages artifact", async () => {
+  const root = await fixture();
+  execFileSync("git", ["init", "-q"], { cwd: root });
+  const relative = "photo-traveler/assets/mark-v16-review/chart1-six-native-current-480p-test.mp4";
+  const file = path.join(root, relative);
+  await mkdir(path.dirname(file), { recursive: true });
+  await writeFile(file, fakeMp4);
+  execFileSync("git", ["add", "--", relative], { cwd: root });
+  assert.deepEqual(await inspectPublicMedia({ siteSources: [root] }), []);
+  assert.equal((await inspectPublicMedia({ siteRoots: [root] }))[0].reason, "UNAPPROVED_VIDEO_MEDIA");
 });
 
 test("CLI HOLD omits the sensitive filename from reports", async () => {

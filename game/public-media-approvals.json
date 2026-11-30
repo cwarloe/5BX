@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "approvals": [
+    {
+      "path": "video/design/explorations/animation-abc-test.mp4",
+      "sha256": "36234e23fcbb5f9aa63b59bf8ed6b922c6bc0e246305941302015cad75374dbe",
+      "classification": "HISTORICAL_REFERENCE",
+      "destination": "5BX_GITHUB_PAGES",
+      "owner_approval": "Existing byte-pinned historical animation exception"
+    },
+    {
+      "path": "photo-traveler/assets/mark-v16-review/chart1-six-exercise-review-480p-test.mp4",
+      "sha256": "34567601144903643c11b8bc94763c7e42f39269f4757aba42f11a58ab9cf69c",
+      "classification": "TEST_ONLY",
+      "destination": "5BX_GITHUB_PAGES",
+      "owner_approval": "Charles Warloe explicitly approved this exact 480p TEST reel for the public 5BX review webpage on 2026-11-30 in the 5BX ChatGPT project; not finished-video acceptance"
+    }
+  ]
+}

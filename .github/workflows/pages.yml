@@ -44,12 +44,12 @@ jobs:
           mkdir _site
           rsync -a ./ _site/ \
             --exclude .git --exclude .github --exclude _site \
+            --exclude-from=game/pages-media-excludes.txt \
             --exclude node_modules --exclude game --exclude specs
           cp -r game/dist-pages _site/game
 
-      # The historical site reference is hash-pinned. No new photographic MP4
-      # may be deployed until Charles approves an exact asset and a trusted
-      # delivery-verification path is implemented.
+      # Only exact owner-authorized video bytes may enter the public artifact.
+      # The newer native-source reel remains review-only and is excluded above.
       - name: Reject unapproved public video media before upload
         run: node game/scripts/assert-approved-media.mjs --site-root _site
 
@@ -66,3 +66,5 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify the exact approved video bytes served by Pages
+        run: node game/scripts/verify-served-public-media.mjs --base-url "${{ steps.deployment.outputs.page_url }}"

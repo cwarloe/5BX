@@ -1,0 +1,3 @@
+# Source assets under these exact paths are not copied into public GitHub Pages.
+# This is NOT publication approval; the Pages artifact is still scanned.
+photo-traveler/assets/mark-v16-review/chart1-six-native-current-480p-test.mp4

@@ -1,13 +1,13 @@
 /**
- * Fail-closed build gate for video files while the photographic registry is empty.
+ * Fail-closed build gate for public video files.
  *
- * No photographic clip has an authenticated owner approval. This gate therefore
- * allows NO new public video. The sole exception is a byte-pinned historical
- * animation reference already shipped at the site root (not player footage).
+ * Only exact, owner-authorized site video paths and SHA-256 bytes in the
+ * code-owned approval registry may be deployed. One v1.6 still-frame TEST reel
+ * is permitted for review; it is not an accepted exercise or owner-ready clip.
  *
- * The exception is code-owned, never supplied by CLI or environment. A future
- * owner-approved photographic media delivery must replace this deny-by-default
- * policy with authenticated exact-version and served-byte verification.
+ * The registry cannot be supplied by CLI or environment. Pages also verifies
+ * the served bytes after deployment. New media needs a separate exact owner
+ * approval; a passing byte check never changes an exercise's QA state.
  *
  * Example from repo root after `npm run pages`:
  *   node game/scripts/assert-approved-media.mjs \
@@ -17,12 +17,13 @@
  */
 
 import { execFile } from "node:child_process";
-import { constants } from "node:fs";
+import { constants, readFileSync } from "node:fs";
 import { lstat, open, opendir } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
+import { SITE_MEDIA_APPROVALS } from "./public-media-approvals.mjs";
 
 const execFileAsync = promisify(execFile);
 const VIDEO_EXTENSIONS = new Set([
@@ -33,10 +34,17 @@ const VIDEO_EXTENSIONS = new Set([
 const SKIP_FROM_PAGES_SOURCE = new Set([
   ".git", ".github", "_site", "node_modules", "game", "specs",
 ]);
-const HISTORICAL_SITE_EXCEPTION = Object.freeze({
-  "video/design/explorations/animation-abc-test.mp4":
-    "36234e23fcbb5f9aa63b59bf8ed6b922c6bc0e246305941302015cad75374dbe",
-});
+// Keep this source scan in lockstep with the rsync exclusion list used by Pages.
+// Exclusions are NOT allowed in the final --site-root artifact scan.
+const EXCLUDED_FROM_PAGES_SOURCE = new Set(readFileSync(
+  new URL("../pages-media-excludes.txt", import.meta.url), "utf8",
+).split(/\r?\n/).map((line) => line.trim()).filter((line) => line && !line.startsWith("#")));
+for (const entry of EXCLUDED_FROM_PAGES_SOURCE) {
+  if (!/^[a-zA-Z0-9_./-]+$/.test(entry) || entry.startsWith("/") ||
+    entry.split("/").some((piece) => !piece || piece === "." || piece === "..")) {
+    throw new Error("invalid Pages build-excluded media path");
+  }
+}
 
 export class PublicMediaGateError extends Error {}
 
@@ -76,7 +84,7 @@ async function inspectFile(file, filename, relativeName, locationIndex, mode, ex
         position += count;
       }
       if (hash.digest("hex") === exceptions[relativeName]) return [];
-      return [hold("HISTORICAL_REFERENCE_BYTES_CHANGED", locationIndex)];
+      return [hold("APPROVED_MEDIA_BYTES_CHANGED", locationIndex)];
     }
     return [hold("UNAPPROVED_VIDEO_MEDIA", locationIndex)];
   } finally {
@@ -119,6 +127,7 @@ async function scanTrackedSiteSource(root, exceptions, locationIndex) {
   const findings = [];
   for (const relativeName of stdout.split("\0").filter(Boolean).sort()) {
     if (SKIP_FROM_PAGES_SOURCE.has(relativeName.split("/")[0])) continue;
+    if (EXCLUDED_FROM_PAGES_SOURCE.has(relativeName)) continue;
     const absolute = path.join(root, relativeName);
     const st = await lstat(absolute);
     if (st.isSymbolicLink()) {
@@ -133,7 +142,7 @@ async function scanTrackedSiteSource(root, exceptions, locationIndex) {
 }
 
 /** Purely technical evidence gate. PASS is never photographic owner approval. */
-export async function inspectPublicMedia({ appRoots = [], siteRoots = [], siteSources = [], exceptions = HISTORICAL_SITE_EXCEPTION } = {}) {
+export async function inspectPublicMedia({ appRoots = [], siteRoots = [], siteSources = [], exceptions = SITE_MEDIA_APPROVALS } = {}) {
   if (![appRoots, siteRoots, siteSources].every(Array.isArray) ||
       appRoots.length + siteRoots.length + siteSources.length === 0) {
     throw new PublicMediaGateError("at least one public output or site source root is required");
