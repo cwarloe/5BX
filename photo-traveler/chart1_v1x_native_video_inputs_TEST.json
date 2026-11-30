@@ -19,7 +19,8 @@
     "Use clean white exercise-specific pose/reference; older pre-v1.6 frames are FORM HISTORY only and are not current identity inputs",
     "Keep wearer-left-front CFC, blue slanted pocket-opening stripe, matching blue shoes with yellow lace locks, youthful ordinary middle-school proportions",
     "No outdoor track/gym or old video actor input",
-    "No project v2 label until owner accepts new workout video on YouTube"
+    "No project v2 label until owner accepts new workout video on YouTube",
+    "All charts use only Mark v1.6. Legacy pre-v1.6 image IDs, names and settings are preserved in the archive file, never live generation inputs."
   ],
   "storyboard": "https://cwarloe.github.io/5BX/photo-traveler/chart1-storyboard.html",
   "traveler": "https://drive.google.com/file/d/1sD75o09rmUlNDMB11AbnP9AaPde9OViS/view",
@@ -60,31 +61,7 @@
       ],
       "native_flipbook_drive_id": "1HzQIryWjVrCXNS3iBTfT2WO4MqI4qtKo",
       "stored_frames_identity": "MARK_v1.6_NATIVE_HIGH_RES_TEST",
-      "requires_v16_frame_refresh": false,
-      "historical_pre_v16": {
-        "frames": [
-          {
-            "phase": "P01 overhead",
-            "id": "1-M7F0g_gFv_GiA37ozr2UyIT14lZ2NWm"
-          },
-          {
-            "phase": "P02 fold",
-            "id": "1SeSuwo_gkd5O6IOI5ng97ipPknynRJeI"
-          },
-          {
-            "phase": "P03 return overhead",
-            "id": "16spoowyVttDSz6CBg2gRGJvm0UU2-wBf",
-            "note": "byte-identical copy of P01"
-          },
-          {
-            "phase": "P04 slight backward bend",
-            "id": "1rQaBmS_J2Bpq8J9AoYTQ08obH2LpG_WP"
-          }
-        ],
-        "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
-        "requires_v16_frame_refresh": true,
-        "status_before_v16_promotion": "v1.x TEST | native images available | motion QA required"
-      }
+      "requires_v16_frame_refresh": false
     },
     "02_partial_situp": {
       "status": "v1.x TEST | Mark v1.6 native frames | owner-reviewed 2026-11-30 | video motion QA pending",
@@ -116,32 +93,7 @@
       ],
       "native_flipbook_drive_id": "1KtpZyBbeJyTtxLG8T48monqoK8dQp8WN",
       "stored_frames_identity": "MARK_v1.6_NATIVE_HIGH_RES_TEST",
-      "requires_v16_frame_refresh": false,
-      "historical_pre_v16": {
-        "frames": [
-          {
-            "phase": "P01 lie down",
-            "id": "1YeAE1sxYJIV8IlY8m4zjtRxBpotoL-4f"
-          },
-          {
-            "phase": "P02 modest lift",
-            "id": "1PfidzLSFtfR2uN8nO9WyZW0aPMsA322z",
-            "note": "preferred lace-lock ALT A"
-          },
-          {
-            "phase": "P03 hold",
-            "id": "1OsWP-iUZlpC8IEaNX_tjG4xd3DBCXOY1"
-          },
-          {
-            "phase": "P04 lower",
-            "id": "1YeAE1sxYJIV8IlY8m4zjtRxBpotoL-4f",
-            "note": "exact P01 reuse"
-          }
-        ],
-        "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
-        "requires_v16_frame_refresh": true,
-        "status_before_v16_promotion": "v1.x TEST | native images available | age/shoulder QA required"
-      }
+      "requires_v16_frame_refresh": false
     },
     "03_alternate_prone_leg_raise": {
       "status": "v1.x TEST | Mark v1.6 native frames | owner-reviewed 2026-11-30 | video motion QA pending",
@@ -179,30 +131,7 @@
       ],
       "native_flipbook_drive_id": "1lXGtgxNwnCe6QP0Oz-nnBV1faXPoVQrC",
       "stored_frames_identity": "MARK_v1.6_NATIVE_HIGH_RES_TEST",
-      "requires_v16_frame_refresh": false,
-      "historical_pre_v16": {
-        "frames": [
-          {
-            "phase": "P01 low",
-            "id": "1aJgSUY5FEJ1p12Uuu81tXVPPvPEv6dyM"
-          },
-          {
-            "phase": "P02 first leg raised",
-            "id": "19rVd7wDdiWUiItAhrBy7uKt8T3giBmxz"
-          },
-          {
-            "phase": "P03 both low bridge",
-            "id": "15HpJcFrQyETM6-qfFIvmRpE5bxG0I8My"
-          },
-          {
-            "phase": "P04 other leg raised",
-            "id": "1oPXSYuCQ4BSweLr0ERoKSLjl8NnCWfLQ"
-          }
-        ],
-        "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
-        "requires_v16_frame_refresh": true,
-        "status_before_v16_promotion": "v1.x TEST | native images available | subtle left-right leg QA required"
-      }
+      "requires_v16_frame_refresh": false
     },
     "04_kneeling_pushup": {
       "status": "v1.x TEST | Mark v1.6 native frames | owner-reviewed 2026-11-30 | video motion QA pending",
@@ -240,31 +169,7 @@
       ],
       "native_flipbook_drive_id": "18uQyA6xLpxNbXxL3cS_D8lV6fmwrSm-Y",
       "stored_frames_identity": "MARK_v1.6_NATIVE_HIGH_RES_TEST",
-      "requires_v16_frame_refresh": false,
-      "historical_pre_v16": {
-        "frames": [
-          {
-            "phase": "P01 low",
-            "id": "1hrWYXnSJoWynyaXiysGGiJEjKbDqck62"
-          },
-          {
-            "phase": "P02 high",
-            "id": "15nbYpYJ3EkyczUQoiZBnZQsvd7LWsVeK"
-          },
-          {
-            "phase": "P03 middle",
-            "id": "1ciJTxw_GNBMwAnxlOy1if0Ft-zFILBaZ"
-          },
-          {
-            "phase": "P04 return low",
-            "id": "1wc68TIvIauwVjF8RIImv_mHvKgZ51UhK",
-            "note": "preferred ALT A"
-          }
-        ],
-        "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
-        "requires_v16_frame_refresh": true,
-        "status_before_v16_promotion": "v1.x TEST | native images available | age/contact QA required"
-      }
+      "requires_v16_frame_refresh": false
     },
     "05A_run_in_place": {
       "status": "v1.x TEST | Mark v1.6 native frames | owner-reviewed 2026-11-30 | video motion QA pending",
@@ -302,70 +207,7 @@
       ],
       "native_flipbook_drive_id": "1_8roLQ6SjX_zW55pbkl_fNrTBXqYb6VS",
       "stored_frames_identity": "MARK_v1.6_NATIVE_HIGH_RES_TEST",
-      "requires_v16_frame_refresh": false,
-      "historical_pre_v16": {
-        "folder_id": "1_MWX3u34BqT91A0peNQsBeJ9a1mX5-AZ",
-        "contact_id": "1A50_9ZFTiVh8Lnp__sn8ZFIpCSORV1re",
-        "contact_sha256": "331eacdab29994808c3884cf8e77b118bd981ee1bb0c7d7180b5173e897e59f6",
-        "contact_dimensions": [
-          2688,
-          1512
-        ],
-        "legacy_contact_id": "1x8plR8UfntTx6P9r4UXamgXTZxhoHhzq",
-        "legacy_flipbook_id": "17lOUWCYq4PUXXy6mHoJs2AuGt4GZoPwb",
-        "frames": [
-          {
-            "phase": "six-phase low jog contact, single video pose attachment",
-            "id": "1A50_9ZFTiVh8Lnp__sn8ZFIpCSORV1re"
-          }
-        ],
-        "source_frames": [
-          {
-            "phase": "29 near heel recovery",
-            "id": "1OhjygeaEnSSYqk3waQq9oY0ZXhOk7ZpT"
-          },
-          {
-            "phase": "R1 replaces 30: far/right foot low behind, near planted",
-            "id": "1rK0j7CEfnS3BrrPV4EPQeqb6G9wnxMXZ"
-          },
-          {
-            "phase": "31 near foot placement",
-            "id": "16-AH84Q-07NymX7lur63JlgCAv2FQIoL"
-          },
-          {
-            "phase": "R2 replaces 32: both feet planted, centered mid-stance",
-            "id": "1qmkS4Wl8mCjW5_VCqjgTlVdTE_fONpMk"
-          },
-          {
-            "phase": "R3 replaces 33: far/right foot low forward, near planted",
-            "id": "1bR04zg3vVRg8ffvbRfHZPtwC6XTRAKiT"
-          },
-          {
-            "phase": "34 far knee descends",
-            "id": "13TCUBE_aPY8qfMuCIILHTwFeBqnFCO6R"
-          }
-        ],
-        "rejected_movement_examples": [
-          {
-            "former_slot": 30,
-            "id": "1UqosJ2Ge3l3TX5Ls-z5teD_sDTG0NwwR",
-            "reason": "excessive rear foot lift"
-          },
-          {
-            "former_slot": 32,
-            "id": "1dUtjcbp-FbMfVDM5ZDIjMvKuJXnVAImd",
-            "reason": "excessive rear foot lift"
-          },
-          {
-            "former_slot": 33,
-            "id": "1YsoZBMbUzaav_FEAiW_gwuMuFqU_4mUM",
-            "reason": "high-knee pose inappropriate for Chart 1"
-          }
-        ],
-        "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
-        "requires_v16_frame_refresh": true,
-        "status_before_v16_promotion": "v1.x TEST | owner-delegated six-phase low-jog contact for first video test | motion and loop QA required"
-      }
+      "requires_v16_frame_refresh": false
     },
     "05B_small_scissors": {
       "status": "v1.x TEST | Mark v1.6 native frames | owner-reviewed 2026-11-30 | video motion QA pending",
@@ -403,44 +245,7 @@
       ],
       "native_flipbook_drive_id": "1u8IUbfF90azuVLqNvq_kF6XOxD21IuwW",
       "stored_frames_identity": "MARK_v1.6_NATIVE_HIGH_RES_TEST",
-      "requires_v16_frame_refresh": false,
-      "historical_pre_v16": {
-        "folder_id": "14BEoGqt6rC544paemJlsYyB_YxLYo-aG",
-        "contact_id": "122yIdT-OTx7_CsbkkgKREW5_4XmL8jrY",
-        "flipbook_id": "1tqVDtYY9OlMo68D_-3MsMo_3h-V14v3y",
-        "sequence": [
-          31,
-          5,
-          28,
-          5,
-          31
-        ],
-        "frames": [
-          {
-            "phase": "P01 #31 background/far lead",
-            "id": "1KPg1BpbJKJ63gxj6zWDyVM9Cv7mvIaBl"
-          },
-          {
-            "phase": "P02 #05 low center hop",
-            "id": "1UiBAkRttCAbWcwvEErEVoBZM4SPqsm5q"
-          },
-          {
-            "phase": "P03 #28 foreground/near lead",
-            "id": "1h_IDXEh0XLp00FYqM9dU9YZRZ3vx-tpq"
-          },
-          {
-            "phase": "P04 #05 same file",
-            "id": "1UiBAkRttCAbWcwvEErEVoBZM4SPqsm5q"
-          },
-          {
-            "phase": "P05 #31 same file",
-            "id": "1KPg1BpbJKJ63gxj6zWDyVM9Cv7mvIaBl"
-          }
-        ],
-        "stored_frames_identity": "PRE_MARK_v1.6_HISTORICAL_MECHANICS_REFERENCE",
-        "requires_v16_frame_refresh": true,
-        "status_before_v16_promotion": "OWNER-SELECTED E STILL SEQUENCE | v1.x TEST | first video generation eligible"
-      }
+      "requires_v16_frame_refresh": false
     }
   },
   "mark_v16_pose_candidate_batch": {
@@ -526,13 +331,6 @@
     },
     "input_rule": "For NEW poses, attach actual Mark v1.6 front master plus white exercise-specific pose, and when room permits 00_four_panel_detail / 05_face_master_closeup. Never attach v1.5G as primary. Floor images are anatomy/identity anchors; #7 is a prone start, not a license to animate a bilateral back extension instead of EX03 alternating straight-leg raises."
   },
-  "legacy_identity_master": {
-    "name": "Mark v1.5G approved white studio",
-    "drive_id": "1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu",
-    "sha256": "e1bd9294b87812031d5a5d225245082d650b61c63f80474b40689872868a07fa",
-    "required_as_actual_image_input": true,
-    "status": "HISTORICAL_1.5G_DO_NOT_ATTACH_FOR_NEW_MARK_1.6_GENERATION"
-  },
   "identity_current_assets": {
     "00_nine_pose_reference.png": {
       "drive_id": "18oJt5XP-b485a-ds-nh-xZb4G5cgVRAL",
@@ -595,26 +393,6 @@
       "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93"
     }
   },
-  "legacy_v15g_floor_supplementals": {
-    "scope": "secondary pose/age-drift QA only; never replace required Mark v1.5G identity master",
-    "owner_kept_folder_id": "1DrUGDeu3o2NDsgyqfq1Cu4a-bvBpbzxE",
-    "full_body_both_sides_supine_prone": {
-      "drive_id": "1xrvvTTrXwxc4zbnKOr0AaeyevwyNPy_P",
-      "status": "CANDIDATE",
-      "use": "compare age and proportions in lying poses, not an approved primary identity"
-    },
-    "supine_closeup": {
-      "drive_id": "1-CeBZ48mXgHFgivgNj8m5W0aZYDsAKaG",
-      "status": "OWNER-KEEP supplemental pose reference",
-      "use": "EX02 reclined face, neck, shoulders and age drift QA"
-    },
-    "prone_closeup": {
-      "drive_id": "1P6gxdaBYSg8cf7OVeTarp5VLT-HF85Oh",
-      "status": "OWNER-KEEP supplemental pose reference",
-      "use": "EX03 and EX04 prone/low face, neck, shoulders, camera and age drift QA"
-    },
-    "input_rule": "Always attach approved v1.5G master AND white exercise pose to generation. Add relevant floor supplemental where reference capacity permits; if no slot, compare independently during QA or prepare a deterministic combined white reference. Never replace master."
-  },
   "flow_workspace": {
     "current": {
       "project_id": "7da16cfe-a3ea-4c54-b428-f831c73e6357",
@@ -645,5 +423,6 @@
       }
     ],
     "preservation": "Projects renamed and a new empty active workspace created; no videos or images moved, copied or deleted. Older links remain valid."
-  }
+  },
+  "archive": "archive/pre_mark_v16_chart1_sources_TEST.json"
 }

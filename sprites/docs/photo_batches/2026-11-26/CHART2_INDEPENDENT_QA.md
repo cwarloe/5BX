@@ -1,5 +1,7 @@
 # Independent second-pass QA — photographic Chart 2 tests 21–25
 
+> **ARCHIVED — superseded 2026-11-30.** Keep the independent movement/anatomy findings, but not these track-background/older-identity pixels as generator inputs. All new Chart 2 output uses Mark v1.6. [Archive policy](../../../../photo-traveler/archive/PRE_MARK_V16_ARCHIVE.md).
+
 Date: 2026-11-26 UTC. **Independent skeptical image inspection**, not a second image generation and not owner exercise-form approval. Original movement wording checked in `repo_5bx_brightboy/sprites/docs/CHARTS-2-6.md` lines 42–53. Identity compared visually to approved photographic `identity_sheet_v2_hair_arm_refinement.png`. All five cards are stills; no video transitions, camera continuity between independent cards, or true loop cadence was assessed.
 
 | Review ID / preferred file | Independent still verdict | Explicit booklet mechanics observed | Unresolved risk or correction |

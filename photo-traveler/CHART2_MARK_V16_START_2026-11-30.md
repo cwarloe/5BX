@@ -1,6 +1,6 @@
 # Chart 2 photographic — Mark v1.6 START / v1.x TEST
 
-Date: 2026-11-30. **No Chart 2 Mark v1.6 photograph, motion video, or owner-approved clip is claimed by this document.** This is the independent Chart 2 source/movement inventory and first low-cost card work order. Chart 1 video generation is a separate Claude handoff; do not change its sources or gate here.
+Date: 2026-11-30. **No generated Chart 2 movement video or owner-approved clip is claimed by this document.** This is the Chart 2 source/movement inventory and card work order. The first low-res v1.6 EX05B cards are recorded below. Chart 1 video generation is a separate Claude handoff; do not change its sources or gate here.
 
 ## Source audit
 
@@ -16,7 +16,9 @@ Date: 2026-11-30. **No Chart 2 Mark v1.6 photograph, motion video, or owner-appr
 
 This is a **fresh white-studio Mark v1.6** production. The sequence/slot lock is in [`chart2_v1x_pose_inputs_TEST.json`](chart2_v1x_pose_inputs_TEST.json). Only **low-resolution complete exercise selection cards** are eligible for artwork generation now; native high-resolution stills and paid video remain blocked until card harvest, a 480p still-flipbook, independent form/identity QA and the next explicit gate revision. A still-frame flipbook is not a motion video.
 
-1. **EX01 center press:** Astride feet and overhead arms → fold between feet → **one visibly distinct gentle press** → rise overhead → gentle backward stretch → exact start return. Do not substitute the outside-foot presses from Chart 3. Frame both fingertips and shoes.
+**Identity/body-drift check (Charles, 2026-11-30):** Raising the arms in EX01 and EX05B must **not** create thicker deltoids, broader shoulders, bigger biceps, or an athletic physique. Compare shoulder width, arm circumference, and soft shoulder contours against the actual v1.6 front master in start, raised-arm, and return phases. Fail any obvious muscular/older-teen drift, even if the movement geometry is attractive.
+
+1. **EX01 center press:** Astride feet and overhead arms → fold between feet → **one visibly distinct gentle press** → rise overhead → gentle backward stretch → exact start return. Do not substitute the outside-foot presses from Chart 3. Frame both fingertips and shoes. Use the approved current [Chart 1 overhead T01](https://drive.google.com/file/d/1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH/view) as a pinned current-v1.6 pose-only anchor; inspect shoulders carefully.
 2. **EX02 full sit-up:** Supine feet ~6 inches apart → rise without hand support → torso reaches **vertical** with heels planted → lower → exact supine return. This is emphatically not Chart 1's tiny shoulder curl. Right-front 25–30° oblique is preferable to pure profile to check both heels and foot spacing.
 3. **EX03 both-leg back extension:** Prone palms under thighs → both legs lift → head, shoulders, and **both physical legs** visibly raised together → lower → exact prone return. Floor/hip contact remains plausible. Side-rear oblique should expose both knees/shoes; no extreme lumbar arch.
 4. **EX04 standard push-up:** Low palms under shoulders, feet on toes → elbows extend → straight-arm high plank on **palms/toes only** → lower through visible elbow flexion → exact low return. Knees never support weight. Right-front 25–30° oblique must reveal the far elbow; check body line and palms.

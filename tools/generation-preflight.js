@@ -13,11 +13,6 @@ const root = path.resolve(__dirname, '..');
 const chart1ManifestName = 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json';
 const chart2ManifestName = 'photo-traveler/chart2_v1x_pose_inputs_TEST.json';
 const manifestPath = path.join(root, chart1ManifestName);
-const lockedScissors = {
-  '1KPg1BpbJKJ63gxj6zWDyVM9Cv7mvIaBl': '79c40ac06c52e7f3a74031c2d63cb240ef7813b4d6c26e67a1c2326f6cf399c8',
-  '1UiBAkRttCAbWcwvEErEVoBZM4SPqsm5q': '6e53f7167c2d7a115697e48e00f8061ebdc55caac3dca427ab6dc7d9d80c03ac',
-  '1h_IDXEh0XLp00FYqM9dU9YZRZ3vx-tpq': '82273d8ff91a96ebfc53118267227cc5f6d7080f15c517fc9b3284b025796c59'
-};
 const selectionCardSlots = {
   '01_toe_touch': ['T01','T02','T03','T04','T05'],
   '02_partial_situp': ['S01','S02','S03','S04'],
@@ -103,8 +98,17 @@ function main() {
   assert(!chart2 || selectionCard, 'Chart 2 currently permits low-res pose selection cards only; not video or native stills', errors);
   let expected;
   if (artworkCandidate) {
-    const approved = Object.fromEntries(Object.values(manifest.identity_current_assets || {})
-      .map(asset => [asset.drive_id, asset.sha256]));
+    // Chart 2 EX01 may use its *required* current v1.6 Chart 1 overhead T01
+    // as a pose-only anchor, but never a historical frame or arbitrary ID.
+    const requiredFrameIds = chart2 ? (exercise?.required_pose_anchor_drive_ids || []) : [];
+    const currentPinnedFrames = Object.values(manifest.exercises || {})
+      .flatMap(ex => ex.frames || [])
+      .filter(frame => typeof frame.sha256 === 'string' && /^[a-f0-9]{64}$/.test(frame.sha256));
+    const pinnedFrameAnchors = currentPinnedFrames.filter(frame => requiredFrameIds.includes(frame.id));
+    const approved = Object.fromEntries([
+      ...Object.values(manifest.identity_current_assets || {}).map(asset => [asset.drive_id, asset.sha256]),
+      ...pinnedFrameAnchors.map(frame => [frame.id, frame.sha256])
+    ]);
     expected = plan.reference_drive_ids;
     assert(manifest.identity_master.version === 'Mark v1.6', 'Candidate needs current Mark v1.6 manifest', errors);
     assert(plan.provider === 'OpenAI built-in imagegen' && plan.model === 'built-in imagegen' &&
@@ -126,9 +130,10 @@ function main() {
       'Candidate reference IDs must be distinct current Mark v1.6 approved assets', errors);
     if (chart2) {
       const requiredAnchorIds = (exercise?.required_pose_anchor_files || [])
-        .map(name => manifest.identity_current_assets?.[name]?.drive_id);
+        .map(name => manifest.identity_current_assets?.[name]?.drive_id)
+        .concat(requiredFrameIds);
       assert(requiredAnchorIds.length > 0 && requiredAnchorIds.every(id =>
-        typeof id === 'string' && expected?.includes(id)),
+        typeof id === 'string' && approved[id] && expected?.includes(id)),
       'Chart 2 requires all exercise-specific v1.6 pose anchors attached as verified images', errors);
     }
     assert(plan.reference_attached_as_images === true, 'Candidate requires actual approved image attachments', errors);
@@ -173,31 +178,22 @@ function main() {
     assert(manifest.gate?.paid_video_generation_allowed === true,
       'Paid video generation is on HOLD in canonical manifest', errors);
   }
-  // SHA-check locally supplied sources. Frames whose manifest entry pins a sha256 (Mark v1.6 native
-  // frames) are checked against that committed value. Legacy pre-v1.6 EX05B keeps its locked hashes.
+  // SHA-check locally supplied sources against the committed Mark v1.6 identity
+  // and frame manifest. Older EX05B inputs have been retired to the archive.
   const files = plan.local_source_files || {};
   const pinnedFrameHashes = Object.fromEntries((exercise?.frames || [])
     .filter(f => typeof f.sha256 === 'string' && /^[a-f0-9]{64}$/.test(f.sha256)).map(f => [f.id, f.sha256]));
-  const legacyScissors = plan.exercise === '05B_small_scissors' && Object.keys(pinnedFrameHashes).length === 0;
+  if (!artworkCandidate) {
+    assert(Array.isArray(exercise?.frames) && exercise.frames.length > 0 &&
+      exercise.frames.every(frame => pinnedFrameHashes[frame.id]),
+    'Every video frame must have an exact current Mark v1.6 SHA pinned in the committed manifest', errors);
+  }
   for (const [id, expectedHash] of [[manifest.identity_master.drive_id, manifest.identity_master.sha256],
-    ...Object.entries(artworkCandidate ? {} : (legacyScissors ? lockedScissors : pinnedFrameHashes))]) {
+    ...Object.entries(artworkCandidate ? {} : pinnedFrameHashes)]) {
     const sourcePath = files[id];
     assert(typeof sourcePath === 'string' && sourcePath.length > 0, 'Missing local original for SHA verification: ' + id, errors);
     if (typeof sourcePath === 'string' && sourcePath) {
       try { assert(sha256(path.resolve(sourcePath)) === expectedHash, 'SHA mismatch for source: ' + id, errors); }
-      catch(e) { errors.push('Unable to hash source ' + id + ': ' + e.message); }
-    }
-  }
-  // For all other inputs, require an actual local file plus an explicitly reviewed hash.
-  for (const id of [...new Set(Array.isArray(expected) ? expected : [])]) {
-    if (artworkCandidate) continue;
-    if (legacyScissors || Object.hasOwn(pinnedFrameHashes, id)) continue;
-    const sourcePath = files[id];
-    const statedHash = plan.source_sha256?.[id];
-    assert(typeof statedHash === 'string' && /^[a-f0-9]{64}$/.test(statedHash), 'Missing reviewer-supplied source SHA: ' + id, errors);
-    if (!sourcePath) errors.push('Missing local source image: ' + id);
-    else {
-      try { assert(sha256(path.resolve(sourcePath)) === statedHash, 'SHA mismatch for source: ' + id, errors); }
       catch(e) { errors.push('Unable to hash source ' + id + ': ' + e.message); }
     }
   }

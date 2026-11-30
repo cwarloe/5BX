@@ -5,6 +5,7 @@
   "identity_source_manifest": "photo-traveler/chart1_v1x_native_video_inputs_TEST.json",
   "identity_master_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
   "identity_master_sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe",
+  "identity_form_lock": "Across all poses, preserve the same ordinary 12-13-year-old shoulder width, soft deltoid contours and modest upper-arm thickness as the attached Mark v1.6 master; raised arms must not create muscular or broader shoulders.",
   "gate": {
     "pose_selection_cards_allowed_after_preflight": true,
     "native_high_res_stills_allowed": false,
@@ -20,8 +21,9 @@
       "name": "Toe touching with one center press",
       "card_slots": ["T01_START_OVERHEAD", "T02_FOLD_BETWEEN_FEET", "T03_PRESS_ONCE", "T04_RISE_OVERHEAD", "T05_GENTLE_BACK_BEND", "T06_EXACT_START_RETURN"],
       "required_pose_anchor_files": ["02_three_quarter_45deg.png"],
+      "required_pose_anchor_drive_ids": ["1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH"],
       "status": "NOT GENERATED; low-res TEST selection card next",
-      "qa": "One visible small press while both feet stay astride and planted; not the Chart 3 outside-foot reach. Return frames T04 and T06 must match T01."
+      "qa": "One visible small press while both feet stay astride and planted; not the Chart 3 outside-foot reach. Return frames T04 and T06 must match T01. CRITICAL: overhead arms cannot thicken deltoids, widen shoulders or make the boy athletic."
     },
     "c2_02_full_situp": {
       "name": "Full vertical sit-up",
@@ -59,7 +61,7 @@
         "sha256": "d928811b66b6fc8ad491fa0257d89bbe8bf7aa7ed850f4a79bef5efc527fc5d6",
         "type": "H264_SILENT_HARD_CUT_TEST_NOT_MOTION_VIDEO"
       },
-      "qa": "Two distinct genuine airborne jumps, lateral not front-back spread, arms straight slightly above shoulders on astride landing; J05 byte-identical reuse of J01 after harvest. Run transitions remain video-only QA."
+      "qa": "Two distinct genuine airborne jumps, lateral not front-back spread, arms straight slightly above shoulders on astride landing; raised arms must not create broader or thickly muscled shoulders. J05 byte-identical reuse of J01 after harvest. Run transitions remain video-only QA."
     }
   }
 }

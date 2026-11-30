@@ -1,5 +1,7 @@
 # Chart 1 - three attempts for each unfinished leg sequence
 
+> **ARCHIVED — superseded 2026-11-30.** Attempt history/form lessons only. New work across all charts uses actual Mark v1.6, never these old source images. [Archive policy](../../photo-traveler/archive/PRE_MARK_V16_ARCHIVE.md).
+
 Date: November 28, 2026 (Denver). Status: **All six attempts are diagnostics. None is approved.** No video was made.
 
 ## Source check

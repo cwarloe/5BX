@@ -8,6 +8,7 @@ const cp = require('node:child_process');
 const root = path.resolve(__dirname, '..');
 const canonical = JSON.parse(fs.readFileSync(path.join(root, 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json')));
 const chart2 = JSON.parse(fs.readFileSync(path.join(root, 'photo-traveler/chart2_v1x_pose_inputs_TEST.json')));
+const archived = JSON.parse(fs.readFileSync(path.join(root, 'photo-traveler/archive/pre_mark_v16_chart1_sources_TEST.json')));
 const head = cp.execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();
 const dir = fs.mkdtempSync(path.join(os.tmpdir(),'5bx-preflight-test-'));
 const script = path.join(root,'tools/generation-preflight.js');
@@ -34,6 +35,18 @@ function run(overrides) {
   return JSON.parse(result.stdout).errors.join('; ');
 }
 try {
+  assert.equal(canonical.identity_master.version,'Mark v1.6');
+  assert.equal(canonical.archive,'archive/pre_mark_v16_chart1_sources_TEST.json');
+  assert.equal(Object.hasOwn(canonical,'legacy_identity_master'),false,'Old identity must not be live');
+  assert.equal(Object.hasOwn(canonical,'legacy_v15g_floor_supplementals'),false,'Old floor refs must not be live');
+  assert.deepEqual(Object.keys(archived.exercises).sort(),Object.keys(canonical.exercises).sort(),
+    'All six historical exercise source maps must be preserved in the separate archive');
+  for (const exercise of Object.values(canonical.exercises)) {
+    assert.equal(Object.hasOwn(exercise,'historical_pre_v16'),false,'Historical frames must not be live manifest fields');
+    assert(exercise.frames.every(f=>typeof f.sha256==='string' && /^[a-f0-9]{64}$/.test(f.sha256)),
+      'Every active frame needs a pinned v1.6 SHA');
+  }
+  assert.equal(archived.prior_identity.drive_id,'1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu');
   assert.match(run({}),/Missing local original/);
   assert.match(run({identity_master_drive_id:'legacy'}),/Identity is not the current approved/);
   assert.match(run({pose_drive_ids:['old-pose']}),/Pose IDs or order/);
@@ -144,6 +157,13 @@ try {
   checkC2({reference_drive_ids:['1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu']},false,/distinct current Mark v1.6 approved assets/);
   checkC2({exercise:'05B_small_scissors'},false,/Unknown exercise in canonical manifest/);
   checkC2({chart:3},false,/Unknown chart/);
+  const c2Toe=chart2.exercises.c2_01_toe_press;
+  const t01='1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH';
+  checkC2({exercise:'c2_01_toe_press',card_slots:c2Toe.card_slots},false,/all exercise-specific v1.6 pose anchors/);
+  checkC2({exercise:'c2_01_toe_press',card_slots:c2Toe.card_slots,
+    reference_drive_ids:[...c2Plan.reference_drive_ids,t01],
+    local_source_files:{...c2Plan.local_source_files,[t01]:path.join(root,'figures','c2e1.png')}},
+    false,/SHA mismatch for v1.6 reference/);
   checkC2({repo_head:'f'.repeat(40)},false,/differs from current HEAD/);
   checkC2({local_source_files:{...c2Plan.local_source_files,[c2Assets[1].drive_id]:path.join(root,'figures','c2e5.png')}},false,/SHA mismatch for v1.6 reference/);
   console.log('PASS: unsafe video/artwork rejected; v1.6 still/edit/card PASS; missing return, inventory review, and wrong card type REJECT');
