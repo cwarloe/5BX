@@ -24,6 +24,12 @@ Charles has **officially named the selected current character appearance Mark v1
 
 **Chart 1 canonical source manifest:** [`photo-traveler/chart1_v1x_native_video_inputs_TEST.json`](photo-traveler/chart1_v1x_native_video_inputs_TEST.json) contains only the current Mark v1.6 production source frame mapping. Older frame IDs are in the [archive](photo-traveler/archive/pre_mark_v16_chart1_sources_TEST.json), never selected by the live manifest. Chart 2 has separate [source/motion requirements](sprites/docs/CHARTS-2-6.md); Charts 3–6 require their own v1.6 selection manifests before generation.
 
+## Master review entry point — all six charts
+
+The [master storyboard hub](photo-traveler/master-storyboard.html) is Charles's cross-chart **single pane of glass**. On every storyboard/traveler update, synchronize its selected chart's current storyboard URL, combined flipbook, specialist summary, production stage and active handoff links. Verify current artifact IDs first; never link an old reel as the current one. Keep Charts 1–6 visible, but mark charts with no verified v1.6 source honestly as not staged.
+
+Charles normally reviews the complete storyboard/flipbook immediately **before video production**, then the finished video. Only ask for an earlier exercise-level human check when specialist QA finds a material unresolved question. The hub's browser-local notes and Copy feedback button are communication aids, **not** a server-side approval record or authorization to spend video credits/publish.
+
 ## Practical file organization preference — guidance, NOT a gate (Charles, November 30)
 
 **Default to simplicity, not taxonomy.** Prefer one flat, plainly labeled folder containing the current assets someone actually needs to use, with short stable filenames such as `00_MARK_MASTER.png`, `04_K02.png`, and `04_card_selected.png`. Exercise and phase identifiers are useful; repeating dates, version chains, descriptive paragraphs, and status strings inside every filename are usually not. Drive/GitHub already preserve timestamps and revisions.
