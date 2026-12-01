@@ -1,0 +1,24 @@
+{
+  "status": "FAIL",
+  "generated_at": "2026-12-01T07:26:53.443Z",
+  "repo_head": "a19f73f6fc6de0a3d1e7f0b877f837ef78005d42",
+  "manifest": "photo-traveler/chart1_v1x_native_video_inputs_TEST.json",
+  "manifest_sha256": "97ef009bd6ebaafaf09f7089b11a46fc30ee4112a5b5f902eaa1c35f911bddba",
+  "generation_mode": "video_input",
+  "exercise": "05B_small_scissors",
+  "identity_master_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+  "pose_drive_ids": [
+    "1V1SNdwPuh13QkiBMD4IH1_98JCrbptDv",
+    "1DBAXygCclxxyxukoj7DkgUgMLVydX70b",
+    "1ylBwkhSOenVpKgZyqb9a5S2AL8tzXo5f",
+    "1DBAXygCclxxyxukoj7DkgUgMLVydX70b",
+    "1V1SNdwPuh13QkiBMD4IH1_98JCrbptDv"
+  ],
+  "provider": "Google Flow",
+  "model": "Omni 1.2 Flash (Video, Ingredients, 16:9, 720p, 9 s, x1)",
+  "prompt_sha256": "b8936a7c057f2052c1558ab3be459d3ceef1d1c9479f5300ca0e33204f3c711d",
+  "visual_reviewer": "Claude (agent), contact-sheet review 2026-12-01",
+  "errors": [
+    "Actual attached pose images must match unique canonical IDs in sequence order"
+  ]
+}

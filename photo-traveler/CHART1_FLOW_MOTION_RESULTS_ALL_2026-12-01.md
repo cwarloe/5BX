@@ -12,9 +12,9 @@ Charles authorized the full Chart 1 run without per-exercise check-ins (2026-11-
 | EX02 partial sit-up | take 1 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/0855a086-8ac1-4a7b-8cb1-558e4d20c947)) | 1 | 27 | Trim first ~2.75 s (still); 2-rep loop |
 | EX03 prone leg raise | take 5 back leg ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/6ba3c7fa-885b-4674-a1b4-086c09948c37)) + take 4 front leg ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/cfa60f1c-ef83-45d9-955c-af8f2b449d1a)), both Frames mode | 5 | 105 | Join: take 5 up → reversed → take 4 up → reversed (same framing, no scale matching needed) |
 | EX04 knee push-up | take 1 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/ceecf794-e127-4b12-8d66-a38759356670)); take 2 alternate ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/814024cb-217f-4019-aa4d-5fcb39d6d8c3)) | 2 | 54 | Loop at the top position |
-| EX05A run in place | take 1 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/e2d6b6dc-a817-4f23-8690-2b6d19d1e06f)) | 1 | 27 | Trim first ~1 s; loop on matching foot contact |
-| EX05B scissor hops | take 1 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/6fea9996-82ff-4505-884e-e642deea0515)) | 1 | 27 | Trim first ~1.25 s; full-res leg-exchange check |
-| **Total** | | **12** | **294** | |
+| EX05A run in place | take 2 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/2146af5c-aa62-4ba7-b0f2-37bd76755459)), master only | 2 | 54 | Trim first ~2 s; loop on matching foot contact |
+| EX05B scissor hops | take 2 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/a746e810-758e-45c4-9156-8c39e0e2607d)), master + C01 + C03 | 2 | 54 | Trim first ~1.5 s; full-res leg-exchange check |
+| **Total** | | **14** | **348** | |
 
 Settings: Omni 1.2 Flash, 16:9, 720p, x1. Ingredients mode, 9 s, 27 credits, except EX03 takes 4–5 (Frames mode, 4 s, 12 credits each).
 
@@ -84,6 +84,13 @@ Settings: Omni 1.2 Flash, 16:9, 720p, x1. Ingredients mode, 9 s, 27 credits, exc
   QA: rest 0–0.5 s; back leg rises from ~1 s, peaks a little high ~2.5 s, settles to the L04 pose and holds; front leg flat in front the whole time; knee straight, hips down. TEST PASS (back-leg segment).
 - Charles correction (2026-12-01 00:08): takes 2–3 lift the FRONT leg, not the back leg as first logged above. Final EX03 = take 5 (back) + take 4 (front), both Frames mode; take 2 is no longer used.
 
+## Charles review 2026-12-01 00:26 — EX05A and EX05B rerun
+
+- **EX05A take 1 rejected by Charles:** it reads as running forward on a moving floor, a shuffle. Cause: R01–R03 are stride poses (one leg reaching forward, one back). **Take 2** attached the master only. The prompt said knees lift under the body and feet land on the same footprint. QA: stands ~0–2 s, then knee-lift jog in place (knee up ~2.75 s, ~6.25 s), body stays over one spot, arms pump. Candidate; Charles to confirm the feel.
+- **EX05B take 1 rejected by Charles:** the middle airborne reference (C02) made the model stop mid-scissor. **Take 2** attached master + C01 + C03 only, with continuous hops and every landing a split stance. QA: still ~0–1.5 s, then alternating split stances from ~2 s to the end, close feet, bent low arms. Candidate; Charles to confirm.
+- Preflight for both reruns: **FAIL only on the attachment-set rule** (fewer frames than the manifest, by owner direction). All SHA checks passed. Receipts kept.
+- Lesson: **do not attach stride or mid-air pose stills for cyclic moves.** The model treats each still as a stop. For running in place, use the identity master plus words. For scissors, give only the two landing stances.
+
 ## Exact prompts (Ingredients runs)
 
 ### EX02 take 1
@@ -113,6 +120,14 @@ Settings: Omni 1.2 Flash, 16:9, 720p, x1. Ingredients mode, 9 s, 27 credits, exc
 ### EX05A take 1
 
 > The same twelve-year-old boy from the front standing reference image (identical face, messy brown hair, blue tank top, light-grey shorts, black wristband, blue shoes) jogs gently in place for nine seconds. Three-quarter front view facing toward frame right, fixed tripod camera, whole body including both shoes always in frame, seamless pure white studio floor and background, no light stands or studio equipment visible. Start jogging within the first half second; no pause at the start. Easy, steady, low stationary run at about eighty steps per minute: one foot lands under his hips while the other heel lifts a few inches behind him, then they swap, matching the three running references in order. Alternate left and right foot contacts evenly the whole time. Arms bent at about ninety degrees, compact natural opposite arm swing close to his sides, hands relaxed. He stays on the same spot: no forward drift, no jumping, no high knees, no sprinting, no arms crossing his chest, no turning. No camera movement, no text, props, mat, other people. Ordinary slim middle-school build. Keep the same rhythm to the last frame so the clip loops seamlessly.
+
+### EX05A take 2 (master only)
+
+> The same twelve-year-old boy from the front standing reference image (identical face, messy brown hair, blue tank top, light-grey shorts, black wristband, blue shoes) jogs on the spot for nine seconds. Three-quarter front view facing toward frame right, fixed tripod camera, whole body including both shoes always in frame, seamless pure white studio floor and background, no light stands or studio equipment visible. Start jogging in the first half second and never stop. This is jogging IN PLACE, not running forward: his body stays exactly over the same spot on the floor and does not travel at all. Each step, one knee lifts up in front of him to about hip-height halfway, the foot rising about six inches straight up under his body, then that foot comes straight back down onto the SAME footprint while the other knee lifts. Feet only move up and down, never forward or backward; no stride, no reaching leg, no pushing off behind him. A light springy rhythm, about two steps per second, both feet briefly light on the floor. Arms bent at about ninety degrees pumping forward and back opposite to the knees. The floor is plain and still; nothing moves except the boy. No shuffling, no sliding feet, no treadmill, no forward drift, no turning. No camera movement, no text, props, mat, other people. Ordinary slim middle-school build. Keep the same rhythm to the last frame so the clip loops.
+
+### EX05B take 2 (master + C01 + C03)
+
+> The same twelve-year-old boy from the front standing reference image (identical face, messy brown hair, blue tank top, light-grey shorts, black wristband, blue shoes) does continuous small scissor hops in place for nine seconds. Three-quarter front view facing toward frame right, fixed tripod camera, whole body including both shoes always in frame, seamless pure white studio floor and background, no light stands or studio equipment visible. Start hopping in the first half second and never stop or pause. The two split-stance references show the two landing positions: one foot about one shoe length in front of the other, then the opposite. On every hop he springs a few inches off the floor and switches his legs in the air, landing in the opposite split stance, then immediately springs again and switches back. Bouncy, continuous rhythm, about one hop every 0.7 seconds, about twelve hops in total. Never land or stand with feet side by side; every landing is a split stance with the other foot in front. Feet stay close: never more than one shoe length apart front to back, no wide splits or lunges. Arms relaxed and bent, swinging slightly forward and back opposite to the legs, below shoulder height. He stays on the same spot. No camera movement, no text, props, mat, other people. Ordinary slim middle-school build. Keep the same rhythm to the last frame so the clip loops.
 
 ### EX05B take 1
 
