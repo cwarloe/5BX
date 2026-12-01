@@ -6,14 +6,16 @@
 
 **Owner review link (primary):** [Current private Chart 2 single-pane native high-res storyboard](https://drive.google.com/file/d/1kC2XkY9mYn0d0CW5t9iZU6Uzu-if48pe/view), with [combined all-five 20.58-second silent native still-cut TEST](https://drive.google.com/file/d/1q1iT2wMAY9wTlp6RRaOVtPwjYEIGX-h_/view), per-exercise playback, 26 ordered pose previews, and concise form watch notes. Use this before the individual file inventory below.
 
+**EX01 all-six audit correction (2026-12-01):** The owner identified the first storyboard's overhead pose as different from the chosen **B Soft Knees** top-left cell, then requested a check of *all* Exercise 1 positions. Comparison found shoulder/body drift in overhead T01/T04/T06, shallower T02 fold, weakened knee-soft T03 micro-press, and T05 overhead/backbend silhouette deviation. Four fresh native retake-C PNGs now supply **all six slots**, with T04 and T06 *byte-exact* reuse of the new T01. The older four PNGs remain private as **superseded, not current**. Internal visual comparison favors the retakes; remaining concerns are minor face/hair/proportion variation across independent images and the absence of independent still-form/identity QA. This is **not** Charles's acceptance or actual-motion QA.
+
 ## Selected original native PNGs (not low-res crops)
 
 | Phase | Private link | SHA-256 |
 |---|---|---|
-| EX01 T01 START OVERHEAD | [Native PNG](https://drive.google.com/file/d/1ITjFN4S5gpZOm_9bTpB_RNqJfV5oSi13/view) | 44ffed09424ed3c9ffa9b711f11be33ea5e6cb499fca73d1af199b9582c38b93 |
-| EX01 T02 FOLD BETWEEN FEET | [Native PNG](https://drive.google.com/file/d/1C2nWE1vC70ZbCfGAmxsknYTZ9Vmu9FRn/view) | 7691a4399e2ffc15a40a51ffcd7c9abf0a4e699daaf3ec3c7005f6df76a9e7c0 |
-| EX01 T03 PRESS ONCE | [Native PNG](https://drive.google.com/file/d/1OciWTb7s2kTgvnkn30PWzaFkcWJew5oJ/view) | 6808c2b4caf848578c7a3d89b3a679905b22b7e9356e052f1edf6a2cddb31cbc |
-| EX01 T05 GENTLE BACK BEND | [Native PNG](https://drive.google.com/file/d/1vAGv9v0jHtsBjjHkY7x1lT_AHujv_sE_/view) | d2e96839786a1f234afead9e0c6bb8c30b7ca2b3626ab2d5f6735fa7436b9e77 |
+| EX01 T01 START OVERHEAD · soft retake C, reused T04/T06 | [Native PNG](https://drive.google.com/file/d/1dyr11ntjSma6wy8Tf7lftB47B6YFkvis/view) | b2722e0718da9105861b9e45ba356967995c27e29cdbd7bcbea38b5d97e9373a |
+| EX01 T02 FOLD BETWEEN FEET · soft retake C | [Native PNG](https://drive.google.com/file/d/1lCQaKpKTWgg1Cl3guU6tGDa3__KaPZdm/view) | 48c0813fffaf2357946e1b6f11fc2cbe1cecb6f8c7bb6edfc00c0ee0eadae05f |
+| EX01 T03 PRESS ONCE · soft retake C | [Native PNG](https://drive.google.com/file/d/1UnVMere59UYVXkAraHnSopA9aAaY9zra/view) | fd76e72d203c60eaddabed17f4ddf6a0e0c41ab475331e8fc09109db3a9b4b7a |
+| EX01 T05 GENTLE BACK BEND · soft retake C | [Native PNG](https://drive.google.com/file/d/1SLQziEw43tHFPRqbmPKT7t9CP0w65Q08/view) | 752fba9fb6267f1fabd2d8c7392924c2a26a8e6740886c7e9c2888fb8e5236b6 |
 | EX02 S01 SUPINE START | [Native PNG](https://drive.google.com/file/d/1d0hbQXmePWXmfAnus--xSgVvm985miYv/view) | d6a869bc4868f349f2c7b45bcc1dfa8cc076f394b78a4de18783b0cf7b8b4ef1 |
 | EX02 S02 RISING HANDS FREE | [Native PNG](https://drive.google.com/file/d/1UW2znccf_8xCTF2VYCxnz8SQerI8XMbw/view) | 8aaae02be1001733850febe3b7835bca11011d99221024875640ff5eeb34a146 |
 | EX02 S03 FULL VERTICAL | [Native PNG](https://drive.google.com/file/d/1_HYMRwIwFjRqvGtYfahVqws8Yw_VplbF/view) | 0ac49f8db5e4867f196358e562d74cbe8fc1a2b55e6abc5fc1169e2914af4d4f |
@@ -34,7 +36,7 @@ Return aliases have the **identical SHA-256 and Drive ID** as their opening/prev
 
 | Exercise | Observed form | Watch / correction |
 |---|---|---|
-| EX01 center press | Owner-preferred **B Soft Knees** source; one small center press; T04 and T06 exact T01. Full head, hands and blue shoes. | Soft shoulders retained; gentle backbend is subtle. Preserve the micro-bounce. |
+| EX01 all six positions | Owner-preferred **B Soft Knees** reference. Four corrective soft-C native PNGs replace former sources: T01 narrow relaxed overhead, T02 lower fold, T03 knee-softened single micro-press with fingertips closer to floor, T04 exact T01, T05 mild backbend, T06 exact T01. All heads, hands and shoes included. | Visual proportions closer to B; shoulder contours much softer than prior native first attempt. Minor face/hair/silhouette variation among separate generations remains; independent identity and biomechanics QA still required. |
 | EX02 sit-up | Fully supine S01, hands-free S02 rise, seated vertical S03 with straight legs. | S01 first attempt had raised head/shoulders (REJECT). S03 first attempt mistakenly stood up (REJECT). Corrected by retake B. Check heels and six-inch shoe spacing independently. |
 | EX03 extension | Hips supported, head and both distinct shoes lift off the floor, peak more pronounced than mid-lift. | First B03 was too close to B02 (HOLD); retake B replaces it. Still images do not prove simultaneous leg lift in motion. |
 | EX04 standard push-up | Low, bent-arm mid, straight-arm high plank on palms and toes; knees stay above ground. | Recheck far elbow, shoulder/torso line and scale in actual motion. |
@@ -46,7 +48,7 @@ All five render from the selected SHA-verified native PNGs, with byte-exact retu
 
 | Exercise | Private flipbook | SHA-256 |
 |---|---|---|
-| c2_01_toe_press | [Play hard-cut TEST](https://drive.google.com/file/d/13Wk4Ty566sfs72wn96YYHiP_OTudPSq7/view?usp=drivesdk) | e064711ac8e2ce849c4f94a59dd8e869c83e849b58a4b3fd6f1d3f9aea4aa69a |
+| c2_01_toe_press | [Play corrected six-slot hard-cut TEST](https://drive.google.com/file/d/13Wk4Ty566sfs72wn96YYHiP_OTudPSq7/view?usp=drivesdk) | 1ba2021edd36680f44a993c962dbac59a069275385093dacfac1037724a34d63 |
 | c2_02_full_situp | [Play hard-cut TEST](https://drive.google.com/file/d/1ELIFGSPIOw075gE6pd8icyvKZ4W4mwAK/view?usp=drivesdk) | b62c647b4a952f3c18213a7d4199e9e0b444a4cadea1aec33d2d3038c4b108f0 |
 | c2_03_both_leg_extension | [Play hard-cut TEST](https://drive.google.com/file/d/1h5-SEY4mBxyL47nebRtdZr3hPAsP17iC/view?usp=drivesdk) | 66bd07cc237f20ab9366376896fee3e4625bbdb6e1fb8a1438354a098b7637e3 |
 | c2_04_standard_pushup | [Play hard-cut TEST](https://drive.google.com/file/d/1DxOZbCjxMWHL6VJYOmk3zh6T1ccEP3Zs/view?usp=drivesdk) | 30bd3d7e9c245151298e903b817b1854ad287a8254628a4f37ad0eb81e7330f6 |
@@ -54,7 +56,7 @@ All five render from the selected SHA-verified native PNGs, with byte-exact retu
 
 ## Reproducibility and next gate
 
-- Exact imagegen prompts and source image IDs/hashes are in native_still_test_plans, including five `_retake_B_plan.json` records and one distinct PASS preflight receipt per attempt.
+- Exact imagegen prompts and source image IDs/hashes are in native_still_test_plans, including five `_retake_B_plan.json` records, four EX01 soft-C preflight PASS receipts, and one distinct PASS preflight receipt per attempt.
 - Small pose-only crops are guides, not high-res deliverables. All selected outputs are independently generated images.
 - `node tools/chart2-native-still-flipbooks.js` re-renders the hard cuts, checking every input SHA and the H.264 decode.
 - All original generated PNGs and MP4s remain in the private Drive folder. Their binary bytes stay out of the GitHub repository.
