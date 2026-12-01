@@ -1,0 +1,151 @@
+{
+  "project": "5BX Chart 2 photographic",
+  "version": "v1.x TEST",
+  "purpose": "Chart 2 low-resolution pose-card inventory and fail-closed artwork gate; no video authority",
+  "identity_source_manifest": "photo-traveler/chart1_v1x_native_video_inputs_TEST.json",
+  "identity_master_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+  "identity_master_sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe",
+  "identity_form_lock": "Across all poses, preserve the same ordinary 12-13-year-old shoulder width, soft deltoid contours and modest upper-arm thickness as the attached Mark v1.6 master; raised arms must not create muscular or broader shoulders.",
+  "gate": {
+    "pose_selection_cards_allowed_after_preflight": true,
+    "native_high_res_stills_allowed": false,
+    "video_generation_allowed": false,
+    "owner_video_approval": false
+  },
+  "reuse": {
+    "stationary_run": "Chart 1 Mark v1.6 EX05A four-inch low running is the same prescribed run. Reuse only after its source/motion QA; do not mark it approved here.",
+    "handoff": "After every 75 counted left-foot steps, perform ten astride-jump repetitions and return to running; establish both video handoffs later."
+  },
+  "exercises": {
+    "c2_01_toe_press": {
+      "name": "Toe touching with one center press",
+      "card_slots": [
+        "T01_START_OVERHEAD",
+        "T02_FOLD_BETWEEN_FEET",
+        "T03_PRESS_ONCE",
+        "T04_RISE_OVERHEAD",
+        "T05_GENTLE_BACK_BEND",
+        "T06_EXACT_START_RETURN"
+      ],
+      "required_pose_anchor_files": [
+        "02_three_quarter_45deg.png"
+      ],
+      "required_pose_anchor_drive_ids": [
+        "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH"
+      ],
+      "status": "LOW_RES_MIXED_CARD_C_ARMS_B_BEND_SELECTED_TEST; 480p still-cut validated; high-res and real motion remain gated",
+      "selected_low_res_card": {
+        "drive_id": "13bKCZEUNvmA46h1m1sTRI7uo9oxrWSAg",
+        "sha256": "b3e1fecc6a3ba45d07db5c3021a9ee5e54868348adeae738616372bb70fd4021",
+        "note": "Owner's 2026-12-01 narrower-arm preference. T01 raised from C Micro-Bounce; T02 and T03 approved bend/press from B; T04/T05 raised from C; T06 exact T01 pixel reuse in flipbook. Full original cards B-E preserved in private Drive. Still low-res only."
+      },
+      "low_res_480p_still_flipbook": {
+        "drive_id": "1rOOYCbpH3oWYnVXwcZGbUkqxAPX8iePl",
+        "sha256": "25973c30ff14a0162b285068b80481befa2890d41d8e85388dd5546cdc591446",
+        "type": "H264_SILENT_HARD_CUT_TEST_NOT_MOTION_VIDEO"
+      },
+      "qa": "One visible small press while both feet stay astride and planted; not the Chart 3 outside-foot reach. Return frames T04 and T06 must match T01. CRITICAL: overhead arms cannot thicken deltoids, widen shoulders or make the boy athletic. 2026-12-01: Owner prioritizes narrower/slimmer arm and shoulder silhouette. Selected C micro-bounce for raised arms and B for low poses; same fixed camera, outfit and return frame."
+    },
+    "c2_02_full_situp": {
+      "name": "Full vertical sit-up",
+      "card_slots": [
+        "S01_SUPINE_START",
+        "S02_RISING_HANDS_FREE",
+        "S03_FULL_VERTICAL",
+        "S04_LOWERING",
+        "S05_EXACT_START_RETURN"
+      ],
+      "required_pose_anchor_files": [
+        "06_partial_situp_start.png"
+      ],
+      "status": "LOW_RES_CARD_A_SELECTED_TEST; silent 480p still-cut diagnostic generated; high-res and real motion gated",
+      "selected_low_res_card": {
+        "drive_id": "1cxQSqayu4hMqqThmdpRdHoFBKEAK3T3V",
+        "sha256": "3ac776f97ca8a2101206d0084eee87a7f9285024bc3dae0a0cad5138ba2ad0a0",
+        "note": "Five-cell 3+2 card; S05 is exact S01 pixel reuse in flipbook; far heel and six-inch foot spacing need later angle-sensitive QA"
+      },
+      "low_res_480p_still_flipbook": {
+        "drive_id": "11YkRrHqoIuC1PnwypRXQeKHM_Ac4gK3R",
+        "sha256": "36e014ee5deca2426aaf20ec4f2b5b739800c6a298166cdce1c8fd3a6f3fe405",
+        "type": "H264_SILENT_HARD_CUT_TEST_NOT_MOTION_VIDEO"
+      },
+      "qa": "Feet approximately six inches apart, heels grounded, hands not pushing against the floor, vertical torso at peak."
+    },
+    "c2_03_both_leg_extension": {
+      "name": "Prone head, shoulder, both-leg extension",
+      "card_slots": [
+        "B01_PRONE_START",
+        "B02_BOTH_LEGS_LIFTING",
+        "B03_HEAD_SHOULDERS_BOTH_LEGS_RAISED",
+        "B04_LOWERING",
+        "B05_EXACT_START_RETURN"
+      ],
+      "required_pose_anchor_files": [
+        "07_prone_back_extension_start.png"
+      ],
+      "status": "LOW_RES_CARD_A_SELECTED_TEST; silent 480p still-cut diagnostic generated; high-res and real motion gated",
+      "selected_low_res_card": {
+        "drive_id": "11SUuzSNx6_188A9VGnyM3Q4uceVPyNaQ",
+        "sha256": "02be7ccf4f7a52184497eb0bea8444d19b6b0a3ba4316b42e6af808ea2b9f3ad",
+        "note": "Five-cell 3+2 card; B03 shows two separate elevated shoes, but near-profile overlaps lower limbs; B05 is exact B01 pixel reuse in flipbook"
+      },
+      "low_res_480p_still_flipbook": {
+        "drive_id": "1Gu4-seA52e5w_-jRRbd7Fyj5wXY9XCDL",
+        "sha256": "5cca147f08739fa2ff041baaa13d7f9c7c08bed221c7738140f52400ac8f0566",
+        "type": "H264_SILENT_HARD_CUT_TEST_NOT_MOTION_VIDEO"
+      },
+      "qa": "Both physical legs genuinely off floor while pelvis stays supported; hands remain under thighs, no excessive arch. A slightly rear-oblique side view must expose both shoes."
+    },
+    "c2_04_standard_pushup": {
+      "name": "Standard palms-and-toes push-up",
+      "card_slots": [
+        "U01_PRONE_LOW",
+        "U02_RISING_ELBOWS_BENT",
+        "U03_STRAIGHT_ARM_TOP",
+        "U04_LOWERING_ELBOWS_BENT",
+        "U05_EXACT_LOW_RETURN"
+      ],
+      "required_pose_anchor_files": [
+        "09_modified_knee_pushup_start.png"
+      ],
+      "status": "LOW_RES_CARD_A_SELECTED_TEST; silent 480p still-cut diagnostic generated; high-res and real motion gated",
+      "selected_low_res_card": {
+        "drive_id": "1QezRaXP0LTLBQkWwJmGYRSHiF4W_b8lt",
+        "sha256": "c19ae0b9c1bdf428bf919d4aa757d77cd0cb3fbd768720756c5414dced23db72",
+        "note": "Five-cell 3+2 card, true palms/toes only and no supported knees; U05 is exact U01 pixel reuse in flipbook"
+      },
+      "low_res_480p_still_flipbook": {
+        "drive_id": "1-qc4TT5fEpdxVxahtXnBD8dLbg02oE7B",
+        "sha256": "baa1609175f1e4d3809aef9de045230bbf1152a9f8fa4d2b01fb5deaf9ba19f1",
+        "type": "H264_SILENT_HARD_CUT_TEST_NOT_MOTION_VIDEO"
+      },
+      "qa": "Only palms and toes support at top; knees remain off floor, back straight, both elbows and hands visible at 25-30-degree oblique. Do not make Chart 1 knee push-up."
+    },
+    "c2_05B_astride_jumps": {
+      "name": "Astride jump, two jumps per counted repetition",
+      "card_slots": [
+        "J01_FEET_TOGETHER_ARMS_DOWN",
+        "J02_FIRST_JUMP_AIRBORNE_OUTWARD",
+        "J03_LAND_ASTRIDE_ARMS_ABOVE_SHOULDERS",
+        "J04_SECOND_JUMP_AIRBORNE_INWARD",
+        "J05_EXACT_START_RETURN"
+      ],
+      "required_pose_anchor_files": [
+        "01_front_a_pose.png",
+        "02_three_quarter_45deg.png"
+      ],
+      "status": "LOW_RES_CARD_B_PREFERRED_TEST; 480p hard-cut QA provisional; native high-res and actual motion unapproved",
+      "selected_low_res_card": {
+        "drive_id": "1JueTlvtGFOusYs14G_IecgyHnQdBQDP9",
+        "sha256": "2389287b7ee20551566e0aa3b783daa3c93fb0ac1cb372f75adb1331f1037df4",
+        "note": "Five separately harvestable cells; J05 selected as exact reuse of J01, not the independent card panel"
+      },
+      "low_res_480p_still_flipbook": {
+        "drive_id": "1tyzeWc6ketQjiKZSRbx9LKWcbyNbyLbL",
+        "sha256": "d928811b66b6fc8ad491fa0257d89bbe8bf7aa7ed850f4a79bef5efc527fc5d6",
+        "type": "H264_SILENT_HARD_CUT_TEST_NOT_MOTION_VIDEO"
+      },
+      "qa": "Two distinct genuine airborne jumps, lateral not front-back spread, arms straight slightly above shoulders on astride landing; raised arms must not create broader or thickly muscled shoulders. J05 byte-identical reuse of J01 after harvest. Run transitions remain video-only QA."
+    }
+  }
+}

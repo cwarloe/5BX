@@ -7,6 +7,7 @@ const path = require('node:path');
 const cp = require('node:child_process');
 const root = path.resolve(__dirname, '..');
 const canonical = JSON.parse(fs.readFileSync(path.join(root, 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json')));
+const chart2 = JSON.parse(fs.readFileSync(path.join(root, 'photo-traveler/chart2_v1x_pose_inputs_TEST.json')));
 const archived = JSON.parse(fs.readFileSync(path.join(root, 'photo-traveler/archive/pre_mark_v16_chart1_sources_TEST.json')));
 const head = cp.execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();
 const dir = fs.mkdtempSync(path.join(os.tmpdir(),'5bx-preflight-test-'));
@@ -125,6 +126,46 @@ try {
   const cardAsStill=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
   assert.equal(cardAsStill.status,1);
   assert.match(cardAsStill.stdout,/exact built-in imagegen artwork type/);
+
+  // Chart 2 is a separate, explicitly scoped low-res card gate. Its identity
+  // bytes come from the same pinned Mark v1.6 source; no Chart 1 exercise
+  // name, still, video mode or missing motion slot may authorize it.
+  const c2Key='c2_05B_astride_jumps';
+  const c2Exercise=chart2.exercises[c2Key];
+  const c2Assets=c2Exercise.required_pose_anchor_files.map(name=>canonical.identity_current_assets[name]);
+  const c2Plan={
+    ...cardPlan,chart:2,exercise:c2Key,
+    card_slots:c2Exercise.card_slots,
+    reference_drive_ids:c2Assets.map(a=>a.drive_id),
+    prompt:'A five-panel current Mark v1.6 astride-jump card showing two airborne sideways jumps.',
+    local_source_files:Object.fromEntries([
+      [canonical.identity_master.drive_id,canonical.identity_master.github_path],
+      ...c2Assets.map(a=>[a.drive_id,a.github_path])
+    ].map(([id,p])=>[id,path.join(root,p)]))
+  };
+  function checkC2(overrides,pass,error) {
+    fs.writeFileSync(planPath,JSON.stringify({...c2Plan,...overrides}));
+    const result=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+    assert.equal(result.status,pass?0:1,result.stdout);
+    if (error) assert.match(result.stdout,error);
+  }
+  checkC2({},true);
+  checkC2({generation_mode:'video_input'},false,/low-res pose selection cards only/);
+  checkC2({generation_mode:'mark_v16_pose_candidate',output_type:'single_pose_still_candidate'},false,/low-res pose selection cards only/);
+  checkC2({card_slots:c2Exercise.card_slots.filter(s=>s!=='J04_SECOND_JUMP_AIRBORNE_INWARD')},false,/every ordered motion slot/);
+  checkC2({reference_drive_ids:[c2Assets[0].drive_id]},false,/all exercise-specific v1.6 pose anchors/);
+  checkC2({reference_drive_ids:['1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu']},false,/distinct current Mark v1.6 approved assets/);
+  checkC2({exercise:'05B_small_scissors'},false,/Unknown exercise in canonical manifest/);
+  checkC2({chart:3},false,/Unknown chart/);
+  const c2Toe=chart2.exercises.c2_01_toe_press;
+  const t01='1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH';
+  checkC2({exercise:'c2_01_toe_press',card_slots:c2Toe.card_slots},false,/all exercise-specific v1.6 pose anchors/);
+  checkC2({exercise:'c2_01_toe_press',card_slots:c2Toe.card_slots,
+    reference_drive_ids:[...c2Plan.reference_drive_ids,t01],
+    local_source_files:{...c2Plan.local_source_files,[t01]:path.join(root,'figures','c2e1.png')}},
+    false,/SHA mismatch for v1.6 reference/);
+  checkC2({repo_head:'f'.repeat(40)},false,/differs from current HEAD/);
+  checkC2({local_source_files:{...c2Plan.local_source_files,[c2Assets[1].drive_id]:path.join(root,'figures','c2e5.png')}},false,/SHA mismatch for v1.6 reference/);
   console.log('PASS: unsafe video/artwork rejected; v1.6 still/edit/card PASS; missing return, inventory review, and wrong card type REJECT');
 } finally {
   fs.rmSync(dir,{recursive:true,force:true});

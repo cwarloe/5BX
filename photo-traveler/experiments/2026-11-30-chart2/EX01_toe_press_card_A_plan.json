@@ -1,0 +1,25 @@
+{
+  "chart": 2,
+  "repo_head": "0bf878d3a19e66401f80deecf3c287407ffd6ec4",
+  "exercise": "c2_01_toe_press",
+  "generation_mode": "mark_v16_pose_selection_card",
+  "output_type": "low_res_pose_selection_card",
+  "card_slots": ["T01_START_OVERHEAD", "T02_FOLD_BETWEEN_FEET", "T03_PRESS_ONCE", "T04_RISE_OVERHEAD", "T05_GENTLE_BACK_BEND", "T06_EXACT_START_RETURN"],
+  "motion_inventory_reviewed": true,
+  "identity_master_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+  "identity_master_sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe",
+  "identity_attached_as_image": true,
+  "reference_drive_ids": ["1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8", "1dUkIzM0pKUDhCv0B3PoQuZZKZ77dL0K3", "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH"],
+  "reference_attached_as_images": true,
+  "provider": "OpenAI built-in imagegen",
+  "model": "built-in imagegen",
+  "prompt": "Create one PHOTOREALISTIC LOW-RES SIX-POSE photographic exercise contact sheet on a pure white seamless studio, a 3-COLUMN by 2-ROW grid of SIX separate rectangular photographic cells with white gutters (read left-to-right top row 1-2-3, then left-to-right bottom row 4-5-6). Use the same living boy Mark v1.6 in EVERY cell. Image reference 1 is his approved front full-body identity; reference 2 is his 45-degree full-body identity; reference 3 is the true current Mark v1.6 OVERHEAD standing toe-touch starting photograph, the pose geometry for cells 1 and 6. Same visibly ordinary soft 12–13-year-old middle-schooler in each cell, face, small shoulders, shoulder width, modest upper-arm circumference, rounded UNMUSCULAR deltoid contours, neck, proportions and hairstyle absolutely unchanged. IMPORTANT: lifting his arms must NEVER enlarge or define deltoids, biceps, chest, or shoulders: no heroic wide shoulders, no adult bodybuilder shape, no muscular arm drift. Medium-blue sleeveless tank, light-grey notched shorts with ONE small CFC on his own left front, blue trainers with yellow lace locks, grey socks, black wristband; same realistic white-floor shadow, camera distance and 35-degree near-front viewing angle. Each cell must contain the full head, both hands/fingertips and both shoes with generous internal white margin, no crop or panel bleed. Read cells in order: 1 START with feet astride, two shoes fully planted, both arms extended upward over head as in reference 3; 2 bend FORWARD with hips hinged, both knees mostly straight, fingertips reaching down between his planted feet; 3 exactly one additional SMALL downward center PRESS/BOUNCE toward floor between feet while soles remain planted (distinct deeper bend from cell 2, not another sideward toe reach); 4 rise back up to the same overhead arms-up posture; 5 gentle plausible backward stretch with arms overhead, chest slightly open and hips supported, NOT a dangerous extreme backbend; 6 return to exact starting feet-astride-and-arms-up pose of cell 1 (final deliverable will reuse cell 1 exactly for the loop seam). All six are different times in ONE repetition. The raised-arm pose always has the SAME skinny/ordinary shoulder shape and upper-arm thickness as his front-master reference; no adult athletic muscles. Do not create text captions, logos outside his shorts, props, mats, odd fingers, duplicated limbs, extra people, outdoor setting, impossible arm lengths, leg switching, or six different boys. These are six review photographs, not a generated video or finished owner-approved asset.",
+  "visual_review": {"white_background": true, "correct_mark": true, "correct_pose_order": true, "reviewer": "5BX workflow; reviewed authoritative Chart 2 slots, current v1.6 identity PNGs and pinned overhead T01 anchor 2026-11-30"},
+  "latest_traveler_reviewed": true,
+  "open_prs_reviewed": true,
+  "local_source_files": {
+    "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8": "photo-traveler/reference/mark-v1.6/01_front_a_pose.png",
+    "1dUkIzM0pKUDhCv0B3PoQuZZKZ77dL0K3": "photo-traveler/reference/mark-v1.6/02_three_quarter_45deg.png",
+    "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH": "photo-traveler/experiments/2026-11-30-chart2/source_EX01_T01_MARK_v16.png"
+  }
+}

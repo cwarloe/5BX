@@ -10,7 +10,9 @@ const crypto = require('node:crypto');
 const cp = require('node:child_process');
 
 const root = path.resolve(__dirname, '..');
-const manifestPath = path.join(root, 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json');
+const chart1ManifestName = 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json';
+const chart2ManifestName = 'photo-traveler/chart2_v1x_pose_inputs_TEST.json';
+const manifestPath = path.join(root, chart1ManifestName);
 const selectionCardSlots = {
   '01_toe_touch': ['T01','T02','T03','T04','T05'],
   '02_partial_situp': ['S01','S02','S03','S04'],
@@ -37,9 +39,15 @@ function main() {
   const receiptIdx = args.indexOf('--receipt');
   const receiptPath = receiptIdx >= 0 && args[receiptIdx+1] ? path.resolve(args[receiptIdx+1]) : null;
   const errors = [];
-  let plan, manifest, actualHead = '';
+  let plan, manifest, chart2Manifest, actualHead = '';
   try { plan = JSON.parse(fs.readFileSync(planPath, 'utf8')); } catch(e) { console.error('FAIL: cannot read plan: ' + e.message); process.exit(1); }
   try { manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8')); } catch(e) { console.error('FAIL: cannot read canonical manifest: ' + e.message); process.exit(1); }
+  const chart2 = plan.chart === 2;
+  if (plan.chart !== undefined && plan.chart !== 1 && !chart2) errors.push('Unknown chart; only Chart 1 or Chart 2 are supported');
+  if (chart2) {
+    try { chart2Manifest = JSON.parse(fs.readFileSync(path.join(root, chart2ManifestName), 'utf8')); }
+    catch(e) { errors.push('Cannot read Chart 2 selection-card manifest: ' + e.message); }
+  }
   try { actualHead = git(['rev-parse','HEAD']); } catch(e) { errors.push('Current Git commit cannot be verified'); }
   let committedManifestHash = '';
   try {
@@ -48,9 +56,25 @@ function main() {
     assert(sha256(manifestPath) === committedManifestHash,
       'Canonical manifest differs from reviewed HEAD; commit it and refresh review', errors);
   } catch(e) { errors.push('Cannot verify canonical manifest against reviewed HEAD: ' + e.message); }
+  if (chart2) {
+    try {
+      const content = cp.execFileSync('git', ['show', 'HEAD:'+chart2ManifestName], {cwd:root});
+      assert(sha256(path.join(root, chart2ManifestName)) === crypto.createHash('sha256').update(content).digest('hex'),
+        'Chart 2 manifest differs from reviewed HEAD; commit it and refresh review', errors);
+    } catch(e) { errors.push('Cannot verify Chart 2 manifest against reviewed HEAD: ' + e.message); }
+    assert(chart2Manifest?.identity_source_manifest === chart1ManifestName &&
+      chart2Manifest?.identity_master_drive_id === manifest.identity_master.drive_id &&
+      chart2Manifest?.identity_master_sha256 === manifest.identity_master.sha256,
+      'Chart 2 identity lock must equal current Chart 1 Mark v1.6 lock', errors);
+    assert(chart2Manifest?.gate?.video_generation_allowed === false &&
+      chart2Manifest?.gate?.native_high_res_stills_allowed === false &&
+      chart2Manifest?.gate?.pose_selection_cards_allowed_after_preflight === true,
+      'Chart 2 must remain selection-card-only; video and high-res gates closed', errors);
+  }
   assert(typeof plan.repo_head === 'string' && /^[a-f0-9]{40}$/.test(plan.repo_head), 'A full 40-character reviewed repo_head is required', errors);
   assert(actualHead && plan.repo_head === actualHead, 'Plan repo_head differs from current HEAD; refresh review', errors);
-  assert(plan.exercise && Object.hasOwn(manifest.exercises, plan.exercise), 'Unknown exercise in canonical manifest', errors);
+  const exercises = chart2 ? (chart2Manifest?.exercises || {}) : manifest.exercises;
+  assert(plan.exercise && Object.hasOwn(exercises, plan.exercise), 'Unknown exercise in canonical manifest', errors);
   assert(plan.identity_master_drive_id === manifest.identity_master.drive_id, 'Identity is not the current approved Mark master Drive ID', errors);
   assert(plan.identity_master_sha256 === manifest.identity_master.sha256, 'Identity SHA does not match approved master', errors);
   assert(plan.identity_attached_as_image === true, 'Approved identity must be attached as an actual image', errors);
@@ -70,18 +94,29 @@ function main() {
   const artworkCandidate = stillCandidate || selectionCard;
   assert(!plan.generation_mode || artworkCandidate || plan.generation_mode === 'video_input',
     'Unknown generation mode', errors);
-  const exercise = manifest.exercises[plan.exercise];
+  const exercise = exercises[plan.exercise];
+  assert(!chart2 || selectionCard, 'Chart 2 currently permits low-res pose selection cards only; not video or native stills', errors);
   let expected;
   if (artworkCandidate) {
-    const approved = Object.fromEntries(Object.values(manifest.identity_current_assets || {})
-      .map(asset => [asset.drive_id, asset.sha256]));
+    // Chart 2 EX01 may use its *required* current v1.6 Chart 1 overhead T01
+    // as a pose-only anchor, but never a historical frame or arbitrary ID.
+    const requiredFrameIds = chart2 ? (exercise?.required_pose_anchor_drive_ids || []) : [];
+    const currentPinnedFrames = Object.values(manifest.exercises || {})
+      .flatMap(ex => ex.frames || [])
+      .filter(frame => typeof frame.sha256 === 'string' && /^[a-f0-9]{64}$/.test(frame.sha256));
+    const pinnedFrameAnchors = currentPinnedFrames.filter(frame => requiredFrameIds.includes(frame.id));
+    const approved = Object.fromEntries([
+      ...Object.values(manifest.identity_current_assets || {}).map(asset => [asset.drive_id, asset.sha256]),
+      ...pinnedFrameAnchors.map(frame => [frame.id, frame.sha256])
+    ]);
     expected = plan.reference_drive_ids;
     assert(manifest.identity_master.version === 'Mark v1.6', 'Candidate needs current Mark v1.6 manifest', errors);
     assert(plan.provider === 'OpenAI built-in imagegen' && plan.model === 'built-in imagegen' &&
       plan.output_type === (selectionCard ? 'low_res_pose_selection_card' : 'single_pose_still_candidate'),
       'Candidate mode requires the exact built-in imagegen artwork type; never video', errors);
     if (selectionCard) {
-      assert(JSON.stringify(plan.card_slots) === JSON.stringify(selectionCardSlots[plan.exercise]),
+      const requiredSlots = chart2 ? exercise?.card_slots : selectionCardSlots[plan.exercise];
+      assert(Array.isArray(requiredSlots) && JSON.stringify(plan.card_slots) === JSON.stringify(requiredSlots),
         'Selection card must list every ordered motion slot, including returns and run/scissor handoffs', errors);
       assert(plan.motion_inventory_reviewed === true,
         'Selection card needs latest complete motion inventory review', errors);
@@ -93,6 +128,14 @@ function main() {
       && expected.every(id => typeof id === 'string' && approved[id])
       && new Set(expected).size === expected.length,
       'Candidate reference IDs must be distinct current Mark v1.6 approved assets', errors);
+    if (chart2) {
+      const requiredAnchorIds = (exercise?.required_pose_anchor_files || [])
+        .map(name => manifest.identity_current_assets?.[name]?.drive_id)
+        .concat(requiredFrameIds);
+      assert(requiredAnchorIds.length > 0 && requiredAnchorIds.every(id =>
+        typeof id === 'string' && approved[id] && expected?.includes(id)),
+      'Chart 2 requires all exercise-specific v1.6 pose anchors attached as verified images', errors);
+    }
     assert(plan.reference_attached_as_images === true, 'Candidate requires actual approved image attachments', errors);
     if (Array.isArray(expected)) {
       for (const id of expected) {
@@ -158,7 +201,8 @@ function main() {
     status: errors.length ? 'FAIL' : 'PASS',
     generated_at: new Date().toISOString(),
     repo_head: actualHead,
-    manifest: 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json',
+    manifest: chart2 ? chart2ManifestName : chart1ManifestName,
+    chart: chart2 ? 2 : 1,
     manifest_sha256: committedManifestHash,
     generation_mode: artworkCandidate ? plan.generation_mode : 'video_input',
     exercise: plan.exercise,
