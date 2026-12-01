@@ -4,6 +4,8 @@
 
 **State: INTERNAL STILL-FORM QA PROVISIONAL / NOT OWNER-APPROVED.** No independent still identity QA, actual exercise motion, motion QA, approval for publication, or DONE status is claimed. Still cuts cannot establish continuous airborne exchanges or a loop.
 
+**Owner review link (primary):** [Current private Chart 2 single-pane native high-res storyboard](https://drive.google.com/file/d/1kC2XkY9mYn0d0CW5t9iZU6Uzu-if48pe/view), with [combined all-five 20.58-second silent native still-cut TEST](https://drive.google.com/file/d/1q1iT2wMAY9wTlp6RRaOVtPwjYEIGX-h_/view), per-exercise playback, 26 ordered pose previews, and concise form watch notes. Use this before the individual file inventory below.
+
 ## Selected original native PNGs (not low-res crops)
 
 | Phase | Private link | SHA-256 |

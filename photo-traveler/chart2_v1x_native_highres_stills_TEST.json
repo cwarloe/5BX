@@ -6,6 +6,15 @@
   "created_utc": "2026-12-01",
   "repo_generation_head": "8f52f12f1dc777033671031a8eaddc1b24950b07",
   "private_review_folder": "https://drive.google.com/drive/folders/1UiXklO2z1b9deSm6AWVTN3i8L-KipSbG",
+  "current_owner_one_pane_review": {
+    "drive_id": "1kC2XkY9mYn0d0CW5t9iZU6Uzu-if48pe",
+    "private_url": "https://drive.google.com/file/d/1kC2XkY9mYn0d0CW5t9iZU6Uzu-if48pe/view",
+    "title": "00_CHART2_CURRENT_SINGLE_PANE_NATIVE_HIGHRES_TEST.html",
+    "native_slots_visible": 26,
+    "distinct_native_originals": 17,
+    "includes": ["combined 480p silent native still-cut", "five chapter-jump buttons", "26 chronological thumbnails", "per-exercise form watch", "collapsed historical low-resolution review"],
+    "status": "CURRENT_OWNER_PRIVATE_HIGHRES_STILL_TEST_NOT_MOTION_VIDEO"
+  },
   "identity_master": {
     "drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
     "sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe"
@@ -464,6 +473,17 @@
       "full_decode": "PASS",
       "type": "STILL_HARD_CUT_DIAGNOSTIC_NOT_GENERATED_MOTION"
     }
+  },
+  "combined_native_480p_still_flipbook": {
+    "drive_id": "1q1iT2wMAY9wTlp6RRaOVtPwjYEIGX-h_",
+    "private_url": "https://drive.google.com/file/d/1q1iT2wMAY9wTlp6RRaOVtPwjYEIGX-h_/view",
+    "sha256": "3eb7c5075b9e210e8bef71b370c8803f816f747a699c5e8650fbe41f2190d0ec",
+    "codec": "H264",
+    "resolution": "854x480",
+    "duration_seconds": 20.583333,
+    "audio": "none",
+    "full_decode": "PASS",
+    "type": "ONE_PANE_SILENT_HARD_CUT_TEST_NOT_GENERATED_EXERCISE_MOTION"
   },
   "rejected_or_held_first_attempts": [
     {

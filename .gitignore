@@ -7,3 +7,12 @@ node_modules/
 __pycache__/
 *.pyc
 video/.work/
+
+# Owner-private Chart 2 generated media and self-contained review HTML.
+# Commit only hash/Drive-ID manifests and generation/QA instructions.
+photo-traveler/experiments/2026-11-30-chart2/native_generated/
+photo-traveler/experiments/2026-11-30-chart2/native_generated_flipbooks/
+photo-traveler/experiments/2026-11-30-chart2/pose_only_crops/
+photo-traveler/experiments/2026-11-30-chart2/selected_card_inputs/
+photo-traveler/experiments/2026-11-30-chart2/current_single_pane_original_untracked.html
+photo-traveler/experiments/2026-11-30-chart2/00_CHART2_CURRENT_SINGLE_PANE_NATIVE_HIGHRES_TEST_PRIVATE.html
