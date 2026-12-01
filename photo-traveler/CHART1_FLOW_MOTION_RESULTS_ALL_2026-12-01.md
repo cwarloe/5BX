@@ -1,0 +1,116 @@
+# Chart 1 — Google Flow motion results, all six exercises
+
+**Status: TEST.** Every Chart 1 exercise now has usable generated motion. None of this is an owner-approved finished video. Date: December 1, 2026 UTC (November 30–December 1 in Boise). EX01 detail: [EX01 record](CHART1_EX01_FLOW_MOTION_RESULTS_2026-12-01.md).
+
+Charles authorized the full Chart 1 run without per-exercise check-ins (2026-11-30, 23:28 Boise).
+
+## Results
+
+| Exercise | Use | Takes | Credits | Post-production needed |
+|---|---|---|---|---|
+| EX01 toe touch | take 2 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/73ea18ac-adc1-416a-a16c-9fc555c301d0)) | 2 | 54 | Crop light stands in lower corners |
+| EX02 partial sit-up | take 1 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/0855a086-8ac1-4a7b-8cb1-558e4d20c947)) | 1 | 27 | Trim first ~2.75 s (still); 2-rep loop |
+| EX03 prone leg raise | take 2 0–4.5 s (far leg, [open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/74ee1fe5-105c-4f89-b5ee-095c9a84a307)) + take 4 (near leg, [open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/cfa60f1c-ef83-45d9-955c-af8f2b449d1a)) | 4 | 93 | Join: take 2 far-leg rep → take 4 near-leg lift → take 4 reversed; match scale/position |
+| EX04 knee push-up | take 1 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/ceecf794-e127-4b12-8d66-a38759356670)); take 2 alternate ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/814024cb-217f-4019-aa4d-5fcb39d6d8c3)) | 2 | 54 | Loop at the top position |
+| EX05A run in place | take 1 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/e2d6b6dc-a817-4f23-8690-2b6d19d1e06f)) | 1 | 27 | Trim first ~1 s; loop on matching foot contact |
+| EX05B scissor hops | take 1 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/6fea9996-82ff-4505-884e-e642deea0515)) | 1 | 27 | Trim first ~1.25 s; full-res leg-exchange check |
+| **Total** | | **11** | **282** | |
+
+Settings: Omni 1.2 Flash, 16:9, 720p, x1. Ingredients mode, 9 s, 27 credits, except EX03 take 4 (Frames mode, 4 s, 12 credits).
+
+## Inputs and preflight
+
+- Source files: Charles's synced Drive folder `00 USE THESE - Chart 1` (19 PNGs). All were SHA-256 checked against the manifest. 18 matched. **EX04 K02** did not: the old file was renamed `04_K02_OLD.png` and replaced. The manifest now points to the new K02 (`17pn5Vym4T5QzoDyDxRykW205S3LyFwDB`, SHA `7a8c50d6…9183`).
+- Uploaded to Flow under their file names (for example `04_K02.png`). Every Ingredients run attached the Mark v1.6 master plus that exercise's unique frames in sequence order.
+- `generation-preflight.js` **PASS for every Ingredients run** after EX01. Receipts and exact prompt files: [`receipts/2026-12-01/`](receipts/2026-12-01/).
+- **Gaps:** EX01 takes 1–2 had no receipt. EX03 take 4 (Frames mode) has no receipt, because the script does not cover Frames mode and it had no master slot. It used white-padded 16:9 copies of L01/L02 (padding only), stored in Drive `00 USE THESE - Chart 1/_derived_padded_16x9/`.
+
+## Lessons for the next chart
+
+1. **Omni holds the first frame.** Without timing, the first 2.5–3 s were still (EX02, EX03). Write **timestamps** ("0 to 1 second … 1 to 4 seconds …") and "start moving within the first second." This fixed EX03 and EX04.
+2. **Two passes per exercise** is the norm. Three exercises passed on take 1 once the lessons were in the first prompt.
+3. **Side-view near/far leg:** the model lifts the far (hidden) leg every time and ignores "near leg". Use **Frames mode** (start = rest, end = near-leg pose) for the near leg and join in post. Charles's suggestion — start with the back leg, then do the front leg, mix later — is the method used.
+4. **Approved stills win over text.** EX04 matched K01's folded-hip top position even when the prompt asked for a straight board. Fix the still, not the prompt.
+5. **Frames mode crops to 16:9.** Pad wide images with matching white first.
+6. Put "seamless pure white studio … no light stands" in every prompt. Only EX01 take 2 showed stands; none appeared after this line was added.
+
+## Next steps
+
+1. Download the selected originals unchanged and archive them in the Drive exercise folders with prompts and QA.
+2. Post-production in `tools/video_finish/`: trims, EX01 crop, EX03 join, loops, title/tip upper left, timer upper right, white background.
+3. Assemble the Chart 1 workprint. **Charles reviews the exact final workout** before YouTube or any project-v2 promotion.
+4. Optional: regenerate EX04 K01 with a straighter knee-plank, then rerun EX04 (27 credits).
+
+## Per-take QA log
+
+## EX02 take 1 — TEST PASS (trim)
+- Flow: collection 02 — Partial Sit-up, edit/0855a086-8ac1-4a7b-8cb1-558e4d20c947; renamed "EX02 take1 TEST PASS - trim first 2.75s"
+- Preflight: PASS (out/02_partial_situp_t1_receipt.json)
+- QA (0.75 s steps): 0–2.75 s lies still; curl 1 peaks ~4.25 s, curl 2 peaks ~7.25 s, lying flat at 5.75 s and end. Shoulder blades just clear floor, chin tucked, legs straight, heels down, lower back down, hands slide toward thighs. Identity/outfit stable, side camera locked, no light stands. Asked for 3 reps; got 2 plus dead time.
+- Post: trim 0–2.75 s → ~6.25 s, 2-rep loop (starts and ends flat).
+## EX03 take 1 — calibration pass (output not used)
+- Flow: collection 03, edit/024cd2b8-8648-49d4-9a46-03f0b1773ef4. Preflight PASS (out/03_..._t1_receipt.json)
+- QA: 0–2.75 s static (head/chest already slightly up). ~3.5 s BOTH feet lift a little (FAIL: bilateral). 5.75–7.25 s one leg lifts too high (~35–45°) with slightly bent knee. Second-leg raise never happens (FAIL). Ends flat. Identity, camera, white studio OK; no light stands.
+- Cause: model spends ~3 s on the first frame (also seen in EX02), leaving no time for two phases; "few inches" and "near/far leg" too vague.
+## EX03 take 2 — partial (far-leg segment usable)
+- Flow: collection 03, edit/74ee1fe5-105c-4f89-b5ee-095c9a84a307. Preflight PASS (t2 receipt)
+- QA: timing fixed — rest 0–1.25 s, lift 2–2.75 s, rest 3.5–5 s, lift 5.75–6.5 s, rest 8 s–end. One leg up at a time, knee straight, hips down, white studio, no stands. FAIL: both lifts are the FAR leg (raised thigh behind the flat near leg, matches L04, not L02). Lift ~25–30°, higher than 6 in. Brief both-feet-up moment ~7.25 s while lowering.
+- Usable: 0–4.5 s as the far-leg rep segment.
+## EX03 take 3 — method change: near-leg-only clip to join with take 2 far-leg segment
+- Take 3: edit/1aeae3ca-ade9-4379-9f87-65871c9012bd. Preflight PASS (t3). QA: still lies still until ~4.5 s; one lift only (~5.5–7 s), and it is again the FAR leg (near thigh flat in front). Near-leg instruction ignored. Not used.
+- Diagnosis: from this side camera the model consistently lifts the occluded far leg; text cannot force the near leg.
+## EX03 take 4 — Frames mode L01 -> L02 (forces near-leg end pose)
+- Take 4 (Frames mode, 4 s, 12 credits): edit/cfa60f1c-ef83-45d9-955c-af8f2b449d1a. Start = 03_L01_pad169.png, End = 03_L02_pad169.png (white-padded 16:9 copies of manifest L01/L02; padding only, original pixels unchanged; stored in Drive "00 USE THESE - Chart 1/_derived_padded_16x9"). No master image slot in Frames mode; identity comes from the v1.6 native frames themselves. Preflight script does not cover Frames mode — NOT RUN for this take; recorded as a gap.
+  Prompt: "The boy lying face down slowly lifts his near leg, the leg closest to the camera, straight up off the floor with the knee locked straight, while his far leg stays flat on the floor. Smooth, slow, controlled lift that reaches the end pose and holds it still for the last half second. Hips and stomach stay on the floor, head lifts only slightly. Fixed tripod camera, no camera movement, seamless pure white studio, no light stands. Same boy, same clothes, same proportions throughout."
+  QA: rest 0–0.5 s; NEAR leg rises 1.5–2.5 s (raised thigh in front of flat far leg, matches L02); holds to 4 s. Knee straight, hips down. Minor: far foot briefly lifts a little ~1.5 s. TEST PASS as near-leg segment.
+- EX03 assembly plan: [take 4 forward 0–4 s] + [take 4 reversed] + [take 2 0–4.5 s far-leg rep]. Match scale/position of take 4 to take 2 in post.
+- EX03 credits: 27+27+27+12 = 93.
+## EX04 take 1 — calibration pass (output not used)
+- Flow: collection 04, edit/ceecf794-e127-4b12-8d66-a38759356670. Preflight PASS (t1, manifest with new K02).
+- QA: starts moving promptly (timestamp timing works). Two reps: low ~2.25–3 s and ~6.5 s; top 0–1.5 s, 4–5 s, end. Low position good (chest near floor, body fairly straight). FAIL: at the top the hips fold up with knees under the hips (all-fours), so shoulders–hips–knees is not a straight line; hips hinge every rep. Identity, white studio, camera, no stands OK.
+- Take 2 (prompt stressing straight board): edit/814024cb-217f-4019-aa4d-5fcb39d6d8c3. Preflight PASS (t2). QA: same as take 1 — two reps (low ~2.5 s, ~6.5 s), clean top/bottom, ends at top; top hips still folded.
+- Finding: the approved K01 still itself shows hips folded/knees nearly under hips; the model follows the approved reference over the text. Both takes match approved K01–K03 → TEST PASS per approved stills. Primary: take 1. If a straighter knee-plank is wanted, regenerate K01 first; more video credits will not fix it.
+## EX05B take 1 — TEST PASS
+- Flow: collection 05B, edit/6fea9996-82ff-4505-884e-e642deea0515. Preflight PASS (05B t1).
+- QA (0.5–1 s steps, low-res scrub): still ~0–1.25 s, then small hops (~3 in) with airborne frames ~2 s, ~4 s, ~7 s; split stance alternates (~1.5 s, 5 s, 8 s); feet within ~one shoe length; arms bent, low, opposite swing; stays on the spot; camera locked; white studio; no stands. ~5–6 hops in 9 s (fewer than the 0.8 s rhythm asked). Physical near/far leg exchange per hop should get a full-res motion check in post.
+- Post: trim the first ~1.25 s still lead-in.
+## EX05A take 1 — TEST PASS
+- Flow: collection 05A, edit/e2d6b6dc-a817-4f23-8690-2b6d19d1e06f. Preflight PASS (05A t1).
+- QA (0.5–1 s steps, low-res scrub): still ~0–1 s, then steady easy jog in place to the end: alternating foot contacts, low heel lift, bent arms with compact opposite swing, no drift, no high knees, camera locked, white studio, no stands.
+- Post: trim first ~1 s; find a loop point on matching foot contacts.
+
+
+## Exact prompts (Ingredients runs)
+
+### EX02 take 1
+
+> The same twelve-year-old boy from the front standing reference image (identical face, messy brown hair, blue tank top, light-grey shorts, black wristband, blue shoes) performs exactly three slow, controlled straight-leg partial sit-ups in nine seconds, about three seconds per repetition. Exact side view, fixed tripod camera, his head toward frame left and his feet toward frame right, whole body always in frame, seamless pure white studio floor and background, no light stands or studio equipment visible. Each repetition: (1) start lying flat on his back with both legs straight, heels on the floor, arms resting along his sides, matching the lying-flat reference; (2) slowly curl his head and the tops of his shoulders a small amount off the floor, chin slightly tucked, matching the small head-lift reference; (3) continue a little higher until his shoulder blades just clear the floor, hands sliding a few inches toward his knees, lower back staying on the floor, matching the higher-lift reference, and hold briefly; (4) lower slowly all the way back to lying flat and rest for a moment. Legs stay straight and still, heels never lift. This is a small partial curl, not a full sit-up: he must not sit upright, bend his knees, reach his knees or jerk his neck. No camera movement, no text, props, mat, other people. Ordinary slim middle-school build. End lying flat in the exact starting pose so the clip loops.
+
+### EX03 take 1
+
+> The same twelve-year-old boy from the front standing reference image (identical face, messy brown hair, blue tank top, light-grey shorts, black wristband, blue shoes) performs exactly two slow, controlled alternating straight-leg raises lying face down, in nine seconds. Exact side view, fixed tripod camera, his head toward frame right and his feet toward frame left, whole body always in frame, seamless pure white studio floor and background, no light stands or studio equipment visible. Each cycle: (1) start lying face down, both legs straight and resting on the floor, hands under the front of his thighs, chin near the floor, matching the face-down rest reference; (2) slowly lift the leg nearest the camera straight up a few inches with the knee locked, head and chest lifting slightly, hips and stomach staying on the floor, matching the first leg-raise reference, and hold briefly; (3) lower that leg all the way to the floor; (4) slowly lift the other leg, the one farther from the camera, straight up a few inches, matching the second leg-raise reference, and hold briefly; (5) lower it all the way back to the face-down rest. Only one leg is up at a time; never lift both legs together, never arch into a superman, never bend the knee, twist the hips or slide forward. No camera movement, no text, props, mat, other people. Ordinary slim middle-school build. End in the exact face-down starting pose so the clip loops.
+
+### EX03 take 2
+
+> The same twelve-year-old boy from the front standing reference image (identical face, messy brown hair, blue tank top, light-grey shorts, black wristband, blue shoes) lies face down and does one slow raise with each leg, one leg at a time, in nine seconds. Exact side view, fixed tripod camera, his head toward frame right and his feet toward frame left, whole body always in frame, seamless pure white studio floor and background, no light stands or studio equipment visible. Start moving within the first second; no long pause at the start. Timing: 0 to 1 second, rest face down with both legs flat on the floor, matching the face-down rest reference. 1 to 4 seconds, lift only his RIGHT leg, the leg nearest the camera, straight up about six inches with the knee locked straight and toes pointed, hold it for a moment, then lower it fully to the floor, matching the first leg-raise reference. 4 to 5 seconds, rest with both legs flat. 5 to 8 seconds, lift only his LEFT leg, the leg farther from the camera, straight up about six inches with the knee locked straight, hold for a moment, then lower it fully, matching the second leg-raise reference. 8 to 9 seconds, rest with both legs flat. While one leg is up, the other leg stays flat on the floor. Head and chest lift only slightly; hips and stomach stay on the floor. Never lift both legs at once, never bend a knee, never lift a leg higher than about six inches, never arch into a superman. No camera movement, no text, props, mat, other people. Ordinary slim middle-school build. End face down in the exact starting pose so the clip loops.
+
+### EX03 take 3
+
+> The same twelve-year-old boy from the front standing reference image (identical face, messy brown hair, blue tank top, light-grey shorts, black wristband, blue shoes) lies face down and slowly lifts ONLY his NEAR leg, the leg closest to the camera, twice, in nine seconds. Exact side view, fixed tripod camera, his head toward frame right and his feet toward frame left, whole body always in frame, seamless pure white studio floor and background, no light stands or studio equipment visible. Start moving within the first second. Timing: 0 to 1 second, rest face down with both legs flat, matching the face-down rest reference. 1 to 4 seconds, lift the near leg straight up about eight inches with the knee locked straight, hold for a moment, lower it fully to the floor. 4 to 5 seconds, rest. 5 to 8 seconds, lift the same near leg again the same way, hold, lower fully. 8 to 9 seconds, rest. The lifted leg is IN FRONT of the other leg, closer to the camera, and partly hides the flat leg behind it, exactly as in the near-leg raise reference where the raised thigh is in front. The far leg behind stays completely flat on the floor the whole time. Use only the face-down rest reference and the near-leg raise reference for the pose; do not copy the far-leg raise reference. Head and chest lift only slightly; hips and stomach stay down. Never lift both legs, never bend the knee, never lift higher than about eight inches. No camera movement, no text, props, mat, other people. Ordinary slim middle-school build. End face down in the exact starting pose.
+
+### EX04 take 1
+
+> The same twelve-year-old boy from the front standing reference image (identical face, messy brown hair, blue tank top, light-grey shorts, black wristband, blue shoes) does exactly two slow, controlled kneeling push-ups in nine seconds. Three-quarter side view, fixed tripod camera, his head toward frame right, whole body always in frame, seamless pure white studio floor and background, no light stands or studio equipment visible. Start moving within the first second; no long pause at the start. Knees and hands stay planted on the same spots the whole time, feet lifted behind him. Timing: 0 to 1 second, top position with arms straight and a straight line from shoulders through hips to knees, matching the arms-straight reference. 1 to 2.5 seconds, bend both elbows evenly through the midway position, matching the midway reference, down to the low position with his chest close to the floor, matching the low reference. 2.5 to 4 seconds, press back up through midway to arms straight. 4 to 5 seconds, brief pause at the top. 5 to 8 seconds, repeat the same push-up down and up. 8 to 9 seconds, hold at the top. Body stays straight: no sagging stomach, no hips piking up, no toes-on-floor full plank, no elbows bending backward, no sliding. No camera movement, no text, props, mat, other people. Ordinary slim middle-school build with small soft shoulders. End at the top with arms straight, the exact starting pose, so the clip loops.
+
+### EX04 take 2
+
+> The same twelve-year-old boy from the front standing reference image (identical face, messy brown hair, blue tank top, light-grey shorts, black wristband, blue shoes) does exactly two slow, controlled kneeling push-ups in nine seconds. Three-quarter side view, fixed tripod camera, his head toward frame right, whole body always in frame, seamless pure white studio floor and background, no light stands or studio equipment visible. Start moving within the first second. Set-up: knees on the floor well BEHIND his hips, hands flat on the floor directly under his shoulders, feet lifted behind him. His body is one straight rigid board from his knees through his hips to his shoulders and head, like a plank from the knees, in every frame. The hips never fold or rise; the hips move down and up only together with the chest. Timing: 0 to 1 second, top position, arms straight, straight board, matching the arms-straight reference. 1 to 2.5 seconds, bend both elbows evenly through the midway reference down to the low reference, chest close to the floor. 2.5 to 4 seconds, press back up to arms straight, body still a straight board. 4 to 5 seconds, brief pause at the top. 5 to 8 seconds, repeat the same push-up. 8 to 9 seconds, hold at the top. Knees and hands never move. No hips piking up, no sitting back toward the heels, no sagging stomach, no toes-on-floor full plank, no sliding. No camera movement, no text, props, mat, other people. Ordinary slim middle-school build with small soft shoulders. End at the top in the exact starting pose so the clip loops.
+
+### EX05A take 1
+
+> The same twelve-year-old boy from the front standing reference image (identical face, messy brown hair, blue tank top, light-grey shorts, black wristband, blue shoes) jogs gently in place for nine seconds. Three-quarter front view facing toward frame right, fixed tripod camera, whole body including both shoes always in frame, seamless pure white studio floor and background, no light stands or studio equipment visible. Start jogging within the first half second; no pause at the start. Easy, steady, low stationary run at about eighty steps per minute: one foot lands under his hips while the other heel lifts a few inches behind him, then they swap, matching the three running references in order. Alternate left and right foot contacts evenly the whole time. Arms bent at about ninety degrees, compact natural opposite arm swing close to his sides, hands relaxed. He stays on the same spot: no forward drift, no jumping, no high knees, no sprinting, no arms crossing his chest, no turning. No camera movement, no text, props, mat, other people. Ordinary slim middle-school build. Keep the same rhythm to the last frame so the clip loops seamlessly.
+
+### EX05B take 1
+
+> The same twelve-year-old boy from the front standing reference image (identical face, messy brown hair, blue tank top, light-grey shorts, black wristband, blue shoes) does small scissor hops in place for nine seconds. Three-quarter front view facing toward frame right, fixed tripod camera, whole body including both shoes always in frame, seamless pure white studio floor and background, no light stands or studio equipment visible. Start hopping within the first half second. Steady rhythm of about one hop every 0.8 seconds. Each hop: from a short split stance with one foot about one shoe length ahead of the other, matching the split-stance reference, make a small hop about three inches off the floor, matching the airborne reference, switch the two legs in the air, and land softly in the opposite split stance, matching the opposite-stance reference. Then hop again and switch back. Feet stay close: never more than one shoe length apart front to back, no wide splits, no lunges. Arms relaxed and bent, swinging slightly forward and back opposite to the legs, below shoulder height, never straight out, never crossing the chest. He stays on the same spot: no drifting, no turning, no ballet, no extra legs. No camera movement, no text, props, mat, other people. Ordinary slim middle-school build. Keep the same rhythm to the last frame and end in the starting split stance so the clip loops.
+

@@ -4,6 +4,8 @@
 
 **[Next actual-motion gate: Mark v1.6 Google Flow test runbook](CHART1_FLOW_MOTION_RUNBOOK_2026-12-01.md).** It records the six prepared first-pass exercise prompts, exact current input IDs, 18-source checksum verification, observed Flow settings and the preflight/approval hold before any paid motion. The current 480p native reels are still-frame QA previews, not generated movement clips.
 
+**[Chart 1 — Flow motion results, all six exercises (2026-12-01)](CHART1_FLOW_MOTION_RESULTS_ALL_2026-12-01.md).** Usable TEST motion for EX01–EX05B, 282 credits, preflight receipts, post-production list.
+
 **[EX01 toe touch — first Flow motion results (2026-12-01)](CHART1_EX01_FLOW_MOTION_RESULTS_2026-12-01.md).** Take 1 REJECT, take 2 TEST PASS (crop light stands). Both exact prompts and the prompt lessons for EX02–EX05B are recorded.
 
 **[Open the current Mark v1.6 29-slot film storyboard](chart1-storyboard.html#v16-native-sequence)** for all six exercise movements in chronological order. Every visible pose opens its exact current native high-res TEST source PNG; intentional rest/return slots reuse the same file ID. EX02 S02 has an independent native intermediate-curl candidate. On November 30, EX01 T02 received three more full five-phase low-res cards with a stronger bent-knee, neutral-back hip hinge; Card C produced a new native TEST T02 selected by the assistant under Charles's instructions. Charles's earlier approved relaxed-reach C remains in the comparison archive. All 29 pose slots now have native TEST sources, **not owner-approved video frames or finished motion**.

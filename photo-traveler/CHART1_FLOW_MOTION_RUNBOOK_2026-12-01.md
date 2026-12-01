@@ -1,6 +1,6 @@
 # Chart 1 Mark v1.6 — Google Flow motion-test handoff
 
-**Status: EX01 RUN (2 takes, take 2 TEST PASS) — see [EX01 results](CHART1_EX01_FLOW_MOTION_RESULTS_2026-12-01.md). EX02–EX05B PREPARED / NOT SUBMITTED.** Use the EX01 prompt lessons (two slow reps, numbered phases, explicit depth target) when you adapt the prompts below. December 1, 2026 UTC (November 30 in Boise). This is a controlled plan for **real generated motion**, not the 480p still-frame flipbooks. All media remain project **v1.x TEST** until Charles accepts an actual workout and publishes it.
+**Status: EX01 RUN (2 takes, take 2 TEST PASS) — see [EX01 results](CHART1_EX01_FLOW_MOTION_RESULTS_2026-12-01.md). EX02–EX05B also run — see [all-exercise results](CHART1_FLOW_MOTION_RESULTS_ALL_2026-12-01.md).** Use the EX01 prompt lessons (two slow reps, numbered phases, explicit depth target) when you adapt the prompts below. December 1, 2026 UTC (November 30 in Boise). This is a controlled plan for **real generated motion**, not the 480p still-frame flipbooks. All media remain project **v1.x TEST** until Charles accepts an actual workout and publishes it.
 
 ## Source and provider checks
 
