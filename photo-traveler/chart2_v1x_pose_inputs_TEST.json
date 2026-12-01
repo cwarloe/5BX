@@ -19,26 +19,45 @@
   "exercises": {
     "c2_01_toe_press": {
       "name": "Toe touching with one center press",
-      "card_slots": ["T01_START_OVERHEAD", "T02_FOLD_BETWEEN_FEET", "T03_PRESS_ONCE", "T04_RISE_OVERHEAD", "T05_GENTLE_BACK_BEND", "T06_EXACT_START_RETURN"],
-      "required_pose_anchor_files": ["02_three_quarter_45deg.png"],
-      "required_pose_anchor_drive_ids": ["1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH"],
-      "status": "LOW_RES_CARD_A_SELECTED_TEST; silent 480p still-cut diagnostic generated; high-res and real motion gated",
+      "card_slots": [
+        "T01_START_OVERHEAD",
+        "T02_FOLD_BETWEEN_FEET",
+        "T03_PRESS_ONCE",
+        "T04_RISE_OVERHEAD",
+        "T05_GENTLE_BACK_BEND",
+        "T06_EXACT_START_RETURN"
+      ],
+      "required_pose_anchor_files": [
+        "02_three_quarter_45deg.png"
+      ],
+      "required_pose_anchor_drive_ids": [
+        "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH"
+      ],
+      "status": "LOW_RES_MIXED_CARD_C_ARMS_B_BEND_SELECTED_TEST; 480p still-cut validated; high-res and real motion remain gated",
       "selected_low_res_card": {
-        "drive_id": "1TyjldITPV5RlFFcEFTt2ULcp_3wLW3gV",
-        "sha256": "4b7cfae0fac2f3e27421e17c3d47f5770786f544827ed8278eabdd2f834cd819",
-        "note": "Six-cell 3x2 selection card; T06 in flipbook is exact T01 pixel reuse, not the separately synthesized sixth cell"
+        "drive_id": "13bKCZEUNvmA46h1m1sTRI7uo9oxrWSAg",
+        "sha256": "b3e1fecc6a3ba45d07db5c3021a9ee5e54868348adeae738616372bb70fd4021",
+        "note": "Owner's 2026-12-01 narrower-arm preference. T01 raised from C Micro-Bounce; T02 and T03 approved bend/press from B; T04/T05 raised from C; T06 exact T01 pixel reuse in flipbook. Full original cards B-E preserved in private Drive. Still low-res only."
       },
       "low_res_480p_still_flipbook": {
-        "drive_id": "13G6s_KtMwR5xzVcTlo0OEK7w4MyPIUpM",
-        "sha256": "6cf861a0078c52b13607fc9c39e7770dcf9010c12054c8323bdc4d8a26cc18ae",
+        "drive_id": "1rOOYCbpH3oWYnVXwcZGbUkqxAPX8iePl",
+        "sha256": "25973c30ff14a0162b285068b80481befa2890d41d8e85388dd5546cdc591446",
         "type": "H264_SILENT_HARD_CUT_TEST_NOT_MOTION_VIDEO"
       },
-      "qa": "One visible small press while both feet stay astride and planted; not the Chart 3 outside-foot reach. Return frames T04 and T06 must match T01. CRITICAL: overhead arms cannot thicken deltoids, widen shoulders or make the boy athletic."
+      "qa": "One visible small press while both feet stay astride and planted; not the Chart 3 outside-foot reach. Return frames T04 and T06 must match T01. CRITICAL: overhead arms cannot thicken deltoids, widen shoulders or make the boy athletic. 2026-12-01: Owner prioritizes narrower/slimmer arm and shoulder silhouette. Selected C micro-bounce for raised arms and B for low poses; same fixed camera, outfit and return frame."
     },
     "c2_02_full_situp": {
       "name": "Full vertical sit-up",
-      "card_slots": ["S01_SUPINE_START", "S02_RISING_HANDS_FREE", "S03_FULL_VERTICAL", "S04_LOWERING", "S05_EXACT_START_RETURN"],
-      "required_pose_anchor_files": ["06_partial_situp_start.png"],
+      "card_slots": [
+        "S01_SUPINE_START",
+        "S02_RISING_HANDS_FREE",
+        "S03_FULL_VERTICAL",
+        "S04_LOWERING",
+        "S05_EXACT_START_RETURN"
+      ],
+      "required_pose_anchor_files": [
+        "06_partial_situp_start.png"
+      ],
       "status": "LOW_RES_CARD_A_SELECTED_TEST; silent 480p still-cut diagnostic generated; high-res and real motion gated",
       "selected_low_res_card": {
         "drive_id": "1cxQSqayu4hMqqThmdpRdHoFBKEAK3T3V",
@@ -54,8 +73,16 @@
     },
     "c2_03_both_leg_extension": {
       "name": "Prone head, shoulder, both-leg extension",
-      "card_slots": ["B01_PRONE_START", "B02_BOTH_LEGS_LIFTING", "B03_HEAD_SHOULDERS_BOTH_LEGS_RAISED", "B04_LOWERING", "B05_EXACT_START_RETURN"],
-      "required_pose_anchor_files": ["07_prone_back_extension_start.png"],
+      "card_slots": [
+        "B01_PRONE_START",
+        "B02_BOTH_LEGS_LIFTING",
+        "B03_HEAD_SHOULDERS_BOTH_LEGS_RAISED",
+        "B04_LOWERING",
+        "B05_EXACT_START_RETURN"
+      ],
+      "required_pose_anchor_files": [
+        "07_prone_back_extension_start.png"
+      ],
       "status": "LOW_RES_CARD_A_SELECTED_TEST; silent 480p still-cut diagnostic generated; high-res and real motion gated",
       "selected_low_res_card": {
         "drive_id": "11SUuzSNx6_188A9VGnyM3Q4uceVPyNaQ",
@@ -71,8 +98,16 @@
     },
     "c2_04_standard_pushup": {
       "name": "Standard palms-and-toes push-up",
-      "card_slots": ["U01_PRONE_LOW", "U02_RISING_ELBOWS_BENT", "U03_STRAIGHT_ARM_TOP", "U04_LOWERING_ELBOWS_BENT", "U05_EXACT_LOW_RETURN"],
-      "required_pose_anchor_files": ["09_modified_knee_pushup_start.png"],
+      "card_slots": [
+        "U01_PRONE_LOW",
+        "U02_RISING_ELBOWS_BENT",
+        "U03_STRAIGHT_ARM_TOP",
+        "U04_LOWERING_ELBOWS_BENT",
+        "U05_EXACT_LOW_RETURN"
+      ],
+      "required_pose_anchor_files": [
+        "09_modified_knee_pushup_start.png"
+      ],
       "status": "LOW_RES_CARD_A_SELECTED_TEST; silent 480p still-cut diagnostic generated; high-res and real motion gated",
       "selected_low_res_card": {
         "drive_id": "1QezRaXP0LTLBQkWwJmGYRSHiF4W_b8lt",
@@ -88,8 +123,17 @@
     },
     "c2_05B_astride_jumps": {
       "name": "Astride jump, two jumps per counted repetition",
-      "card_slots": ["J01_FEET_TOGETHER_ARMS_DOWN", "J02_FIRST_JUMP_AIRBORNE_OUTWARD", "J03_LAND_ASTRIDE_ARMS_ABOVE_SHOULDERS", "J04_SECOND_JUMP_AIRBORNE_INWARD", "J05_EXACT_START_RETURN"],
-      "required_pose_anchor_files": ["01_front_a_pose.png", "02_three_quarter_45deg.png"],
+      "card_slots": [
+        "J01_FEET_TOGETHER_ARMS_DOWN",
+        "J02_FIRST_JUMP_AIRBORNE_OUTWARD",
+        "J03_LAND_ASTRIDE_ARMS_ABOVE_SHOULDERS",
+        "J04_SECOND_JUMP_AIRBORNE_INWARD",
+        "J05_EXACT_START_RETURN"
+      ],
+      "required_pose_anchor_files": [
+        "01_front_a_pose.png",
+        "02_three_quarter_45deg.png"
+      ],
       "status": "LOW_RES_CARD_B_PREFERRED_TEST; 480p hard-cut QA provisional; native high-res and actual motion unapproved",
       "selected_low_res_card": {
         "drive_id": "1JueTlvtGFOusYs14G_IecgyHnQdBQDP9",
