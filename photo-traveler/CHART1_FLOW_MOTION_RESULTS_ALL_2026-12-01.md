@@ -14,7 +14,7 @@ Charles authorized the full Chart 1 run without per-exercise check-ins (2026-11-
 | EX04 knee push-up | take 1 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/ceecf794-e127-4b12-8d66-a38759356670)); take 2 alternate ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/814024cb-217f-4019-aa4d-5fcb39d6d8c3)) | 2 | 54 | Loop at the top position |
 | EX05A run in place | take 2 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/2146af5c-aa62-4ba7-b0f2-37bd76755459)), master only | 2 | 54 | Trim first ~2 s; loop on matching foot contact |
 | EX05B scissor hops | take 2 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/a746e810-758e-45c4-9156-8c39e0e2607d)), master + C01 + C03 | 2 | 54 | Trim first ~1.5 s; full-res leg-exchange check |
-| **Total** | | **14** | **348** | |
+| **Total** | | **15** | **375** | |
 
 Settings: Omni 1.2 Flash, 16:9, 720p, x1. Ingredients mode, 9 s, 27 credits, except EX03 takes 4–5 (Frames mode, 4 s, 12 credits each).
 
@@ -90,6 +90,14 @@ Settings: Omni 1.2 Flash, 16:9, 720p, x1. Ingredients mode, 9 s, 27 credits, exc
 - **EX05B take 1 rejected by Charles:** the middle airborne reference (C02) made the model stop mid-scissor. **Take 2** attached master + C01 + C03 only, with continuous hops and every landing a split stance. QA: still ~0–1.5 s, then alternating split stances from ~2 s to the end, close feet, bent low arms. Candidate; Charles to confirm.
 - Preflight for both reruns: **FAIL only on the attachment-set rule** (fewer frames than the manifest, by owner direction). All SHA checks passed. Receipts kept.
 - Lesson: **do not attach stride or mid-air pose stills for cyclic moves.** The model treats each still as a stop. For running in place, use the identity master plus words. For scissors, give only the two landing stances.
+
+## EX03 take 6 — back leg only, start and end raised (Charles, 2026-12-01 06:42)
+
+- Charles deleted the front-leg (L02) padded image so only the back-leg pose remains. Frames mode, 9 s, 27 credits. Start = End = Flow asset "Boy exercising on white background", the back-leg-raised image. Prompt: lower back leg 0–2 s, rest 2–3 s, lift and hold 3–5.5 s, lower 5.5–7 s, lift and end raised 7–9 s; front leg never moves.
+- Flow: edit/09d3e5de-a129-44c1-a7e2-95c88689ae20.
+- QA: **motion is right.** Only the back leg moves: down (flat ~1.5–2.5 s), up (~4–5 s), down (~6.5 s), up (~8 s to end). Front leg stays flat, hips down. **Framing fails:** the frame is zoomed in, head cut off at the right edge and feet at the left. The asset was not the full padded 16:9 copy, so Flow cropped it to fill the frame. Not usable as is.
+- Fix: same prompt with the real padded `03_L04_pad169.png` as start and end, so the whole body is in frame.
+- Flow showed a "running low on credits" banner after this run.
 
 ## Exact prompts (Ingredients runs)
 
