@@ -99,6 +99,21 @@ Settings: Omni 1.2 Flash, 16:9, 720p, x1. Ingredients mode, 9 s, 27 credits, exc
 - Fix: same prompt with the real padded `03_L04_pad169.png` as start and end, so the whole body is in frame.
 - Flow showed a "running low on credits" banner after this run.
 
+## Post-production — white TEST loops (2026-12-01)
+
+Charles downloaded the selected originals into Drive `00 USE THESE - Chart 1`. The loops are in `00 USE THESE - Chart 1/Edited TEST loops 2026-12-01/` (720p, 24 fps, about 15 s, white background).
+
+| Loop | Source and edit | Cycle | Joint |
+|---|---|---|---|
+| EX01 toe touch | take 2; light stands and left pole painted out per frame from the neighbouring backdrop (`clean_ex01.py`) | 4.12 s | 1.14 smooth |
+| EX02 partial sit-up | take 1, first 2.75 s trimmed | 2.75 s | 0.88 smooth |
+| EX03 leg raise | take 5 back leg forward + reversed, then take 4 front leg forward + reversed (rest frames differ by 2.1/255) | 16.0 s | 1.32 smooth |
+| EX04 knee push-up | take 1, first 1 s trimmed | 3.88 s | 1.86 slight hitch |
+| EX05A run in place | take 2, first 2 s trimmed | 1.12 s | 1.09 smooth |
+| EX05B scissor hops | take 2, first 1.5 s trimmed | 1.88 s | 1.12 smooth |
+
+Loop points come from `tools/video_finish` `find_loop` (window 2, cover 0.5), with per-clip minimum cycles in `receipts/2026-12-01/make_loops.py`. The existing `config.json` clip entries describe the older pre-v1.6 clips and were not used or changed. No gym composite yet. Renaming the originals in Drive failed because the desktop shell could not mount the Google Drive folder, so they keep Flow's names.
+
 ## Exact prompts (Ingredients runs)
 
 ### EX02 take 1
