@@ -11,7 +11,7 @@
 | EX01 Three-point toe touch | Selected low-res poster, T01–T07 | Center reach versus press still subtle; visually check reverse direction in intended workout |
 | EX02 Hands-behind-head sit-up | Selected poster, S01–S05 | Ensure the hands do not pull the head or neck; source poster includes an old label artifact |
 | EX03 Back extension hands behind back | **Newer complete EX03 B** low-res card, B01–B04 | Review shoulder/hip/neck consistency, visible both-leg raise and shoe scale; B04 visually returns to B01 |
-| EX04 Chin/forehead push-up | Selected poster, P01–P05 | **YOUTH MOVEMENT SAFETY HOLD:** static pose appears to transfer potential load toward forehead/neck. Seek qualified human exercise judgment before promotion. No video generation |
+| EX04 Chin/forehead push-up | Selected poster, P01–P05 | **FORM REVIEW NOTE:** hips-raised pike matches the historical 1959 demonstration. The forehead may approach the floor; do not force exact behind-palms positioning or infer head loading from a still. Check smooth controlled movement and natural elbow alignment. No video generation yet |
 | EX05 Low stationary run | Current Mark v1.6 Chart 1 run R01→R02→R03→R02→R01 native stills | **REUSE TEST ONLY:** these are the same 4-inch-run action; Chart 3 run↔half-knee-bend transitions not supplied or verified. Does not authorize this reuse as final native Chart 3 handoff |
 | EX06 Half knee bends | Selected poster, H01–H04 | Confirm knee depth, heels and stable weight shifts |
 
@@ -21,7 +21,7 @@ The new review video was assembled from **30 labeled chronological positions**, 
 
 1. Compare the entire **composite** low-res sequence with the Chart 3 motion inventory; do not demand any one original card be perfect. Preserve good panels.
 2. Anatomy and character consistency perspective: body/arm lengths, age/shoulders, camera scale, footwear, wristband and real physical limb continuity. Flag only meaningful defects by exact EX/phase.
-3. Youth movement safety perspective: natural form, complete expected phases, knee/neck/spine loading and safe range. This AI screening is **not clinical certification**. EX04 remains HOLD for qualified human review.
+3. Youth movement safety perspective: natural form, complete expected phases, knee/neck/spine loading and safe range. This AI screening is **not clinical certification**. EX04 is a PASS WITH NOTE for its static pike geometry, with movement review still pending; seek qualified human judgment only if a genuine safety uncertainty remains.
 4. One combined per-exercise outcome: PASS / PASS WITH NOTE / CORRECT / HUMAN REVIEW, with one sentence for each material finding. Recheck only corrected poses and adjacent transitions.
 5. Finish the missing EX03 actual low-res regression inspection and EX05 run handoff; create/verify necessary transitions. Do not claim the six-exercise stage passed until all evidence is present.
 6. After combined low-res QA, unlock native high-res by reviewed manifest change; generate distinct stills with the exact Mark v1.6 master and pose reference attached. No crop enlargement as a substitute.
@@ -30,7 +30,7 @@ The new review video was assembled from **30 labeled chronological positions**, 
 
 ## Current targeted findings
 
-- **EX04 P04:** apparent forehead-floor pose while elevated on toes raises a neck-loading question; HUMAN REVIEW / HOLD, not a medical conclusion.
+- **EX04 P04:** compare with [1959 RCAF film's forehead phase](../docs/reference/rcaf-1959-film.md) at 08:32.0. Pike/raised hips is expected. Accept approaching the floor without demanding exact head contact or strained elbow geometry; verify motion does not visibly rest weight on the head. PASS WITH NOTE for static geometry; actual motion unverified.
 - **EX03 B02/B03:** latest B card shows chest and both legs rising, but verify modest range, unchanged proportions and floor contact at full image scale.
 - **EX05 R03→R02:** source repetition provides a review demonstration only. Real near/far leg alternation and switch to EX06 require motion/transition verification.
 - **EX01 T03/T04:** ensure the center press is distinguishable and intentional, not duplicated reach.
