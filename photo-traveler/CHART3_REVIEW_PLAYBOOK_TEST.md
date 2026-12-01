@@ -23,10 +23,25 @@ The new review video was assembled from **30 labeled chronological positions**, 
 2. Anatomy and character consistency perspective: body/arm lengths, age/shoulders, camera scale, footwear, wristband and real physical limb continuity. Flag only meaningful defects by exact EX/phase.
 3. Youth movement safety perspective: natural form, complete expected phases, knee/neck/spine loading and safe range. This AI screening is **not clinical certification**. EX04 is a PASS WITH NOTE for its static pike geometry, with movement review still pending; seek qualified human judgment only if a genuine safety uncertainty remains.
 4. One combined per-exercise outcome: PASS / PASS WITH NOTE / CORRECT / HUMAN REVIEW, with one sentence for each material finding. Recheck only corrected poses and adjacent transitions.
-5. Finish the missing EX03 actual low-res regression inspection and EX05 run handoff; create/verify necessary transitions. Do not claim the six-exercise stage passed until all evidence is present.
+5. EX03 B regression inspection is complete and retained. Finish the EX05↔EX06 handoff and the targeted EX01/EX02 readability checks; create/verify only necessary transitions. Do not claim the six-exercise stage passed until all evidence is present.
 6. After combined low-res QA, unlock native high-res by reviewed manifest change; generate distinct stills with the exact Mark v1.6 master and pose reference attached. No crop enlargement as a substitute.
 7. Rebuild 480p flipbooks from the exact *native high-res* PNGs with source hashes, then present one current storyboard/traveler for Charles's **pre-video** review.
 8. Actual video generation requires separate authorized gate and preflight PASS. Re-screen actual decoded MP4 anatomy, movement, contacts and loops; Charles reviews finished video.
+
+## December 1 combined low-res specialist review — recorded findings
+
+These are **visual screening dispositions**, not a pediatric clinical clearance or verification of generated movement. Evidence checked at full image scale: EX03 B01–B04 card, Chart 1 Mark v1.6 run stills R01/R02/R03, six-section still-cut clip, selected poster and historical RCAF EX04 comparison.
+
+| Exercise | Anatomy / character | Youth movement screening | Combined disposition and next action |
+| --- | --- | --- | --- |
+| EX01 Toe touch | No new verified defect in selected poster | Center reach/press difference too subtle to demonstrate timing | **PASS WITH NOTE — static candidate only.** Make T04 readable in the native-source storyboard; check direction reversal in motion. |
+| EX02 Sit-up | No new verified proportion change | Behind-head hands need non-pulling motion review | **PASS WITH NOTE — static candidate only.** Remove old label artifact from the final source selection and inspect neck/feet during movement. |
+| EX03 Back extension | **PASS:** B01–B04 visually preserve the same face, apparent age, blue/gray kit, shoes and wristband. No obvious stretched arms or sudden muscle growth. B02 and B03 raise both legs; B04 returns to starting geometry. | **PASS WITH NOTE:** hips appear supported and lift is controlled in stills; do not infer spinal loading or movement safety from stills alone. | **PASS WITH NOTE.** Keep B card and reuse exact B01 pixels for B04 in native-source handoff; no low-res re-roll indicated. |
+| EX04 Chin/forehead push-up | Raised-hip pike and head-to-floor approach are consistent with archival phase; no forced exact forehead placement | **PASS WITH NOTE static geometry.** Screen actual sequence for neck comfort, elbow mechanics and absence of head-weight support; don't impose precision beyond natural movement. | **PASS WITH NOTE — no new card requested.** Motion review remains mandatory. |
+| EX05 Stationary run | **PASS WITH NOTE for R01/R02/R03 stills:** visually consistent young Mark, outfit, wristband, limb lengths and alternating leg positions; R02 is the weight-transfer frame. | Alternation is implied by stills, **not verified in decoded video**, and handoff to/from EX06 is absent. | **HOLD for Chart 3 handoff only.** Reuse run frames; supply and inspect run→half-knee-bend and return transitions, then verify foot ownership in motion. |
+| EX06 Half knee bends | No new verified actor-continuity defect in selected poster | Heel-rise and knee-depth cues are present in static selection; dynamic weight transfer not yet checked | **PASS WITH NOTE — static candidate only.** Verify knee/heel/hip tracking and transition from EX05. |
+
+**Stage gate: HOLD (narrow, evidence-based).** The existing selected poses are sufficient to avoid wholesale low-res regeneration. Complete EX05↔EX06 transition evidence and the original minor readability/label checks before promoting the manifest to native high-res. Do **not** treat the 480p composite or Chart 1 run stills as a verified Chart 3 high-res handoff. No credits were spent in this screening.
 
 ## Current targeted findings
 
