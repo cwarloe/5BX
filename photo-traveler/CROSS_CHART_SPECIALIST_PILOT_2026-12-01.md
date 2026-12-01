@@ -24,7 +24,7 @@ Standard: [combined specialist review](COMBINED_SPECIALIST_REVIEW.md). Reviewer 
 | C3 EX01 T03/T04 | Y | PASS WITH NOTE | The center reach and press look very similar on the old selected poster; verify intentional center-press phase and reverse direction in an updated flipbook |
 | C3 EX02 S01–S05 | A/Y | PASS WITH NOTE | Hands remain behind head; seated rise shown. Validate that the head is not pulled by the hands and that foot contacts are steady in motion |
 | C3 EX04 P02–P04 | Y | **PASS WITH NOTE / VERIFY MOTION** | The older low-res poster shows a pike/hips-raised forehead phase, broadly matching the 1959 RCAF film at 08:32.0. The still does not establish weight borne on the head, and exact forehead-to-hand placement should not be forced. Accept a controlled descent **toward** the floor with hands planted, natural elbow alignment and no visible head loading; recheck original pixels and transitions |
-| C3 EX04 P02–P04 | A | PASS WITH NOTE | Pose geometry is broadly coherent, but face/head floor clearance needs individual-resolution inspection. This does not override the youth-safety hold |
+| C3 EX04 P02–P04 | A | PASS WITH NOTE | Pose geometry is broadly coherent, but face/head floor clearance needs individual-resolution inspection. Check motion in the updated six-section flipbook |
 | C3 EX06 H01–H04 | A/Y | PASS WITH NOTE | Half-bend and heel-rise sequence is shown; confirm knee depth and stable heel motion at full source resolution |
 | C3 EX03 and EX05 | A/Y | NOT EVALUATED | Not present on retrieved old poster; EX03 B and Chart 1 run-reuse evidence require separate current review |
 
@@ -36,7 +36,7 @@ Standard: [combined specialist review](COMBINED_SPECIALIST_REVIEW.md). Reviewer 
 | --- | --- | --- |
 | 1 | 29-slot native-source storyboard and six flipbooks prepared for TEST motion; actual video acceptance distinct | Review current native poster/reel and frame originals; report actual anatomy/form findings |
 | 2 | Pre-v1.6 pilots archived; no current v1.6 completed chart handoff identified in this pass | Verify whether a newer active Drive traveler exists, then build/review low-res composite before high-res |
-| 3 | Five low-res cards TEST plus pending run reuse; no native high-res pack | Update all-six flipbook including new EX03 B; resolve EX04 neck-load question; do combined review |
+| 3 | Five low-res cards TEST plus pending run reuse; no native high-res pack | Update all-six flipbook including new EX03 B; check EX04 natural pike motion without apparent head loading; do combined review |
 | 4 | 35 slots, 29 native high-res PNGs, six source-verified flipbooks | Investigate EX03 arm perspective and EX05/EX06 physical continuity; then consolidated Charles pre-video review |
 | 5 | Historical experimental cards only identified; no current v1.6 all-exercise handoff confirmed | Verify current Drive first; do not treat archived character as valid production input |
 | 6 | Historical experimental cards only identified; no current v1.6 all-exercise handoff confirmed | Verify current Drive first; do not treat archived character as valid production input |
