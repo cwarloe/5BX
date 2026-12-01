@@ -1,5 +1,7 @@
 # Chart 2 photographic — Mark v1.6 START / v1.x TEST
 
+**2026-12-01 owner high-res decision:** Charles prefers full EX01 **B Soft Knees** ([source card](https://drive.google.com/file/d/1YG36ERUlw3s6Z9mJzHB8Uno83O8vGT6A/view)); retain the micro-bounce and soft average-middle-schooler shoulders. He explicitly authorizes individual native high-resolution still TEST generation for all five Chart 2 exercises. The new phase-by-phase preflight requires the approved current Mark v1.6 master, actual hash-pinned selected card, exercise floor anchor and distinct phase. Exact return phases reuse the opening bytes. **No Chart 2 actual-motion video, release, public sharing or DONE label authorized.** Earlier text saying high-res remains blocked describes the prior gate.
+
 Date: 2026-11-30. **No generated Chart 2 movement video or owner-approved clip is claimed by this document.** This is the Chart 2 source/movement inventory and card work order. All five low-res v1.6 exercise pose-selection cards and silent 480p still-cut diagnostics are now linked below, with provisional artwork QA and remaining gates. Chart 1 video generation is a separate Claude handoff; do not change its sources or gate here.
 
 ## Source audit

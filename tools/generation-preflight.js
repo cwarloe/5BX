@@ -67,9 +67,9 @@ function main() {
       chart2Manifest?.identity_master_sha256 === manifest.identity_master.sha256,
       'Chart 2 identity lock must equal current Chart 1 Mark v1.6 lock', errors);
     assert(chart2Manifest?.gate?.video_generation_allowed === false &&
-      chart2Manifest?.gate?.native_high_res_stills_allowed === false &&
+      typeof chart2Manifest?.gate?.native_high_res_stills_allowed === 'boolean' &&
       chart2Manifest?.gate?.pose_selection_cards_allowed_after_preflight === true,
-      'Chart 2 must remain selection-card-only; video and high-res gates closed', errors);
+      'Chart 2 must keep its video gate closed and explicitly scope artwork modes', errors);
   }
   assert(typeof plan.repo_head === 'string' && /^[a-f0-9]{40}$/.test(plan.repo_head), 'A full 40-character reviewed repo_head is required', errors);
   assert(actualHead && plan.repo_head === actualHead, 'Plan repo_head differs from current HEAD; refresh review', errors);
@@ -95,7 +95,8 @@ function main() {
   assert(!plan.generation_mode || artworkCandidate || plan.generation_mode === 'video_input',
     'Unknown generation mode', errors);
   const exercise = exercises[plan.exercise];
-  assert(!chart2 || selectionCard, 'Chart 2 currently permits low-res pose selection cards only; not video or native stills', errors);
+  assert(!chart2 || selectionCard || (stillCandidate && chart2Manifest?.gate?.native_high_res_stills_allowed === true),
+    'Chart 2 permits low-res selection cards and explicitly authorized native stills only; never video', errors);
   let expected;
   if (artworkCandidate) {
     // Chart 2 EX01 may use its *required* current v1.6 Chart 1 overhead T01
@@ -123,6 +124,21 @@ function main() {
     } else {
       assert(typeof plan.phase === 'string' && plan.phase.trim().length > 2,
         'Candidate needs a named exercise phase', errors);
+      if (chart2) {
+        const slots = exercise?.card_slots || [];
+        assert(slots.includes(plan.phase) && plan.phase !== slots[slots.length - 1],
+          'Chart 2 native still needs an existing distinct phase; return must reuse exact opening bytes', errors);
+        const card = exercise?.owner_preferred_high_res_source_card || exercise?.selected_low_res_card;
+        const source = plan.source_card;
+        assert(source?.drive_id === card?.drive_id && source?.sha256 === card?.sha256 &&
+          source?.sha256 && /^[a-f0-9]{64}$/.test(source.sha256),
+          'Chart 2 native still source must equal the pinned owner-selected low-res card', errors);
+        if (typeof source?.path === 'string') {
+          try {assert(sha256(path.resolve(source.path)) === card.sha256,
+            'Chart 2 source card local file hash differs from pinned selection', errors);}
+          catch(e){errors.push('Cannot inspect selected source card: '+e.message);}
+        } else errors.push('Chart 2 native still needs actual local selected-card image bytes');
+      }
     }
     assert(Array.isArray(expected) && expected.length >= 1 && expected.length <= 4
       && expected.every(id => typeof id === 'string' && approved[id])

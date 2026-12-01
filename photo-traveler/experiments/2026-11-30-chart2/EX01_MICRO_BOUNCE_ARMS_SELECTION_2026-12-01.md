@@ -1,5 +1,7 @@
 # Chart 2 EX01 — C raised-arm / B bend selection (v1.x TEST)
 
+> **Newer owner decision 2026-12-01:** Charles visually prefers the COMPLETE [B Soft Knees test card](https://drive.google.com/file/d/1YG36ERUlw3s6Z9mJzHB8Uno83O8vGT6A/view), including its small center micro-bounce. Use full B as the EX01 high-resolution still pose source and keep raised-arm shoulders soft/ordinary. The mixed C/B option documented below is an earlier comparison, not the current high-res source. Charles also explicitly authorized generating all five exercises' individual native high-resolution still TEST images; he did not authorize any exercise motion video or publication.
+
 Date: 2026-12-01. Branch `feat/chart2-mark-v16-test-kickoff`.
 
 ## Decision

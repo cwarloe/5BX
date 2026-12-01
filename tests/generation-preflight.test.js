@@ -150,8 +150,8 @@ try {
     if (error) assert.match(result.stdout,error);
   }
   checkC2({},true);
-  checkC2({generation_mode:'video_input'},false,/low-res pose selection cards only/);
-  checkC2({generation_mode:'mark_v16_pose_candidate',output_type:'single_pose_still_candidate'},false,/low-res pose selection cards only/);
+  checkC2({generation_mode:'video_input'},false,/never video/);
+  checkC2({generation_mode:'mark_v16_pose_candidate',output_type:'single_pose_still_candidate'},false,/native still needs an existing distinct phase/);
   checkC2({card_slots:c2Exercise.card_slots.filter(s=>s!=='J04_SECOND_JUMP_AIRBORNE_INWARD')},false,/every ordered motion slot/);
   checkC2({reference_drive_ids:[c2Assets[0].drive_id]},false,/all exercise-specific v1.6 pose anchors/);
   checkC2({reference_drive_ids:['1VVIw1UdzviHz3DDktbqBJmeqBI32T2Xu']},false,/distinct current Mark v1.6 approved assets/);
