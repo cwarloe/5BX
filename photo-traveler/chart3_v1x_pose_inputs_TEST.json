@@ -66,7 +66,7 @@
       "name": "Chin-forehead push-up",
       "pose_anchor_drive_id": "1WOuYB3U-_P1k_ckCo3Sa3wWWK4LPURof",
       "card_slots": ["P01_PLANK", "P02_CHIN_FORWARD_LOW", "P03_TRANSFER", "P04_FOREHEAD_BACK_LOW", "P05_PLANK_RETURN"],
-      "notes": "From hands/toes plank, chin near floor forward of hands, then forehead near floor behind hands, before returning to the same top. Keep joints and neck anatomically plausible; this is an unusual historical movement and requires explicit form QA."
+      "notes": "Owner correction Dec 1: preserve the good P01 top and P02 chin-forward low phase. P03 must visibly shift rearward and raise the hips; P04 must show a pronounced high-hip inverted-V pike, similar to downward dog, with relatively straight legs and naturally bent elbows bringing the head toward the floor behind the hands. Keep palms and feet supporting the body, knees off floor, no head-weight support or forced neck flexion. Maintain identity, limb lengths, camera and body scale; P05 reuses P01. Generate a complete low-res comparison card before selecting corrected P03/P04; retain good existing phases. Owner form correction pending visual QA; no native promotion yet."
     },
     "05_run_in_place": {
       "name": "Four-inch run in place; reuse current Chart 1 v1.6 motion",
