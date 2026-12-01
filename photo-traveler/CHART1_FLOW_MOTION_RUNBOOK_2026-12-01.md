@@ -1,6 +1,6 @@
 # Chart 1 Mark v1.6 — Google Flow motion-test handoff
 
-**Status: PREPARED / NOT SUBMITTED.** December 1, 2026 UTC (November 30 in Boise). This is a controlled plan for **real generated motion**, not the 480p still-frame flipbooks. All media remain project **v1.x TEST** until Charles accepts an actual workout and publishes it.
+**Status: EX01 RUN (2 takes, take 2 TEST PASS) — see [EX01 results](CHART1_EX01_FLOW_MOTION_RESULTS_2026-12-01.md). EX02–EX05B PREPARED / NOT SUBMITTED.** Use the EX01 prompt lessons (two slow reps, numbered phases, explicit depth target) when you adapt the prompts below. December 1, 2026 UTC (November 30 in Boise). This is a controlled plan for **real generated motion**, not the 480p still-frame flipbooks. All media remain project **v1.x TEST** until Charles accepts an actual workout and publishes it.
 
 ## Source and provider checks
 
@@ -58,4 +58,4 @@ C01 → C02 → C03 → C02 → exactly C01. Unique sources: C01 `1V1SNdwPuh13Qk
 4. **Output archive:** Download the original Flow MP4 unchanged; upload to the appropriate current Chart 1 exercise folder with provider/model, actual credits, prompt, PASS receipt and a concise QA PASS/HOLD/REJECT. An AI-generated MP4 is **not** an owner-approved finished video.
 5. **Post-process:** If accepted as a TEST input, use the existing `tools/video_finish/` workflow for loop joins and the title/tip upper left, timer upper right; keep the background white. Update storyboard/traveler, source manifest, preview links, counts and QA as actual motion is recovered. Assemble and test a full Chart 1 workprint, then **Charles reviews the exact final workout before any YouTube publication or project-v2 promotion**.
 
-This handoff records **no Flow job submission, no credit spend, no new MP4, no successful browser upload and no final workout acceptance**.
+The original handoff recorded **no Flow job submission, no credit spend, no new MP4, no successful browser upload and no final workout acceptance**.
