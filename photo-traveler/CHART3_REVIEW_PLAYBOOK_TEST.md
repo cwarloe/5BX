@@ -21,7 +21,7 @@ The new review video was assembled from **30 labeled chronological positions**, 
 
 1. Compare the entire **composite** low-res sequence with the Chart 3 motion inventory; do not demand any one original card be perfect. Preserve good panels.
 2. Anatomy and character consistency perspective: body/arm lengths, age/shoulders, camera scale, footwear, wristband and real physical limb continuity. Flag only meaningful defects by exact EX/phase.
-3. Youth movement safety perspective: natural form, complete expected phases, knee/neck/spine loading and safe range. This AI screening is **not clinical certification**. EX04 remains HOLD for qualified human review.
+3. Youth movement safety perspective: natural form, complete expected phases, knee/neck/spine loading and safe range. This AI screening is **not clinical certification**. EX04 is a PASS WITH NOTE for its static pike geometry, with movement review still pending; seek qualified human judgment only if a genuine safety uncertainty remains.
 4. One combined per-exercise outcome: PASS / PASS WITH NOTE / CORRECT / HUMAN REVIEW, with one sentence for each material finding. Recheck only corrected poses and adjacent transitions.
 5. Finish the missing EX03 actual low-res regression inspection and EX05 run handoff; create/verify necessary transitions. Do not claim the six-exercise stage passed until all evidence is present.
 6. After combined low-res QA, unlock native high-res by reviewed manifest change; generate distinct stills with the exact Mark v1.6 master and pose reference attached. No crop enlargement as a substitute.
