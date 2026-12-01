@@ -76,7 +76,7 @@ Do not optimize for cheapest generation if it decreases anatomy or identity qual
 ## Known reconciliation items before adoption
 
 - The older current-state table in `photo-traveler/CHART1_WORKFLOW.md` predates newer Mark v1.6 29-slot and Chart 4 handoffs. Label historical snapshots as such or generate current state from manifests.
-- Some current identity language still lists a wristband, while a newer user decision removed it. Resolve against Charles's latest decision and update canonical source guidance.
+- Charles confirmed on December 1 that Mark **keeps his wristband**. It is part of the current identity and helps track physical limb ownership in motion QA. Preserve it consistently in references, stills and clips; do not remove it based on older notes.
 - `photo_motion/PLAYER_MEDIA_ADMISSION.md` documents a QA-record identity collision for the separate EX05A run and EX05B scissor actions. Any authoritative-record refactor must support chart + exercise + action without manufacturing a duplicate acceptance ledger.
 - The current admission gate explicitly does not authenticate final human approval or delivered URL bytes. Do not interpret a technical PASS as a release.
 - The prior instruction to attempt three different methods for defective stills should be applied to *actual unresolved gaps*, not to an already complete mixed-source pose sequence.
