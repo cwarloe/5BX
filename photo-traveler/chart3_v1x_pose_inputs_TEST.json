@@ -125,5 +125,31 @@
       ],
       "notes": "Feet together, hands on hips, initial knee angle roughly 110 degrees, never bend beyond a right angle. Rise to upright on the toes, then return to original half bend; H04 reuses H01. Owner accepted existing low-res pose selection Dec 1; retain, subject to normal native still QA."
     }
+  },
+  "owner_native_still_test_authorization": {
+    "scope": [
+      "02_hands_behind_head_situp",
+      "03_hands_behind_back_extension",
+      "06_half_knee_bends"
+    ],
+    "status": "Owner authorized individual native high-resolution TEST stills for these accepted low-res sequences on Dec 1; executable preflight and same-exercise parent receipts still required. Do not unlock uncorrected EX01/EX04 or video.",
+    "distinct_phase_targets": {
+      "02_hands_behind_head_situp": [
+        "S01_SUPINE",
+        "S02_EARLY_RISE",
+        "S03_VERTICAL",
+        "S04_LOWER"
+      ],
+      "03_hands_behind_back_extension": [
+        "B01_PRONE",
+        "B02_SMALL_LIFT",
+        "B03_FULL_LIFT"
+      ],
+      "06_half_knee_bends": [
+        "H01_HALF_BEND",
+        "H02_RISING",
+        "H03_HEELS_RAISED"
+      ]
+    }
   }
 }
