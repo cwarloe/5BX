@@ -2,6 +2,16 @@
 
 **No PASS receipt, no paid generation.** This check is required for Flow, Grok, and any image/video model using a photographic Mark asset. It does not generate media or upload anything.
 
+## Chart 4 Mark v1.6 artwork (Chart 4 TEST)
+
+Use `"chart": 4`, the committed [Chart 4 source and phase manifest](../photo-traveler/chart4_v1x_pose_inputs_TEST.json) and the [Chart 4 production traveler](../photo-traveler/CHART4_MARK_V16_SINGLE_PANE_TEST.md). Read the [booklet Chart 4 mechanics](../sprites/docs/CHARTS-2-6.md#chart-4-6-to-build), including actual waist-high knee alternation and the jump's switched lead foot, before asserting `motion_inventory_reviewed:true`.
+
+**Current permitted stage:** `generation_mode:"mark_v16_pose_selection_card"`, `output_type:"low_res_pose_selection_card"`, and the exact complete `card_slots` array for the requested Chart 4 exercise. Attach the real SHA-checked Mark v1.6 front master and that exercise's white Mark v1.6 anchor, with both IDs in `local_source_files`, and the exercise-specific anchor in `reference_drive_ids`. Use `provider:"OpenAI built-in imagegen"` and `model:"built-in imagegen"`. All current HEAD, white visual QA, prompt, traveler, open PR, actual attachments, and per-attempt receipt rules still apply.
+
+**Not yet permitted:** Native high-res still candidates require a separately reviewed committed change setting `native_high_res_stills_allowed:true`, plus a prior same-exercise selected low-res card PASS in `supplemental_candidate`. Paid video is prohibited regardless of plan flags. Historical Chart 4 outdoor-track sprite assets may inform *textual mechanics* only, never actual image reference inputs. Generate multiple whole cards and mix panels before progressing; do not make one-off native high-res probes to solve missing phases.
+
+---
+
 ## Chart 3 Mark v1.6 artwork (Chart 3 TEST)
 
 Set `"chart": 3` in the preflight plan to use the separately committed [Chart 3 source/phase manifest](../photo-traveler/chart3_v1x_pose_inputs_TEST.json). Chart 1 plans keep the default (omitted `chart` or `"chart": 1`). Read the [Chart 3 single-pane traveler](../photo-traveler/CHART3_MARK_V16_SINGLE_PANE_TEST.md) and the booklet's [Chart 3 instructions](../sprites/docs/CHARTS-2-6.md#chart-3-5-to-build) before affirming `motion_inventory_reviewed`.

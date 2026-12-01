@@ -8,6 +8,7 @@ const cp = require('node:child_process');
 const root = path.resolve(__dirname, '..');
 const canonical = JSON.parse(fs.readFileSync(path.join(root, 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json')));
 const chart3 = JSON.parse(fs.readFileSync(path.join(root, 'photo-traveler/chart3_v1x_pose_inputs_TEST.json')));
+const chart4 = JSON.parse(fs.readFileSync(path.join(root, 'photo-traveler/chart4_v1x_pose_inputs_TEST.json')));
 const archived = JSON.parse(fs.readFileSync(path.join(root, 'photo-traveler/archive/pre_mark_v16_chart1_sources_TEST.json')));
 const head = cp.execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();
 const dir = fs.mkdtempSync(path.join(os.tmpdir(),'5bx-preflight-test-'));
@@ -164,7 +165,44 @@ try {
   const c3VideoHold=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
   assert.equal(c3VideoHold.status,1);
   assert.match(c3VideoHold.stdout,/video generation is not authorized/);
-  console.log('PASS: unsafe video/artwork rejected; v1.6 still/edit/card PASS; missing return, inventory review, and wrong card type REJECT');
+
+  // Chart 4 is a distinct source-locked TEST workflow: full cards yes, singles/videos no.
+  assert.equal(chart4.identity_master.sha256,canonical.identity_master.sha256);
+  assert.equal(chart4.gate.low_res_cards_allowed,true);
+  assert.equal(chart4.gate.native_high_res_stills_allowed,false);
+  assert.equal(chart4.gate.paid_video_generation_allowed,false);
+  assert.equal(Object.keys(chart4.exercises).length,6);
+  const c4Ex=chart4.exercises['05_high_knee_run_in_place'];
+  const c4Anchor=Object.values(chart4.identity_current_assets)
+    .find(a=>a.drive_id===c4Ex.pose_anchor_drive_id);
+  const chart4Card={...chart3Card,chart:4,exercise:'05_high_knee_run_in_place',
+    reference_drive_ids:[c4Anchor.drive_id],card_slots:c4Ex.card_slots,
+    local_source_files:{
+      [chart4.identity_master.drive_id]:path.join(root,chart4.identity_master.github_path),
+      [c4Anchor.drive_id]:path.join(root,c4Anchor.github_path)
+    }
+  };
+  fs.writeFileSync(planPath,JSON.stringify(chart4Card));
+  const c4CardPass=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(c4CardPass.status,0,'Chart 4 full card with actual Mark anchors should pass: '+c4CardPass.stdout);
+  fs.writeFileSync(planPath,JSON.stringify({...chart4Card,card_slots:c4Ex.card_slots.slice(0,-2)}));
+  const c4MissingHandoff=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(c4MissingHandoff.status,1);
+  assert.match(c4MissingHandoff.stdout,/every ordered motion slot/);
+  fs.writeFileSync(planPath,JSON.stringify({...chart4Card,reference_drive_ids:[chart4.identity_master.drive_id]}));
+  const c4WrongAnchor=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(c4WrongAnchor.status,1);
+  assert.match(c4WrongAnchor.stdout,/exercise-specific Mark v1.6 anchor/);
+  fs.writeFileSync(planPath,JSON.stringify({...chart4Card,generation_mode:'mark_v16_pose_candidate',
+    output_type:'single_pose_still_candidate',phase:'near knee up'}));
+  const c4HighResHold=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(c4HighResHold.status,1);
+  assert.match(c4HighResHold.stdout,/selected low-res sequence QA first/);
+  fs.writeFileSync(planPath,JSON.stringify({...chart4Card,generation_mode:'video_input'}));
+  const c4VideoHold=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(c4VideoHold.status,1);
+  assert.match(c4VideoHold.stdout,/video generation is not authorized/);
+  console.log('PASS: Charts 1/3/4 source gates; full cards pass, missing slots/anchors/blocked hi-res/video reject');
 } finally {
   fs.rmSync(dir,{recursive:true,force:true});
 }
