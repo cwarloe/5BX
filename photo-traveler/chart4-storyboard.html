@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>5BX Chart 4 — Mark v1.6 film storyboard (TEST)</title>
+  <style>
+    :root{color-scheme:light;--ink:#17344d;--blue:#196aba;--soft:#eff5fa;--line:#d8e3ec}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6f9fc;color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+    header{background:linear-gradient(110deg,#143c62,#2873a6);color:white;padding:34px max(20px,calc((100vw - 1160px)/2))}
+    header h1{margin:0;font-size:clamp(1.7rem,3.5vw,2.65rem)}header p{max-width:820px;margin:10px 0 0;color:#edf5fc}
+    main{max-width:1200px;margin:auto;padding:20px}a{color:#105b9f}nav{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 20px}
+    nav a{padding:7px 12px;background:white;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:.88rem}
+    section,.intro{background:white;border:1px solid var(--line);box-shadow:0 4px 20px #1a4a7210;border-radius:15px;padding:20px;margin:18px 0}
+    h2{margin:0 0 7px;font-size:1.4rem}p{margin:8px 0 12px}.muted{color:#567085;font-size:.9rem}
+    .badge{display:inline-block;background:#fff3d1;color:#6a4b08;font-weight:750;padding:5px 10px;border-radius:8px;letter-spacing:.025em;font-size:.76rem}
+    .notice{border-left:4px solid #dda332;background:#fffbec;padding:12px 15px;border-radius:6px}
+    .actions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.button{display:inline-block;border-radius:8px;background:#1368ad;color:white;padding:10px 14px;text-decoration:none;font-weight:650}
+    .button.secondary{color:#17486e;background:#eaf2f8}.video-frame{max-width:720px;margin:12px auto;aspect-ratio:16/9;background:var(--soft);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+    .video-frame iframe{width:100%;height:100%;border:0}
+    .phase-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:13px;margin-top:18px}
+    article.phase{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+    article.phase img{display:block;width:100%;height:218px;object-fit:contain;background:#fff}
+    .phase-body{padding:9px 10px 12px;border-top:1px solid #eef2f5}.phase-body strong{display:block}.phase-body span{display:block;color:#61788a;font-size:.78rem}
+    article.phase a{text-decoration:none}.return{background:#e7f5ee;color:#216a43;display:inline-block;padding:2px 6px;border-radius:4px;font-size:.7rem}
+    footer{max-width:1200px;margin:0 auto;padding:10px 20px 38px;color:#587388}
+    @media(max-width:540px){section,.intro{padding:14px}.phase-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}article.phase img{height:150px}}
+  </style>
+</head>
+<body>
+<header>
+  <span class="badge">AGENT-QA TEST · NOT VIDEO-APPROVED</span>
+  <h1>5BX Chart 4 · Mark v1.6</h1>
+  <p>Single-pane photographic production storyboard. Six exercises, 35 chronological still-frame positions, 29 distinct native high-resolution PNGs. Repeated return slots reuse exactly the same source image.</p>
+</header>
+<main>
+  <div class="intro">
+    <h2>Review the entire sequence here</h2>
+    <p class="notice"><strong>Boundary:</strong> These are still-frame test flipbooks, not generated movement or owner-approved paid video. The actual PNGs and video are kept in the private Google Drive handoff folder; this hosted page intentionally carries no public photographic binary assets. Sign in to Google Drive to see the preview and thumbnails.</p>
+    <div class="video-frame"><iframe title="All six Chart 4 native-source still-frame exercises" loading="lazy" allow="autoplay" src="https://drive.google.com/file/d/1WW4QY_-zJNhzPfw9v6I30CWMsDJ2G87K/preview"></iframe></div>
+    <div class="actions">
+      <a class="button" href="https://drive.google.com/file/d/1WW4QY_-zJNhzPfw9v6I30CWMsDJ2G87K/view" target="_blank" rel="noopener">Open combined 18s review</a>
+      <a class="button secondary" href="https://drive.google.com/drive/folders/1Hj_xAmcB7jALK_xzFlRW-DH0WEiPyk7C" target="_blank" rel="noopener">Open USE THESE folder</a>
+      <a class="button secondary" href="https://drive.google.com/file/d/1M_JvgrKLwKt2m7A1VCi91eDMNHWwUUKE/view" target="_blank" rel="noopener">See 35-pose contact sheet</a>
+      <a class="button secondary" href="chart4_native_highres_current_TEST.json">Exact source manifest</a>
+    </div>
+    <p class="muted">Previews are assembled from the native source PNGs and reviewed in order. Source IDs, SHA-256 hashes, and return-slot identity are preserved in the manifest. The original low-resolution card candidates remain separate.</p>
+  </div>
+  <nav aria-label="Jump to exercise">
+    <a href="#ex01">01 · Circle bend</a><a href="#ex02">02 · Toe-reaching sit-up</a><a href="#ex03">03 · Prone T-arm</a><a href="#ex04">04 · Wide-hand push-up</a><a href="#ex05">05 · High-knee run</a><a href="#ex06">06 · Foot-switch jump</a>
+  </nav>
+  <div id="sequences"><p>Loading the exact image-source manifest…</p></div>
+  <section>
+    <h2>Approval and continuation gates</h2>
+    <p>Still frames: <strong>agent-reviewed TEST</strong>. Native-image handoff: <strong>29 images in one folder</strong>. Motion and paid video: <strong>HOLD pending owner review and specific authorization</strong>. Public release: <strong>not approved</strong>.</p>
+    <p><a href="CHART4_MARK_V16_SINGLE_PANE_TEST.md">Production traveler</a> · <a href="chart4_lowres_selected_TEST.json">Selected low-res card lock</a> · <a href="../tools/GENERATION_PREFLIGHT.md">Generation preflight</a></p>
+  </section>
+</main>
+<footer>5BX Chart 4 · current Mark v1.6 agent-review storyboard · source-of-truth hashes in GitHub, production images in private Drive</footer>
+<script>
+  const exNames={
+    '01':'Circle toe touch / bent-over reach',
+    '02':'Toe-reaching sit-up',
+    '03':'Prone T-arm back extension (side view)',
+    '04':'Wide-hand toe-supported push-up',
+    '05':'High-knee stationary run / transition',
+    '06':'Semi-squat alternating foot-switch jumps'
+  };
+  const exNotes={
+    '01':'T01→T07; bent knees are permitted; verify the two sides of the circle.',
+    '02':'S01→S05; long grounded legs and natural arm reach; exact S01 return.',
+    '03':'B01→B04; fixed near-90° side view and modest both-leg extension.',
+    '04':'P01→P05; wide hands, toes supporting the entire rep, chest-low bottom.',
+    '05':'R01→REENTER; right/left physical knee alternation and semi-squat handoff.',
+    '06':'J01→J07; right-leading crouch, airborne change, left-leading crouch, return.'
+  };
+  const clipIds={
+    '01':'1WGuWoAnjX7dB8rmNtUohgqXBnRxPFdJG',
+    '02':'1KgLF7GVjcuYMhBKk3YiZql251e6kQPkq',
+    '03':'1ZDBgPC1EZYoPOro_ojGStQzWFHrfc4sJ',
+    '04':'1tipIW5JYFdhiGO3oaXxiH8LUdQjpt4Qp',
+    '05':'1ybQtmGOoHnFad76XcyROF7dU_iRRyWsN',
+    '06':'1FPwOvsF_uOpfvxCrM8nqnsLfkYUvfXp3'
+  };
+  function node(tag,className,text){
+    const n=document.createElement(tag);if(className)n.className=className;if(text)n.textContent=text;return n;
+  }
+  fetch('chart4_native_highres_current_TEST.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>{
+    const host=document.querySelector('#sequences');host.replaceChildren();
+    for(const [id,name] of Object.entries(exNames)){
+      const section=node('section');section.id='ex'+id;
+      section.append(node('h2','',id+' · '+name),node('p','muted',exNotes[id]));
+      const link=node('a','','Open this exercise’s current 480p flipbook');
+      link.href='https://drive.google.com/file/d/'+clipIds[id]+'/view';link.target='_blank';link.rel='noopener';section.append(link);
+      const grid=node('div','phase-grid');
+      for(const pose of data.chronological_slots.filter(x=>x.exercise===id)){
+        const a=node('a');a.href='https://drive.google.com/file/d/'+pose.source_drive_id+'/view';a.target='_blank';a.rel='noopener';a.title='Open exact native PNG in Google Drive';
+        const img=node('img');img.loading='lazy';img.alt='EX'+id+' '+pose.phase+' pose: '+pose.source;img.src='https://drive.google.com/thumbnail?id='+encodeURIComponent(pose.source_drive_id)+'&sz=w460';a.append(img);
+        const body=node('div','phase-body');
+        body.append(node('strong','',pose.phase));
+        body.append(node('span','',pose.source+' · SHA '+pose.source_sha256.slice(0,12)));
+        if(pose.return_reuse)body.append(node('span','return','EXACT original return frame'));
+        const card=node('article','phase');card.append(a,body);grid.append(card);
+      }
+      section.append(grid);host.append(section);
+    }
+  }).catch(err=>{
+    document.querySelector('#sequences').textContent='The source manifest could not be loaded: '+err.message+'. Please open the exact source manifest and Drive review links above.';
+  });
+</script>
+</body>
+</html>

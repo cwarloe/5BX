@@ -1,7 +1,7 @@
 {
   "project": "5BX Chart 4 photographic artwork",
   "version": "v1.x TEST",
-  "purpose": "Fail-closed Mark v1.6 source and phase gate for Chart 4 complete low-res cards; high-res and paid video remain locked until their separate QA",
+  "purpose": "Fail-closed Mark v1.6 source and phase gate: low-res cards selected, native high-res still development allowed and 29 TEST outputs reconciled in chart4_native_highres_current_TEST.json; paid video remains locked",
   "booklet_source": "data/5bx-charts.json#charts[4]; sprites/docs/CHARTS-2-6.md#chart-4-6-to-build",
   "identity_master": {
     "name": "Mark v1.6 full-body front master",
