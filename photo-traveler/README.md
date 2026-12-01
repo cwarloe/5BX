@@ -1,5 +1,16 @@
 # 5BX photographic pilot: mobile production traveler
 
+## Master storyboard review hub — Charts 1–6
+
+**[Open the master storyboard review hub](master-storyboard.html#chart-3)** to switch among all six current production charts from a phone or desktop. It combines the current storyboard link, in-pane 480p still-frame flipbook, exercise-level QA notes, source/traveler links and chart-specific review notes in one view. Local review notes stay in that browser; use **Copy chart feedback** to send them for an authoritative decision. There is no server-side approval or video publication action.
+
+- **Chart 1 and 4:** native-source photographic still QA; no completed video approval.
+- **Chart 2:** latest private high-res storyboard from open draft [PR #148](https://github.com/cwarloe/5BX/pull/148); not yet merged into main.
+- **Chart 3:** current six-section low-res selection and combined specialist report; EX05↔EX06 transition remains a narrow hold.
+- **Charts 5 and 6:** no verified current Mark v1.6 storyboard; historical gallery is linked separately.
+
+**Standard update:** when any chart's selected source map, combined flipbook or review gate changes, update this hub's corresponding chart entry **in the same review handoff**. Keep links pointed at one current artifact, distinguish private Drive links from public HTML and leave historical versions outside the primary review. Do not infer approved video from a QA PASS or a note saved in the browser.
+
 ## Chart 4 current Mark v1.6 production review (TEST)
 
 **[Open the hosted one-page Chart 4 storyboard](chart4-storyboard.html)** for all 35 chronological poses, direct source links and current native-source still-frame flipbooks. The [combined 18-second 480p review](https://drive.google.com/file/d/1WW4QY_-zJNhzPfw9v6I30CWMsDJ2G87K/view) and [35-pose contact sheet](https://drive.google.com/file/d/1M_JvgrKLwKt2m7A1VCi91eDMNHWwUUKE/view) are rebuilt from 29 separately generated native PNGs after six selected full low-res exercise cards passed QA. The same native PNG bytes intentionally repeat for all six return positions.
