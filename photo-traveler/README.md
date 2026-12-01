@@ -1,5 +1,11 @@
 # 5BX photographic pilot: mobile production traveler
 
+## Chart 4 current Mark v1.6 production review (TEST)
+
+**[Open the hosted one-page Chart 4 storyboard](chart4-storyboard.html)** for all 35 chronological poses, direct source links and current native-source still-frame flipbooks. The [combined 18-second 480p review](https://drive.google.com/file/d/1WW4QY_-zJNhzPfw9v6I30CWMsDJ2G87K/view) and [35-pose contact sheet](https://drive.google.com/file/d/1M_JvgrKLwKt2m7A1VCi91eDMNHWwUUKE/view) are rebuilt from 29 separately generated native PNGs after six selected full low-res exercise cards passed QA. The same native PNG bytes intentionally repeat for all six return positions.
+
+**[Chart 4 USE THESE](https://drive.google.com/drive/folders/1Hj_xAmcB7jALK_xzFlRW-DH0WEiPyk7C)** is one flat folder with the Mark master, all 29 native PNGs and nine review assets. See [the source/hash manifest](chart4_native_highres_current_TEST.json), [traveling instructions and selected low-res history](CHART4_MARK_V16_SINGLE_PANE_TEST.md), and [still-source QA record](CHART4_NATIVE_HIGHRES_QA_TEST.md). **Still-frame TEST only; owner has not approved paid video or public photo/video publication.** The hosted HTML references private Drive files and requires permission for media display; it does not publish image binaries.
+
 ## Chart 1 working traveler
 
 **[Next actual-motion gate: Mark v1.6 Google Flow test runbook](CHART1_FLOW_MOTION_RUNBOOK_2026-12-01.md).** It records the six prepared first-pass exercise prompts, exact current input IDs, 18-source checksum verification, observed Flow settings and the preflight/approval hold before any paid motion. The current 480p native reels are still-frame QA previews, not generated movement clips.
