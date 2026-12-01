@@ -25,10 +25,11 @@
     article.phase a{text-decoration:none}.return{background:#e7f5ee;color:#216a43;display:inline-block;padding:2px 6px;border-radius:4px;font-size:.7rem}
     footer{max-width:1200px;margin:0 auto;padding:10px 20px 38px;color:#587388}
     @media(max-width:540px){section,.intro{padding:14px}.phase-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}article.phase img{height:150px}}
-  </style>
+  .phase-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.phase img{height:auto!important;aspect-ratio:4/3;max-height:620px;object-fit:contain}.phase-body{padding:12px}.phase-body button,.pose-dialog button{font:inherit;font-size:.88rem;border:1px solid #b7ccd9;background:#eaf2f8;border-radius:7px;padding:7px 10px;cursor:pointer;margin:7px 8px 0 0}.pose-dialog{width:min(96vw,1200px);max-width:none;max-height:96vh;padding:10px;border:1px solid #b7ccd9;border-radius:10px}.pose-dialog::backdrop{background:#000a}.pose-dialog iframe{width:100%;height:min(75vh,850px);border:0;background:white}.pose-dialog-bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:6px}.pose-dialog-bar strong{flex:1}@media(max-width:620px){.phase-grid{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <header>
+  <a href="master-storyboard.html#chart-4" style="color:white">← Master storyboard · all six charts</a><br>
   <span class="badge">AGENT-QA TEST · NOT VIDEO-APPROVED</span>
   <h1>5BX Chart 4 · Mark v1.6</h1>
   <p>Single-pane photographic production storyboard. Six exercises, 35 chronological still-frame positions, 29 distinct native high-resolution PNGs. Repeated return slots reuse exactly the same source image.</p>
@@ -49,7 +50,7 @@
   <nav aria-label="Jump to exercise">
     <a href="#ex01">01 · Circle bend</a><a href="#ex02">02 · Toe-reaching sit-up</a><a href="#ex03">03 · Prone T-arm</a><a href="#ex04">04 · Wide-hand push-up</a><a href="#ex05">05 · High-knee run</a><a href="#ex06">06 · Foot-switch jump</a>
   </nav>
-  <div id="sequences"><p>Loading the exact image-source manifest…</p></div>
+  <h2>High-resolution pose storyboard</h2><p>All 35 chronological slots appear below. Large previews use the selected source PNG. Select Inspect original for the authenticated Drive viewer inside this page, or open the original directly. Private previews may require Google sign-in.</p><div id="sequences"><p>Loading the exact image-source manifest…</p></div>
   <section>
     <h2>Approval and continuation gates</h2>
     <p>Still frames: <strong>agent-reviewed TEST</strong>. Native-image handoff: <strong>29 images in one folder</strong>. Motion and paid video: <strong>HOLD pending owner review and specific authorization</strong>. Public release: <strong>not approved</strong>.</p>
@@ -57,7 +58,9 @@
   </section>
 </main>
 <footer>5BX Chart 4 · current Mark v1.6 agent-review storyboard · source-of-truth hashes in GitHub, production images in private Drive</footer>
+<dialog class="pose-dialog" id="pose-dialog"><div class="pose-dialog-bar"><strong id="pose-title">Original pose</strong><button type="button" id="pose-prev">Previous</button><button type="button" id="pose-next">Next</button><a id="pose-direct" target="_blank" rel="noopener">Open original directly</a><button type="button" id="pose-close">Close</button></div><iframe id="pose-view" title="Authenticated original image preview" allowfullscreen></iframe></dialog>
 <script>
+  document.getElementById('pose-prev').addEventListener('click',()=>inspectPose(poseIndex-1));document.getElementById('pose-next').addEventListener('click',()=>inspectPose(poseIndex+1));document.getElementById('pose-close').addEventListener('click',()=>document.getElementById('pose-dialog').close());document.getElementById('pose-dialog').addEventListener('close',()=>document.getElementById('pose-view').removeAttribute('src'));
   const exNames={
     '01':'Circle toe touch / bent-over reach',
     '02':'Toe-reaching sit-up',
@@ -82,6 +85,8 @@
     '05':'1ybQtmGOoHnFad76XcyROF7dU_iRRyWsN',
     '06':'1FPwOvsF_uOpfvxCrM8nqnsLfkYUvfXp3'
   };
+  const poses=[];let poseIndex=0;
+  function inspectPose(i){poseIndex=(i+poses.length)%poses.length;const p=poses[poseIndex],url='https://drive.google.com/file/d/'+p.id+'/';document.getElementById('pose-title').textContent=p.label+' ('+(poseIndex+1)+' / '+poses.length+')';document.getElementById('pose-direct').href=url+'view';document.getElementById('pose-view').src=url+'preview';const dialog=document.getElementById('pose-dialog');if(!dialog.open)dialog.showModal()}
   function node(tag,className,text){
     const n=document.createElement(tag);if(className)n.className=className;if(text)n.textContent=text;return n;
   }
@@ -95,12 +100,12 @@
       const grid=node('div','phase-grid');
       for(const pose of data.chronological_slots.filter(x=>x.exercise===id)){
         const a=node('a');a.href='https://drive.google.com/file/d/'+pose.source_drive_id+'/view';a.target='_blank';a.rel='noopener';a.title='Open exact native PNG in Google Drive';
-        const img=node('img');img.loading='lazy';img.alt='EX'+id+' '+pose.phase+' pose: '+pose.source;img.src='https://drive.google.com/thumbnail?id='+encodeURIComponent(pose.source_drive_id)+'&sz=w460';a.append(img);
+        const img=node('img');img.loading='lazy';img.alt='EX'+id+' '+pose.phase+' pose: '+pose.source;img.src='https://drive.google.com/thumbnail?id='+encodeURIComponent(pose.source_drive_id)+'&sz=w2000';img.addEventListener('error',()=>{img.hidden=true;a.textContent='Open original PNG in Drive (sign-in may be required)'});a.append(img);
         const body=node('div','phase-body');
         body.append(node('strong','',pose.phase));
         body.append(node('span','',pose.source+' · SHA '+pose.source_sha256.slice(0,12)));
         if(pose.return_reuse)body.append(node('span','return','EXACT original return frame'));
-        const card=node('article','phase');card.append(a,body);grid.append(card);
+        const idx=poses.length;poses.push({id:pose.source_drive_id,label:'EX'+id+' '+pose.phase});const inspect=node('button','','Inspect original');inspect.type='button';inspect.addEventListener('click',()=>inspectPose(idx));body.append(inspect);const direct=node('a','','Open original PNG');direct.href=a.href;direct.target='_blank';direct.rel='noopener';body.append(direct);const card=node('article','phase');card.append(a,body);grid.append(card);
       }
       section.append(grid);host.append(section);
     }
