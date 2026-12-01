@@ -10,7 +10,8 @@ const crypto = require('node:crypto');
 const cp = require('node:child_process');
 
 const root = path.resolve(__dirname, '..');
-const manifestPath = path.join(root, 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json');
+const chart1Manifest = 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json';
+const chart3Manifest = 'photo-traveler/chart3_v1x_pose_inputs_TEST.json';
 const selectionCardSlots = {
   '01_toe_touch': ['T01','T02','T03','T04','T05'],
   '02_partial_situp': ['S01','S02','S03','S04'],
@@ -39,11 +40,15 @@ function main() {
   const errors = [];
   let plan, manifest, actualHead = '';
   try { plan = JSON.parse(fs.readFileSync(planPath, 'utf8')); } catch(e) { console.error('FAIL: cannot read plan: ' + e.message); process.exit(1); }
+  const chart = plan.chart ?? 1;
+  const manifestRel = chart === 3 ? chart3Manifest : chart1Manifest;
+  const manifestPath = path.join(root, manifestRel);
+  assert(chart === 1 || chart === 3, 'Only Chart 1 or Chart 3 manifests are configured', errors);
   try { manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8')); } catch(e) { console.error('FAIL: cannot read canonical manifest: ' + e.message); process.exit(1); }
   try { actualHead = git(['rev-parse','HEAD']); } catch(e) { errors.push('Current Git commit cannot be verified'); }
   let committedManifestHash = '';
   try {
-    const committedManifest = cp.execFileSync('git', ['show', 'HEAD:photo-traveler/chart1_v1x_native_video_inputs_TEST.json'], {cwd:root});
+    const committedManifest = cp.execFileSync('git', ['show', 'HEAD:' + manifestRel], {cwd:root});
     committedManifestHash = crypto.createHash('sha256').update(committedManifest).digest('hex');
     assert(sha256(manifestPath) === committedManifestHash,
       'Canonical manifest differs from reviewed HEAD; commit it and refresh review', errors);
@@ -68,6 +73,7 @@ function main() {
   const stillCandidate = plan.generation_mode === 'mark_v16_pose_candidate';
   const selectionCard = plan.generation_mode === 'mark_v16_pose_selection_card';
   const artworkCandidate = stillCandidate || selectionCard;
+  assert(chart !== 3 || artworkCandidate, 'Chart 3 video generation is not authorized', errors);
   assert(!plan.generation_mode || artworkCandidate || plan.generation_mode === 'video_input',
     'Unknown generation mode', errors);
   const exercise = manifest.exercises[plan.exercise];
@@ -81,19 +87,32 @@ function main() {
       plan.output_type === (selectionCard ? 'low_res_pose_selection_card' : 'single_pose_still_candidate'),
       'Candidate mode requires the exact built-in imagegen artwork type; never video', errors);
     if (selectionCard) {
-      assert(JSON.stringify(plan.card_slots) === JSON.stringify(selectionCardSlots[plan.exercise]),
+      const slots = chart === 3 ? exercise?.card_slots : selectionCardSlots[plan.exercise];
+      assert(JSON.stringify(plan.card_slots) === JSON.stringify(slots),
         'Selection card must list every ordered motion slot, including returns and run/scissor handoffs', errors);
       assert(plan.motion_inventory_reviewed === true,
         'Selection card needs latest complete motion inventory review', errors);
+      if (chart === 3) assert(manifest.gate?.low_res_cards_allowed === true,
+        'Chart 3 selection card generation is on HOLD in canonical manifest', errors);
     } else {
       assert(typeof plan.phase === 'string' && plan.phase.trim().length > 2,
         'Candidate needs a named exercise phase', errors);
+      if (chart === 3) {
+        assert(manifest.gate?.native_high_res_stills_allowed === true,
+          'Chart 3 native high-res stills need selected low-res sequence QA first', errors);
+        assert(Boolean(plan.supplemental_candidate),
+          'Chart 3 native high-res still needs same-exercise selected-card provenance', errors);
+      }
     }
     assert(Array.isArray(expected) && expected.length >= 1 && expected.length <= 4
       && expected.every(id => typeof id === 'string' && approved[id])
       && new Set(expected).size === expected.length,
       'Candidate reference IDs must be distinct current Mark v1.6 approved assets', errors);
     assert(plan.reference_attached_as_images === true, 'Candidate requires actual approved image attachments', errors);
+    if (chart === 3) {
+      assert(Array.isArray(expected) && expected.includes(exercise?.pose_anchor_drive_id),
+        'Chart 3 requires the real white exercise-specific Mark v1.6 anchor as image attachment', errors);
+    }
     if (Array.isArray(expected)) {
       for (const id of expected) {
         const sourcePath = plan.local_source_files?.[id];
@@ -119,7 +138,7 @@ function main() {
       try {
         const prior = JSON.parse(fs.readFileSync(path.resolve(s.parent_receipt), 'utf8'));
         assert(prior.status === 'PASS' && prior.identity_master_drive_id === manifest.identity_master.drive_id
-          && prior.exercise === plan.exercise
+          && prior.exercise === plan.exercise && (prior.chart ?? 1) === chart
           && ['mark_v16_pose_candidate', 'mark_v16_pose_selection_card'].includes(prior.generation_mode),
         'Supplemental candidate lacks same-exercise v1.6 PASS provenance', errors);
       } catch(e) { errors.push('Cannot verify supplemental candidate receipt: ' + e.message); }
@@ -158,7 +177,8 @@ function main() {
     status: errors.length ? 'FAIL' : 'PASS',
     generated_at: new Date().toISOString(),
     repo_head: actualHead,
-    manifest: 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json',
+    chart,
+    manifest: manifestRel,
     manifest_sha256: committedManifestHash,
     generation_mode: artworkCandidate ? plan.generation_mode : 'video_input',
     exercise: plan.exercise,

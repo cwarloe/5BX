@@ -1,0 +1,85 @@
+{
+  "project": "5BX Chart 3 photographic artwork",
+  "version": "v1.x TEST",
+  "purpose": "Fail-closed Mark v1.6 source and motion gate for Chart 3 low-res selection cards and eventual native high-res stills; never a video approval",
+  "booklet_source": "sprites/docs/CHARTS-2-6.md#chart-3-5-to-build",
+  "identity_master": {
+    "name": "Mark v1.6 full-body front master",
+    "version": "Mark v1.6",
+    "drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+    "github_path": "photo-traveler/reference/mark-v1.6/01_front_a_pose.png",
+    "sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe"
+  },
+  "identity_current_assets": {
+    "01_front_a_pose.png": {
+      "drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+      "github_path": "photo-traveler/reference/mark-v1.6/01_front_a_pose.png",
+      "sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe"
+    },
+    "02_three_quarter_45deg.png": {
+      "drive_id": "1dUkIzM0pKUDhCv0B3PoQuZZKZ77dL0K3",
+      "github_path": "photo-traveler/reference/mark-v1.6/02_three_quarter_45deg.png",
+      "sha256": "813ce5d9ee2820a176802e975dafb866be6fe083efa54f398089b9365cd7911e"
+    },
+    "06_partial_situp_start.png": {
+      "drive_id": "13Broo4HlT5DpWFxy6ryamlUxkc_KXGWH",
+      "github_path": "photo-traveler/reference/mark-v1.6/06_partial_situp_start.png",
+      "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa"
+    },
+    "07_prone_back_extension_start.png": {
+      "drive_id": "109IDtjt8fcqfAesEUsDB-F5PjXYlZklI",
+      "github_path": "photo-traveler/reference/mark-v1.6/07_prone_back_extension_start.png",
+      "sha256": "215405ea3084cbc6f6a6aa8210f740e6054b0e16487d6a1d846fafcbf070f7c1"
+    },
+    "09_modified_knee_pushup_start.png": {
+      "drive_id": "1WOuYB3U-_P1k_ckCo3Sa3wWWK4LPURof",
+      "github_path": "photo-traveler/reference/mark-v1.6/09_modified_knee_pushup_start.png",
+      "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93"
+    }
+  },
+  "gate": {
+    "low_res_cards_allowed": true,
+    "native_high_res_stills_allowed": false,
+    "paid_video_generation_allowed": false,
+    "owner_video_approval": false
+  },
+  "exercises": {
+    "01_three_point_toe_touch": {
+      "name": "Outside-left, center press, outside-right toe touch and gentle back bend",
+      "pose_anchor_drive_id": "1dUkIzM0pKUDhCv0B3PoQuZZKZ77dL0K3",
+      "card_slots": ["T01_UP", "T02_LEFT", "T03_CENTER", "T04_CENTER_PRESS", "T05_RIGHT", "T06_BACK_BEND", "T07_UP_RETURN"],
+      "notes": "Slightly unlocked knees. Show center bounce as a distinct phase. Reverse left/right order for the latter half of reps; reuse exact stills in reverse order. Use a front three-quarter camera so the lateral reaches are visible."
+    },
+    "02_hands_behind_head_situp": {
+      "name": "Sit-up with hands clasped behind the head",
+      "pose_anchor_drive_id": "13Broo4HlT5DpWFxy6ryamlUxkc_KXGWH",
+      "card_slots": ["S01_SUPINE", "S02_EARLY_RISE", "S03_VERTICAL", "S04_LOWER", "S05_SUPINE_RETURN"],
+      "notes": "Both hands remain behind head, knees may bend slightly, feet stay grounded. S05 must reuse the exact S01 image."
+    },
+    "03_hands_behind_back_extension": {
+      "name": "Back extension with fingers interlocked behind back",
+      "pose_anchor_drive_id": "109IDtjt8fcqfAesEUsDB-F5PjXYlZklI",
+      "card_slots": ["B01_PRONE", "B02_SMALL_LIFT", "B03_FULL_LIFT", "B04_PRONE_RETURN"],
+      "notes": "Head, shoulders, chest and both legs lift together, hands joined behind back, hips remain supported. B04 reuses B01."
+    },
+    "04_chin_forehead_pushup": {
+      "name": "Chin-forehead push-up",
+      "pose_anchor_drive_id": "1WOuYB3U-_P1k_ckCo3Sa3wWWK4LPURof",
+      "card_slots": ["P01_PLANK", "P02_CHIN_FORWARD_LOW", "P03_TRANSFER", "P04_FOREHEAD_BACK_LOW", "P05_PLANK_RETURN"],
+      "notes": "From hands/toes plank, chin near floor forward of hands, then forehead near floor behind hands, before returning to the same top. Keep joints and neck anatomically plausible; this is an unusual historical movement and requires explicit form QA."
+    },
+    "05_run_in_place": {
+      "name": "Four-inch run in place; reuse current Chart 1 v1.6 motion",
+      "pose_anchor_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+      "card_slots": ["R01", "R02", "R03", "R04", "R05", "EXIT_TO_HALF_KNEE_BENDS", "REENTER_FROM_HALF_KNEE_BENDS"],
+      "reuse_source": "photo-traveler/chart1_v1x_native_video_inputs_TEST.json#05A_run_in_place",
+      "notes": "Do not generate more running photos if the Chart 1 native v1.6 frames and fixed scale pass Chart 3 QA. The jump handoff differs from Chart 1."
+    },
+    "06_half_knee_bends": {
+      "name": "Half knee bends with heel rise",
+      "pose_anchor_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+      "card_slots": ["H01_HALF_BEND", "H02_RISING", "H03_HEELS_RAISED", "H04_HALF_BEND_RETURN"],
+      "notes": "Feet together, hands on hips, initial knee angle roughly 110 degrees, never bend beyond a right angle. Rise to upright on the toes, then return to original half bend; H04 reuses H01."
+    }
+  }
+}
