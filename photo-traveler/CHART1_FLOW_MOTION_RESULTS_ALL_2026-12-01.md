@@ -114,6 +114,25 @@ Charles downloaded the selected originals into Drive `00 USE THESE - Chart 1`. T
 
 Loop points come from `tools/video_finish` `find_loop` (window 2, cover 0.5), with per-clip minimum cycles in `receipts/2026-12-01/make_loops.py`. The existing `config.json` clip entries describe the older pre-v1.6 clips and were not used or changed. No gym composite yet. Renaming the originals in Drive failed because the desktop shell could not mount the Google Drive folder, so they keep Flow's names.
 
+## Combined specialist screening of the generated motion (2026-12-01)
+
+Per [COMBINED_SPECIALIST_REVIEW.md](COMBINED_SPECIALIST_REVIEW.md), step 3 (after actual generated motion). **AI screening of real decoded MP4 frames, not credentialed human review.** The evidence was the white TEST loops (`Edited TEST loops 2026-12-01`, [Drive folder](https://drive.google.com/drive/folders/1q6wghBJn1OeWOukDPG0Kf_iB7ltpocz0)): per-exercise sheets of about 24 frames per cycle, loop-seam frames, and full-cycle leg close-ups for EX03, EX05A and EX05B. Role A and Role B ran as two separate reviewers that did not see each other's results. The coordinator then checked the EX05A and EX05B concerns at full resolution.
+
+| Exercise | A — anatomy and consistency | B — youth movement safety | Combined | Smallest next action |
+|---|---|---|---|---|
+| EX01 toe touch | PASS | CORRECT: forward bend and overhead reach present; backward bend not visible (f28–f56 upright reach) | **CORRECT** | Regenerate with a small, clearly visible backward lean (not a forced arch); keep everything else |
+| EX02 partial sit-up | PASS | PASS (6-inch foot spacing not judgeable from a side view) | **PASS** | — |
+| EX03 alternate leg raise | PASS WITH NOTE: ownership correct (far leg, then near leg); pelvis rolls at the back-leg peak | PASS WITH NOTE: both legs alternate; back-leg lift much higher than front, more lower-back arch | **PASS WITH NOTE** | Optional: lower, matching back-leg height |
+| EX04 knee push-up | PASS | PASS WITH NOTE: hips fold at the top (matches approved K01); chest-to-floor not confirmable | **PASS WITH NOTE** | A straighter knee-plank needs K01 regenerated first |
+| EX05A stationary run | PASS WITH NOTE: uneven knee drive | CORRECT: left knee lifts (f5–f13); right leg only heel-rises (f19–f26) | **CORRECT** | Confirmed at full res (f8–f12 vs f20–f24). Regenerate or edit for an equal right-foot lift of about 4 in |
+| EX05B scissor hops | HUMAN REVIEW: lead-leg switch unconfirmable at panel size | CORRECT: same leg leads at f0 and f22; arm reach not matched to legs | **CORRECT** | Confirmed at full res: the split stances at f0 and f22 have the same lead leg (airborne frames f17/f28/f39 do occur). Regenerate so the lead leg alternates |
+
+Nothing hazardous or impossible for an ordinary 12–13-year-old was found. Seams are smooth for all six. Charles still accepts or rejects each final video.
+
+## White-background versions (2026-12-01)
+
+Per the AGENTS.md white-studio direction. `receipts/2026-12-01/whiten.py` fits a smooth quadratic backdrop per clip from backdrop pixels of the median frame. It lifts backdrop-like pixels to white by flat-field division and blends anything that differs from the backdrop (Mark, hair edges, contact shadow) back to its original value. These are separate `_WHITE` files; the loops and Flow originals are untouched. Measured: backdrop mean 225–249 → 253–254; pixels classed as subject changed by 0.0 in every clip. The visual before/after check showed a white seamless background, unchanged Mark and a kept small floor shadow. The white files were sent to Charles in chat because the desktop link disconnected before they could be written to Drive.
+
 ## Exact prompts (Ingredients runs)
 
 ### EX02 take 1
