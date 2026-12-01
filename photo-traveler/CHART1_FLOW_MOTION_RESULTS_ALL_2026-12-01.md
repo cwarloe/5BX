@@ -10,26 +10,26 @@ Charles authorized the full Chart 1 run without per-exercise check-ins (2026-11-
 |---|---|---|---|---|
 | EX01 toe touch | take 2 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/73ea18ac-adc1-416a-a16c-9fc555c301d0)) | 2 | 54 | Crop light stands in lower corners |
 | EX02 partial sit-up | take 1 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/0855a086-8ac1-4a7b-8cb1-558e4d20c947)) | 1 | 27 | Trim first ~2.75 s (still); 2-rep loop |
-| EX03 prone leg raise | take 2 0–4.5 s (far leg, [open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/74ee1fe5-105c-4f89-b5ee-095c9a84a307)) + take 4 (near leg, [open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/cfa60f1c-ef83-45d9-955c-af8f2b449d1a)) | 4 | 93 | Join: take 2 far-leg rep → take 4 near-leg lift → take 4 reversed; match scale/position |
+| EX03 prone leg raise | take 5 back leg ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/6ba3c7fa-885b-4674-a1b4-086c09948c37)) + take 4 front leg ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/cfa60f1c-ef83-45d9-955c-af8f2b449d1a)), both Frames mode | 5 | 105 | Join: take 5 up → reversed → take 4 up → reversed (same framing, no scale matching needed) |
 | EX04 knee push-up | take 1 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/ceecf794-e127-4b12-8d66-a38759356670)); take 2 alternate ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/814024cb-217f-4019-aa4d-5fcb39d6d8c3)) | 2 | 54 | Loop at the top position |
 | EX05A run in place | take 1 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/e2d6b6dc-a817-4f23-8690-2b6d19d1e06f)) | 1 | 27 | Trim first ~1 s; loop on matching foot contact |
 | EX05B scissor hops | take 1 ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/6fea9996-82ff-4505-884e-e642deea0515)) | 1 | 27 | Trim first ~1.25 s; full-res leg-exchange check |
-| **Total** | | **11** | **282** | |
+| **Total** | | **12** | **294** | |
 
-Settings: Omni 1.2 Flash, 16:9, 720p, x1. Ingredients mode, 9 s, 27 credits, except EX03 take 4 (Frames mode, 4 s, 12 credits).
+Settings: Omni 1.2 Flash, 16:9, 720p, x1. Ingredients mode, 9 s, 27 credits, except EX03 takes 4–5 (Frames mode, 4 s, 12 credits each).
 
 ## Inputs and preflight
 
 - Source files: Charles's synced Drive folder `00 USE THESE - Chart 1` (19 PNGs). All were SHA-256 checked against the manifest. 18 matched. **EX04 K02** did not: the old file was renamed `04_K02_OLD.png` and replaced. The manifest now points to the new K02 (`17pn5Vym4T5QzoDyDxRykW205S3LyFwDB`, SHA `7a8c50d6…9183`).
 - Uploaded to Flow under their file names (for example `04_K02.png`). Every Ingredients run attached the Mark v1.6 master plus that exercise's unique frames in sequence order.
 - `generation-preflight.js` **PASS for every Ingredients run** after EX01. Receipts and exact prompt files: [`receipts/2026-12-01/`](receipts/2026-12-01/).
-- **Gaps:** EX01 takes 1–2 had no receipt. EX03 take 4 (Frames mode) has no receipt, because the script does not cover Frames mode and it had no master slot. It used white-padded 16:9 copies of L01/L02 (padding only), stored in Drive `00 USE THESE - Chart 1/_derived_padded_16x9/`.
+- **Gaps:** EX01 takes 1–2 had no receipt. EX03 takes 4–5 (Frames mode) have no receipt, because the script does not cover Frames mode and it had no master slot. It used white-padded 16:9 copies of L01/L02 (padding only), stored in Drive `00 USE THESE - Chart 1/_derived_padded_16x9/`.
 
 ## Lessons for the next chart
 
 1. **Omni holds the first frame.** Without timing, the first 2.5–3 s were still (EX02, EX03). Write **timestamps** ("0 to 1 second … 1 to 4 seconds …") and "start moving within the first second." This fixed EX03 and EX04.
 2. **Two passes per exercise** is the norm. Three exercises passed on take 1 once the lessons were in the first prompt.
-3. **Side-view near/far leg:** the model lifts the far (hidden) leg every time and ignores "near leg". Use **Frames mode** (start = rest, end = near-leg pose) for the near leg and join in post. Charles's suggestion — start with the back leg, then do the front leg, mix later — is the method used.
+3. **Side-view near/far leg:** the model lifts the far (hidden) leg every time and ignores "near leg". Text prompts did not reliably choose the leg (Charles's review: takes 2–3 lift the front leg, not the back leg the prompt asked for at times). Use **Frames mode for each leg**: start = rest L01, end = L04 (back leg up) and, separately, end = L02 (front leg up). Then join them back leg first, as Charles suggested.
 4. **Approved stills win over text.** EX04 matched K01's folded-hip top position even when the prompt asked for a straight board. Fix the still, not the prompt.
 5. **Frames mode crops to 16:9.** Pad wide images with matching white first.
 6. Put "seamless pure white studio … no light stands" in every prompt. Only EX01 take 2 showed stands; none appeared after this line was added.
@@ -79,6 +79,10 @@ Settings: Omni 1.2 Flash, 16:9, 720p, x1. Ingredients mode, 9 s, 27 credits, exc
 - QA (0.5–1 s steps, low-res scrub): still ~0–1 s, then steady easy jog in place to the end: alternating foot contacts, low heel lift, bent arms with compact opposite swing, no drift, no high knees, camera locked, white studio, no stands.
 - Post: trim first ~1 s; find a loop point on matching foot contacts.
 
+
+- Take 5 (Frames mode, 4 s, 12 credits): edit/6ba3c7fa-885b-4674-a1b4-086c09948c37. Start = 03_L01_pad169.png, End = 03_L04_pad169.png. Prompt: "The boy lying face down slowly lifts his back leg, the leg farther from the camera, straight up off the floor with the knee locked straight, while the front leg nearest the camera stays flat on the floor the whole time. Smooth, slow, controlled lift that reaches the end pose and holds it still for the last half second. Hips and stomach stay on the floor, head lifts only slightly. Fixed tripod camera, no camera movement, seamless pure white studio, no light stands. Same boy, same clothes, same proportions throughout."
+  QA: rest 0–0.5 s; back leg rises from ~1 s, peaks a little high ~2.5 s, settles to the L04 pose and holds; front leg flat in front the whole time; knee straight, hips down. TEST PASS (back-leg segment).
+- Charles correction (2026-12-01 00:08): takes 2–3 lift the FRONT leg, not the back leg as first logged above. Final EX03 = take 5 (back) + take 4 (front), both Frames mode; take 2 is no longer used.
 
 ## Exact prompts (Ingredients runs)
 
