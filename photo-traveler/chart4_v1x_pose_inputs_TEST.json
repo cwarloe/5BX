@@ -49,7 +49,7 @@
   },
   "gate": {
     "low_res_cards_allowed": true,
-    "native_high_res_stills_allowed": false,
+    "native_high_res_stills_allowed": true,
     "paid_video_generation_allowed": false,
     "owner_video_approval": false
   },

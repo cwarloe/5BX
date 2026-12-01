@@ -13,6 +13,7 @@ const root = path.resolve(__dirname, '..');
 const chart1Manifest = 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json';
 const chart3Manifest = 'photo-traveler/chart3_v1x_pose_inputs_TEST.json';
 const chart4Manifest = 'photo-traveler/chart4_v1x_pose_inputs_TEST.json';
+const chart4SelectionLock = 'photo-traveler/chart4_lowres_selected_TEST.json';
 const selectionCardSlots = {
   '01_toe_touch': ['T01','T02','T03','T04','T05'],
   '02_partial_situp': ['S01','S02','S03','S04'],
@@ -103,6 +104,25 @@ function main() {
           `Chart ${chart} native high-res stills need selected low-res sequence QA first`, errors);
         assert(Boolean(plan.supplemental_candidate),
           `Chart ${chart} native high-res still needs same-exercise selected-card provenance`, errors);
+      }
+      if (chart === 4) {
+        // Exact reviewed phase crop is the pose-only reference; a different crop
+        // from any other full card is not sufficient, even when its parent PASSes.
+        try {
+          const selectionPath=path.join(root,chart4SelectionLock);
+          const selectionBytes=fs.readFileSync(selectionPath);
+          const committed=cp.execFileSync('git',['show','HEAD:'+chart4SelectionLock],{cwd:root});
+          assert(crypto.createHash('sha256').update(selectionBytes).digest('hex') ===
+            crypto.createHash('sha256').update(committed).digest('hex'),
+            'Chart 4 selected low-res lock differs from reviewed HEAD', errors);
+          const selection=JSON.parse(selectionBytes.toString('utf8'));
+          assert(selection.selection_qa?.startsWith('PASS') && selection.master_drive_id===manifest.identity_master.drive_id,
+            'Chart 4 selected low-res QA/source lock missing', errors);
+          const exact=selection.selected_frames?.[plan.exercise]?.find(f=>f.phase===plan.phase);
+          assert(Boolean(exact),'Chart 4 native phase is not a selected low-res frame',errors);
+          assert(Boolean(exact) && plan.supplemental_candidate?.sha256===exact.sha256,
+            'Chart 4 native pose-only image must match exact selected low-res phase SHA',errors);
+        } catch(e) { errors.push('Cannot verify Chart 4 committed selected-pose lock: '+e.message); }
       }
     }
     assert(Array.isArray(expected) && expected.length >= 1 && expected.length <= 4
