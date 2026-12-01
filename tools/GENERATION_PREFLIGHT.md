@@ -2,6 +2,16 @@
 
 **No PASS receipt, no paid generation.** This check is required for Flow, Grok, and any image/video model using a photographic Mark asset. It does not generate media or upload anything.
 
+## Chart 3 Mark v1.6 artwork (Chart 3 TEST)
+
+Set `"chart": 3` in the preflight plan to use the separately committed [Chart 3 source/phase manifest](../photo-traveler/chart3_v1x_pose_inputs_TEST.json). Chart 1 plans keep the default (omitted `chart` or `"chart": 1`). Read the [Chart 3 single-pane traveler](../photo-traveler/CHART3_MARK_V16_SINGLE_PANE_TEST.md) and the booklet's [Chart 3 instructions](../sprites/docs/CHARTS-2-6.md#chart-3-5-to-build) before affirming `motion_inventory_reviewed`.
+
+- **First stage only:** `generation_mode: "mark_v16_pose_selection_card"`, `output_type: "low_res_pose_selection_card"`, `exercise` equal to one of the six keys in the Chart 3 manifest, and `card_slots` copied in full from that exact manifest. Include the exact white v1.6 master and this exercise's specified `pose_anchor_drive_id` as *actual attached images*; each must be referenced in `local_source_files` and match its committed SHA-256. `reference_drive_ids` must include the exercise-specific anchor (even if also the master). Use the built-in imagegen provider/model pair.
+- **After selected-card QA only:** Set `native_high_res_stills_allowed` to `true` in the Chart 3 manifest in a reviewed commit, and use the same image attachments with `generation_mode: "mark_v16_pose_candidate"` plus `phase` and `supplemental_candidate` with a prior same-Chart-3 per-card PASS receipt. These outputs remain TEST until visual QA.
+- **Video is not yet authorized:** The Chart 3 path explicitly blocks `video_input` regardless of plan flags. The Chart 1 video clearance is not transferable.
+
+Every plan still requires the **current repo HEAD**, reviewed PRs, current Drive traveler, exact full prompt, visual check, model/provider, and a **fresh receipt for every attempt**. A source file with the right filename but wrong bytes fails.
+
 1. Refresh GitHub `main`, read the latest `AGENTS.md`, `CLAUDE.md`, traveler, EX-specific QA, and open PRs. Work from the current manifest, not a Drive filename search or an old provider scene.
 2. Download the exact current source files. Visually confirm the identity and required pose sequence. Record the current full commit SHA, model, exact prompt and reviewer.
 3. Build a local JSON plan following the example below. Paths must refer to the **real downloaded source bytes**, not an edited screenshot, expanded crop, or a file chosen by title.
