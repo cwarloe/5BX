@@ -1,0 +1,39 @@
+{
+  "chart": 2,
+  "repo_head": "8f52f12f1dc777033671031a8eaddc1b24950b07",
+  "exercise": "c2_03_both_leg_extension",
+  "phase": "B03_HEAD_SHOULDERS_BOTH_LEGS_RAISED",
+  "generation_mode": "mark_v16_pose_candidate",
+  "output_type": "single_pose_still_candidate",
+  "identity_master_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+  "identity_master_sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe",
+  "identity_attached_as_image": true,
+  "reference_drive_ids": [
+    "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+    "109IDtjt8fcqfAesEUsDB-F5PjXYlZklI"
+  ],
+  "reference_attached_as_images": true,
+  "provider": "OpenAI built-in imagegen",
+  "model": "built-in imagegen",
+  "source_card": {
+    "drive_id": "11SUuzSNx6_188A9VGnyM3Q4uceVPyNaQ",
+    "sha256": "02be7ccf4f7a52184497eb0bea8444d19b6b0a3ba4316b42e6af808ea2b9f3ad",
+    "path": "photo-traveler/experiments/2026-11-30-chart2/selected_card_inputs/EX03_A.png"
+  },
+  "pose_guide": "photo-traveler/experiments/2026-11-30-chart2/pose_only_crops/EX03_phase03_POSE_GUIDE_NOT_HIGHRES.png",
+  "prompt": "Use case: photorealistic-natural. Asset: ONE NEW standalone native high-resolution 5BX TEST workout pose photograph, no grid, no text, white seamless floor, realistic shadow and natural studio lighting. Pose geometry source is the FIRST attached pose crop; the immutable real Mark v1.6 identity master is SECOND, complete source card THIRD; additional floor anchor is pose/background continuity ONLY. Same specific ordinary 12–13-year-old boy with soft narrow nonmuscular shoulders and upper arms, natural short messy straight brown hair and youthful face, blue sleeveless tank, light-grey notched coaches shorts, single CFC on his own left front, blue trainers/yellow lace-locks, grey socks and black wristband. One single native landscape photograph of Mark at a CLEARLY HIGHER PEAK than the earlier mid-extension: prone hips and pelvis touching white floor; his HEAD, shoulders and upper chest lift a MODERATE, safe amount, approximately 3-4 extra inches above the mid-lift; BOTH physical straight legs and BOTH separate blue shoes visibly elevated TOGETHER from floor with two distinct shadow gaps, roughly 5-7 inches high at shoes. Not an extreme yoga arch; keep hands tucked UNDER OWN THIGHS and torso proportions age appropriate. Source crop is the HIGH phase, not the intermediate; depict peak rather than near-start. Full head and both shoes, slightly rear oblique exposes two physical legs. Under no circumstances crop head/shoes, change camera scale, add muscular deltoids, extra limbs or props. Output ONE complete high-detail photographic figure on white, not a card, not an upscale of blurry crop, not a video.",
+  "visual_review": {
+    "white_background": true,
+    "correct_mark": true,
+    "correct_pose_order": true,
+    "reviewer": "5BX workflow 2026-12-01; witnessed defect on first attempt and inspected exact approved v1.6 source crop"
+  },
+  "latest_traveler_reviewed": true,
+  "open_prs_reviewed": true,
+  "local_source_files": {
+    "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8": "photo-traveler/reference/mark-v1.6/01_front_a_pose.png",
+    "109IDtjt8fcqfAesEUsDB-F5PjXYlZklI": "photo-traveler/reference/mark-v1.6/07_prone_back_extension_start.png"
+  },
+  "attempt": "B_RETAKE",
+  "prior_rejection": "Initial peak is nearly indistinguishable in head and leg height from intermediate B02."
+}

@@ -1,0 +1,506 @@
+{
+  "program": "5BX",
+  "chart": 2,
+  "version": "v1.x TEST",
+  "mark_version": "1.6",
+  "created_utc": "2026-12-01",
+  "repo_generation_head": "8f52f12f1dc777033671031a8eaddc1b24950b07",
+  "private_review_folder": "https://drive.google.com/drive/folders/1UiXklO2z1b9deSm6AWVTN3i8L-KipSbG",
+  "identity_master": {
+    "drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+    "sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe"
+  },
+  "state": "17 DISTINCT NATIVE HIGH-RES PHOTOGRAPHIC TEST PNGs for 26 chronological slots, with exact byte reuse for returns; internal still-form QA provisional; independent QA and Charles owner acceptance pending; actual motion video remains BLOCKED",
+  "selected_native_stills": {
+    "EX01_T01_START_OVERHEAD": {
+      "name": "EX01_T01_START_OVERHEAD",
+      "sha256": "44ffed09424ed3c9ffa9b711f11be33ea5e6cb499fca73d1af199b9582c38b93",
+      "drive_id": "1ITjFN4S5gpZOm_9bTpB_RNqJfV5oSi13",
+      "private_url": "https://drive.google.com/file/d/1ITjFN4S5gpZOm_9bTpB_RNqJfV5oSi13/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T01_START_OVERHEAD_MARK_v1.6_NATIVE_HIRES_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "White studio, youthful Mark v1.6 appearance, full-frame pose; independent identity/form QA still open."
+    },
+    "EX01_T02_FOLD_BETWEEN_FEET": {
+      "name": "EX01_T02_FOLD_BETWEEN_FEET",
+      "sha256": "7691a4399e2ffc15a40a51ffcd7c9abf0a4e699daaf3ec3c7005f6df76a9e7c0",
+      "drive_id": "1C2nWE1vC70ZbCfGAmxsknYTZ9Vmu9FRn",
+      "private_url": "https://drive.google.com/file/d/1C2nWE1vC70ZbCfGAmxsknYTZ9Vmu9FRn/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T02_FOLD_BETWEEN_FEET_MARK_v1.6_NATIVE_HIRES_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "White studio, youthful Mark v1.6 appearance, full-frame pose; independent identity/form QA still open."
+    },
+    "EX01_T03_PRESS_ONCE": {
+      "name": "EX01_T03_PRESS_ONCE",
+      "sha256": "6808c2b4caf848578c7a3d89b3a679905b22b7e9356e052f1edf6a2cddb31cbc",
+      "drive_id": "1OciWTb7s2kTgvnkn30PWzaFkcWJew5oJ",
+      "private_url": "https://drive.google.com/file/d/1OciWTb7s2kTgvnkn30PWzaFkcWJew5oJ/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T03_PRESS_ONCE_MARK_v1.6_NATIVE_HIRES_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "Small center press with knees soft; preserve the B card micro-bounce."
+    },
+    "EX01_T05_GENTLE_BACK_BEND": {
+      "name": "EX01_T05_GENTLE_BACK_BEND",
+      "sha256": "d2e96839786a1f234afead9e0c6bb8c30b7ca2b3626ab2d5f6735fa7436b9e77",
+      "drive_id": "1vAGv9v0jHtsBjjHkY7x1lT_AHujv_sE_",
+      "private_url": "https://drive.google.com/file/d/1vAGv9v0jHtsBjjHkY7x1lT_AHujv_sE_/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T05_GENTLE_BACK_BEND_MARK_v1.6_NATIVE_HIRES_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "Mild back reach, visually subtle from opening; monitor in sequence."
+    },
+    "EX02_S01_SUPINE_START": {
+      "name": "EX02_S01_SUPINE_START",
+      "sha256": "d6a869bc4868f349f2c7b45bcc1dfa8cc076f394b78a4de18783b0cf7b8b4ef1",
+      "drive_id": "1d0hbQXmePWXmfAnus--xSgVvm985miYv",
+      "private_url": "https://drive.google.com/file/d/1d0hbQXmePWXmfAnus--xSgVvm985miYv/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX02_S01_SUPINE_START_MARK_v1.6_NATIVE_HIRES_RETAKE_B_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "Retake B corrected floating raised head: head, shoulders and heels now on floor."
+    },
+    "EX02_S02_RISING_HANDS_FREE": {
+      "name": "EX02_S02_RISING_HANDS_FREE",
+      "sha256": "8aaae02be1001733850febe3b7835bca11011d99221024875640ff5eeb34a146",
+      "drive_id": "1UW2znccf_8xCTF2VYCxnz8SQerI8XMbw",
+      "private_url": "https://drive.google.com/file/d/1UW2znccf_8xCTF2VYCxnz8SQerI8XMbw/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX02_S02_RISING_HANDS_FREE_MARK_v1.6_NATIVE_HIRES_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "White studio, youthful Mark v1.6 appearance, full-frame pose; independent identity/form QA still open."
+    },
+    "EX02_S03_FULL_VERTICAL": {
+      "name": "EX02_S03_FULL_VERTICAL",
+      "sha256": "0ac49f8db5e4867f196358e562d74cbe8fc1a2b55e6abc5fc1169e2914af4d4f",
+      "drive_id": "1_HYMRwIwFjRqvGtYfahVqws8Yw_VplbF",
+      "private_url": "https://drive.google.com/file/d/1_HYMRwIwFjRqvGtYfahVqws8Yw_VplbF/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX02_S03_FULL_VERTICAL_MARK_v1.6_NATIVE_HIRES_RETAKE_B_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "Retake B corrected standing error: seated pelvis on floor, legs extended horizontally."
+    },
+    "EX03_B01_PRONE_START": {
+      "name": "EX03_B01_PRONE_START",
+      "sha256": "60b681993f881e670622a70661db4855b8493e9da1a7e60ab0791a19735c349b",
+      "drive_id": "1TaXiwwCQAerv2tpFPmnT8gdN6HOASXFJ",
+      "private_url": "https://drive.google.com/file/d/1TaXiwwCQAerv2tpFPmnT8gdN6HOASXFJ/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX03_B01_PRONE_START_MARK_v1.6_NATIVE_HIRES_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "Head close to floor without face pressure."
+    },
+    "EX03_B02_BOTH_LEGS_LIFTING": {
+      "name": "EX03_B02_BOTH_LEGS_LIFTING",
+      "sha256": "17273b01cb853f5956f951162e0af816c5bb8e57fdab74a14f459efe67c5d410",
+      "drive_id": "1iamd226j-1DEWT3s8MAfZ11RWxqwuR9P",
+      "private_url": "https://drive.google.com/file/d/1iamd226j-1DEWT3s8MAfZ11RWxqwuR9P/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX03_B02_BOTH_LEGS_LIFTING_MARK_v1.6_NATIVE_HIRES_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "White studio, youthful Mark v1.6 appearance, full-frame pose; independent identity/form QA still open."
+    },
+    "EX03_B03_HEAD_SHOULDERS_BOTH_LEGS_RAISED": {
+      "name": "EX03_B03_HEAD_SHOULDERS_BOTH_LEGS_RAISED",
+      "sha256": "ff9572a7a7ce2b18962fbdc19f7a25984898dc1c90866501586939d2817a2ee1",
+      "drive_id": "1OQqQUskBr0o6DLi4i8DkBaPommpaqm5y",
+      "private_url": "https://drive.google.com/file/d/1OQqQUskBr0o6DLi4i8DkBaPommpaqm5y/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX03_B03_HEAD_SHOULDERS_BOTH_LEGS_RAISED_MARK_v1.6_NATIVE_HIRES_RETAKE_B_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "Retake B distinct higher torso and both leg lift; keep safe range."
+    },
+    "EX04_U01_PRONE_LOW": {
+      "name": "EX04_U01_PRONE_LOW",
+      "sha256": "a0f42d3172e21c1b76ddb89819f09b4db80d8017a444e25bbab1a43bf7a64f45",
+      "drive_id": "1urlGk8DrSi9C4fMcdIMT9Qxq2eqmzjal",
+      "private_url": "https://drive.google.com/file/d/1urlGk8DrSi9C4fMcdIMT9Qxq2eqmzjal/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX04_U01_PRONE_LOW_MARK_v1.6_NATIVE_HIRES_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "White studio, youthful Mark v1.6 appearance, full-frame pose; independent identity/form QA still open."
+    },
+    "EX04_U02_RISING_ELBOWS_BENT": {
+      "name": "EX04_U02_RISING_ELBOWS_BENT",
+      "sha256": "66020c1a7e2527c8024f02727be0a0349d486b4ade7e144ebe7b88123afcb622",
+      "drive_id": "1n2-SfdSgzEKwcwkGr8PUQp4tA605_xv8",
+      "private_url": "https://drive.google.com/file/d/1n2-SfdSgzEKwcwkGr8PUQp4tA605_xv8/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX04_U02_RISING_ELBOWS_BENT_MARK_v1.6_NATIVE_HIRES_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "White studio, youthful Mark v1.6 appearance, full-frame pose; independent identity/form QA still open."
+    },
+    "EX04_U03_STRAIGHT_ARM_TOP": {
+      "name": "EX04_U03_STRAIGHT_ARM_TOP",
+      "sha256": "ebbe9ff90e51dcb31521bb9d450b4486a4148fbef1140b4e42f49b807fa6ba9d",
+      "drive_id": "1mDTzQFyfB0qgJvq6iO_tOZHo_hO3XnL8",
+      "private_url": "https://drive.google.com/file/d/1mDTzQFyfB0qgJvq6iO_tOZHo_hO3XnL8/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX04_U03_STRAIGHT_ARM_TOP_MARK_v1.6_NATIVE_HIRES_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "White studio, youthful Mark v1.6 appearance, full-frame pose; independent identity/form QA still open."
+    },
+    "EX05B_J01_FEET_TOGETHER_ARMS_DOWN": {
+      "name": "EX05B_J01_FEET_TOGETHER_ARMS_DOWN",
+      "sha256": "1632843cda335bd47a042ff79c942ed3cc70ceb5adf73e1bc35ff85870726a10",
+      "drive_id": "1xDOdxMiPF8wl31yZ6CGva-epFrPXg6HB",
+      "private_url": "https://drive.google.com/file/d/1xDOdxMiPF8wl31yZ6CGva-epFrPXg6HB/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX05B_J01_FEET_TOGETHER_ARMS_DOWN_MARK_v1.6_NATIVE_HIRES_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "White studio, youthful Mark v1.6 appearance, full-frame pose; independent identity/form QA still open."
+    },
+    "EX05B_J02_FIRST_JUMP_AIRBORNE_OUTWARD": {
+      "name": "EX05B_J02_FIRST_JUMP_AIRBORNE_OUTWARD",
+      "sha256": "613f9d1e509c038d426b0dc1bbea2df8ad1a87adf4953119ae4490158d381e11",
+      "drive_id": "1EpkHPIZ1OHxst0Ac0Z27pcHcwYW-_Ve8",
+      "private_url": "https://drive.google.com/file/d/1EpkHPIZ1OHxst0Ac0Z27pcHcwYW-_Ve8/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX05B_J02_FIRST_JUMP_AIRBORNE_OUTWARD_MARK_v1.6_NATIVE_HIRES_RETAKE_B_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "Retake B reduces initial thick shoulder silhouette; both feet airborne outwards."
+    },
+    "EX05B_J03_LAND_ASTRIDE_ARMS_ABOVE_SHOULDERS": {
+      "name": "EX05B_J03_LAND_ASTRIDE_ARMS_ABOVE_SHOULDERS",
+      "sha256": "a920ecb6c91a9350d34b780162427c4b6c8695e46806b522e331df8d5e227795",
+      "drive_id": "1hDLzuhL112Wv0ZE0yjf5ygAcg1QTKS-j",
+      "private_url": "https://drive.google.com/file/d/1hDLzuhL112Wv0ZE0yjf5ygAcg1QTKS-j/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX05B_J03_LAND_ASTRIDE_ARMS_ABOVE_SHOULDERS_MARK_v1.6_NATIVE_HIRES_RETAKE_B_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "Retake B reduces initial round deltoid caps; feet grounded astride, arms slightly above shoulder level."
+    },
+    "EX05B_J04_SECOND_JUMP_AIRBORNE_INWARD": {
+      "name": "EX05B_J04_SECOND_JUMP_AIRBORNE_INWARD",
+      "sha256": "2f41d913877cb3e01192ca7b94c69ff31d06ccd4187eecb73b4ed18285cf524d",
+      "drive_id": "1vdl-00oe6W6JU0LcmTnUH3crLRiwm1Nj",
+      "private_url": "https://drive.google.com/file/d/1vdl-00oe6W6JU0LcmTnUH3crLRiwm1Nj/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX05B_J04_SECOND_JUMP_AIRBORNE_INWARD_MARK_v1.6_NATIVE_HIRES_TEST.png",
+      "provider": "OpenAI built-in imagegen",
+      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
+      "note": "Both feet airborne closing, no proof of continuous motion."
+    }
+  },
+  "exercises": {
+    "c2_01_toe_press": {
+      "source_card": {
+        "drive_id": "1YG36ERUlw3s6Z9mJzHB8Uno83O8vGT6A",
+        "sha256": "59b50b2f3e2f62bd7ad9bc9fd67954f9ffd4f65112936f3f9f05248783559c6a",
+        "selection": "Owner 2026-12-01: B Soft Knees; retain micro-press and slender shoulders"
+      },
+      "chronological_slots": [
+        {
+          "slot_index": 1,
+          "source_name": "EX01_T01_START_OVERHEAD",
+          "source_sha256": "44ffed09424ed3c9ffa9b711f11be33ea5e6cb499fca73d1af199b9582c38b93",
+          "drive_id": "1ITjFN4S5gpZOm_9bTpB_RNqJfV5oSi13",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 2,
+          "source_name": "EX01_T02_FOLD_BETWEEN_FEET",
+          "source_sha256": "7691a4399e2ffc15a40a51ffcd7c9abf0a4e699daaf3ec3c7005f6df76a9e7c0",
+          "drive_id": "1C2nWE1vC70ZbCfGAmxsknYTZ9Vmu9FRn",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 3,
+          "source_name": "EX01_T03_PRESS_ONCE",
+          "source_sha256": "6808c2b4caf848578c7a3d89b3a679905b22b7e9356e052f1edf6a2cddb31cbc",
+          "drive_id": "1OciWTb7s2kTgvnkn30PWzaFkcWJew5oJ",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 4,
+          "source_name": "EX01_T01_START_OVERHEAD",
+          "source_sha256": "44ffed09424ed3c9ffa9b711f11be33ea5e6cb499fca73d1af199b9582c38b93",
+          "drive_id": "1ITjFN4S5gpZOm_9bTpB_RNqJfV5oSi13",
+          "exact_repeat_of": 1
+        },
+        {
+          "slot_index": 5,
+          "source_name": "EX01_T05_GENTLE_BACK_BEND",
+          "source_sha256": "d2e96839786a1f234afead9e0c6bb8c30b7ca2b3626ab2d5f6735fa7436b9e77",
+          "drive_id": "1vAGv9v0jHtsBjjHkY7x1lT_AHujv_sE_",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 6,
+          "source_name": "EX01_T01_START_OVERHEAD",
+          "source_sha256": "44ffed09424ed3c9ffa9b711f11be33ea5e6cb499fca73d1af199b9582c38b93",
+          "drive_id": "1ITjFN4S5gpZOm_9bTpB_RNqJfV5oSi13",
+          "exact_repeat_of": 1
+        }
+      ],
+      "qa": "INTERNAL_STILL_FORM_CHECK_PROVISIONAL_ONLY"
+    },
+    "c2_02_full_situp": {
+      "source_card": {
+        "drive_id": "1cxQSqayu4hMqqThmdpRdHoFBKEAK3T3V",
+        "sha256": "3ac776f97ca8a2101206d0084eee87a7f9285024bc3dae0a0cad5138ba2ad0a0"
+      },
+      "chronological_slots": [
+        {
+          "slot_index": 1,
+          "source_name": "EX02_S01_SUPINE_START",
+          "source_sha256": "d6a869bc4868f349f2c7b45bcc1dfa8cc076f394b78a4de18783b0cf7b8b4ef1",
+          "drive_id": "1d0hbQXmePWXmfAnus--xSgVvm985miYv",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 2,
+          "source_name": "EX02_S02_RISING_HANDS_FREE",
+          "source_sha256": "8aaae02be1001733850febe3b7835bca11011d99221024875640ff5eeb34a146",
+          "drive_id": "1UW2znccf_8xCTF2VYCxnz8SQerI8XMbw",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 3,
+          "source_name": "EX02_S03_FULL_VERTICAL",
+          "source_sha256": "0ac49f8db5e4867f196358e562d74cbe8fc1a2b55e6abc5fc1169e2914af4d4f",
+          "drive_id": "1_HYMRwIwFjRqvGtYfahVqws8Yw_VplbF",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 4,
+          "source_name": "EX02_S02_RISING_HANDS_FREE",
+          "source_sha256": "8aaae02be1001733850febe3b7835bca11011d99221024875640ff5eeb34a146",
+          "drive_id": "1UW2znccf_8xCTF2VYCxnz8SQerI8XMbw",
+          "exact_repeat_of": 2
+        },
+        {
+          "slot_index": 5,
+          "source_name": "EX02_S01_SUPINE_START",
+          "source_sha256": "d6a869bc4868f349f2c7b45bcc1dfa8cc076f394b78a4de18783b0cf7b8b4ef1",
+          "drive_id": "1d0hbQXmePWXmfAnus--xSgVvm985miYv",
+          "exact_repeat_of": 1
+        }
+      ],
+      "qa": "INTERNAL_STILL_FORM_CHECK_PROVISIONAL_ONLY"
+    },
+    "c2_03_both_leg_extension": {
+      "source_card": {
+        "drive_id": "11SUuzSNx6_188A9VGnyM3Q4uceVPyNaQ",
+        "sha256": "02be7ccf4f7a52184497eb0bea8444d19b6b0a3ba4316b42e6af808ea2b9f3ad"
+      },
+      "chronological_slots": [
+        {
+          "slot_index": 1,
+          "source_name": "EX03_B01_PRONE_START",
+          "source_sha256": "60b681993f881e670622a70661db4855b8493e9da1a7e60ab0791a19735c349b",
+          "drive_id": "1TaXiwwCQAerv2tpFPmnT8gdN6HOASXFJ",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 2,
+          "source_name": "EX03_B02_BOTH_LEGS_LIFTING",
+          "source_sha256": "17273b01cb853f5956f951162e0af816c5bb8e57fdab74a14f459efe67c5d410",
+          "drive_id": "1iamd226j-1DEWT3s8MAfZ11RWxqwuR9P",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 3,
+          "source_name": "EX03_B03_HEAD_SHOULDERS_BOTH_LEGS_RAISED",
+          "source_sha256": "ff9572a7a7ce2b18962fbdc19f7a25984898dc1c90866501586939d2817a2ee1",
+          "drive_id": "1OQqQUskBr0o6DLi4i8DkBaPommpaqm5y",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 4,
+          "source_name": "EX03_B02_BOTH_LEGS_LIFTING",
+          "source_sha256": "17273b01cb853f5956f951162e0af816c5bb8e57fdab74a14f459efe67c5d410",
+          "drive_id": "1iamd226j-1DEWT3s8MAfZ11RWxqwuR9P",
+          "exact_repeat_of": 2
+        },
+        {
+          "slot_index": 5,
+          "source_name": "EX03_B01_PRONE_START",
+          "source_sha256": "60b681993f881e670622a70661db4855b8493e9da1a7e60ab0791a19735c349b",
+          "drive_id": "1TaXiwwCQAerv2tpFPmnT8gdN6HOASXFJ",
+          "exact_repeat_of": 1
+        }
+      ],
+      "qa": "INTERNAL_STILL_FORM_CHECK_PROVISIONAL_ONLY"
+    },
+    "c2_04_standard_pushup": {
+      "source_card": {
+        "drive_id": "1QezRaXP0LTLBQkWwJmGYRSHiF4W_b8lt",
+        "sha256": "c19ae0b9c1bdf428bf919d4aa757d77cd0cb3fbd768720756c5414dced23db72"
+      },
+      "chronological_slots": [
+        {
+          "slot_index": 1,
+          "source_name": "EX04_U01_PRONE_LOW",
+          "source_sha256": "a0f42d3172e21c1b76ddb89819f09b4db80d8017a444e25bbab1a43bf7a64f45",
+          "drive_id": "1urlGk8DrSi9C4fMcdIMT9Qxq2eqmzjal",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 2,
+          "source_name": "EX04_U02_RISING_ELBOWS_BENT",
+          "source_sha256": "66020c1a7e2527c8024f02727be0a0349d486b4ade7e144ebe7b88123afcb622",
+          "drive_id": "1n2-SfdSgzEKwcwkGr8PUQp4tA605_xv8",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 3,
+          "source_name": "EX04_U03_STRAIGHT_ARM_TOP",
+          "source_sha256": "ebbe9ff90e51dcb31521bb9d450b4486a4148fbef1140b4e42f49b807fa6ba9d",
+          "drive_id": "1mDTzQFyfB0qgJvq6iO_tOZHo_hO3XnL8",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 4,
+          "source_name": "EX04_U02_RISING_ELBOWS_BENT",
+          "source_sha256": "66020c1a7e2527c8024f02727be0a0349d486b4ade7e144ebe7b88123afcb622",
+          "drive_id": "1n2-SfdSgzEKwcwkGr8PUQp4tA605_xv8",
+          "exact_repeat_of": 2
+        },
+        {
+          "slot_index": 5,
+          "source_name": "EX04_U01_PRONE_LOW",
+          "source_sha256": "a0f42d3172e21c1b76ddb89819f09b4db80d8017a444e25bbab1a43bf7a64f45",
+          "drive_id": "1urlGk8DrSi9C4fMcdIMT9Qxq2eqmzjal",
+          "exact_repeat_of": 1
+        }
+      ],
+      "qa": "INTERNAL_STILL_FORM_CHECK_PROVISIONAL_ONLY"
+    },
+    "c2_05B_astride_jumps": {
+      "source_card": {
+        "drive_id": "1JueTlvtGFOusYs14G_IecgyHnQdBQDP9",
+        "sha256": "2389287b7ee20551566e0aa3b783daa3c93fb0ac1cb372f75adb1331f1037df4"
+      },
+      "chronological_slots": [
+        {
+          "slot_index": 1,
+          "source_name": "EX05B_J01_FEET_TOGETHER_ARMS_DOWN",
+          "source_sha256": "1632843cda335bd47a042ff79c942ed3cc70ceb5adf73e1bc35ff85870726a10",
+          "drive_id": "1xDOdxMiPF8wl31yZ6CGva-epFrPXg6HB",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 2,
+          "source_name": "EX05B_J02_FIRST_JUMP_AIRBORNE_OUTWARD",
+          "source_sha256": "613f9d1e509c038d426b0dc1bbea2df8ad1a87adf4953119ae4490158d381e11",
+          "drive_id": "1EpkHPIZ1OHxst0Ac0Z27pcHcwYW-_Ve8",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 3,
+          "source_name": "EX05B_J03_LAND_ASTRIDE_ARMS_ABOVE_SHOULDERS",
+          "source_sha256": "a920ecb6c91a9350d34b780162427c4b6c8695e46806b522e331df8d5e227795",
+          "drive_id": "1hDLzuhL112Wv0ZE0yjf5ygAcg1QTKS-j",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 4,
+          "source_name": "EX05B_J04_SECOND_JUMP_AIRBORNE_INWARD",
+          "source_sha256": "2f41d913877cb3e01192ca7b94c69ff31d06ccd4187eecb73b4ed18285cf524d",
+          "drive_id": "1vdl-00oe6W6JU0LcmTnUH3crLRiwm1Nj",
+          "exact_repeat_of": null
+        },
+        {
+          "slot_index": 5,
+          "source_name": "EX05B_J01_FEET_TOGETHER_ARMS_DOWN",
+          "source_sha256": "1632843cda335bd47a042ff79c942ed3cc70ceb5adf73e1bc35ff85870726a10",
+          "drive_id": "1xDOdxMiPF8wl31yZ6CGva-epFrPXg6HB",
+          "exact_repeat_of": 1
+        }
+      ],
+      "qa": "INTERNAL_STILL_FORM_CHECK_PROVISIONAL_ONLY"
+    }
+  },
+  "native_480p_still_flipbooks": {
+    "c2_01_toe_press": {
+      "drive_id": "13Wk4Ty566sfs72wn96YYHiP_OTudPSq7",
+      "private_url": "https://drive.google.com/file/d/13Wk4Ty566sfs72wn96YYHiP_OTudPSq7/view",
+      "sha256": "e064711ac8e2ce849c4f94a59dd8e869c83e849b58a4b3fd6f1d3f9aea4aa69a",
+      "codec": "H264",
+      "resolution": "854x480",
+      "audio": "none",
+      "full_decode": "PASS",
+      "type": "STILL_HARD_CUT_DIAGNOSTIC_NOT_GENERATED_MOTION"
+    },
+    "c2_02_full_situp": {
+      "drive_id": "1ELIFGSPIOw075gE6pd8icyvKZ4W4mwAK",
+      "private_url": "https://drive.google.com/file/d/1ELIFGSPIOw075gE6pd8icyvKZ4W4mwAK/view",
+      "sha256": "b62c647b4a952f3c18213a7d4199e9e0b444a4cadea1aec33d2d3038c4b108f0",
+      "codec": "H264",
+      "resolution": "854x480",
+      "audio": "none",
+      "full_decode": "PASS",
+      "type": "STILL_HARD_CUT_DIAGNOSTIC_NOT_GENERATED_MOTION"
+    },
+    "c2_03_both_leg_extension": {
+      "drive_id": "1h5-SEY4mBxyL47nebRtdZr3hPAsP17iC",
+      "private_url": "https://drive.google.com/file/d/1h5-SEY4mBxyL47nebRtdZr3hPAsP17iC/view",
+      "sha256": "66bd07cc237f20ab9366376896fee3e4625bbdb6e1fb8a1438354a098b7637e3",
+      "codec": "H264",
+      "resolution": "854x480",
+      "audio": "none",
+      "full_decode": "PASS",
+      "type": "STILL_HARD_CUT_DIAGNOSTIC_NOT_GENERATED_MOTION"
+    },
+    "c2_04_standard_pushup": {
+      "drive_id": "1DxOZbCjxMWHL6VJYOmk3zh6T1ccEP3Zs",
+      "private_url": "https://drive.google.com/file/d/1DxOZbCjxMWHL6VJYOmk3zh6T1ccEP3Zs/view",
+      "sha256": "30bd3d7e9c245151298e903b817b1854ad287a8254628a4f37ad0eb81e7330f6",
+      "codec": "H264",
+      "resolution": "854x480",
+      "audio": "none",
+      "full_decode": "PASS",
+      "type": "STILL_HARD_CUT_DIAGNOSTIC_NOT_GENERATED_MOTION"
+    },
+    "c2_05B_astride_jumps": {
+      "drive_id": "140sIOMF7m4WZTXSDFDWT6QSMmnB59jrj",
+      "private_url": "https://drive.google.com/file/d/140sIOMF7m4WZTXSDFDWT6QSMmnB59jrj/view",
+      "sha256": "9fd5fdcbe37133878cb1a320cc59d20450444d01a2046c929da736eabba34ce1",
+      "codec": "H264",
+      "resolution": "854x480",
+      "audio": "none",
+      "full_decode": "PASS",
+      "type": "STILL_HARD_CUT_DIAGNOSTIC_NOT_GENERATED_MOTION"
+    }
+  },
+  "rejected_or_held_first_attempts": [
+    {
+      "phase": "EX02_S01_SUPINE_START",
+      "status": "REJECT_HEAD_LIFT",
+      "sha256": "200516a754f0e14fe338fe352b662e5c7fe1ea1c345878c0beed33833109fa3f",
+      "drive_id": "1VEIVM3Bm1WeFWGRJpo5n1l1TPLVZ0_jf"
+    },
+    {
+      "phase": "EX02_S03_FULL_VERTICAL",
+      "status": "REJECT_STANDING",
+      "sha256": "0d6a5b4506055deb28df26fea02b767dacf96215e3166e6e8377607f3c97e2fb",
+      "drive_id": "15zDY0K5do-CGPVU2T3Q0sVUI7MlleuiD"
+    },
+    {
+      "phase": "EX03_B03_HEAD_SHOULDERS_BOTH_LEGS_RAISED",
+      "status": "HOLD_PEAK_INSUFFICIENTLY_DISTINCT",
+      "sha256": "a7c76eea46cacbc743facaea80f4afb51115e669f73ac11a2d12fee03ddae0e5",
+      "drive_id": "11DSAkxI-r7TyE1tHXPVuOvPmTKKhESF6"
+    },
+    {
+      "phase": "EX05B_J02_FIRST_JUMP_AIRBORNE_OUTWARD",
+      "status": "REJECT_DELTOID_DRIFT",
+      "sha256": "f34b5ec5d07a971328b2080b4c1b931ca57f34f94e5d587cdcbcc345f4bb02d4",
+      "drive_id": "1Idar9f8fwThnnEi9SgTtur7KLrRw9Hl-"
+    },
+    {
+      "phase": "EX05B_J03_LAND_ASTRIDE_ARMS_ABOVE_SHOULDERS",
+      "status": "REJECT_DELTOID_DRIFT",
+      "sha256": "9557a0c81106fd9952810e3c18e9fefa19f43910fbe2c53bbfe33acafb1abacf",
+      "drive_id": "1gKipW7Zc_tFQI-rgeGEbgXSBPwhApzK1"
+    }
+  ],
+  "limitations": [
+    "Native high-res refers to independent imagegen photographic output, not enlargement of low-res card crops.",
+    "Two airborne photos or still cuts do not establish actual airborne exchange physics or seamless motion.",
+    "Image body framing can vary among individually rendered phases; native-source 480p diagnostic should inspect scale and can reveal jumps.",
+    "No independent third-party still QA yet, no owner decision, no actual-motion video, no publication permission, no exercise DONE."
+  ]
+}

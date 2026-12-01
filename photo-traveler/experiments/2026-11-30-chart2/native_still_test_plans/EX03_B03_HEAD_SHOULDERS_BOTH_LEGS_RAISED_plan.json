@@ -1,0 +1,37 @@
+{
+  "chart": 2,
+  "repo_head": "8f52f12f1dc777033671031a8eaddc1b24950b07",
+  "exercise": "c2_03_both_leg_extension",
+  "phase": "B03_HEAD_SHOULDERS_BOTH_LEGS_RAISED",
+  "generation_mode": "mark_v16_pose_candidate",
+  "output_type": "single_pose_still_candidate",
+  "identity_master_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+  "identity_master_sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe",
+  "identity_attached_as_image": true,
+  "reference_drive_ids": [
+    "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+    "109IDtjt8fcqfAesEUsDB-F5PjXYlZklI"
+  ],
+  "reference_attached_as_images": true,
+  "provider": "OpenAI built-in imagegen",
+  "model": "built-in imagegen",
+  "source_card": {
+    "drive_id": "11SUuzSNx6_188A9VGnyM3Q4uceVPyNaQ",
+    "sha256": "02be7ccf4f7a52184497eb0bea8444d19b6b0a3ba4316b42e6af808ea2b9f3ad",
+    "path": "photo-traveler/experiments/2026-11-30-chart2/selected_card_inputs/EX03_A.png"
+  },
+  "pose_guide": "photo-traveler/experiments/2026-11-30-chart2/pose_only_crops/EX03_phase03_POSE_GUIDE_NOT_HIGHRES.png",
+  "prompt": "Use case: photorealistic-natural. Asset type: one NATIVE HIGH-RES SINGLE-POSE photographic workout keyframe, NOT a card, NOT a crop enlargement. Reference image 1 is the immutable real Mark v1.6 front full-body face/physical identity. Reference image 2 is the full current selected Chart 2 EX03 low-res source card for POSE SEQUENCE only; reference image 3 is exactly the chosen pose's small crop, for POSE GEOMETRY and camera ONLY, not final resolution. Side-rear oblique approximately 20 degrees so BOTH physically separate shoes and knees remain distinguishable; full body horizontal landscape. Pure WHITE seamless studio with a realistic short floor contact shadow; soft natural photographic lighting, real youthful skin and woven clothes. Reconstruct ONE NEW standalone high-definition photograph from the source identity, do not paste/resize the tiny source-card image and do not make an image grid. Subject is SAME ordinary 12-13-year-old Mark with short messy mostly straight brown hair, youthful soft face, slim-to-average belly and ordinary narrow shoulders, soft rounded nonmuscular deltoids and modest upper-arm circumference. At arms-up phases especially: shoulders NEVER broader, older, stronger or more defined than reference master. Medium blue sleeveless tank, loose light-grey notched shorts with only one small italic CFC at his own left front pocket, blue matched youth running shoes with small yellow lace locks, grey socks and single black wristband. For EX03 B03_HEAD_SHOULDERS_BOTH_LEGS_RAISED: Modest held bilateral extension, head and shoulders raised and BOTH distinct straight legs/shoes simultaneously off floor, pelvis stable contact, palms remain under thighs. Keep complete head, all fingers, and both shoes in the frame, plenty of white internal margins; same scale and lens as the other phases of this same exercise. No distorted anatomy, impossible limb lengths, floating grounded feet, athletic adult body, cutoffs, duplicated limbs, lettering, borders, extra people, props or mats. Output only ONE full-resolution photo candidate for native 5BX TEST still selection, no video.",
+  "visual_review": {
+    "white_background": true,
+    "correct_mark": true,
+    "correct_pose_order": true,
+    "reviewer": "5BX workflow owner-approved 2026-12-01 selected current v1.6 source cards; high-res pose candidates require post-generation QA"
+  },
+  "latest_traveler_reviewed": true,
+  "open_prs_reviewed": true,
+  "local_source_files": {
+    "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8": "photo-traveler/reference/mark-v1.6/01_front_a_pose.png",
+    "109IDtjt8fcqfAesEUsDB-F5PjXYlZklI": "photo-traveler/reference/mark-v1.6/07_prone_back_extension_start.png"
+  }
+}

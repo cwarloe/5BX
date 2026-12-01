@@ -2,6 +2,7 @@
   "project": "5BX Chart 2 photographic",
   "version": "v1.x TEST",
   "purpose": "Chart 2 selected-card to native high-res still TEST inventory; video remains blocked",
+  "native_high_res_manifest": "photo-traveler/chart2_v1x_native_highres_stills_TEST.json",
   "identity_source_manifest": "photo-traveler/chart1_v1x_native_video_inputs_TEST.json",
   "identity_master_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
   "identity_master_sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe",
@@ -34,7 +35,7 @@
       "required_pose_anchor_drive_ids": [
         "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH"
       ],
-      "status": "OWNER_PREFERS_CARD_B_SOFT_KNEES_FOR_HIGHRES_2026-12-01; micro-press preserved; native still TEST authorized; video gated",
+      "status": "NATIVE_HIGHRES_TEST_GENERATED_2026-12-01_FROM_OWNER_B_SOFT_KNEES; 4 distinct stills cover 6 slots with exact repeats; provisional visual QA; video gated",
       "owner_preferred_high_res_source_card": {
         "drive_id": "1YG36ERUlw3s6Z9mJzHB8Uno83O8vGT6A",
         "sha256": "59b50b2f3e2f62bd7ad9bc9fd67954f9ffd4f65112936f3f9f05248783559c6a",
@@ -64,7 +65,7 @@
       "required_pose_anchor_files": [
         "06_partial_situp_start.png"
       ],
-      "status": "LOW_RES_CARD_A_SELECTED_TEST; silent 480p still-cut diagnostic generated; high-res and real motion gated",
+      "status": "NATIVE_HIGHRES_TEST_GENERATED_2026-12-01; full supine and seated-vertical retakes selected after rejects; 3 distinct stills cover 5 slots; real motion gated",
       "selected_low_res_card": {
         "drive_id": "1cxQSqayu4hMqqThmdpRdHoFBKEAK3T3V",
         "sha256": "3ac776f97ca8a2101206d0084eee87a7f9285024bc3dae0a0cad5138ba2ad0a0",
@@ -89,7 +90,7 @@
       "required_pose_anchor_files": [
         "07_prone_back_extension_start.png"
       ],
-      "status": "LOW_RES_CARD_A_SELECTED_TEST; silent 480p still-cut diagnostic generated; high-res and real motion gated",
+      "status": "NATIVE_HIGHRES_TEST_GENERATED_2026-12-01; higher peak retake selected after weak initial peak; 3 distinct stills cover 5 slots; real motion gated",
       "selected_low_res_card": {
         "drive_id": "11SUuzSNx6_188A9VGnyM3Q4uceVPyNaQ",
         "sha256": "02be7ccf4f7a52184497eb0bea8444d19b6b0a3ba4316b42e6af808ea2b9f3ad",
@@ -114,7 +115,7 @@
       "required_pose_anchor_files": [
         "09_modified_knee_pushup_start.png"
       ],
-      "status": "LOW_RES_CARD_A_SELECTED_TEST; silent 480p still-cut diagnostic generated; high-res and real motion gated",
+      "status": "NATIVE_HIGHRES_TEST_GENERATED_2026-12-01; 3 distinct stills cover 5 slots; provisional visual QA; real motion gated",
       "selected_low_res_card": {
         "drive_id": "1QezRaXP0LTLBQkWwJmGYRSHiF4W_b8lt",
         "sha256": "c19ae0b9c1bdf428bf919d4aa757d77cd0cb3fbd768720756c5414dced23db72",
@@ -140,7 +141,7 @@
         "01_front_a_pose.png",
         "02_three_quarter_45deg.png"
       ],
-      "status": "LOW_RES_CARD_B_PREFERRED_TEST; 480p hard-cut QA provisional; native high-res and actual motion unapproved",
+      "status": "NATIVE_HIGHRES_TEST_GENERATED_2026-12-01_FROM_CARD_B; slimmer-shoulder J02/J03 retakes selected; 4 distinct stills cover 5 slots; actual motion unapproved",
       "selected_low_res_card": {
         "drive_id": "1JueTlvtGFOusYs14G_IecgyHnQdBQDP9",
         "sha256": "2389287b7ee20551566e0aa3b783daa3c93fb0ac1cb372f75adb1331f1037df4",

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-12-01T14:57:15.627Z",
+  "repo_head": "8f52f12f1dc777033671031a8eaddc1b24950b07",
+  "manifest": "photo-traveler/chart2_v1x_pose_inputs_TEST.json",
+  "chart": 2,
+  "manifest_sha256": "e7e34d60a872d0367d77c331f1f7edcbe4ca7d0212815fc06910551ff4f75a2c",
+  "generation_mode": "mark_v16_pose_candidate",
+  "exercise": "c2_05B_astride_jumps",
+  "identity_master_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+  "pose_drive_ids": [
+    "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+    "1dUkIzM0pKUDhCv0B3PoQuZZKZ77dL0K3"
+  ],
+  "provider": "OpenAI built-in imagegen",
+  "model": "built-in imagegen",
+  "prompt_sha256": "83dfd950b8651b215124fb06cd9f7696f46e9cac7584242d72be1fb87a9e23f7",
+  "visual_reviewer": "5BX workflow 2026-12-01; witnessed defect on first attempt and inspected exact approved v1.6 source crop",
+  "errors": []
+}
