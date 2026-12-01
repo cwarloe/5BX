@@ -89,6 +89,11 @@
 .v16-native-tools a:hover{background:#dce8d8}
 .v16-native-board .hires-desc{min-height:146px}
 .hires-photo .lowres-slot{position:absolute;inset:0;display:block;background-repeat:no-repeat;background-color:white;background-size:400% auto}
+.motion-review{margin:6px 0 26px}.motion-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.motion-card{background:#fff;border:1px solid #c7d1c0;border-radius:11px;overflow:hidden}.motion-card video{display:block;width:100%;aspect-ratio:16/9;background:#fff}
+.motion-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 13px;background:#f1f4eb}.motion-head h4{margin:0;color:#2d4636;font-size:1rem}
+.motion-card p{margin:9px 13px;font-size:.88rem}.motion-links{font-size:.82rem}
+.motion-badge{font-size:.72rem;font-weight:700;padding:3px 8px;border-radius:999px;white-space:nowrap}.motion-badge.pass{background:#dcefd9;color:#1f5a2a}.motion-badge.note{background:#fff0cc;color:#6b4e00}.motion-badge.fix{background:#fbdcd6;color:#8a2412}
 .v16-legacy-warning{background:#fff3de;border-left:4px solid #c08a45;padding:10px 13px;border-radius:6px;margin:12px 0;font-size:.84rem}
 @media(max-width:900px){.hires-board{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.hires-board{grid-template-columns:1fr}}
@@ -148,7 +153,7 @@
 .v16-dialog-head button{background:#314d37;color:white;border:0}
 @media(max-width:900px){.v16-card-list{grid-template-columns:1fr}}
 @media(max-width:560px){.v16-motion-wide .v16-ex03-pairs,.v16-variant-grid{grid-template-columns:1fr}.v16-selected-five{overflow-x:auto;grid-auto-flow:column;grid-auto-columns:minmax(125px,1fr);grid-template-columns:none}.v16-flags span{font-size:.68rem}}
-@media print{.v16-archive{display:none}.v16-review{box-shadow:none}.v16-reel{display:none}.v16-card-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.motion-card video{display:none}.v16-archive{display:none}.v16-review{box-shadow:none}.v16-reel{display:none}.v16-card-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -156,7 +161,7 @@
   <div class="brand">Charles Fit Club · Pick a mission. Show up.</div>
   <h1>Chart 1 · Mark v1.6 production review</h1>
   <p>Current selected low-res cards, 29 chronological native/high-res candidate slots with exact source links, motion checks and cue-card/timing history. White studio first; gym work is deferred. All media remains v1.x TEST.</p>
-  <nav class="mast-links"><a href="#v16-native-sequence">Current 29-pose sequence</a><a href="#v16-cards">Low-res selection cards</a><a href="#v16-history">Historical film plan</a><a href="./chart1.html">Pose-decision traveler</a><a href="https://github.com/cwarloe/5BX/blob/main/data/5bx-charts.json">Original timing and counts</a></nav>
+  <nav class="mast-links"><a href="#v16-native-sequence">Current 29-pose sequence</a><a href="#v16-motion-loops">Generated motion loops</a><a href="#v16-cards">Low-res selection cards</a><a href="#v16-history">Historical film plan</a><a href="./chart1.html">Pose-decision traveler</a><a href="https://github.com/cwarloe/5BX/blob/main/data/5bx-charts.json">Original timing and counts</a></nav>
 </div></header>
 <main class="wrap">
   <section class="v16-review" id="v16-review" aria-label="Current Mark v1.6 production review">
@@ -177,6 +182,30 @@
         <video controls playsinline preload="metadata" src="./assets/mark-v16-review/chart1-six-native-current-480p-test.mp4" aria-label="Play current all-six native high-resolution-source Chart 1 still-frame review reel">Your browser cannot play this review MP4. <a href="./assets/mark-v16-review/chart1-six-native-current-480p-test.mp4">Open the current review video directly</a>.</video>
       </div>
       <details><summary>Historical November 29 combined low-resolution TEST reel</summary><p>This older 43.7-second clip used earlier low-resolution sources, including poses superseded by Card C and Card J. It is preserved solely as a diagnostic archive.</p><video controls playsinline preload="none" width="854" src="./assets/mark-v16-review/chart1-six-exercise-review-480p-test.mp4" aria-label="Historical low-resolution combined still flipbook"></video></details>
+      <section class="motion-review" id="v16-motion-loops" aria-label="Generated motion loops">
+        <h3>2b · Generated motion · six looping TEST clips</h3>
+        <p>These are <strong>actual Google Flow motion</strong> from the 29-slot sources above (December 1, 2026), trimmed and looped and shown on a <strong>white background</strong>. Only the grey backdrop was whitened; Mark's pixels are unchanged. The result beside each clip is the combined specialist screening (anatomy and consistency plus youth movement safety) of the real decoded frames. <strong>This is AI screening, not credentialed review.</strong> Charles accepts or rejects each final video. Prompts, takes, credits and per-frame findings: <a href="https://github.com/cwarloe/5BX/blob/main/photo-traveler/CHART1_FLOW_MOTION_RESULTS_ALL_2026-12-01.md" target="_blank" rel="noopener">motion results record</a> · <a href="https://drive.google.com/drive/folders/1q6wghBJn1OeWOukDPG0Kf_iB7ltpocz0" target="_blank" rel="noopener">all loops on Drive</a>.</p>
+        <div class="motion-grid">
+        <article class="motion-card"><div class="motion-head"><h4>01 · Toe touching</h4><span class="motion-badge fix">CORRECT</span></div>
+          <video controls loop muted playsinline preload="metadata" src="./assets/mark-v16-review/chart1-motion-ex01-toe-touch-white-480p-test.mp4" aria-label="01 · Toe touching generated motion loop, white background TEST"></video>
+          <p>The forward bend with soft knees and the overhead reach are good. The booklet's small backward bend is not visible: he only reaches straight up. Re-run with a gentle backward lean.</p><p class="motion-links"><a href="https://drive.google.com/file/d/1rPxOj7pLFvDJVG6MGswWu1s04Iutetp-/view" target="_blank" rel="noopener">Full 720p loop (Drive)</a></p></article>
+        <article class="motion-card"><div class="motion-head"><h4>02 · Partial sit-up</h4><span class="motion-badge pass">PASS</span></div>
+          <video controls loop muted playsinline preload="metadata" src="./assets/mark-v16-review/chart1-motion-ex02-partial-situp-white-480p-test.mp4" aria-label="02 · Partial sit-up generated motion loop, white background TEST"></video>
+          <p>Head and shoulders clear the floor, legs stay straight and arms stay at his sides. Controlled lower. Smooth loop.</p><p class="motion-links"><a href="https://drive.google.com/file/d/1qyQGF-dhjmC8HSiJvF1INuYUCbHtlbCj/view" target="_blank" rel="noopener">Full 720p loop (Drive)</a></p></article>
+        <article class="motion-card"><div class="motion-head"><h4>03 · Alternate leg raise</h4><span class="motion-badge note">PASS WITH NOTE</span></div>
+          <video controls loop muted playsinline preload="metadata" src="./assets/mark-v16-review/chart1-motion-ex03-leg-raise-white-480p-test.mp4" aria-label="03 · Alternate leg raise generated motion loop, white background TEST"></video>
+          <p>Back leg, then front leg (two joined clips), knees straight, head lifts with the leg. The back leg lifts noticeably higher than the front, with more pelvis roll.</p><p class="motion-links"><a href="https://drive.google.com/file/d/1pnmzpdF76ne7PaF7pejM2BTfBXGR292k/view" target="_blank" rel="noopener">Full 720p loop (Drive)</a></p></article>
+        <article class="motion-card"><div class="motion-head"><h4>04 · Knee push-up</h4><span class="motion-badge note">PASS WITH NOTE</span></div>
+          <video controls loop muted playsinline preload="metadata" src="./assets/mark-v16-review/chart1-motion-ex04-knee-pushup-white-480p-test.mp4" aria-label="04 · Knee push-up generated motion loop, white background TEST"></video>
+          <p>Knees planted, arms fully straight at the top, chest near the floor at the bottom. Hips fold at the top, matching the approved K01 still.</p><p class="motion-links"><a href="https://drive.google.com/file/d/1CEwpp42APSzbH0f5sUvkzwBJFn6HO8gB/view" target="_blank" rel="noopener">Full 720p loop (Drive)</a></p></article>
+        <article class="motion-card"><div class="motion-head"><h4>05A · Stationary run</h4><span class="motion-badge fix">CORRECT</span></div>
+          <video controls loop muted playsinline preload="metadata" src="./assets/mark-v16-review/chart1-motion-ex05a-run-in-place-white-480p-test.mp4" aria-label="05A · Stationary run generated motion loop, white background TEST"></video>
+          <p>He stays on the spot and his left knee lifts well, but his right leg only rises onto the toes. Needs an even right-foot lift of about 4 inches.</p><p class="motion-links"><a href="https://drive.google.com/file/d/1YsdCulYEC6E9UWfdDii3xc6AXjRbuMu0/view" target="_blank" rel="noopener">Full 720p loop (Drive)</a></p></article>
+        <article class="motion-card"><div class="motion-head"><h4>05B · Scissor jumps</h4><span class="motion-badge fix">CORRECT</span></div>
+          <video controls loop muted playsinline preload="metadata" src="./assets/mark-v16-review/chart1-motion-ex05b-scissor-hops-white-480p-test.mp4" aria-label="05B · Scissor jumps generated motion loop, white background TEST"></video>
+          <p>Small real hops with feet close, but the same leg is forward in both split stances, so the legs never switch. Re-run so the lead leg alternates.</p><p class="motion-links"><a href="https://drive.google.com/file/d/16z1or13D6EFBC4HkoPRoOfiiG48X0biK/view" target="_blank" rel="noopener">Full 720p loop (Drive)</a></p></article>
+        </div>
+      </section>
       <h3 id="v16-cards">3 · Low-resolution candidate cards and archive</h3>
       <p>These are <strong>complete multi-pose sheets</strong>, with all earlier cards preserved for source comparisons. EX01's latest selected Card C comes from three new full-sheet bent-knee/flat-back retries; EX03 Card J remains owner-verified. Whole-card retries and mixed-panel harvesting occur <em>before</em> native image generation. A raw AI card's return panel may differ even when a selected chronological return reuses the exact source PNG.</p>
       <div class="v16-card-list">
