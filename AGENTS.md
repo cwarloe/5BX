@@ -112,6 +112,12 @@ The November 28 Mark v1.5G run and scissor still packets are archived as [source
 
 **EX05B active selection (supersedes older examples):** Charles selected **E = #31 → #05 → #28 → #05 → #31**. Use the three exact white native PNGs from the [selected E folder](https://drive.google.com/drive/folders/14BEoGqt6rC544paemJlsYyB_YxLYo-aG) and the [owner taxonomy](sprites/docs/EX05B_35_POSE_OWNER_TAXONOMY_2026-11-28.md). The earlier #28→#11→#24 example and S1–S4 scissor tests are historical comparisons, **not inputs for the next video job**. E is a modest ten-count exercise, not gymnastics. The still joins can be hard; let the video model interpolate while preserving the real near/far leg switch.
 
+## Combined specialist pose review (Charles, 2026-12-01)
+
+**Use the [lean combined specialist review gate](photo-traveler/COMBINED_SPECIALIST_REVIEW.md).** After harvesting the complete mixed-source low-res selection and 480p flipbook, obtain **independent Anatomy and Character Consistency** and **Youth Exercise Science and Movement Safety** screenings, combined into **one concise per-exercise result**. Review actual pixels and transitions, not only source labels. Keep natural middle-school movement tolerances; repair only material defects, preserving previous winning poses. An AI youth-safety screening is not a licensed pediatric or clinical signoff.
+
+For existing native high-res handoffs, such as [Chart 4](photo-traveler/CHART4_COMBINED_SPECIALIST_REVIEW_TEST.md), assess the current native PNGs and flipbooks rather than restarting low-res production. Lightly recheck changed anatomy after high-res regeneration and re-screen **real generated MP4 movement** for invented interpolation after video production. Bring Charles in for actual storyboard/flipbook pre-video review, final video approval, or meaningful uncertainty; avoid routine signoff interruptions. **Mark keeps his wristband** for identity and limb-tracking continuity (Charles's latest decision). No specialist PASS overrides paid video, privacy, publication, or final owner gates.
+
 ## Production path
 
 **Visual traveler and film storyboard are different tools (Charles clarification, 2026-11-28):**
