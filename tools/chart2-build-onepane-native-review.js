@@ -12,7 +12,8 @@ const crypto=require('crypto');
 const root=path.resolve(__dirname,'..');
 const exp=path.join(root,'photo-traveler/experiments/2026-11-30-chart2');
 const originalFile=path.join(exp,'current_single_pane_original_untracked.html');
-const priorNativeFile=path.join(exp,'current_onepane_native_before_soft_retake_untracked.html');
+const priorNativeFile=['current_onepane_native_before_anatomy_untracked.html','current_onepane_native_before_soft_retake_untracked.html']
+  .map(name=>path.join(exp,name)).find(file=>fs.existsSync(file));
 const oldFile=fs.existsSync(originalFile)?originalFile:priorNativeFile;
 const output=path.join(exp,'00_CHART2_CURRENT_SINGLE_PANE_NATIVE_HIGHRES_TEST_PRIVATE.html');
 const flipDir=path.join(exp,'native_generated_flipbooks');
@@ -22,7 +23,7 @@ const raw=fs.readFileSync(oldFile,'utf8');
 if(!raw.includes('MARK <span style="color:#e9bc85">1.6</span> / CHART 2'))throw Error('Wrong existing one-pane source');
 const priorNative=raw.includes('id="nativeCombined"');
 const defs=[
-  {key:'c2_01_toe_press',label:'01 · Toe press',name:'Toe reach and gentle center press',id:'ex01',short:'EX01',summary:'Owner-selected B Soft Knees. All four unique high-resolution phases replaced by softer C retakes after full six-position comparison: overhead → fold → one small center press → exact overhead reuse → mild backbend → exact overhead return.',qa:'Soft retake C corrects shoulder/body drift and deepens the B-card fold versus press. Preserve a single micro-press, soft ordinary deltoids and modest backbend. Four individual photo outputs are not actual continuous motion; independent identity/form QA and owner still acceptance pending.'},
+  {key:'c2_01_toe_press',label:'01 · Toe press',name:'Toe reach and gentle center press',id:'ex01',short:'EX01',summary:'Owner-selected B Soft Knees. T01 soft-shouldered overhead → T02 anatomy-corrected relaxed fold → T03 anatomy-corrected tiny center press → exact overhead reuse → soft C mild backbend → exact opening return.',qa:'Current T02/T03 anatomy D retakes reduce apparent hanging-arm length against the soft standing T01 reference. Keep T02 before the single knee-softened T03 press; normal narrow deltoids. Internal visual QA is provisional, independent post-correction assessment and owner acceptance remain open. Still cuts are not exercise motion.'},
   {key:'c2_02_full_situp',label:'02 · Sit-up',name:'Full straight-leg sit-up',id:'ex02',short:'EX02',summary:'Fully supine → rising without hand push → torso vertical while seated → lower → exact supine return.',qa:'Supine head-lift and mistaken standing peak were rejected and replaced. Confirm heel grounding and leg spacing independently.'},
   {key:'c2_03_both_leg_extension',label:'03 · Extension',name:'Prone both-leg back extension',id:'ex03',short:'EX03',summary:'Prone start → both legs begin rising → higher head/shoulder and two-leg peak → lower → exact prone return.',qa:'Weak initial peak was held. The higher retake now shows two airborne shoes; continuous motion still requires proof.'},
   {key:'c2_04_standard_pushup',label:'04 · Push-up',name:'Standard palms-and-toes push-up',id:'ex04',short:'EX04',summary:'Low palms/toes → elbows extending → straight-arm top → elbows flexing → exact low return.',qa:'Knees must remain off the floor; watch far elbow and torso line.'},
