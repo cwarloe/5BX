@@ -1,0 +1,273 @@
+{
+  "project": "5BX Chart 4 selected low-resolution phase references — TEST",
+  "chart": 4,
+  "selection_qa": "PASS (agent visual QA of all six full cards and 35-frame 480p flipbook; not owner video approval)",
+  "master_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+  "selected_cards": {
+    "01_circle_toe_touch": {
+      "drive_id": "1tXNszNV-mPEuuADfDQm7fIS_C4EpL9Lq",
+      "sha256": "54b8c4afdcad992460f81d78064772436dd592ec91d6762c4dac1ce1ca8b9147",
+      "attempt": "A"
+    },
+    "02_straight_leg_toe_reach_situp": {
+      "drive_id": "12pEjKZaqcBlR-X1pXbXkDB-U2Qp2iGtw",
+      "sha256": "b761e19b0e326ce372640ba602a2a72130c8bfd399ec37f27750f3ffbd56314b",
+      "attempt": "A"
+    },
+    "03_t_arm_back_extension": {
+      "drive_id": "1ku9E6j2MMETFV67QE2lo9IpqeSu4MTaY",
+      "sha256": "70c08b7db74613572dfdbfe343281bcc396ffbec4fd2ce2783ff8c7bf04c0732",
+      "attempt": "A"
+    },
+    "04_wide_hand_pushup": {
+      "drive_id": "1mvwTDE4WBEVQVYmc-2U6lO7n519GurMQ",
+      "sha256": "b063bef334972ecc0b0a4b2700ad1ceb99fa4d38898ade2e2b2b6eaca05f1ef2",
+      "attempt": "A"
+    },
+    "05_high_knee_run_in_place": {
+      "drive_id": "16n-o2mj3usb0L_24ML65HdMZ5_tODzFt",
+      "sha256": "4feb4de3c94a7c233739bbc24a3b57387d621a0d5500b0d43e81f87b3a1325d0",
+      "attempt": "D"
+    },
+    "06_semi_squat_jumps": {
+      "drive_id": "1ub0jLazMYOkuhbhtof53lOpFo1WQwK47",
+      "sha256": "f0a9d329d3a03a8254ec74a526bf27cdf7d03713945a36d32cb71a6f120866cf",
+      "attempt": "E"
+    }
+  },
+  "selected_frames": {
+    "01_circle_toe_touch": [
+      {
+        "phase": "T01",
+        "sha256": "8397503a920baf05b4a729cc9ba47f79951500842bfb55e8ff0bd3638bfbdefb",
+        "local_preview": "04_EX01_T01_LOWRES_TEST.png",
+        "parent_panel": 0
+      },
+      {
+        "phase": "T02",
+        "sha256": "df501452bdd67fc966ce4b03585da2444dd2d759cd06e866228e1d207290ea4b",
+        "local_preview": "04_EX01_T02_LOWRES_TEST.png",
+        "parent_panel": 1
+      },
+      {
+        "phase": "T03",
+        "sha256": "ef77dfcf8ab93d5f53178ab5b2308cc73755958888a0de447c289a918abec996",
+        "local_preview": "04_EX01_T03_LOWRES_TEST.png",
+        "parent_panel": 2
+      },
+      {
+        "phase": "T04",
+        "sha256": "e02773263dffe43b4185d0e8ab7ded83a8d518d9e233ec251bad0c3ab165adf0",
+        "local_preview": "04_EX01_T04_LOWRES_TEST.png",
+        "parent_panel": 3
+      },
+      {
+        "phase": "T05",
+        "sha256": "70eac77276f5246b0fc3c6f2dc704aed8bd67ad716938be8e18a158f7b25b7f3",
+        "local_preview": "04_EX01_T05_LOWRES_TEST.png",
+        "parent_panel": 4
+      },
+      {
+        "phase": "T06",
+        "sha256": "60bd14a58f8afdb87c216b3ead176e4cb66bc84982eb3ca942487da7e0aee3c5",
+        "local_preview": "04_EX01_T06_LOWRES_TEST.png",
+        "parent_panel": 5
+      },
+      {
+        "phase": "T07",
+        "sha256": "7a6081faacf2874a09ebb5665114970375a82a70262abe78fbe37ea029011a12",
+        "local_preview": "04_EX01_T07_LOWRES_TEST.png",
+        "parent_panel": 0
+      }
+    ],
+    "02_straight_leg_toe_reach_situp": [
+      {
+        "phase": "S01",
+        "sha256": "9985c4326b7ff6508a3a36eb14ef493ef8e3110955d6e8986701433c9bbf0aa4",
+        "local_preview": "04_EX02_S01_LOWRES_TEST.png",
+        "parent_panel": 0
+      },
+      {
+        "phase": "S02",
+        "sha256": "0e073d67427b0f4955ba699aa36f9f970e46008abd8b67a20292b7d538187919",
+        "local_preview": "04_EX02_S02_LOWRES_TEST.png",
+        "parent_panel": 1
+      },
+      {
+        "phase": "S03",
+        "sha256": "4a3d18da45f660088d69d0112d96b3b457de71f592b327cd7b06557a33df976f",
+        "local_preview": "04_EX02_S03_LOWRES_TEST.png",
+        "parent_panel": 2
+      },
+      {
+        "phase": "S04",
+        "sha256": "d2afc93c0abd0107269b77577d333449e1ca2ed48df9ce46de69906d8efdb4a8",
+        "local_preview": "04_EX02_S04_LOWRES_TEST.png",
+        "parent_panel": 3
+      },
+      {
+        "phase": "S05",
+        "sha256": "ef9ff7a2b9c0efe0d89d90dc1995c85711f18860ed0ffb47be0fc83fab624c63",
+        "local_preview": "04_EX02_S05_LOWRES_TEST.png",
+        "parent_panel": 0
+      }
+    ],
+    "03_t_arm_back_extension": [
+      {
+        "phase": "B01",
+        "sha256": "f9e599838527801ae16781e0eefa24bd8a04ddba3ac6bc04bbb4a9673377fb67",
+        "local_preview": "04_EX03_B01_LOWRES_TEST.png",
+        "parent_panel": 0
+      },
+      {
+        "phase": "B02",
+        "sha256": "33281ecc918a73300f4ca75a172b23b87ce588b704f268fc4edbe593608e6e3c",
+        "local_preview": "04_EX03_B02_LOWRES_TEST.png",
+        "parent_panel": 1
+      },
+      {
+        "phase": "B03",
+        "sha256": "b80b093b1cd5feb2d3925b3db25f81b5ac7df3c66bd7280987b6b25c141a81e2",
+        "local_preview": "04_EX03_B03_LOWRES_TEST.png",
+        "parent_panel": 2
+      },
+      {
+        "phase": "B04",
+        "sha256": "0fcaae071caacacaa26f72c2e186ff70e54fafa8f2a49af04acffa4ec98b2f99",
+        "local_preview": "04_EX03_B04_LOWRES_TEST.png",
+        "parent_panel": 0
+      }
+    ],
+    "04_wide_hand_pushup": [
+      {
+        "phase": "P01",
+        "sha256": "1c023bf966b67b212e0cab71254bd3394bfbf22dc0eab936ac7022acbc890cf8",
+        "local_preview": "04_EX04_P01_LOWRES_TEST.png",
+        "parent_panel": 0
+      },
+      {
+        "phase": "P02",
+        "sha256": "1933a7b9099315ae8cea68953bbc719d2085ac9eddf9e9b4bacdaf9dba1356d6",
+        "local_preview": "04_EX04_P02_LOWRES_TEST.png",
+        "parent_panel": 1
+      },
+      {
+        "phase": "P03",
+        "sha256": "f10419a8bff9c5b45124f5c65ab9d0a101ffbbad9abe96b0f57a161479cee1dc",
+        "local_preview": "04_EX04_P03_LOWRES_TEST.png",
+        "parent_panel": 2
+      },
+      {
+        "phase": "P04",
+        "sha256": "788b89377275246e10b0ac135aff0efb984e8f773e73806f66fb23d3daebf3ea",
+        "local_preview": "04_EX04_P04_LOWRES_TEST.png",
+        "parent_panel": 3
+      },
+      {
+        "phase": "P05",
+        "sha256": "eba634e585051294550c659cebbf972f0c6bca8f2679d4a9cc07c08ca15ecaa1",
+        "local_preview": "04_EX04_P05_LOWRES_TEST.png",
+        "parent_panel": 0
+      }
+    ],
+    "05_high_knee_run_in_place": [
+      {
+        "phase": "R01",
+        "sha256": "b41185267ba51ac203ddb26448b577ec2e27a129246b8bc59d5c1cc821f58b9b",
+        "local_preview": "04_EX05_R01_LOWRES_TEST.png",
+        "parent_panel": 0
+      },
+      {
+        "phase": "R02",
+        "sha256": "e28150287c9c854d99cfd8273cdc49011d01ca1ea2e1a9b3c0f6777d2ea428f9",
+        "local_preview": "04_EX05_R02_LOWRES_TEST.png",
+        "parent_panel": 1
+      },
+      {
+        "phase": "R03",
+        "sha256": "8b39c370a8b3fbff5e19b0e2216b2a593832548f15d968cebe0e268c7f5efa52",
+        "local_preview": "04_EX05_R03_LOWRES_TEST.png",
+        "parent_panel": 2
+      },
+      {
+        "phase": "R04",
+        "sha256": "ec818511bc083b181f1cf244172257b2264a3d844748efd1da3485da32d6dc07",
+        "local_preview": "04_EX05_R04_LOWRES_TEST.png",
+        "parent_panel": 3
+      },
+      {
+        "phase": "R05",
+        "sha256": "2357ee00be5099e4eca08a8aadf0258c4427480c0e28e49940921dc539dd8224",
+        "local_preview": "04_EX05_R05_LOWRES_TEST.png",
+        "parent_panel": 0
+      },
+      {
+        "phase": "EXIT",
+        "sha256": "2cab81817a07c76d0259bad558b06c900b1c39a44efda2cc99227a5306a0753e",
+        "local_preview": "04_EX05_EXIT_LOWRES_TEST.png",
+        "parent_panel": 5
+      },
+      {
+        "phase": "REENTER",
+        "sha256": "12cfa5d7c84143c6d85ba874dfbcdd117115c34fd3e8e9e19cc79effe2e6d85a",
+        "local_preview": "04_EX05_REENTER_LOWRES_TEST.png",
+        "parent_panel": 6
+      }
+    ],
+    "06_semi_squat_jumps": [
+      {
+        "phase": "J01",
+        "sha256": "a6e0fee5a3cf27133ab1a086d91d454d2a933a57e46a3cb3c83fa6714d16175c",
+        "local_preview": "04_EX06_J01_LOWRES_TEST.png",
+        "parent_panel": 0
+      },
+      {
+        "phase": "J02",
+        "sha256": "90c724aedabe71efb4bdb6a0702303ac4bce09b44d6a2cb735fc2f0496c94bee",
+        "local_preview": "04_EX06_J02_LOWRES_TEST.png",
+        "parent_panel": 1
+      },
+      {
+        "phase": "J03",
+        "sha256": "27dad1e7bfb05d7d57698aaf3335b47fd21c7dd8c6fbdb7fd7533051ae736ba8",
+        "local_preview": "04_EX06_J03_LOWRES_TEST.png",
+        "parent_panel": 2
+      },
+      {
+        "phase": "J04",
+        "sha256": "fb275d0a6752c3a485946a619e2da8fd4300d065178a17bd89db0eff53406bbe",
+        "local_preview": "04_EX06_J04_LOWRES_TEST.png",
+        "parent_panel": 3
+      },
+      {
+        "phase": "J05",
+        "sha256": "51c0bf7b535cc71af9243dc732db052a67824ce95c18122ad72fadf30fb29960",
+        "local_preview": "04_EX06_J05_LOWRES_TEST.png",
+        "parent_panel": 4
+      },
+      {
+        "phase": "J06",
+        "sha256": "4bfc896733a3d08ceff78f6c67d2c8c187128c63343656ec3a2adbe4c45d45be",
+        "local_preview": "04_EX06_J06_LOWRES_TEST.png",
+        "parent_panel": 5
+      },
+      {
+        "phase": "J07",
+        "sha256": "20f5737a33e2b21c41a2a62cb20896b1894edabfcb0fcac92c19fe648c7cd996",
+        "local_preview": "04_EX06_J07_LOWRES_TEST.png",
+        "parent_panel": 0
+      }
+    ]
+  },
+  "combined_flipbook": {
+    "drive_id": "19_gRgHG0Gss3VRNlq2Kp8KbEKbyW6Iiz",
+    "sha256": "5f654e0a7ed5a2a1386cb9992236001de35be6049fa2142132c42ad42060fff0",
+    "fps": 24,
+    "width": 854,
+    "height": 480,
+    "stage": "low_res_test"
+  },
+  "contact_sheet_drive_id": "1azI_UkxUr6294B6lkVMQb81xbaHwkW7b",
+  "native_high_res": false,
+  "paid_video_approval": false
+}

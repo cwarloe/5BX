@@ -12,7 +12,7 @@
     "required_as_actual_image_input": true,
     "identity_detail_drive_id": "1v0QctLge1fa5_PZ13A3_CpHIVC8Jyqog",
     "face_closeup_drive_id": "15l1dKUJrBRACdrW4_PRL_mhTGH2pBS41",
-    "source_folder_id": "1xzHuwdO87S4oAdRJXaAGaqjtevJset31"
+    "source_folder_id": "1fNCtQju14F_ZS-azr4dRkr0MC4sRTIfx"
   },
   "safety_rules": [
     "Use the current Mark v1.6 light-grey coaches-shorts/blue-shoes master as an ACTUAL image attachment for every new pose or video retry",
@@ -145,9 +145,8 @@
         {
           "phase": "K02",
           "id": "17pn5Vym4T5QzoDyDxRykW205S3LyFwDB",
-          "file": "04_K02.png",
-          "sha256": "7a8c50d6312e9bbad8d5e91f1a6cc4d4e2ddf8b235d2a7235d4b1780748f9183",
-          "replaces": "1fbcU83CZigbhoz0LpvnShO4vLjFBL2Ym (EX04_K02.png, now 04_K02_OLD.png; too low) — owner placed new K02 in Drive \"00 USE THESE - Chart 1\" 2026-12-01"
+          "file": "EX04_K02.png",
+          "sha256": "7a8c50d6312e9bbad8d5e91f1a6cc4d4e2ddf8b235d2a7235d4b1780748f9183"
         },
         {
           "phase": "K03",
@@ -158,9 +157,8 @@
         {
           "phase": "K04",
           "id": "17pn5Vym4T5QzoDyDxRykW205S3LyFwDB",
-          "file": "04_K02.png",
-          "sha256": "7a8c50d6312e9bbad8d5e91f1a6cc4d4e2ddf8b235d2a7235d4b1780748f9183",
-          "replaces": "1fbcU83CZigbhoz0LpvnShO4vLjFBL2Ym (EX04_K02.png, now 04_K02_OLD.png; too low) — owner placed new K02 in Drive \"00 USE THESE - Chart 1\" 2026-12-01"
+          "file": "EX04_K02.png",
+          "sha256": "7a8c50d6312e9bbad8d5e91f1a6cc4d4e2ddf8b235d2a7235d4b1780748f9183"
         },
         {
           "phase": "K05",

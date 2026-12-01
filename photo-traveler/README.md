@@ -1,5 +1,22 @@
 # 5BX photographic pilot: mobile production traveler
 
+## Master storyboard review hub — Charts 1–6
+
+**[Open the master storyboard review hub](master-storyboard.html#chart-3)** to switch among all six current production charts from a phone or desktop. It combines the current storyboard link, in-pane 480p still-frame flipbook, exercise-level QA notes, source/traveler links and chart-specific review notes in one view. Local review notes stay in that browser; use **Copy chart feedback** to send them for an authoritative decision. There is no server-side approval or video publication action.
+
+- **Chart 1 and 4:** native-source photographic still QA; no completed video approval.
+- **Chart 2:** latest private high-res storyboard from open draft [PR #148](https://github.com/cwarloe/5BX/pull/148); not yet merged into main.
+- **Chart 3:** current six-section low-res selection and combined specialist report; EX05↔EX06 transition remains a narrow hold.
+- **Charts 5 and 6:** no verified current Mark v1.6 storyboard; historical gallery is linked separately.
+
+**Standard update:** when any chart's selected source map, combined flipbook or review gate changes, update this hub's corresponding chart entry **in the same review handoff**. Keep links pointed at one current artifact, distinguish private Drive links from public HTML and leave historical versions outside the primary review. Do not infer approved video from a QA PASS or a note saved in the browser.
+
+## Chart 4 current Mark v1.6 production review (TEST)
+
+**[Open the hosted one-page Chart 4 storyboard](chart4-storyboard.html)** for all 35 chronological poses, direct source links and current native-source still-frame flipbooks. The [combined 18-second 480p review](https://drive.google.com/file/d/1WW4QY_-zJNhzPfw9v6I30CWMsDJ2G87K/view) and [35-pose contact sheet](https://drive.google.com/file/d/1M_JvgrKLwKt2m7A1VCi91eDMNHWwUUKE/view) are rebuilt from 29 separately generated native PNGs after six selected full low-res exercise cards passed QA. The same native PNG bytes intentionally repeat for all six return positions.
+
+**[Chart 4 USE THESE](https://drive.google.com/drive/folders/1Hj_xAmcB7jALK_xzFlRW-DH0WEiPyk7C)** is one flat folder with the Mark master, all 29 native PNGs and nine review assets. See [the source/hash manifest](chart4_native_highres_current_TEST.json), [traveling instructions and selected low-res history](CHART4_MARK_V16_SINGLE_PANE_TEST.md), and [still-source QA record](CHART4_NATIVE_HIGHRES_QA_TEST.md). **Still-frame TEST only; owner has not approved paid video or public photo/video publication.** The hosted HTML references private Drive files and requires permission for media display; it does not publish image binaries.
+
 ## Chart 1 working traveler
 
 **[Next actual-motion gate: Mark v1.6 Google Flow test runbook](CHART1_FLOW_MOTION_RUNBOOK_2026-12-01.md).** It records the six prepared first-pass exercise prompts, exact current input IDs, 18-source checksum verification, observed Flow settings and the preflight/approval hold before any paid motion. The current 480p native reels are still-frame QA previews, not generated movement clips.
@@ -16,7 +33,7 @@ The storyboard's top combined player now shows the [current 26.1-second six-exer
 
 **EX01 retake provenance:** Three new low-res five-phase [Card A](https://drive.google.com/file/d/1AkcmcU3CpM-2gI2vWg9cIapfkGDV2B_W/view), [Card B](https://drive.google.com/file/d/1oNt-IMWn_TZFKxpo0_YkYp3A_8EUQ_Xp/view) and [selected Card C](https://drive.google.com/file/d/1ERmxXT9uoEQIBVYDaWKdoBYY8uXVb1PT/view) were compared before any single high-res render. [New native T02](https://drive.google.com/file/d/1LYQzfEohWip47CFuTWfYwY1INHoTNbwj/view) keeps the knees visibly bent, back flatter and hands close to shoes without requiring floor contact; its exact-source EX01 flipbook and the combined reel were rebuilt. See the [QA/provenance record](CHART1_NATIVE_FLIPBOOK_RECONCILIATION_2026-11-30.md). Remains v1.x TEST pending owner/actual-motion QA.
 
-All current native high-resolution candidate PNGs are in [one Drive folder](https://drive.google.com/drive/folders/1i6eNkFNNI3NhTAGqFCBWrP5dd8rxg3Qu). Their latest [six 480p still flipbooks and per-slot source-hash CSVs](https://drive.google.com/drive/folders/1xnJWdN60DOLc3NtURuBVN3pIh5lC-9SN) live with the generation plans and PASS receipts. Earlier held candidates remain for comparison but are **not** selected.
+**[USE THESE — Chart 1](https://drive.google.com/drive/folders/1fNCtQju14F_ZS-azr4dRkr0MC4sRTIfx)** is the flat current handoff: the exact Mark identity master and all 18 distinct native high-resolution TEST sources, with short `04_K02.png`-style names. [Read the one-page file guide](USE_THESE.md). The latest [six 480p still flipbooks and per-slot source-hash CSVs](https://drive.google.com/drive/folders/1xnJWdN60DOLc3NtURuBVN3pIh5lC-9SN) remain in the workroom with prompts and PASS receipts. Older held stills remain separately in [Archive — Older Stills](https://drive.google.com/drive/folders/1i6eNkFNNI3NhTAGqFCBWrP5dd8rxg3Qu); early cartoon/cadet pose experiments, labeled where the chart and exercise can be identified, belong in [Cartoon Poses — Archive](https://drive.google.com/drive/folders/1JzzioQTgkvHGQbeLWh1Qh9zJQYWFeWpG). Neither archive is an approved generation-input folder.
 
 The old Mark v1.5G traveler (with proposed gym-pass prompts, older source/reference cards, motion workprints and video handoff inputs) remains in a collapsed **historical** section below the active v1.6 cards. These are diagnostics, not current identity-generation attachments. The historical timed film plan remains under an archive section of the storyboard.
 

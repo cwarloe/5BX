@@ -1,0 +1,94 @@
+{
+  "project": "5BX Chart 4 photographic artwork",
+  "version": "v1.x TEST",
+  "purpose": "Fail-closed Mark v1.6 source and phase gate: low-res cards selected, native high-res still development allowed and 29 TEST outputs reconciled in chart4_native_highres_current_TEST.json; paid video remains locked",
+  "booklet_source": "data/5bx-charts.json#charts[4]; sprites/docs/CHARTS-2-6.md#chart-4-6-to-build",
+  "identity_master": {
+    "name": "Mark v1.6 full-body front master",
+    "version": "Mark v1.6",
+    "drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+    "github_path": "photo-traveler/reference/mark-v1.6/01_front_a_pose.png",
+    "sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe"
+  },
+  "identity_current_assets": {
+    "01_front_a_pose.png": {
+      "drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+      "github_path": "photo-traveler/reference/mark-v1.6/01_front_a_pose.png",
+      "sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe"
+    },
+    "02_three_quarter_45deg.png": {
+      "drive_id": "1dUkIzM0pKUDhCv0B3PoQuZZKZ77dL0K3",
+      "github_path": "photo-traveler/reference/mark-v1.6/02_three_quarter_45deg.png",
+      "sha256": "813ce5d9ee2820a176802e975dafb866be6fe083efa54f398089b9365cd7911e"
+    },
+    "03_right_side_90deg.png": {
+      "drive_id": "1zxubVFtw9UhWfUKVJn8e3Gkt3SlCG5mz",
+      "github_path": "photo-traveler/reference/mark-v1.6/03_right_side_90deg.png",
+      "sha256": "41b530a45d86f99688d07240acc551d1c90cc89874ae1adf8f93486f5bc9c916"
+    },
+    "06_partial_situp_start.png": {
+      "drive_id": "13Broo4HlT5DpWFxy6ryamlUxkc_KXGWH",
+      "github_path": "photo-traveler/reference/mark-v1.6/06_partial_situp_start.png",
+      "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa"
+    },
+    "07_prone_back_extension_start.png": {
+      "drive_id": "109IDtjt8fcqfAesEUsDB-F5PjXYlZklI",
+      "github_path": "photo-traveler/reference/mark-v1.6/07_prone_back_extension_start.png",
+      "sha256": "215405ea3084cbc6f6a6aa8210f740e6054b0e16487d6a1d846fafcbf070f7c1"
+    },
+    "08_scissor_step_start.png": {
+      "drive_id": "1AbdDap28dVSteASgP7EtFxWGB7Vrl9O9",
+      "github_path": "photo-traveler/reference/mark-v1.6/08_scissor_step_start.png",
+      "sha256": "c36656337cf59223849bfe3ffc9842cbd98092c155935da606a5c5911481a0c3"
+    },
+    "09_modified_knee_pushup_start.png": {
+      "drive_id": "1WOuYB3U-_P1k_ckCo3Sa3wWWK4LPURof",
+      "github_path": "photo-traveler/reference/mark-v1.6/09_modified_knee_pushup_start.png",
+      "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93"
+    }
+  },
+  "gate": {
+    "low_res_cards_allowed": true,
+    "native_high_res_stills_allowed": true,
+    "paid_video_generation_allowed": false,
+    "owner_video_approval": false
+  },
+  "exercises": {
+    "01_circle_toe_touch": {
+      "name": "Circle bend: outside left, between feet with small press, outside right, gentle back bend",
+      "pose_anchor_drive_id": "1dUkIzM0pKUDhCv0B3PoQuZZKZ77dL0K3",
+      "card_slots": ["T01_ARMS_UP", "T02_OUTSIDE_LEFT", "T03_CENTER", "T04_CENTER_PRESS", "T05_OUTSIDE_RIGHT", "T06_BACK_CIRCLE", "T07_ARMS_UP_RETURN"],
+      "notes": "Three-quarter front camera sees left and right targets. Knees may unlock. Small safe back reach. Reverse the left-to-right order in the latter half. T07 repeats the exact T01."
+    },
+    "02_straight_leg_toe_reach_situp": {
+      "name": "Supine straight-leg sit-up reaching toward toes",
+      "pose_anchor_drive_id": "13Broo4HlT5DpWFxy6ryamlUxkc_KXGWH",
+      "card_slots": ["S01_SUPINE_OVERHEAD", "S02_RISING", "S03_TOE_REACH", "S04_LOWERING", "S05_SUPINE_RETURN"],
+      "notes": "Legs long and together, heels supported. Arms start straight overhead near ears, reach naturally toward toes while sitting up, no compelled floor hook or elongation; slight knee unlock permitted by booklet. S05 repeats S01."
+    },
+    "03_t_arm_back_extension": {
+      "name": "Prone head/chest/both-leg extension, arms straight sideways as a T",
+      "pose_anchor_drive_id": "109IDtjt8fcqfAesEUsDB-F5PjXYlZklI",
+      "card_slots": ["B01_PRONE_T_ARMS", "B02_SMALL_LIFT", "B03_FULL_LIFT_BOTH_LEGS", "B04_PRONE_RETURN"],
+      "notes": "Fixed near-90-degree side camera facing right. Arms spread sideways at shoulder height rather than alongside hips. Lift both thighs and chest together modestly. No back hyperextension, B04 exact B01."
+    },
+    "04_wide_hand_pushup": {
+      "name": "Full-toe wide-hand push-up, palms lateral from ears",
+      "pose_anchor_drive_id": "1WOuYB3U-_P1k_ckCo3Sa3wWWK4LPURof",
+      "card_slots": ["P01_CHEST_LOW_WIDE", "P02_MID_RISE", "P03_HIGH_WIDE_PLANK", "P04_MID_LOWER", "P05_CHEST_LOW_RETURN"],
+      "notes": "The v1.6 kneeling anchor is appearance/floor camera reference ONLY. Make a toe-supported full-body push-up with knees off floor; two distinct wide palms, chest close to floor at low point, straight waist/hips, modest shoulders. P05 exact P01."
+    },
+    "05_high_knee_run_in_place": {
+      "name": "Stationary run, knees up to waist, alternating real physical legs",
+      "pose_anchor_drive_id": "1AbdDap28dVSteASgP7EtFxWGB7Vrl9O9",
+      "card_slots": ["R01_BOTH_GROUNDED", "R02_NEAR_KNEE_HIGH", "R03_TRANSFER", "R04_FAR_KNEE_HIGH", "R05_BOTH_GROUNDED_RETURN", "EXIT_TO_SEMI_SQUAT", "REENTER_FROM_SEMI_SQUAT"],
+      "notes": "This is NOT the four-inch jog reused from Charts 1–3. Near and far physical knees truly alternate to waist height; mark lineage in diagnostics if needed, remove markers before current art selection. Upright torso, compact opposite arm pump; 75 counted left-foot contacts then ten jumps."
+    },
+    "06_semi_squat_jumps": {
+      "name": "Semi-squat foot-switch jumps from half crouch with hands on knees",
+      "pose_anchor_drive_id": "1dUkIzM0pKUDhCv0B3PoQuZZKZ77dL0K3",
+      "card_slots": ["J01_CROUCH_RIGHT_LEAD", "J02_TAKEOFF", "J03_AIRBORNE_SWITCH", "J04_CROUCH_LEFT_LEAD", "J05_TAKEOFF_RETURN", "J06_AIRBORNE_SWITCH_BACK", "J07_CROUCH_RIGHT_RETURN"],
+      "notes": "Back reasonably straight, arms braced on knees only during crouch. Both shoes leave floor in a short upright jump; change the actual anatomical leading foot in air before landing. Reverse again to close loop, J07 exact J01. Distinct directional transitions."
+    }
+  }
+}
