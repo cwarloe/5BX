@@ -97,8 +97,12 @@ function main() {
     } else {
       assert(typeof plan.phase === 'string' && plan.phase.trim().length > 2,
         'Candidate needs a named exercise phase', errors);
-      if (chart === 3) assert(manifest.gate?.native_high_res_stills_allowed === true,
-        'Chart 3 native high-res stills need selected low-res sequence QA first', errors);
+      if (chart === 3) {
+        assert(manifest.gate?.native_high_res_stills_allowed === true,
+          'Chart 3 native high-res stills need selected low-res sequence QA first', errors);
+        assert(Boolean(plan.supplemental_candidate),
+          'Chart 3 native high-res still needs same-exercise selected-card provenance', errors);
+      }
     }
     assert(Array.isArray(expected) && expected.length >= 1 && expected.length <= 4
       && expected.every(id => typeof id === 'string' && approved[id])
