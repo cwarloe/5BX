@@ -23,12 +23,12 @@ Standard: [combined specialist review](COMBINED_SPECIALIST_REVIEW.md). Reviewer 
 | C4 EX06 J01–J07 | A/Y | HUMAN REVIEW | Apparent crouch/leg-switch phases exist, but airborne clearance and physically correct right/left/right landing contacts cannot be established from poster thumbnails. Inspect original PNGs/flipbook before promotion |
 | C3 EX01 T03/T04 | Y | PASS WITH NOTE | The center reach and press look very similar on the old selected poster; verify intentional center-press phase and reverse direction in an updated flipbook |
 | C3 EX02 S01–S05 | A/Y | PASS WITH NOTE | Hands remain behind head; seated rise shown. Validate that the head is not pulled by the hands and that foot contacts are steady in motion |
-| C3 EX04 P02–P04 | Y | **HUMAN REVIEW / HOLD** | The older low-res poster depicts the forehead near/on the floor with body elevated in a toe-plank, potentially transferring load to the head/neck. Exercise instruction is unusual; obtain qualified youth-movement judgment about a safe demonstration/modified range **before native promotion or motion generation**. Do not assume the illustrated extreme is required or safe |
+| C3 EX04 P02–P04 | Y | **PASS WITH NOTE / VERIFY MOTION** | The older low-res poster shows a pike/hips-raised forehead phase, broadly matching the 1959 RCAF film at 08:32.0. The still does not establish weight borne on the head, and exact forehead-to-hand placement should not be forced. Accept a controlled descent **toward** the floor with hands planted, natural elbow alignment and no visible head loading; recheck original pixels and transitions |
 | C3 EX04 P02–P04 | A | PASS WITH NOTE | Pose geometry is broadly coherent, but face/head floor clearance needs individual-resolution inspection. This does not override the youth-safety hold |
 | C3 EX06 H01–H04 | A/Y | PASS WITH NOTE | Half-bend and heel-rise sequence is shown; confirm knee depth and stable heel motion at full source resolution |
 | C3 EX03 and EX05 | A/Y | NOT EVALUATED | Not present on retrieved old poster; EX03 B and Chart 1 run-reuse evidence require separate current review |
 
-**These are image-screening findings, not final per-exercise dispositions.** A PASS WITH NOTE above means only that the limited static evidence showed no obvious defect on the named check. It does not certify dynamic movement or full identity consistency. The unusual Chart 3 push-up needs a qualified human safety opinion rather than AI clinical assurance.
+**These are image-screening findings, not final per-exercise dispositions.** A PASS WITH NOTE above means only that the limited static evidence showed no obvious defect on the named check. It does not certify dynamic movement or full identity consistency. The Chart 3 push-up should be screened for natural motion and absence of apparent head loading, without requiring precision that deforms the body; any actual safety uncertainty can still be escalated to a qualified professional.
 
 ## Readiness across charts
 
@@ -43,7 +43,7 @@ Standard: [combined specialist review](COMBINED_SPECIALIST_REVIEW.md). Reviewer 
 
 ## Lean follow-up
 
-1. **Close three material uncertainties only:** C3 EX04 neck-loading/safe rendition, C4 EX03 actual T-arm orientation, C4 EX05–EX06 physical leg/contact continuity.
+1. **Close three material uncertainties only:** C3 EX04 natural pike motion and non-loaded head position, C4 EX03 actual T-arm orientation, C4 EX05–EX06 physical leg/contact continuity.
 2. Do not reopen Chart 4's other well-formed candidate cards on the strength of tiny thumbnail differences.
 3. Update Chart 3's combined sequence from its *latest* cards before asking for owner review or high-res promotion.
 4. Use a short combined result by exercise after viewing **actual originals and MP4s**. Preserve original technical QA and keep clinical/human decisions separate.
