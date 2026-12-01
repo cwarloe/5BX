@@ -1,0 +1,58 @@
+{
+  "chart": 2,
+  "repo_head": "0f894082e155f098a9ca10a0c2222e40da95a75a",
+  "exercise": "c2_01_toe_press",
+  "phase": "T03_PRESS_ONCE",
+  "generation_mode": "mark_v16_pose_candidate",
+  "output_type": "single_pose_still_candidate",
+  "identity_master_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+  "identity_master_sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe",
+  "identity_attached_as_image": true,
+  "reference_drive_ids": [
+    "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+    "1dUkIzM0pKUDhCv0B3PoQuZZKZ77dL0K3",
+    "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH"
+  ],
+  "reference_attached_as_images": true,
+  "provider": "OpenAI built-in imagegen",
+  "model": "built-in imagegen",
+  "source_card": {
+    "drive_id": "1YG36ERUlw3s6Z9mJzHB8Uno83O8vGT6A",
+    "sha256": "59b50b2f3e2f62bd7ad9bc9fd67954f9ffd4f65112936f3f9f05248783559c6a",
+    "path": "photo-traveler/experiments/2026-11-30-chart2/selected_card_inputs/EX01_B_SOFT_KNEES.png"
+  },
+  "pose_guide": "photo-traveler/experiments/2026-11-30-chart2/pose_only_crops/EX01_phase03_POSE_GUIDE_NOT_HIGHRES.png",
+  "prompt": "Use case: identity-preserve. Output exactly ONE full-body native high-resolution private Chart 2 EX01 TEST photograph, no card. Edit input photo 2 with a SINGLE specific form correction. Exact attached references: 1 immutable approved current Mark v1.6 white full-body master for identity; 2 current T03 E low-point still EDIT TARGET; 3 corrected straight-arm, soft-narrow-shoulder T01 E standing image for age, body width and natural FIXED arm segment length; 4 current approved v1.6 45-degree white identity; 5 approved Chart 1 v1.6 white overhead pose anchor (only pose provenance). Preserve the same 3/4 right-looking Mark, youthful neutral face, messy straight brown hair, plain medium blue tank, grey shorts with only left-front CFC, black right-wristband, grey socks, blue/yellow-lock shoes, white studio, light, camera scale and body proportions.\n\nIMPORTANT EDIT: the momentary LOWEST POINT of the tiny downward bounce. Fold the WHOLE UPPER BODY considerably deeper at the HIPS, allow a LITTLE natural rounding of the upper back and drop the head lower with the torso. Move his shoulder joints downward by that deeper fold. Keep both legs long and nearly straight with only soft, unlocked knees; DO NOT increase knee bend or squat, and never hyperextend. The shoulders should lie lower, not bulkier. Two normal-length naturally relaxed arms drop from their shoulders toward the GAP BETWEEN HIS SHOES, fingertips pointed toward and hovering just above the white floor at center (a clear visibly LOWER reach than prior still). The two hands should hang in the open white space between the feet, NOT over the tops of the shoes or beside one shoe. The anatomical shoulder-to-elbow, elbow-to-wrist, hand-size and torso proportions must remain visibly identical to the upright T01; no elongation or cut/paste stretching. If fingers cannot approach the floor, make the HIP HINGE DEEPER and chin lower, not arms longer and not knees more bent.\n\nAll head, fingers, wrists, shoes and feet fully in view. No changed actor, strong deltoids, thick shoulders, biceps, adult physique, straight-plank stiff back, sports props, extra joints or digits, text, collage or cropped feet. One clear low bounce moment still only, not a hold; private v1.x TEST and owner acceptance pending.",
+  "visual_review": {
+    "white_background": true,
+    "correct_mark": true,
+    "correct_pose_order": true,
+    "reviewer": "5BX workflow owner-approved 2026-12-01 selected current v1.6 source cards; high-res pose candidates require post-generation QA"
+  },
+  "latest_traveler_reviewed": true,
+  "open_prs_reviewed": true,
+  "local_source_files": {
+    "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8": "photo-traveler/reference/mark-v1.6/01_front_a_pose.png",
+    "1dUkIzM0pKUDhCv0B3PoQuZZKZ77dL0K3": "photo-traveler/reference/mark-v1.6/02_three_quarter_45deg.png",
+    "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH": "photo-traveler/experiments/2026-11-30-chart2/selected_card_inputs/EX01_current_T01_overhead.png"
+  },
+  "attempt": "OWNER_FLOOR_REACH_RETAKE_F",
+  "supplemental_candidate": {
+    "role": "pose_only_edit_target",
+    "path": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T03_PRESS_ONCE_MARK_v1.6_NATIVE_HIRES_OWNER_FORM_E_TEST.png",
+    "sha256": "121c7cbe1c0d7d0ae5270272d4c2acf1e8c8d5da55176209d21571599ce86420",
+    "parent_receipt": "photo-traveler/experiments/2026-11-30-chart2/native_still_test_plans/EX01_T03_PRESS_ONCE_OWNER_FORM_E_PREFLIGHT.json"
+  },
+  "standing_soft_proportion_reference": {
+    "path": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T01_START_OVERHEAD_MARK_v1.6_NATIVE_HIRES_SOFT_RETAKE_C_TEST.png",
+    "sha256": "b2722e0718da9105861b9e45ba356967995c27e29cdbd7bcbea38b5d97e9373a",
+    "role": "anatomical_body_proportion_lock"
+  },
+  "anatomy_qa_input": "2026-12-01 independent AI anatomy/proportion visual review: T02 and T03 HOLD due to visually elongated hanging arms; T03 higher priority. No numeric anthropometric correction possible from 2D views.",
+  "owner_correction": "Deepest toe-touch micro-bounce: show real near-floor center-space reach by deep hip fold and slight temporary back rounding; almost straight knees; no limb lengthening or muscular shoulder change",
+  "standing_owner_form_reference": {
+    "path": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T01_START_OVERHEAD_MARK_v1.6_NATIVE_HIRES_OWNER_FORM_E_TEST.png",
+    "sha256": "7a7c9a111040fcce820fe254b3ca8a03846a64823d9ff71a2d00b1bdc95a46b0",
+    "role": "phase_matched_soft_shoulder_and_arm_length_lock"
+  }
+}

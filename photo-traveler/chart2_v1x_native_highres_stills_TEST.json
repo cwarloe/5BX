@@ -4,7 +4,7 @@
   "version": "v1.x TEST",
   "mark_version": "1.6",
   "created_utc": "2026-12-01",
-  "repo_generation_head": "f41d822ea0d927225a9bc5515fcc55c4ac3e3b0a",
+  "repo_generation_head": "0f894082e155f098a9ca10a0c2222e40da95a75a",
   "private_review_folder": "https://drive.google.com/drive/folders/1UiXklO2z1b9deSm6AWVTN3i8L-KipSbG",
   "current_owner_one_pane_review": {
     "drive_id": "1kC2XkY9mYn0d0CW5t9iZU6Uzu-if48pe",
@@ -19,47 +19,47 @@
     "drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
     "sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe"
   },
-  "state": "17 DISTINCT NATIVE HIGH-RES PHOTOGRAPHIC TEST PNGs for 26 chronological slots. EX01 T02/T03 anatomy-corrective D images replace elongated-arm C stills; T01 and T05 remain soft-C and slots 4/6 exactly reuse T01. Internal still-form QA provisional; independent/owner post-correction QA and actual motion video remain pending/BLOCKED",
+  "state": "17 DISTINCT NATIVE HIGH-RES PHOTOGRAPHIC TEST PNGs for 26 chronological slots. Owner correction: EX01 straight narrow-shoulder E overhead T01/T05; deeper nearly straight-knee hinge E T02 and near-floor micro-bounce F T03. T04/T06 exactly reuse T01. All older C/D attempts superseded. Internal still-form QA provisional; independent/owner post-correction QA and actual motion video remain pending/BLOCKED",
   "selected_native_stills": {
     "EX01_T01_START_OVERHEAD": {
       "name": "EX01_T01_START_OVERHEAD",
-      "sha256": "b2722e0718da9105861b9e45ba356967995c27e29cdbd7bcbea38b5d97e9373a",
-      "drive_id": "1dyr11ntjSma6wy8Tf7lftB47B6YFkvis",
-      "private_url": "https://drive.google.com/file/d/1dyr11ntjSma6wy8Tf7lftB47B6YFkvis/view",
-      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T01_START_OVERHEAD_MARK_v1.6_NATIVE_HIRES_SOFT_RETAKE_C_TEST.png",
+      "sha256": "7a7c9a111040fcce820fe254b3ca8a03846a64823d9ff71a2d00b1bdc95a46b0",
+      "drive_id": "1EYeLuiznDHBv_zTRYeFEK0qYv9EV0dpf",
+      "private_url": "https://drive.google.com/file/d/1EYeLuiznDHBv_zTRYeFEK0qYv9EV0dpf/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T01_START_OVERHEAD_MARK_v1.6_NATIVE_HIRES_OWNER_FORM_E_TEST.png",
       "provider": "OpenAI built-in imagegen",
       "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
-      "note": "Soft retake C after owner found start mismatch: slimmer, less defined arms and closer B-card stance. Also exact byte source for slots 4 and 6; independent identity/form QA open."
+      "note": "Owner E correction: arms straighter and nearly parallel instead of bowed outward; softer, narrower adolescent shoulders. Exact byte source for slots 4 and 6; independent identity/form QA open."
     },
     "EX01_T02_FOLD_BETWEEN_FEET": {
       "name": "EX01_T02_FOLD_BETWEEN_FEET",
-      "sha256": "ef51ba8814e6f8de932e0cea722f41bcba5a5345028cf81429ecf5d06b6c8975",
-      "drive_id": "1hFGlXP-fBVh0mvapZots94PDuVLaF19B",
-      "private_url": "https://drive.google.com/file/d/1hFGlXP-fBVh0mvapZots94PDuVLaF19B/view",
-      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T02_FOLD_BETWEEN_FEET_MARK_v1.6_NATIVE_HIRES_ANATOMY_RETAKE_D_TEST.png",
+      "sha256": "1241570f47760204b4b190e83208035a6bbe218edb6a2ff9f83bc72924976bbf",
+      "drive_id": "1Nb_QxtokApGpjY0C4SGINS0hXOVL4UnL",
+      "private_url": "https://drive.google.com/file/d/1Nb_QxtokApGpjY0C4SGINS0hXOVL4UnL/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T02_FOLD_BETWEEN_FEET_MARK_v1.6_NATIVE_HIRES_OWNER_FORM_E_TEST.png",
       "provider": "OpenAI built-in imagegen",
       "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
-      "note": "Anatomy retake D from soft C target: shortened the stretched shoulder-to-wrist appearance while keeping B-card soft-knee hip hinge and natural hanging fingers. T03 remains the deeper press. Internal provisional visual form check only."
+      "note": "Owner E correction: more hip hinge and temporary natural upper-back curve, nearly straight softly unlocked knees, normal-length hanging arms and fingers closer to shoe level. T03 remains the lower press; internal provisional QA only."
     },
     "EX01_T03_PRESS_ONCE": {
       "name": "EX01_T03_PRESS_ONCE",
-      "sha256": "eaec3b3a969dae86979dbe8adffbbb47dc2b72021ecfea9803d7945a255d353c",
-      "drive_id": "1_0za7Wujtkf9dfD7qyCJvkB73fyLkhq0",
-      "private_url": "https://drive.google.com/file/d/1_0za7Wujtkf9dfD7qyCJvkB73fyLkhq0/view",
-      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T03_PRESS_ONCE_MARK_v1.6_NATIVE_HIRES_ANATOMY_RETAKE_D_TEST.png",
+      "sha256": "ab50a239911368a7e03a317832d3e1f71a9f879ef368175eea51abc8166f086e",
+      "drive_id": "1nREdkqkL6dMCUxieaMiMGqI4edUT73Gt",
+      "private_url": "https://drive.google.com/file/d/1nREdkqkL6dMCUxieaMiMGqI4edUT73Gt/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T03_PRESS_ONCE_MARK_v1.6_NATIVE_HIRES_OWNER_FLOOR_F_TEST.png",
       "provider": "OpenAI built-in imagegen",
       "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
-      "note": "Anatomy retake D from soft C target: shorter natural hanging-arm appearance, normal hand size, modest deeper knees/hip hinge than T02; one small center press preserved. Independent post-retake anatomical review pending."
+      "note": "Owner near-floor F correction: lowest moment of one dynamic micro-bounce, almost-straight softly unlocked knees, deeper hip hinge and slight rounded back; left fingers close to floor between shoes, right fingers near the forward shoe top. Arm segments unchanged by design; remaining right-hand placement needs owner visual check. Independent anatomy/form QA pending."
     },
     "EX01_T05_GENTLE_BACK_BEND": {
       "name": "EX01_T05_GENTLE_BACK_BEND",
-      "sha256": "752fba9fb6267f1fabd2d8c7392924c2a26a8e6740886c7e9c2888fb8e5236b6",
-      "drive_id": "1SLQziEw43tHFPRqbmPKT7t9CP0w65Q08",
-      "private_url": "https://drive.google.com/file/d/1SLQziEw43tHFPRqbmPKT7t9CP0w65Q08/view",
-      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T05_GENTLE_BACK_BEND_MARK_v1.6_NATIVE_HIRES_SOFT_RETAKE_C_TEST.png",
+      "sha256": "ad38401fb968d5ac5b05aab8b719c0595b9cb764f8c7676d813a794770061f7a",
+      "drive_id": "11D1pag6KoUTp7owaxUB3uLxys0-MDTqi",
+      "private_url": "https://drive.google.com/file/d/11D1pag6KoUTp7owaxUB3uLxys0-MDTqi/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T05_GENTLE_BACK_BEND_MARK_v1.6_NATIVE_HIRES_OWNER_FORM_E_TEST.png",
       "provider": "OpenAI built-in imagegen",
       "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
-      "note": "Soft retake C: owner B-card mild upper-body back reach, with slender overhead-arm silhouette; monitor phase-to-phase identity and scale."
+      "note": "Owner E correction: small back reach with same straight nearly parallel arm line and soft narrow deltoids as corrected T01. Phase-to-phase identity and scale provisional."
     },
     "EX02_S01_SUPINE_START": {
       "name": "EX02_S01_SUPINE_START",
@@ -203,43 +203,43 @@
         {
           "slot_index": 1,
           "source_name": "EX01_T01_START_OVERHEAD",
-          "source_sha256": "b2722e0718da9105861b9e45ba356967995c27e29cdbd7bcbea38b5d97e9373a",
-          "drive_id": "1dyr11ntjSma6wy8Tf7lftB47B6YFkvis",
+          "source_sha256": "7a7c9a111040fcce820fe254b3ca8a03846a64823d9ff71a2d00b1bdc95a46b0",
+          "drive_id": "1EYeLuiznDHBv_zTRYeFEK0qYv9EV0dpf",
           "exact_repeat_of": null
         },
         {
           "slot_index": 2,
           "source_name": "EX01_T02_FOLD_BETWEEN_FEET",
-          "source_sha256": "ef51ba8814e6f8de932e0cea722f41bcba5a5345028cf81429ecf5d06b6c8975",
-          "drive_id": "1hFGlXP-fBVh0mvapZots94PDuVLaF19B",
+          "source_sha256": "1241570f47760204b4b190e83208035a6bbe218edb6a2ff9f83bc72924976bbf",
+          "drive_id": "1Nb_QxtokApGpjY0C4SGINS0hXOVL4UnL",
           "exact_repeat_of": null
         },
         {
           "slot_index": 3,
           "source_name": "EX01_T03_PRESS_ONCE",
-          "source_sha256": "eaec3b3a969dae86979dbe8adffbbb47dc2b72021ecfea9803d7945a255d353c",
-          "drive_id": "1_0za7Wujtkf9dfD7qyCJvkB73fyLkhq0",
+          "source_sha256": "ab50a239911368a7e03a317832d3e1f71a9f879ef368175eea51abc8166f086e",
+          "drive_id": "1nREdkqkL6dMCUxieaMiMGqI4edUT73Gt",
           "exact_repeat_of": null
         },
         {
           "slot_index": 4,
           "source_name": "EX01_T01_START_OVERHEAD",
-          "source_sha256": "b2722e0718da9105861b9e45ba356967995c27e29cdbd7bcbea38b5d97e9373a",
-          "drive_id": "1dyr11ntjSma6wy8Tf7lftB47B6YFkvis",
+          "source_sha256": "7a7c9a111040fcce820fe254b3ca8a03846a64823d9ff71a2d00b1bdc95a46b0",
+          "drive_id": "1EYeLuiznDHBv_zTRYeFEK0qYv9EV0dpf",
           "exact_repeat_of": 1
         },
         {
           "slot_index": 5,
           "source_name": "EX01_T05_GENTLE_BACK_BEND",
-          "source_sha256": "752fba9fb6267f1fabd2d8c7392924c2a26a8e6740886c7e9c2888fb8e5236b6",
-          "drive_id": "1SLQziEw43tHFPRqbmPKT7t9CP0w65Q08",
+          "source_sha256": "ad38401fb968d5ac5b05aab8b719c0595b9cb764f8c7676d813a794770061f7a",
+          "drive_id": "11D1pag6KoUTp7owaxUB3uLxys0-MDTqi",
           "exact_repeat_of": null
         },
         {
           "slot_index": 6,
           "source_name": "EX01_T01_START_OVERHEAD",
-          "source_sha256": "b2722e0718da9105861b9e45ba356967995c27e29cdbd7bcbea38b5d97e9373a",
-          "drive_id": "1dyr11ntjSma6wy8Tf7lftB47B6YFkvis",
+          "source_sha256": "7a7c9a111040fcce820fe254b3ca8a03846a64823d9ff71a2d00b1bdc95a46b0",
+          "drive_id": "1EYeLuiznDHBv_zTRYeFEK0qYv9EV0dpf",
           "exact_repeat_of": 1
         }
       ],
@@ -426,7 +426,7 @@
     "c2_01_toe_press": {
       "drive_id": "13Wk4Ty566sfs72wn96YYHiP_OTudPSq7",
       "private_url": "https://drive.google.com/file/d/13Wk4Ty566sfs72wn96YYHiP_OTudPSq7/view",
-      "sha256": "5cf4825587c4c8840ed6dd5f2c4d2f82d9b7e92d8437cbb32eaa0198b98532a4",
+      "sha256": "08a1ab31c4eda6e85169dc4d4f4ec9c4044f50f642bbf0f6a371e3ee55a0e9c6",
       "codec": "H264",
       "resolution": "854x480",
       "audio": "none",
@@ -477,7 +477,7 @@
   "combined_native_480p_still_flipbook": {
     "drive_id": "1q1iT2wMAY9wTlp6RRaOVtPwjYEIGX-h_",
     "private_url": "https://drive.google.com/file/d/1q1iT2wMAY9wTlp6RRaOVtPwjYEIGX-h_/view",
-    "sha256": "6c3825f3b81f8edbafafcce89ef29754f7947da5e078b102826b796ed6fd3eeb",
+    "sha256": "8d9a31bf9218addf8cbd5d97c33a4bae340020885be9cc378fa03d1fc9700832",
     "codec": "H264",
     "resolution": "854x480",
     "duration_seconds": 20.583333,
@@ -486,6 +486,34 @@
     "type": "ONE_PANE_SILENT_HARD_CUT_TEST_NOT_GENERATED_EXERCISE_MOTION"
   },
   "rejected_or_held_first_attempts": [
+    {
+      "phase": "EX01_T01_START_OVERHEAD",
+      "status": "SUPERSEDED_OWNER_ARM_BOW_AND_SHOULDER_WIDTH",
+      "sha256": "b2722e0718da9105861b9e45ba356967995c27e29cdbd7bcbea38b5d97e9373a",
+      "drive_id": "1dyr11ntjSma6wy8Tf7lftB47B6YFkvis",
+      "note": "Soft retake C still showed wider shoulder/deltoid caps and arms bowed outward. Owner asked for straighter nearly parallel overhead arms; corrected by E in T01/T04/T06."
+    },
+    {
+      "phase": "EX01_T02_FOLD_BETWEEN_FEET",
+      "status": "SUPERSEDED_OWNER_REACH_GEOMETRY",
+      "sha256": "ef51ba8814e6f8de932e0cea722f41bcba5a5345028cf81429ecf5d06b6c8975",
+      "drive_id": "1hFGlXP-fBVh0mvapZots94PDuVLaF19B",
+      "note": "Anatomy D mostly changed arm appearance while leaving fingers too high; E increases real reach by deeper hip fold and nearly straight knees."
+    },
+    {
+      "phase": "EX01_T03_PRESS_ONCE",
+      "status": "SUPERSEDED_OWNER_MICRO_BOUNCE_FLOOR_REACH",
+      "sha256": "eaec3b3a969dae86979dbe8adffbbb47dc2b72021ecfea9803d7945a255d353c",
+      "drive_id": "1_0za7Wujtkf9dfD7qyCJvkB73fyLkhq0",
+      "note": "Anatomy D increased knee bend without enough fingertip reach. E was a partial, local-only trial; F is the selected almost-straight knee, deeper hip/back fold low point."
+    },
+    {
+      "phase": "EX01_T05_GENTLE_BACK_BEND",
+      "status": "SUPERSEDED_OWNER_ARM_BOW_AND_SHOULDER_WIDTH",
+      "sha256": "752fba9fb6267f1fabd2d8c7392924c2a26a8e6740886c7e9c2888fb8e5236b6",
+      "drive_id": "1SLQziEw43tHFPRqbmPKT7t9CP0w65Q08",
+      "note": "Soft C raised-arm backbend silhouette retained arm bow/deltoid definition; E matches corrected slimmer overhead line."
+    },
     {
       "phase": "EX01_T02_FOLD_BETWEEN_FEET",
       "status": "SUPERSEDED_INDEPENDENT_AI_ANATOMY_HOLD_ELONGATED_ARMS",
