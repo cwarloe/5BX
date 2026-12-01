@@ -7,6 +7,7 @@ const path = require('node:path');
 const cp = require('node:child_process');
 const root = path.resolve(__dirname, '..');
 const canonical = JSON.parse(fs.readFileSync(path.join(root, 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json')));
+const chart3 = JSON.parse(fs.readFileSync(path.join(root, 'photo-traveler/chart3_v1x_pose_inputs_TEST.json')));
 const archived = JSON.parse(fs.readFileSync(path.join(root, 'photo-traveler/archive/pre_mark_v16_chart1_sources_TEST.json')));
 const head = cp.execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();
 const dir = fs.mkdtempSync(path.join(os.tmpdir(),'5bx-preflight-test-'));
@@ -125,6 +126,44 @@ try {
   const cardAsStill=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
   assert.equal(cardAsStill.status,1);
   assert.match(cardAsStill.stdout,/exact built-in imagegen artwork type/);
+
+  // Chart 3 has its own sealed low-res artwork gate and no paid-video / hi-res clearance.
+  assert.equal(chart3.identity_master.sha256,canonical.identity_master.sha256);
+  assert.equal(chart3.gate.paid_video_generation_allowed,false);
+  assert.equal(chart3.gate.native_high_res_stills_allowed,false);
+  const c3Ex=chart3.exercises['03_hands_behind_back_extension'];
+  const c3Anchor=Object.values(chart3.identity_current_assets)
+    .find(a=>a.drive_id===c3Ex.pose_anchor_drive_id);
+  const chart3Card={...cardPlan,
+    chart:3,exercise:'03_hands_behind_back_extension',
+    reference_drive_ids:[c3Anchor.drive_id],card_slots:c3Ex.card_slots,
+    local_source_files:{
+      [chart3.identity_master.drive_id]:path.join(root,chart3.identity_master.github_path),
+      [c3Anchor.drive_id]:path.join(root,c3Anchor.github_path)
+    }
+  };
+  fs.writeFileSync(planPath,JSON.stringify(chart3Card));
+  const c3CardPass=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(c3CardPass.status,0,'Chart 3 card with current actual anchors should pass: '+c3CardPass.stdout);
+  const c3NoAnchor={...chart3Card,reference_drive_ids:[chart3.identity_master.drive_id]};
+  fs.writeFileSync(planPath,JSON.stringify(c3NoAnchor));
+  const c3WrongAnchor=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(c3WrongAnchor.status,1);
+  assert.match(c3WrongAnchor.stdout,/exercise-specific Mark v1.6 anchor/);
+  fs.writeFileSync(planPath,JSON.stringify({...chart3Card,card_slots:['B01_PRONE','B03_FULL_LIFT']}));
+  const c3MissingPhase=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(c3MissingPhase.status,1);
+  assert.match(c3MissingPhase.stdout,/every ordered motion slot/);
+  const c3HighRes={...chart3Card,generation_mode:'mark_v16_pose_candidate',
+    output_type:'single_pose_still_candidate',phase:'full lift'};
+  fs.writeFileSync(planPath,JSON.stringify(c3HighRes));
+  const c3StillHold=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(c3StillHold.status,1);
+  assert.match(c3StillHold.stdout,/selected low-res sequence QA first/);
+  fs.writeFileSync(planPath,JSON.stringify({...chart3Card,generation_mode:'video_input'}));
+  const c3VideoHold=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(c3VideoHold.status,1);
+  assert.match(c3VideoHold.stdout,/video generation is not authorized/);
   console.log('PASS: unsafe video/artwork rejected; v1.6 still/edit/card PASS; missing return, inventory review, and wrong card type REJECT');
 } finally {
   fs.rmSync(dir,{recursive:true,force:true});
