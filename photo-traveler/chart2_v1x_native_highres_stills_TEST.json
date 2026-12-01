@@ -33,13 +33,13 @@
     },
     "EX01_T02_FOLD_BETWEEN_FEET": {
       "name": "EX01_T02_FOLD_BETWEEN_FEET",
-      "sha256": "1241570f47760204b4b190e83208035a6bbe218edb6a2ff9f83bc72924976bbf",
-      "drive_id": "1Nb_QxtokApGpjY0C4SGINS0hXOVL4UnL",
-      "private_url": "https://drive.google.com/file/d/1Nb_QxtokApGpjY0C4SGINS0hXOVL4UnL/view",
-      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T02_FOLD_BETWEEN_FEET_MARK_v1.6_NATIVE_HIRES_OWNER_FORM_E_TEST.png",
+      "sha256": "8e0d604ea702f48f9c22b5fe9e5570c734f83917d2ce4e0794d57a525650169a",
+      "drive_id": "1bQtmD9WVW84SKsk3eU-iK_QrrrATcWAi",
+      "private_url": "https://drive.google.com/file/d/1bQtmD9WVW84SKsk3eU-iK_QrrrATcWAi/view",
+      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T02_FOLD_BETWEEN_FEET_MARK_v1.6_NATIVE_HIRES_OWNER_SHALLOW_G_TEST.png",
       "provider": "OpenAI built-in imagegen",
       "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
-      "note": "Owner E correction: more hip hinge and temporary natural upper-back curve, nearly straight softly unlocked knees, normal-length hanging arms and fingers closer to shoe level. T03 remains the lower press; internal provisional QA only."
+      "note": "Owner G correction: visibly shallower initial hip hinge, soft/unlocked knees, and ordinary unlengthened arms ending around mid-shin. T03 F remains distinctly deeper with a momentary near-shoe bounce. Right-hand/forward-shoe offset is accepted by Charles as natural 3/4 camera perspective; still QA provisional."
     },
     "EX01_T03_PRESS_ONCE": {
       "name": "EX01_T03_PRESS_ONCE",
@@ -49,7 +49,7 @@
       "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T03_PRESS_ONCE_MARK_v1.6_NATIVE_HIRES_OWNER_FLOOR_F_TEST.png",
       "provider": "OpenAI built-in imagegen",
       "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
-      "note": "Owner near-floor F correction: lowest moment of one dynamic micro-bounce, almost-straight softly unlocked knees, deeper hip hinge and slight rounded back; left fingers close to floor between shoes, right fingers near the forward shoe top. Arm segments unchanged by design; remaining right-hand placement needs owner visual check. Independent anatomy/form QA pending."
+      "note": "Owner near-floor F correction: lowest moment of one dynamic micro-bounce, almost-straight softly unlocked knees, deeper hip hinge and slight rounded back; left fingers close to floor between shoes, right fingers near the forward shoe top at accepted 3/4 camera angle. Arm segments visually natural length; independent anatomy/form QA pending."
     },
     "EX01_T05_GENTLE_BACK_BEND": {
       "name": "EX01_T05_GENTLE_BACK_BEND",
@@ -210,8 +210,8 @@
         {
           "slot_index": 2,
           "source_name": "EX01_T02_FOLD_BETWEEN_FEET",
-          "source_sha256": "1241570f47760204b4b190e83208035a6bbe218edb6a2ff9f83bc72924976bbf",
-          "drive_id": "1Nb_QxtokApGpjY0C4SGINS0hXOVL4UnL",
+          "source_sha256": "8e0d604ea702f48f9c22b5fe9e5570c734f83917d2ce4e0794d57a525650169a",
+          "drive_id": "1bQtmD9WVW84SKsk3eU-iK_QrrrATcWAi",
           "exact_repeat_of": null
         },
         {
@@ -426,7 +426,7 @@
     "c2_01_toe_press": {
       "drive_id": "13Wk4Ty566sfs72wn96YYHiP_OTudPSq7",
       "private_url": "https://drive.google.com/file/d/13Wk4Ty566sfs72wn96YYHiP_OTudPSq7/view",
-      "sha256": "08a1ab31c4eda6e85169dc4d4f4ec9c4044f50f642bbf0f6a371e3ee55a0e9c6",
+      "sha256": "707fa33ac0ca212712380ccb177a78c3371d480bb63259b6715113fa4278d6e8",
       "codec": "H264",
       "resolution": "854x480",
       "audio": "none",
@@ -477,7 +477,7 @@
   "combined_native_480p_still_flipbook": {
     "drive_id": "1q1iT2wMAY9wTlp6RRaOVtPwjYEIGX-h_",
     "private_url": "https://drive.google.com/file/d/1q1iT2wMAY9wTlp6RRaOVtPwjYEIGX-h_/view",
-    "sha256": "8d9a31bf9218addf8cbd5d97c33a4bae340020885be9cc378fa03d1fc9700832",
+    "sha256": "08fbaad72eb2ebf838a5e36b5ba5e8eede92b617b00595886f18902f9b0177c3",
     "codec": "H264",
     "resolution": "854x480",
     "duration_seconds": 20.583333,
