@@ -10,16 +10,18 @@
 
 **Latest owner correction (Dec 1):** EX04 P03/P04 must raise the hips substantially higher, into a downward-dog-like inverted V. Preserve good P01/P02 and exact P01 return; use a complete low-res comparison card and mix the improved phases. Recheck anatomy, apparent age, realistic form and within-exercise scale before native generation. Current storyboard/flipbook still contain the older pose.
 
+**Additional owner review (Dec 1):** Owner review Dec 1: EX02 sit-up, EX03 hands-behind-back extension and EX06 half knee bends accepted as low-res pose selections; preserve them, with normal native-source QA still required. EX01 T01/T06/T07: straighten the raised arms naturally, avoid outward bowing and exaggerated deltoids, retain original arm length and soft youthful shoulder proportions. Use the exact Chart 1 native overhead T01 (Drive ID 1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH, SHA-256 69310d6ccdbd2c7d144751789886cb0c79140aecc80b97383fc532222bfbaecc, downloaded bytes and visual checked) as additional pose/anatomy reference, not replacement for the Mark v1.6 master or Chart 3 required anchor. Preserve good down poses and camera; reuse exact T01 for T07. Generate a complete comparison card, mix only improved phases, and recheck form, age and scale. This reference must be included through the permitted preflight path before generation; no gate bypass.
+
 ## Workboard (all phases must be inspectable)
 
 | Exercise | Full low-res card order | Form / QA lock | Current stage |
 | --- | --- | --- | --- |
-| 01 Three-point toe touch | T01 arms-up; T02 left; T03 between; T04 center press/bounce; T05 right; T06 slight back bend; T07 original arms-up | Three-quarter front shows lateral reaches; modest knee unlock; reverse direction after half reps, reusing same selected frames in reverse sequence; avoid exaggerated spinal flexion | **A selected low-res TEST; T03/T04 differentiation still subtle** |
-| 02 Sit-up hands behind head | S01 supine; S02 rise; S03 seated vertical; S04 lower; S05 S01 repeat | Hands joined behind head, feet down, knees may bend slightly; same body size/angle in all phases | **A low-res TEST selected** |
-| 03 Back extension hands behind back | B01 prone; B02 small lift; B03 head/chest/both legs raised; B04 B01 repeat | Hands stay interlocked behind back; both legs rise together, hips on ground, believable neck and shoe soles | **B low-res TEST reviewed: anatomy continuity PASS, movement PASS WITH NOTE; keep B01/B04 exact reuse** |
+| 01 Three-point toe touch | T01 arms-up; T02 left; T03 between; T04 center press/bounce; T05 right; T06 slight back bend; T07 original arms-up | Three-quarter front shows lateral reaches; modest knee unlock; reverse direction after half reps, reusing same selected frames in reverse sequence; avoid exaggerated spinal flexion | **CORRECT overhead T01/T06/T07; preserve down poses; T03/T04 differentiation still subtle** |
+| 02 Sit-up hands behind head | S01 supine; S02 rise; S03 seated vertical; S04 lower; S05 S01 repeat | Hands joined behind head, feet down, knees may bend slightly; same body size/angle in all phases | **A low-res selection accepted by owner** |
+| 03 Back extension hands behind back | B01 prone; B02 small lift; B03 head/chest/both legs raised; B04 B01 repeat | Hands stay interlocked behind back; both legs rise together, hips on ground, believable neck and shoe soles | **B low-res selection accepted by owner; keep B01/B04 exact reuse** |
 | 04 Chin-forehead push-up | P01 top plank; P02 chin in front of hands; P03 shift; P04 forehead behind hands; P05 P01 repeat | Realistic human joints and controlled neck movement. Form review required before video; no forced extreme range | **B retained as comparison; P03/P04 CORRECT — higher pike required by owner** |
 | 05 Run in place, ~4 in | R01–R05, transition to half-knee bends and back to running | **Reuse current Chart 1 Mark v1.6 native run** only after source SHA, anatomy, on-screen scale and transition QA | **R01/R02/R03 static anatomy PASS WITH NOTE; EX05↔EX06 transition HOLD** |
-| 06 Half knee bends | H01 half bend; H02 rise; H03 stand tall on toes; H04 H01 repeat | Hands hips; feet together; bent-knee angle about 110°, never below 90°; natural heel lift | **B low-res TEST selected; heel rise visible** |
+| 06 Half knee bends | H01 half bend; H02 rise; H03 stand tall on toes; H04 H01 repeat | Hands hips; feet together; bent-knee angle about 110°, never below 90°; natural heel lift | **B low-res selection accepted by owner; heel rise visible** |
 
 ## Production steps / acceptance gates
 
