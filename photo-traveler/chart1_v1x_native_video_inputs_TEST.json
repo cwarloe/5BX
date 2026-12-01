@@ -144,9 +144,10 @@
         },
         {
           "phase": "K02",
-          "id": "1fbcU83CZigbhoz0LpvnShO4vLjFBL2Ym",
-          "file": "EX04_K02.png",
-          "sha256": "e9cc65acdabe9bc26c89f26381059a35b8a5c92137004c62e1b3c89b44f3f29a"
+          "id": "17pn5Vym4T5QzoDyDxRykW205S3LyFwDB",
+          "file": "04_K02.png",
+          "sha256": "7a8c50d6312e9bbad8d5e91f1a6cc4d4e2ddf8b235d2a7235d4b1780748f9183",
+          "replaces": "1fbcU83CZigbhoz0LpvnShO4vLjFBL2Ym (EX04_K02.png, now 04_K02_OLD.png; too low) — owner placed new K02 in Drive \"00 USE THESE - Chart 1\" 2026-12-01"
         },
         {
           "phase": "K03",
@@ -156,9 +157,10 @@
         },
         {
           "phase": "K04",
-          "id": "1fbcU83CZigbhoz0LpvnShO4vLjFBL2Ym",
-          "file": "EX04_K02.png",
-          "sha256": "e9cc65acdabe9bc26c89f26381059a35b8a5c92137004c62e1b3c89b44f3f29a"
+          "id": "17pn5Vym4T5QzoDyDxRykW205S3LyFwDB",
+          "file": "04_K02.png",
+          "sha256": "7a8c50d6312e9bbad8d5e91f1a6cc4d4e2ddf8b235d2a7235d4b1780748f9183",
+          "replaces": "1fbcU83CZigbhoz0LpvnShO4vLjFBL2Ym (EX04_K02.png, now 04_K02_OLD.png; too low) — owner placed new K02 in Drive \"00 USE THESE - Chart 1\" 2026-12-01"
         },
         {
           "phase": "K05",
