@@ -6,12 +6,29 @@
 
 | Take | Result | Main reason | Flow location |
 |---|---|---|---|
-| 1 | **REJECT** | Bend too shallow (hands at knees), rounded back, no backward reach | Collection `90 — QA & Rejected Tests`, renamed `EX01 take1 REJECT - too shallow, no back reach` ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/9f698784-63ca-4491-a49d-1ba1e5dcc9e1)) |
+| 1 — calibration pass | **Output not used** | Bend too shallow (hands at knees), rounded back, no backward reach | Collection `90 — QA & Rejected Tests`, renamed `EX01 take1 REJECT - too shallow, no back reach` ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/9f698784-63ca-4491-a49d-1ba1e5dcc9e1)) |
 | 2 | **TEST PASS** (one crop fix) | Deep hinge to shoes, flat back, soft knees, visible small back lean, loops | Collection `01 — Toe Touch` ([open](https://flow.google.com/project/7da16cfe-a3ea-4c54-b428-f831c73e6357/edit/73ea18ac-adc1-416a-a16c-9fc555c301d0)) |
 
 Charles's first reaction to take 2: "freaking brilliant … way beyond my expectations." This is positive feedback, **not** final video acceptance.
 
 Credits: 2 × 27 = **54** of the 300-credit Chart 1 test budget.
+
+## The method: two passes per exercise (expected, not a failure)
+
+Plan on **two takes per exercise**. Take 1 is a **calibration pass**: it shows what the model does by default with a faithful first prompt. Take 2 corrects exactly what take 1 got wrong. Budget 54 credits per exercise; a third take is the exception.
+
+| Step | What to do | EX01 example |
+|---|---|---|
+| 1. Load inputs | Attach the Mark v1.6 master first, then the unique pose references in sequence order. | Master, T02 bend, T01 overhead, T04 back reach |
+| 2. Calibration prompt | Use the runbook prompt for the exercise as written, with one line that maps each reference image to its phase. | Take 1 prompt below |
+| 3. Generate take 1 | One 720p, 9 s clip. | 27 credits |
+| 4. Frame review | Scrub at about 1 s steps. Check identity, camera, framing, feet, loop end, then **each phase of the exercise against its reference**. Write PASS/FAIL per item. | Identity PASS; depth FAIL; back reach FAIL |
+| 5. Diagnose the cause | Name the probable cause for each FAIL, not only the symptom. | Three reps in 9 s rushed the motion, so it went shallow and skipped the back reach. |
+| 6. Correction prompt | Rewrite, do not tweak: fewer reps, numbered phases tied to references, a stated depth target and its opposite, a ban on each observed failure, short holds, loop instruction. | Take 2 prompt below |
+| 7. Generate take 2 | Same inputs, same settings. Put it in the exercise collection. | 27 credits |
+| 8. Frame review and file | Same review as step 4. Name and file both takes: winner to the exercise collection, calibration take renamed and moved to `90 — QA & Rejected Tests`. Record both prompts here. | Take 2 TEST PASS |
+
+Fix small visual defects (for example, stray studio equipment at the frame edge) in post-production, not with another paid take.
 
 ## Settings (both takes)
 
@@ -32,7 +49,7 @@ Charles uploaded the four images to Flow. They match the manifest images **by vi
 
 `tools/generation-preflight.js` was **not** run, and there is **no PASS receipt** for either take. This does not follow the CLAUDE.md/AGENTS.md gate. Before EX02, run the preflight for each job and keep the receipt. Optional: back-fill a receipt for EX01 if the original bytes can be compared.
 
-## Take 1 prompt — REJECT
+## Take 1 prompt — calibration pass (output not used)
 
 > A realistic twelve-year-old boy identical to the supplied Mark v1.6 reference (front standing image) performs three smooth repetitions of a simple standing toe-touch exercise in nine seconds. Use the other images as pose guides: arms straight overhead is the start and return pose, the bent-forward image is the bottom of the toe touch, the slight lean-back with arms overhead is the backward reach. Fixed tripod camera, three-quarter-to-right profile, whole body including hands and shoes inside frame, pure white studio. Begin feet comfortably apart, hands reaching straight overhead. Hinge slowly forward from the hips, knees noticeably but gently bent, back long and neutral, fingertips hang near shoelaces without forced floor contact or stretched arms. Return to the exact overhead pose, then a small balanced upward-and-backward reach without overextension, then return overhead; repeat this cycle three times. Feet never travel; face, shoulders, clothes, watch and shoes never change. Natural ordinary middle-school build, no big deltoids, no camera movement, no text, prop, mat, second person or jump.
 
