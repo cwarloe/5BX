@@ -23,7 +23,7 @@ Settings: Omni 1.2 Flash, 16:9, 720p, x1. Ingredients mode, 9 s, 27 credits, exc
 - Source files: Charles's synced Drive folder `00 USE THESE - Chart 1` (19 PNGs). All were SHA-256 checked against the manifest. 18 matched. **EX04 K02** did not: the old file was renamed `04_K02_OLD.png` and replaced. The manifest now points to the new K02 (`17pn5Vym4T5QzoDyDxRykW205S3LyFwDB`, SHA `7a8c50d6…9183`).
 - Uploaded to Flow under their file names (for example `04_K02.png`). Every Ingredients run attached the Mark v1.6 master plus that exercise's unique frames in sequence order.
 - `generation-preflight.js` **PASS for every Ingredients run** after EX01. Receipts and exact prompt files: [`receipts/2026-12-01/`](receipts/2026-12-01/).
-- **Gaps:** EX01 takes 1–2 had no receipt. EX03 takes 4–5 (Frames mode) have no receipt, because the script does not cover Frames mode and it had no master slot. It used white-padded 16:9 copies of L01/L02 (padding only), stored in Drive `00 USE THESE - Chart 1/_derived_padded_16x9/`.
+- **Gaps:** EX01 takes 1–2 had no receipt. EX03 takes 4–5 (Frames mode) have no receipt, because the script does not cover Frames mode and it had no master slot. It used white-padded 16:9 copies of L01/L02/L04 (padding only), stored in Drive `00 USE THESE - Chart 1/_derived_padded_16x9/`.
 
 ## Lessons for the next chart
 
