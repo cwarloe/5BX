@@ -47,39 +47,109 @@
     "01_three_point_toe_touch": {
       "name": "Outside-left, center press, outside-right toe touch and gentle back bend",
       "pose_anchor_drive_id": "1dUkIzM0pKUDhCv0B3PoQuZZKZ77dL0K3",
-      "card_slots": ["T01_UP", "T02_LEFT", "T03_CENTER", "T04_CENTER_PRESS", "T05_RIGHT", "T06_BACK_BEND", "T07_UP_RETURN"],
-      "notes": "Slightly unlocked knees. Show center bounce as a distinct phase. Reverse left/right order for the latter half of reps; reuse exact stills in reverse order. Use a front three-quarter camera so the lateral reaches are visible."
+      "card_slots": [
+        "T01_UP",
+        "T02_LEFT",
+        "T03_CENTER",
+        "T04_CENTER_PRESS",
+        "T05_RIGHT",
+        "T06_BACK_BEND",
+        "T07_UP_RETURN"
+      ],
+      "notes": "Slightly unlocked knees. Show center bounce as a distinct phase. Reverse left/right order for the latter half of reps; reuse exact stills in reverse order. Use a front three-quarter camera so the lateral reaches are visible. Owner review Dec 1: EX02 sit-up, EX03 hands-behind-back extension and EX06 half knee bends accepted as low-res pose selections; preserve them, with normal native-source QA still required. EX01 T01/T06/T07: straighten the raised arms naturally, avoid outward bowing and exaggerated deltoids, retain original arm length and soft youthful shoulder proportions. Use the exact Chart 1 native overhead T01 (Drive ID 1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH, SHA-256 69310d6ccdbd2c7d144751789886cb0c79140aecc80b97383fc532222bfbaecc, downloaded bytes and visual checked) as additional pose/anatomy reference, not replacement for the Mark v1.6 master or Chart 3 required anchor. Preserve good down poses and camera; reuse exact T01 for T07. Generate a complete comparison card, mix only improved phases, and recheck form, age and scale. This reference must be included through the permitted preflight path before generation; no gate bypass.",
+      "additional_pose_reference": {
+        "drive_id": "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH",
+        "sha256": "69310d6ccdbd2c7d144751789886cb0c79140aecc80b97383fc532222bfbaecc",
+        "source": "chart1_v1x_native_video_inputs_TEST.json#01_toe_touch/T01",
+        "role": "overhead arm and shoulder geometry only; preflight attachment authorization required"
+      }
     },
     "02_hands_behind_head_situp": {
       "name": "Sit-up with hands clasped behind the head",
       "pose_anchor_drive_id": "13Broo4HlT5DpWFxy6ryamlUxkc_KXGWH",
-      "card_slots": ["S01_SUPINE", "S02_EARLY_RISE", "S03_VERTICAL", "S04_LOWER", "S05_SUPINE_RETURN"],
-      "notes": "Both hands remain behind head, knees may bend slightly, feet stay grounded. S05 must reuse the exact S01 image."
+      "card_slots": [
+        "S01_SUPINE",
+        "S02_EARLY_RISE",
+        "S03_VERTICAL",
+        "S04_LOWER",
+        "S05_SUPINE_RETURN"
+      ],
+      "notes": "Both hands remain behind head, knees may bend slightly, feet stay grounded. S05 must reuse the exact S01 image. Owner accepted existing low-res pose selection Dec 1; retain, subject to normal native still QA."
     },
     "03_hands_behind_back_extension": {
       "name": "Back extension with fingers interlocked behind back",
       "pose_anchor_drive_id": "109IDtjt8fcqfAesEUsDB-F5PjXYlZklI",
-      "card_slots": ["B01_PRONE", "B02_SMALL_LIFT", "B03_FULL_LIFT", "B04_PRONE_RETURN"],
-      "notes": "Head, shoulders, chest and both legs lift together, hands joined behind back, hips remain supported. B04 reuses B01."
+      "card_slots": [
+        "B01_PRONE",
+        "B02_SMALL_LIFT",
+        "B03_FULL_LIFT",
+        "B04_PRONE_RETURN"
+      ],
+      "notes": "Head, shoulders, chest and both legs lift together, hands joined behind back, hips remain supported. B04 reuses B01. Owner accepted existing low-res pose selection Dec 1; retain, subject to normal native still QA."
     },
     "04_chin_forehead_pushup": {
       "name": "Chin-forehead push-up",
       "pose_anchor_drive_id": "1WOuYB3U-_P1k_ckCo3Sa3wWWK4LPURof",
-      "card_slots": ["P01_PLANK", "P02_CHIN_FORWARD_LOW", "P03_TRANSFER", "P04_FOREHEAD_BACK_LOW", "P05_PLANK_RETURN"],
-      "notes": "From hands/toes plank, chin near floor forward of hands, then forehead near floor behind hands, before returning to the same top. Keep joints and neck anatomically plausible; this is an unusual historical movement and requires explicit form QA."
+      "card_slots": [
+        "P01_PLANK",
+        "P02_CHIN_FORWARD_LOW",
+        "P03_TRANSFER",
+        "P04_FOREHEAD_BACK_LOW",
+        "P05_PLANK_RETURN"
+      ],
+      "notes": "Owner correction Dec 1: preserve the good P01 top and P02 chin-forward low phase. P03 must visibly shift rearward and raise the hips; P04 must show a pronounced high-hip inverted-V pike, similar to downward dog, with relatively straight legs and naturally bent elbows bringing the head toward the floor behind the hands. Keep palms and feet supporting the body, knees off floor, no head-weight support or forced neck flexion. Maintain identity, limb lengths, camera and body scale; P05 reuses P01. Generate a complete low-res comparison card before selecting corrected P03/P04; retain good existing phases. Owner form correction pending visual QA; no native promotion yet."
     },
     "05_run_in_place": {
       "name": "Four-inch run in place; reuse current Chart 1 v1.6 motion",
       "pose_anchor_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
-      "card_slots": ["R01", "R02", "R03", "R04", "R05", "EXIT_TO_HALF_KNEE_BENDS", "REENTER_FROM_HALF_KNEE_BENDS"],
+      "card_slots": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "EXIT_TO_HALF_KNEE_BENDS",
+        "REENTER_FROM_HALF_KNEE_BENDS"
+      ],
       "reuse_source": "photo-traveler/chart1_v1x_native_video_inputs_TEST.json#05A_run_in_place",
       "notes": "Do not generate more running photos if the Chart 1 native v1.6 frames and fixed scale pass Chart 3 QA. The jump handoff differs from Chart 1."
     },
     "06_half_knee_bends": {
       "name": "Half knee bends with heel rise",
       "pose_anchor_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
-      "card_slots": ["H01_HALF_BEND", "H02_RISING", "H03_HEELS_RAISED", "H04_HALF_BEND_RETURN"],
-      "notes": "Feet together, hands on hips, initial knee angle roughly 110 degrees, never bend beyond a right angle. Rise to upright on the toes, then return to original half bend; H04 reuses H01."
+      "card_slots": [
+        "H01_HALF_BEND",
+        "H02_RISING",
+        "H03_HEELS_RAISED",
+        "H04_HALF_BEND_RETURN"
+      ],
+      "notes": "Feet together, hands on hips, initial knee angle roughly 110 degrees, never bend beyond a right angle. Rise to upright on the toes, then return to original half bend; H04 reuses H01. Owner accepted existing low-res pose selection Dec 1; retain, subject to normal native still QA."
+    }
+  },
+  "owner_native_still_test_authorization": {
+    "scope": [
+      "02_hands_behind_head_situp",
+      "03_hands_behind_back_extension",
+      "06_half_knee_bends"
+    ],
+    "status": "Owner authorized individual native high-resolution TEST stills for these accepted low-res sequences on Dec 1; executable preflight and same-exercise parent receipts still required. Do not unlock uncorrected EX01/EX04 or video.",
+    "distinct_phase_targets": {
+      "02_hands_behind_head_situp": [
+        "S01_SUPINE",
+        "S02_EARLY_RISE",
+        "S03_VERTICAL",
+        "S04_LOWER"
+      ],
+      "03_hands_behind_back_extension": [
+        "B01_PRONE",
+        "B02_SMALL_LIFT",
+        "B03_FULL_LIFT"
+      ],
+      "06_half_knee_bends": [
+        "H01_HALF_BEND",
+        "H02_RISING",
+        "H03_HEELS_RAISED"
+      ]
     }
   }
 }
