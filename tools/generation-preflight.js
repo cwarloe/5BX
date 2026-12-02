@@ -13,6 +13,8 @@ const root = path.resolve(__dirname, '..');
 const chart1Manifest = 'photo-traveler/chart1_v1x_native_video_inputs_TEST.json';
 const chart3Manifest = 'photo-traveler/chart3_v1x_pose_inputs_TEST.json';
 const chart4Manifest = 'photo-traveler/chart4_v1x_pose_inputs_TEST.json';
+const chart6Manifest = 'photo-traveler/chart6_v1x_pose_inputs_TEST.json';
+const chart6SelectionLock = 'photo-traveler/chart6_lowres_selected_TEST.json';
 const chart4SelectionLock = 'photo-traveler/chart4_lowres_selected_TEST.json';
 const selectionCardSlots = {
   '01_toe_touch': ['T01','T02','T03','T04','T05'],
@@ -43,9 +45,9 @@ function main() {
   let plan, manifest, actualHead = '';
   try { plan = JSON.parse(fs.readFileSync(planPath, 'utf8')); } catch(e) { console.error('FAIL: cannot read plan: ' + e.message); process.exit(1); }
   const chart = plan.chart ?? 1;
-  const manifestRel = chart === 4 ? chart4Manifest : chart === 3 ? chart3Manifest : chart1Manifest;
+  const manifestRel = chart === 6 ? chart6Manifest : chart === 4 ? chart4Manifest : chart === 3 ? chart3Manifest : chart1Manifest;
   const manifestPath = path.join(root, manifestRel);
-  assert([1, 3, 4].includes(chart), 'Only Chart 1, Chart 3 or Chart 4 manifests are configured', errors);
+  assert([1, 3, 4, 6].includes(chart), 'Only Chart 1, Chart 3, Chart 4 or Chart 6 manifests are configured', errors);
   try { manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8')); } catch(e) { console.error('FAIL: cannot read canonical manifest: ' + e.message); process.exit(1); }
   try { actualHead = git(['rev-parse','HEAD']); } catch(e) { errors.push('Current Git commit cannot be verified'); }
   let committedManifestHash = '';
@@ -75,7 +77,7 @@ function main() {
   const stillCandidate = plan.generation_mode === 'mark_v16_pose_candidate';
   const selectionCard = plan.generation_mode === 'mark_v16_pose_selection_card';
   const artworkCandidate = stillCandidate || selectionCard;
-  assert(![3, 4].includes(chart) || artworkCandidate, 'Chart 3/4 video generation is not authorized', errors);
+  assert(![3, 4, 6].includes(chart) || artworkCandidate, 'Chart 3/4/6 video generation is not authorized', errors);
   assert(!plan.generation_mode || artworkCandidate || plan.generation_mode === 'video_input',
     'Unknown generation mode', errors);
   const exercise = manifest.exercises[plan.exercise];
@@ -89,40 +91,41 @@ function main() {
       plan.output_type === (selectionCard ? 'low_res_pose_selection_card' : 'single_pose_still_candidate'),
       'Candidate mode requires the exact built-in imagegen artwork type; never video', errors);
     if (selectionCard) {
-      const slots = [3, 4].includes(chart) ? exercise?.card_slots : selectionCardSlots[plan.exercise];
+      const slots = [3, 4, 6].includes(chart) ? exercise?.card_slots : selectionCardSlots[plan.exercise];
       assert(JSON.stringify(plan.card_slots) === JSON.stringify(slots),
         'Selection card must list every ordered motion slot, including returns and run/scissor handoffs', errors);
       assert(plan.motion_inventory_reviewed === true,
         'Selection card needs latest complete motion inventory review', errors);
-      if ([3, 4].includes(chart)) assert(manifest.gate?.low_res_cards_allowed === true,
+      if ([3, 4, 6].includes(chart)) assert(manifest.gate?.low_res_cards_allowed === true,
         `Chart ${chart} selection card generation is on HOLD in canonical manifest`, errors);
     } else {
       assert(typeof plan.phase === 'string' && plan.phase.trim().length > 2,
         'Candidate needs a named exercise phase', errors);
-      if ([3, 4].includes(chart)) {
+      if ([3, 4, 6].includes(chart)) {
         assert(manifest.gate?.native_high_res_stills_allowed === true,
           `Chart ${chart} native high-res stills need selected low-res sequence QA first`, errors);
         assert(Boolean(plan.supplemental_candidate),
           `Chart ${chart} native high-res still needs same-exercise selected-card provenance`, errors);
       }
-      if (chart === 4) {
+      if ([4, 6].includes(chart)) {
+        const selectedLock = chart === 6 ? chart6SelectionLock : chart4SelectionLock;
         // Exact reviewed phase crop is the pose-only reference; a different crop
         // from any other full card is not sufficient, even when its parent PASSes.
         try {
-          const selectionPath=path.join(root,chart4SelectionLock);
+          const selectionPath=path.join(root,selectedLock);
           const selectionBytes=fs.readFileSync(selectionPath);
-          const committed=cp.execFileSync('git',['show','HEAD:'+chart4SelectionLock],{cwd:root});
+          const committed=cp.execFileSync('git',['show','HEAD:'+selectedLock],{cwd:root});
           assert(crypto.createHash('sha256').update(selectionBytes).digest('hex') ===
             crypto.createHash('sha256').update(committed).digest('hex'),
-            'Chart 4 selected low-res lock differs from reviewed HEAD', errors);
+            'Chart 4/6 selected low-res lock differs from reviewed HEAD', errors);
           const selection=JSON.parse(selectionBytes.toString('utf8'));
           assert(selection.selection_qa?.startsWith('PASS') && selection.master_drive_id===manifest.identity_master.drive_id,
-            'Chart 4 selected low-res QA/source lock missing', errors);
+            'Chart 4/6 selected low-res QA/source lock missing', errors);
           const exact=selection.selected_frames?.[plan.exercise]?.find(f=>f.phase===plan.phase);
-          assert(Boolean(exact),'Chart 4 native phase is not a selected low-res frame',errors);
+          assert(Boolean(exact),'Chart 4/6 native phase is not a selected low-res frame',errors);
           assert(Boolean(exact) && plan.supplemental_candidate?.sha256===exact.sha256,
-            'Chart 4 native pose-only image must match exact selected low-res phase SHA',errors);
-        } catch(e) { errors.push('Cannot verify Chart 4 committed selected-pose lock: '+e.message); }
+            'Chart 4/6 native pose-only image must match exact selected low-res phase SHA',errors);
+        } catch(e) { errors.push('Cannot verify Chart 4/6 committed selected-pose lock: '+e.message); }
       }
     }
     assert(Array.isArray(expected) && expected.length >= 1 && expected.length <= 4
@@ -130,7 +133,7 @@ function main() {
       && new Set(expected).size === expected.length,
       'Candidate reference IDs must be distinct current Mark v1.6 approved assets', errors);
     assert(plan.reference_attached_as_images === true, 'Candidate requires actual approved image attachments', errors);
-    if ([3, 4].includes(chart)) {
+    if ([3, 4, 6].includes(chart)) {
       assert(Array.isArray(expected) && expected.includes(exercise?.pose_anchor_drive_id),
         `Chart ${chart} requires the real white exercise-specific Mark v1.6 anchor as image attachment`, errors);
     }

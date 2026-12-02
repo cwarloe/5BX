@@ -1,5 +1,26 @@
 # 5BX photographic production — agent working guide
 
+## Artifact definitions and stage isolation (owner clarification, December 1)
+
+**A pose card is not a storyboard. A storyboard is not generated art.** Do not send the end-to-end chart request, the master hub layout, the words "storyboard page", or web/UI instructions to an image generator. Treat each image request as a narrowly scoped manufacturing operation:
+
+1. **Full low-res pose card:** one exercise only, all chronological poses for that exercise, separately spaced on a white photographic background, at consistent camera and scale. No other exercises, website mockup, navigation, heading/banner, arrows, instruction captions, infographic, poster or simulated interface. Optional short phase IDs only. Each retry covers the whole exercise.
+2. **Selected low-res sequence:** compare full candidate cards, retain good panels, crop and mix winners, then render the 480p still-cut flipbook and verify sequence/form. A generated multi-exercise summary is neither a complete exercise card nor a selected sequence.
+3. **Native high-res source:** one distinct selected pose per separate generation, using the actual identity master, correct white exercise anchor and selected pose crop. No cards, text, UI or upscaled crops. Exact return slots reuse the same PNG bytes.
+4. **Storyboard:** a real HTML review page assembled in code from the verified original native PNG IDs/hashes and chronological phase map. Embed the exact-source combined flipbook; link every pose to the private full-size original. Update the existing master hub to show the chart. Only present the chart as ready after all native sources, sequence/form QA, flipbook and hosted navigation checks are complete. Internal preparation pages may exist earlier, clearly labeled incomplete; do not present them as owner-ready.
+
+### Optional whole-chart concept study (owner feedback, December 1)
+
+A whole-chart illustrated concept board can be useful as an **optional early diagnostic**, not a required production stage or substitute for the single-exercise cards. Two unexpected Chart 6 overview generations yielded promising high-knee posture, chest-slap flight and airborne toe-touch silhouettes. Charles liked the overall presentation and specifically noted the pike sit-up was not a true pike. Treat these observations as motion/communication ideas only: the actor/outfit was wrong, reverse-clasp and prone press mechanics were misread, and the second board was canceled/incomplete. The airborne jump also needs feet-together pike geometry rather than a straddle, and the push-up needs both hands off the floor for the chest slap. Do not use these pixels as approved Mark v1.6 inputs.
+
+Possible benefit (hypothesis, not a confirmed cause): concise descriptions of the six related exercise families and clear start/peak/return comparisons encourage recognizable poses. Apply those principles to individual full exercise cards with actual verified Mark master and correct white exercise anchor attached. Do not request another multi-exercise mockup as a production card, nor let an optional concept study delay the standard workflow. The built-in generator returned no reproducible exact prompt/seed for these attempts; the broad-context explanation is a working hypothesis. Record actual attachment evidence, exact prompts and results in future deliberate trials.
+
+Diagnostic examples retained privately: [A](https://drive.google.com/file/d/1vbOPJ9JIIDIcbkvDacJVfccR9LGVY9zm/view), [B — canceled/incomplete](https://drive.google.com/file/d/1vENsD2Uw9U6ahRz0dohwRVGdJYFitXQ_/view). Neither is a real interactive HTML storyboard, a selected full pose card, a native source, or ready for video.
+
+**Reference transport is a separate gate from file access.** Reading, displaying, downloading or hashing the approved master and anchor does not establish that the generation model received them. Every generation submission must include those actual images using a supported reference-attachment path. Record source IDs and how the tool accepted them; verify the first complete card against the originals. Reject wrong identity, clothing, form or output type. Do not infer successful attachment from a source file in the workspace, a screenshot, a URL, a text description or a generated result.
+
+**Manual preflight exception (owner approved for Chart 6 still development, December 1):** If the automated script cannot execute, document all substantive checks for each attempt, including current reviewed commit, exact source IDs/hashes, image inspection, complete ordered phase prompt, provider, attachment evidence and reviewer. Label the receipt MANUAL PASS only when every substantive check passes; do not claim a script PASS. This is not an exception to actual reference attachment, form QA, native-source lock, paid video approval or public release. Stop an individual attempt if its attachment cannot be established; use a supported path rather than repeatedly generating generic images.
+
 ## Purpose
 
 Create a consistent, believable, high-quality 5BX workout series and carry it through to playable finished video. The real photographic Mark character is our current direction; the historical cartoon pipeline remains available as background reference.

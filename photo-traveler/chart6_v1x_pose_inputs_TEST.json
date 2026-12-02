@@ -1,0 +1,204 @@
+{
+  "project": "5BX Chart 6 photographic artwork",
+  "version": "v1.x TEST",
+  "status": "PREPARATION ONLY — no new card generation completed",
+  "booklet_source": "data/5bx-charts.json; sprites/docs/CHARTS-2-6.md",
+  "reviewed_base": "8498ac2c410d7255aa2c22608770b2177acfd4d5",
+  "identity_master": {
+    "name": "Mark v1.6 full-body front master",
+    "version": "Mark v1.6",
+    "drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+    "github_path": "photo-traveler/reference/mark-v1.6/01_front_a_pose.png",
+    "sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe"
+  },
+  "identity_current_assets": {
+    "01_front_a_pose.png": {
+      "drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+      "github_path": "photo-traveler/reference/mark-v1.6/01_front_a_pose.png",
+      "sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe"
+    },
+    "02_three_quarter_45deg.png": {
+      "drive_id": "1dUkIzM0pKUDhCv0B3PoQuZZKZ77dL0K3",
+      "github_path": "photo-traveler/reference/mark-v1.6/02_three_quarter_45deg.png",
+      "sha256": "813ce5d9ee2820a176802e975dafb866be6fe083efa54f398089b9365cd7911e"
+    },
+    "03_right_side_90deg.png": {
+      "drive_id": "1zxubVFtw9UhWfUKVJn8e3Gkt3SlCG5mz",
+      "github_path": "photo-traveler/reference/mark-v1.6/03_right_side_90deg.png",
+      "sha256": "41b530a45d86f99688d07240acc551d1c90cc89874ae1adf8f93486f5bc9c916"
+    },
+    "06_partial_situp_start.png": {
+      "drive_id": "13Broo4HlT5DpWFxy6ryamlUxkc_KXGWH",
+      "github_path": "photo-traveler/reference/mark-v1.6/06_partial_situp_start.png",
+      "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa"
+    },
+    "07_prone_back_extension_start.png": {
+      "drive_id": "109IDtjt8fcqfAesEUsDB-F5PjXYlZklI",
+      "github_path": "photo-traveler/reference/mark-v1.6/07_prone_back_extension_start.png",
+      "sha256": "215405ea3084cbc6f6a6aa8210f740e6054b0e16487d6a1d846fafcbf070f7c1"
+    },
+    "08_scissor_step_start.png": {
+      "drive_id": "1AbdDap28dVSteASgP7EtFxWGB7Vrl9O9",
+      "github_path": "photo-traveler/reference/mark-v1.6/08_scissor_step_start.png",
+      "sha256": "c36656337cf59223849bfe3ffc9842cbd98092c155935da606a5c5911481a0c3"
+    },
+    "09_modified_knee_pushup_start.png": {
+      "drive_id": "1WOuYB3U-_P1k_ckCo3Sa3wWWK4LPURof",
+      "github_path": "photo-traveler/reference/mark-v1.6/09_modified_knee_pushup_start.png",
+      "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93"
+    },
+    "04_EX01_T01.png": {
+      "drive_id": "1vCfxIchV8FnInTRmzrcezrzpoujOHC3d",
+      "sha256": "aa365b675ee2f15a709f996b296fcaa4431c673fb64e2da481ded2993264b41b",
+      "source": "Chart 4 current native TEST anchor; pose geometry guidance only unless exact reuse permitted"
+    },
+    "04_EX02_S01.png": {
+      "drive_id": "1TyfDyXE3ickjNl5KzMCBAuq29PJ3vsT0",
+      "sha256": "541dde61e875a19f607c61d69c6e4a8c63c8b6fef6dc6126483dbe5ca77785f4",
+      "source": "Chart 4 current native TEST anchor; pose geometry guidance only unless exact reuse permitted"
+    },
+    "04_EX03_B01.png": {
+      "drive_id": "1GcjQnh6bxrbZJW9stKCbbeVQ2RmuFt28",
+      "sha256": "e593bea2b9e9a74d87ed2b24138b94f93c9461d5ccdddef90012160cf689e81a",
+      "source": "Chart 4 current native TEST anchor; pose geometry guidance only unless exact reuse permitted"
+    },
+    "04_EX04_P01.png": {
+      "drive_id": "1KZyibDxve9-ZXr8si8VAKxWbW1O80vxh",
+      "sha256": "80b2c3227aa973707d2579919a8d152f29c8767fd37b0d844077df7e47ea7c74",
+      "source": "Chart 4 current native TEST anchor; pose geometry guidance only unless exact reuse permitted"
+    },
+    "04_EX05_R01.png": {
+      "drive_id": "1TvDpp6pL_DfNNzA5FgEDSY0BufCe_att",
+      "sha256": "09c1502963669e78c0a8c0b5de7a7bfebd71ab33e5c312864903a1907eb86f4c",
+      "source": "Chart 4 current native TEST anchor; pose geometry guidance only unless exact reuse permitted"
+    },
+    "04_EX06_J01.png": {
+      "drive_id": "1soeW4IaW-fL3dnw2-uH9ZdwhKd72Hcr5",
+      "sha256": "3fb2d6fafc538198a340d5bc1045d2e81641a4279822f88aac7b6b5cda0d9c82",
+      "source": "Chart 4 current native TEST anchor; pose geometry guidance only unless exact reuse permitted"
+    }
+  },
+  "gate": {
+    "low_res_cards_allowed": true,
+    "native_high_res_stills_allowed": false,
+    "paid_video_generation_allowed": false,
+    "owner_video_approval": false
+  },
+  "exercises": {
+    "01_reverse_clasp_circle": {
+      "name": "Reverse-clasp circle toe touch",
+      "pose_anchor_drive_id": "1vCfxIchV8FnInTRmzrcezrzpoujOHC3d",
+      "card_slots": [
+        "T01_CLASP_OVERHEAD",
+        "T02_OUTSIDE_LEFT",
+        "T03_CENTER",
+        "T04_CENTER_PRESS",
+        "T05_OUTSIDE_RIGHT",
+        "T06_BACK_CIRCLE",
+        "T07_EXACT_RETURN"
+      ],
+      "notes": "Hands reverse-clasped together continuously, elbows straight but natural; knees gently unlocked; reach left, center, small press, right, rise into modest back circle. Fixed three-quarter front camera."
+    },
+    "02_pike_situp": {
+      "name": "Pike/V sit-up",
+      "pose_anchor_drive_id": "1TyfDyXE3ickjNl5KzMCBAuq29PJ3vsT0",
+      "card_slots": [
+        "S01_SUPINE_OVERHEAD",
+        "S02_SIMULTANEOUS_RISE",
+        "S03_V_TOE_TOUCH",
+        "S04_CONTROLLED_LOWER",
+        "S05_EXACT_RETURN"
+      ],
+      "notes": "Arms and both legs rise simultaneously, together; knees straight, balance on pelvis at V, fingers touch toes without lengthening arms. Fixed near-side camera; no unsupported extreme neck curl."
+    },
+    "03_back_extension_press": {
+      "name": "Back extension with press",
+      "pose_anchor_drive_id": "1GcjQnh6bxrbZJW9stKCbbeVQ2RmuFt28",
+      "card_slots": [
+        "B01_PRONE_ARMS_OVERHEAD",
+        "B02_LIFT",
+        "B03_PEAK_LIFT",
+        "B04_SMALL_PRESS",
+        "B05_EXACT_RETURN"
+      ],
+      "notes": "Prone, arms overhead rather than T; pelvis grounded, chest and both thighs clear floor, straight limbs, modest controlled additional press/back lift, no exaggerated arch or neck extension."
+    },
+    "04_chest_slap_pushup": {
+      "name": "Chest-slap push-up",
+      "pose_anchor_drive_id": "1KZyibDxve9-ZXr8si8VAKxWbW1O80vxh",
+      "card_slots": [
+        "P01_LOW_CHEST",
+        "P02_MID_RISE",
+        "P03_TOP_TOE_PLANK",
+        "P04_AIRBORNE_CHEST_SLAP",
+        "P05_PALMS_RECONTACT",
+        "P06_EXACT_RETURN"
+      ],
+      "notes": "Hands under shoulders rather than wide; toes support throughout, rigid trunk, both palms leave ground and touch own chest briefly, both hands recontact before lowering. Advanced exercise, not a beginner instruction."
+    },
+    "05_high_knee_run": {
+      "name": "Waist-high stationary run",
+      "pose_anchor_drive_id": "1TvDpp6pL_DfNNzA5FgEDSY0BufCe_att",
+      "card_slots": [
+        "R01_GROUNDED",
+        "R02_NEAR_HIGH",
+        "R03_TRANSFER",
+        "R04_FAR_HIGH",
+        "R05_EXACT_RETURN",
+        "EXIT_TO_JACK",
+        "REENTER_FROM_JACK"
+      ],
+      "notes": "Reuse exact verified Chart 4 R01–R04 and R01 return (same booklet movement). New transitions from running into feet-together deep crouch and back to running, not the Chart 4 split stance."
+    },
+    "06_jack_jumps": {
+      "name": "Airborne pike toe-touch jack jumps",
+      "pose_anchor_drive_id": "1soeW4IaW-fL3dnw2-uH9ZdwhKd72Hcr5",
+      "card_slots": [
+        "J01_FEET_TOGETHER_CROUCH",
+        "J02_TAKEOFF",
+        "J03_AIRBORNE_PIKE_TOE_TOUCH",
+        "J04_DESCENT",
+        "J05_SOFT_LANDING",
+        "J06_EXACT_RETURN"
+      ],
+      "notes": "Chart 6 jack jump is not a jumping jack: feet together, deep crouch fingertips near floor, jump, both straight legs forward together at waist level, fingers reach toes in midair, descend and land softly into starting crouch. No impossible hangtime, split legs, or forced range. Three-quarter side camera; whole body in frame. Advanced movement; review form before any motion."
+    }
+  },
+  "verified_reuse": {
+    "exercise": "05_high_knee_run",
+    "source_manifest": "chart4_native_highres_current_TEST.json",
+    "slots": [
+      {
+        "phase": "R01_GROUNDED",
+        "name": "04_EX05_R01.png",
+        "sha256": "09c1502963669e78c0a8c0b5de7a7bfebd71ab33e5c312864903a1907eb86f4c",
+        "drive_id": "1TvDpp6pL_DfNNzA5FgEDSY0BufCe_att"
+      },
+      {
+        "phase": "R02_NEAR_HIGH",
+        "name": "04_EX05_R02.png",
+        "sha256": "847fcd56ca14a20edfa7cbcf349aa8d02bbc6520483dca0884fc3a16640b1218",
+        "drive_id": "1UVWGI40E3NoduR_25ejJnvg8WwH4nr3s"
+      },
+      {
+        "phase": "R03_TRANSFER",
+        "name": "04_EX05_R03.png",
+        "sha256": "bde94a1ddaa90438ded3977b1f7c1d41669a014efa3d5f75231ff700b2147c0c",
+        "drive_id": "1nzs0cLkmknkbAKYBQGMWxHejZMkaH2Gn"
+      },
+      {
+        "phase": "R04_FAR_HIGH",
+        "name": "04_EX05_R04.png",
+        "sha256": "c61169d5379e6acd65d464ec502f0cb899ed10f26ee9342cd124b546803605e1",
+        "drive_id": "1Uv99BnnFSC-1kWZjFquA8k1rSnhGpIBg"
+      },
+      {
+        "phase": "R05_EXACT_RETURN",
+        "name": "04_EX05_R01.png",
+        "sha256": "09c1502963669e78c0a8c0b5de7a7bfebd71ab33e5c312864903a1907eb86f4c",
+        "drive_id": "1TvDpp6pL_DfNNzA5FgEDSY0BufCe_att"
+      }
+    ],
+    "status": "Exact existing PNG bytes SHA-verified and inspected; new exit/reentry not staged."
+  }
+}

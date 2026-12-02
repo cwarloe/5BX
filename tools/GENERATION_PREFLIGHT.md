@@ -1,6 +1,6 @@
 # Paid image/video generation preflight
 
-**No PASS receipt, no paid generation.** This check is required for Flow, Grok, and any image/video model using a photographic Mark asset. It does not generate media or upload anything.
+**No PASS receipt, no paid generation.** For Chart 6 still development only, the owner has authorized a documented manual preflight when the script cannot execute. Every substantive check remains mandatory, including evidence of actual reference-image attachment. Label this MANUAL PASS rather than a script PASS; no exception to video/publication gates. See AGENTS.md. This check is required for Flow, Grok, and any image/video model using a photographic Mark asset. It does not generate media or upload anything.
 
 ## Chart 4 Mark v1.6 artwork (Chart 4 TEST)
 
