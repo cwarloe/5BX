@@ -1,0 +1,9 @@
+/* Shared native-source review grid. Uniform orientation per exercise, no video thumbnails. */
+.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.review-grid figure{min-width:0}
+.review-grid figure>a{display:block;background:white}
+.review-grid figure img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;background:white}
+.review-grid[data-orientation="portrait"] figure img{aspect-ratio:3/4}
+.review-grid[data-orientation="landscape"] figure img{aspect-ratio:4/3}
+.review-grid figure img[hidden]{display:none}
+@media(max-width:620px){.review-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.review-grid .pose-actions{padding:0 7px 8px}.review-grid figcaption{padding:8px}}
