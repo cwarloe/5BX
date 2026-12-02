@@ -1,61 +1,76 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>5BX · Alternate B Master Review</title><style>
 *{box-sizing:border-box}body{margin:0;background:#f2f5f8;color:#152c46;font:16px/1.5 system-ui,sans-serif}header{padding:28px max(18px,calc((100% - 1180px)/2));background:#132d4e;color:white}header a{color:white}h1{font-size:clamp(1.6rem,4vw,2.6rem);margin:8px 0}header p{max-width:850px;margin:0}main{max-width:1280px;margin:auto;padding:18px}nav{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}button{font:inherit;cursor:pointer}nav button{padding:12px 6px;background:white;color:#193752;border:2px solid #d4dfe9;border-radius:8px;font-weight:700}nav button[aria-selected=true]{background:#dbe9f8;border-color:#2867a0}nav small{display:block;font-size:.7rem;font-weight:500}section{background:white;border:1px solid #d4dfe9;border-radius:10px;margin-top:16px;padding:16px}.actions{display:flex;gap:14px;flex-wrap:wrap}.notice{padding:12px;background:#fff5de;border-left:4px solid #ad791d}a{color:#1c5796}iframe{display:block;width:100%;height:85vh;min-height:540px;border:1px solid #d4dfe9;border-radius:8px;background:white}h2{margin:0 0 8px}h3{margin:12px 0 6px}.status{font-weight:650;font-size:.85rem;color:#4a6176}.muted{color:#526575}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:10px}.slot{border:1px solid #e0e6ed;padding:12px;border-radius:8px}.slot strong{display:block}textarea{width:100%;min-height:100px;font:inherit;padding:8px}button.copy{background:#1d558c;color:#fff;border:0;padding:9px 14px;border-radius:8px}@media(max-width:650px){nav{grid-template-columns:repeat(3,1fr)}main{padding:10px}}
-</style></head><body><header><a href="master-storyboard.html">Original production master</a><h1>5BX · Alternate B Master Storyboard</h1><p>Six charts · separate card-first methodology experiment · v1.x TEST. No replacement of the original production stream.</p></header><main><nav id="nav" aria-label="Alternate chart selector"></nav><section id="inventory"><h2>All six chart storyboards</h2><p class="muted">Four chart pages are confirmed in the repository. Select a chart to view its storyboard below, or open it directly if embedded previews are blocked.</p><div class="grid"><div class="slot"><strong>Chart 1 · Alternate B</strong><span id="availability-1">32 embedded previews</span><p><a href="chart1-alternate-b.html" data-chart="1" class="select-chart">View storyboard</a> · <a href="chart1-alternate-b.html" target="_blank" rel="noopener">Open separately</a></p></div><div class="slot"><strong>Chart 2 · Alternate B</strong><span id="availability-2">Capture not yet committed at last check</span><p><a href="chart2-alternate-b.html" data-chart="2" class="select-chart">Check for new capture</a></p></div><div class="slot"><strong>Chart 3 · Alternate B</strong><span id="availability-3">39 embedded previews</span><p><a href="chart3-alternate-b.html" data-chart="3" class="select-chart">View storyboard</a> · <a href="chart3-alternate-b.html" target="_blank" rel="noopener">Open separately</a></p></div><div class="slot"><strong>Chart 4 · Alternate B</strong><span id="availability-4">9 embedded previews</span><p><a href="chart4-alternate-b.html" data-chart="4" class="select-chart">View storyboard</a> · <a href="chart4-alternate-b.html" target="_blank" rel="noopener">Open separately</a></p></div><div class="slot"><strong>Chart 5 · Alternate B</strong><span id="availability-5">Capture not yet committed at last check</span><p><a href="chart5-alternate-b.html" data-chart="5" class="select-chart">Check for new capture</a></p></div><div class="slot"><strong>Chart 6 · Alternate B</strong><span id="availability-6">16 embedded previews</span><p><a href="chart6-alternate-b.html" data-chart="6" class="select-chart">View storyboard</a> · <a href="chart6-alternate-b.html" target="_blank" rel="noopener">Open separately</a></p></div></div></section><section><h2 id="title"></h2><div id="status" class="status" role="status">Checking published chart page…</div><p id="summary"></p><div id="actions" class="actions"></div></section><section id="view" aria-label="Alternate chart storyboard"></section><section><h3>Experiment review criteria</h3><div class="grid"><div class="slot"><strong>Movement & anatomy</strong>Correct phases, natural joints, appropriate range, true limb alternation.</div><div class="slot"><strong>Character continuity</strong>Follow the chart-specific alternate actor policy. Check internal consistency, not an automatic production-identity match.</div><div class="slot"><strong>Production efficiency</strong>Track generation attempts, usable-pose yield and effort through native-still and flipbook handoff.</div></div><p class="muted">Private pose files stay in Google Drive. Card crops are references only; never label them native stills. No final video publication or paid motion authorization is implied.</p></section><section><h3>Review notes</h3><textarea id="notes" placeholder="Notes for this alternate chart"></textarea><button class="copy" id="copy">Copy chart feedback</button> <span id="feedback" role="status"></span></section></main><script>
-const charts={
-1:{names:['Toe touch','Partial sit-up','Alternate leg raise','Knee push-up','Four-inch stationary run','Scissor jumps']},
-2:{names:['Toe touch and center press','Full sit-up, arms at sides','Back extension, palms under thighs','Standard push-up','Four-inch stationary run','Astride jumps']},
-3:{names:['Three-point toe touch','Full sit-up, hands behind head','Back extension, hands behind back','Chin-forehead push-up','Four-inch stationary run','Half knee bends'],captured:'Master board + six individual cards captured · 32 pose slots, 19 distinct crops, 7 missing phases; native stills pending'},
-4:{names:['Circle toe touch','Toe-reaching sit-up','Back extension, arms sideways','Wide-hand push-up','Waist-high stationary run','Semi-squat jumps'],notes:'Alternate methodology documented in separate branch: independent actor, not Mark v1.6.',doc:'https://github.com/cwarloe/5BX/blob/experiments/chart4-alternate/photo-traveler/CHART4_ALTERNATE_STREAM.md'},
-5:{names:['Hands-clasped circle toe touch','Twisting sit-up','Back extension, arms overhead','Clap push-up','Waist-high stationary run','Semi-spread eagle jumps']},
-6:{names:['Reverse-clasp circle toe touch','Pike sit-up','Back extension with press','Chest-slap push-up','Waist-high stationary run','Jack jumps']}
-};
-const confirmed=new Set([1,3,4,6]);
+#story-panel{padding:12px}#view{margin-top:12px;min-height:140px}#actions{margin-top:16px;font-size:.85rem}#status:empty{display:none}</style></head><body><header><a href="master-storyboard.html">Original production master</a><h1>5BX · Alternate B Master Storyboard</h1><p>Six charts · separate card-first methodology experiment · v1.x TEST. No replacement of the original production stream.</p></header><main><nav id="nav" aria-label="Alternate chart selector"></nav><section id="story-panel"><h2 id="title"></h2><div id="status" class="status" role="status">Loading storyboard…</div><div id="view" aria-label="Selected chart photographs and storyboard"></div><div id="actions" class="actions"></div></section><section><h3>Experiment review criteria</h3><div class="grid"><div class="slot"><strong>Movement & anatomy</strong>Correct phases, natural joints, appropriate range, true limb alternation.</div><div class="slot"><strong>Character continuity</strong>Follow the chart-specific alternate actor policy. Check internal consistency, not an automatic production-identity match.</div><div class="slot"><strong>Production efficiency</strong>Track generation attempts, usable-pose yield and effort through native-still and flipbook handoff.</div></div><p class="muted">Private pose files stay in Google Drive. Card crops are references only; never label them native stills. No final video publication or paid motion authorization is implied.</p></section><section><h3>Review notes</h3><textarea id="notes" placeholder="Notes for this alternate chart"></textarea><button class="copy" id="copy">Copy chart feedback</button> <span id="feedback" role="status"></span></section></main><script>
 const el=id=>document.getElementById(id);
+const confirmed=new Set([1,3,4,6]);
 let current=1,revision=0;
 const routeFor=n=>'chart'+n+'-alternate-b.html';
-const freshRoute=n=>routeFor(n)+'?review='+encodeURIComponent(location.search||'alt-b-612');
+const freshRoute=n=>routeFor(n)+'?review='+encodeURIComponent(location.search||'alt-b-inline-1');
+const shadow=el('view').attachShadow({mode:'open'});
+const pending=(message)=>{shadow.replaceChildren();const p=document.createElement('p');p.textContent=message;shadow.append(p);};
 function setAvailable(n){
  confirmed.add(n);
- const entry=el('availability-'+n);
- if(entry&&!entry.textContent.includes('embedded previews'))entry.textContent='Storyboard available';
- const button=el('nav').querySelector('[data-n="'+n+'"] small');
- if(button)button.textContent='Available';
+ const b=el('nav').querySelector('[data-n="'+n+'"] small');
+ if(b)b.textContent='Available';
 }
-function mount(n){
- const route=freshRoute(n);
- const frame=document.createElement('iframe');
- frame.title='Chart '+n+' Alternate B storyboard';
- frame.src=route;
- frame.loading='eager';
- el('view').replaceChildren(frame);
- el('status').textContent='Chart storyboard loaded into review panel. Private media may require Google sign-in.';
- el('actions').innerHTML='<a href="'+route+'" target="_blank" rel="noopener">Open standalone storyboard</a> · <a href="master-storyboard.html#chart-'+n+'">Compare original production chart</a>';
-}
-function show(n){
- if(!charts[n])return;
- current=n;
- const ticket=++revision;
+async function show(n){
+ if(!Number.isInteger(n)||n<1||n>6)return;
+ current=n;const ticket=++revision;
  history.replaceState(null,'','#chart-'+n);
  for(const b of el('nav').children)b.setAttribute('aria-selected',String(Number(b.dataset.n)===n));
  el('title').textContent='Chart '+n+' · Alternate B';
- el('summary').textContent=charts[n].captured||charts[n].notes||'Independent experimental storyboard and pose QA.';
+ el('status').textContent='Loading photographs and storyboard…';
+ el('actions').replaceChildren();
+ pending('Loading the selected chart.');
  try{el('notes').value=localStorage.getItem('5bx.altB.notes.'+n)||''}catch{}
- if(confirmed.has(n)){mount(n);return;}
- el('status').textContent='Checking for new capture…';
- el('actions').innerHTML='<a href="'+freshRoute(n)+'" target="_blank" rel="noopener">Check standalone page</a>';
- el('view').textContent='No committed alternate storyboard at last check.';
- fetch(freshRoute(n),{cache:'no-store'}).then(async r=>{
- if(!r.ok||!/Alternate B/i.test(await r.text()))throw Error('Not found');
- setAvailable(n);if(ticket===revision)mount(n);
- }).catch(()=>{if(ticket===revision)el('status').textContent='Awaiting chart capture or deployment';});
+ try{
+  const response=await fetch(freshRoute(n),{cache:'no-store'});
+  if(!response.ok)throw Error('Page not available');
+  const doc=new DOMParser().parseFromString(await response.text(),'text/html');
+  const main=doc.querySelector('main');
+  if(!main||!/Alternate B/i.test(doc.title))throw Error('Unexpected chart page');
+  if(ticket!==revision)return;
+  setAvailable(n);
+  const styles=document.createElement('style');
+  styles.textContent=Array.from(doc.querySelectorAll('head style')).map(s=>s.textContent).join('\n')+'\n:host{display:block;color:#152c46;font:16px/1.5 system-ui,sans-serif}main{max-width:none!important;padding:0!important;margin:0!important}main>section:first-child{margin-top:0}iframe,img{max-width:100%}';
+  const body=document.importNode(main,true);
+  // Only the chart's content, not a second header, portal or nested storyboard window.
+  body.querySelectorAll('script').forEach(s=>s.remove());
+  // Chart 3 thumbnails may fail in authenticated contexts; use the same
+  // Drive preview frames as the other charts while retaining original links.
+  body.querySelectorAll('img[src*="drive.google.com/thumbnail"]').forEach(img=>{
+   const id=new URL(img.src).searchParams.get('id');
+   if(!id||!/^[A-Za-z0-9_-]+$/.test(id))return;
+   const frame=document.createElement('iframe');
+   frame.src='https://drive.google.com/file/d/'+id+'/preview';
+   frame.title=img.alt||'Private exercise image';
+   frame.loading='lazy';
+   frame.style.cssText='display:block;width:100%;height:clamp(240px,42vw,480px);border:0;background:white';
+   const parent=img.parentElement;
+   if(parent&&parent.tagName==='A'){parent.replaceWith(frame);}else{img.replaceWith(frame);}
+  });
+  // Section jump links work within the master without changing chart selection.
+  body.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+   const id=a.getAttribute('href').slice(1);
+   const target=shadow.getElementById(id);
+   if(target){e.preventDefault();target.scrollIntoView({block:'start'});}
+  }));
+  shadow.replaceChildren(styles,body);
+  el('status').textContent='';
+  const a=document.createElement('a');a.href=routeFor(n);a.target='_blank';a.rel='noopener';a.textContent='Open standalone chart (optional)';
+  el('actions').append(a);
+ }catch(error){
+  if(ticket!==revision)return;
+  el('status').textContent=confirmed.has(n)?'Unable to load the chart from the published site.':'Awaiting alternate storyboard capture or deployment.';
+  pending(confirmed.has(n)?'The chart exists in the repository. Refresh to retry the published page.':'No alternate storyboard has been published for this chart yet.');
+  const a=document.createElement('a');a.href=freshRoute(n);a.target='_blank';a.rel='noopener';a.textContent='Check published chart directly';el('actions').append(a);
+ }
 }
 for(let n=1;n<=6;n++){
- const b=document.createElement('button');b.dataset.n=n;
- b.innerHTML='Chart '+n+'<small>'+(confirmed.has(n)?'Available':'Pending capture')+'</small>';
+ const b=document.createElement('button');b.dataset.n=n;b.innerHTML='Chart '+n+'<small>'+(confirmed.has(n)?'Available':'Pending capture')+'</small>';
  b.onclick=()=>show(n);el('nav').append(b);
 }
-for(const a of document.querySelectorAll('.select-chart'))a.onclick=e=>{e.preventDefault();show(Number(a.dataset.chart));el('view').scrollIntoView({block:'start'});};
 el('notes').oninput=()=>{try{localStorage.setItem('5bx.altB.notes.'+current,el('notes').value)}catch{}};
 el('copy').onclick=async()=>{try{await navigator.clipboard.writeText('Chart '+current+' Alternate B: '+el('notes').value);el('feedback').textContent='Copied.'}catch{el('notes').select();el('feedback').textContent='Select and copy manually.'}};
 show(Number(location.hash.match(/^#chart-([1-6])$/)?.[1]||1));
