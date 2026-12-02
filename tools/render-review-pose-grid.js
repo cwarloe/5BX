@@ -1,0 +1,8 @@
+'use strict';
+function renderPoseGrid(e){
+ const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ if(!["portrait","landscape"].includes(e.orientation)||!["native","low-res"].includes(e.stage))throw Error("Invalid exercise display settings");
+ return `<div class="grid review-grid" data-orientation="${e.orientation}" data-stage="${e.stage}">`+e.slots.map(s=>{if(!/^[A-Za-z0-9_-]+$/.test(s.drive_id)||!/^[a-f0-9]{64}$/.test(s.sha256))throw Error("Invalid source identity");const id=s.drive_id,label=esc(`Slot ${s.index} · ${s.phase}`),status=esc(s.repeat_of?`Exact repeat of slot ${s.repeat_of}`:e.stage==="native"?"Native TEST":"LOW-RES selection");const url=`https://drive.google.com/file/d/${id}/view`;return `<figure data-source-id="${id}" data-source-sha256="${s.sha256}"><a href="${url}" target="_blank" rel="noopener"><img loading="lazy" src="https://drive.google.com/thumbnail?id=${id}&amp;sz=w2000" alt="${label}" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden>Open ${label} in Drive (sign-in may be required)</span></a><figcaption>${label} · ${status}</figcaption><div class="pose-actions"><button type="button" data-pose="${id}" data-label="${label} · ${status}">Inspect original</button><a href="${url}" target="_blank" rel="noopener">Open original PNG</a></div></figure>`}).join("")+"</div>";
+}
+module.exports={renderPoseGrid};
+if(require.main===module){const fs=require('node:fs');const manifest=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));for(const e of manifest.exercises)console.log(renderPoseGrid(e))}
