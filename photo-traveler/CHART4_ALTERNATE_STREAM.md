@@ -18,3 +18,7 @@ This branch-only exception supersedes the Mark v1.6 identity/master-attachment r
 ## Status
 
 Owner clarification supersedes earlier alternate-stream identity rejections based solely on Mark mismatch. Reassess such candidates for internal consistency and movement quality; other defects remain valid. The alternate storyboard is a separate experiment, not an approved production replacement.
+
+## Prompt isolation — owner direction, December 2, 2026
+
+Keep production context outside the individual image-generation request. The generator needs only the desired photograph: actor reference, exact physical pose, camera, clothing, framing and white studio. Do not mention the storyboard, chart number, 5BX, alternate stream, exercise-card layout, sequence, comparison or production workflow in a single-pose request. Where possible attach an isolated pose crop rather than a whole labeled card. Keep pose IDs, sequence, QA and storyboard assembly in the external traveler, not the image prompt. Maintain a separate prompt family for boards. See [saved prompt patterns](CHART4_ALTERNATE_PROMPTS.md).
