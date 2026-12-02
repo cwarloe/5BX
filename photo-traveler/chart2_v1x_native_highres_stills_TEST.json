@@ -10,23 +10,24 @@
     "drive_id": "1kC2XkY9mYn0d0CW5t9iZU6Uzu-if48pe",
     "private_url": "https://drive.google.com/file/d/1kC2XkY9mYn0d0CW5t9iZU6Uzu-if48pe/view",
     "title": "00_CHART2_CURRENT_SINGLE_PANE_NATIVE_HIGHRES_TEST.html",
-    "native_slots_visible": 26,
-    "distinct_native_originals": 17,
+    "native_slots_visible": 31,
+    "distinct_native_originals": 20,
     "includes": [
-      "combined silent native still-cut",
-      "five chapter jump buttons",
-      "26 ordered native-source pose previews; EX01 uses six full-size originals in uniform portrait panels",
-      "per-exercise form QA",
-      "collapsed low-res history"
+      "six-track combined silent native still-cut",
+      "six chapter jump buttons",
+      "31 ordered large native-derived previews with full-size original links",
+      "form/transition notes",
+      "motion gate HOLD"
     ],
     "status": "CURRENT_OWNER_PRIVATE_HIGHRES_STILL_TEST_NOT_MOTION_VIDEO",
-    "sha256": "c67f8e6e8843b7cb530978f33f3675abd053b358f01276b0a8d7d6331293a5a0"
+    "sha256": "8a9767b410b5bd35bf865087c11600e6d4cda25d17bce404555744c62e1c98b4",
+    "remote_sha256_readback": "PASS"
   },
   "identity_master": {
     "drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
     "sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe"
   },
-  "state": "17 distinct native stills / 26 slots. EX01 owner-selected straight overhead and 10–15 degree target back reach; G first fold and F deeper pulse unchanged. EX04 deeper low pose retained. Still TEST; independent form QA and motion authorization remain open.",
+  "state": "17 distinct Chart 2 native originals preserved; shared Chart 1 run adds 3 originals and 5 slots for six tracks / 31 ordered slots. Scale-normalized still-cut flipbooks and private one-pane receipt complete. Internal screening only; independent QA, run/jump transition, owner pre-video review and separate motion authorization remain open.",
   "selected_native_stills": {
     "EX01_T01_START_OVERHEAD": {
       "name": "EX01_T01_START_OVERHEAD",
@@ -441,64 +442,96 @@
     "c2_01_toe_press": {
       "drive_id": "13Wk4Ty566sfs72wn96YYHiP_OTudPSq7",
       "private_url": "https://drive.google.com/file/d/13Wk4Ty566sfs72wn96YYHiP_OTudPSq7/view",
-      "sha256": "2761b45635d60a253b4801add4ec4e25fae9ae3521d9a69aa60b2e08772f9446",
+      "sha256": "5a5c0bf25d880295503714f73619acb296021ee6b0b97e2816d8be59cca0c5f8",
       "codec": "H264",
       "resolution": "854x480",
       "audio": "none",
       "full_decode": "PASS",
-      "type": "STILL_HARD_CUT_DIAGNOSTIC_NOT_GENERATED_MOTION"
+      "type": "SCALE_NORMALIZED_NATIVE_STILL_CUT_TEST_NOT_GENERATED_MOTION",
+      "fps": 24,
+      "duration_seconds": 3.75,
+      "remote_sha256_readback": "PASS"
     },
     "c2_02_full_situp": {
       "drive_id": "1ELIFGSPIOw075gE6pd8icyvKZ4W4mwAK",
       "private_url": "https://drive.google.com/file/d/1ELIFGSPIOw075gE6pd8icyvKZ4W4mwAK/view",
-      "sha256": "b62c647b4a952f3c18213a7d4199e9e0b444a4cadea1aec33d2d3038c4b108f0",
+      "sha256": "3a1153dce3a613797650fb979c0c14a95048bbfd57cdc0083a2a527975296aea",
       "codec": "H264",
       "resolution": "854x480",
       "audio": "none",
       "full_decode": "PASS",
-      "type": "STILL_HARD_CUT_DIAGNOSTIC_NOT_GENERATED_MOTION"
+      "type": "SCALE_NORMALIZED_NATIVE_STILL_CUT_TEST_NOT_GENERATED_MOTION",
+      "fps": 24,
+      "duration_seconds": 3.125,
+      "remote_sha256_readback": "PASS"
     },
     "c2_03_both_leg_extension": {
       "drive_id": "1h5-SEY4mBxyL47nebRtdZr3hPAsP17iC",
       "private_url": "https://drive.google.com/file/d/1h5-SEY4mBxyL47nebRtdZr3hPAsP17iC/view",
-      "sha256": "66bd07cc237f20ab9366376896fee3e4625bbdb6e1fb8a1438354a098b7637e3",
+      "sha256": "87e54d35fbdbc5e9e6b6b9567e11cf3b3a61b087a6d047e364ae17e86366e2df",
       "codec": "H264",
       "resolution": "854x480",
       "audio": "none",
       "full_decode": "PASS",
-      "type": "STILL_HARD_CUT_DIAGNOSTIC_NOT_GENERATED_MOTION"
+      "type": "SCALE_NORMALIZED_NATIVE_STILL_CUT_TEST_NOT_GENERATED_MOTION",
+      "fps": 24,
+      "duration_seconds": 3.125,
+      "remote_sha256_readback": "PASS"
     },
     "c2_04_standard_pushup": {
       "drive_id": "1DxOZbCjxMWHL6VJYOmk3zh6T1ccEP3Zs",
       "private_url": "https://drive.google.com/file/d/1DxOZbCjxMWHL6VJYOmk3zh6T1ccEP3Zs/view",
-      "sha256": "aee1cc451f4ad02f59a5ff491c2ef97252dfe79f0383200bb0fb59a14e4958f2",
+      "sha256": "1060ab361edde14b9b8bda6b8e8986875fbc9c3f12a85113eb1b14fa5decdf42",
       "codec": "H264",
       "resolution": "854x480",
       "audio": "none",
       "full_decode": "PASS",
-      "type": "STILL_HARD_CUT_DIAGNOSTIC_NOT_GENERATED_MOTION"
+      "type": "SCALE_NORMALIZED_NATIVE_STILL_CUT_TEST_NOT_GENERATED_MOTION",
+      "fps": 24,
+      "duration_seconds": 3.125,
+      "remote_sha256_readback": "PASS"
     },
     "c2_05B_astride_jumps": {
       "drive_id": "140sIOMF7m4WZTXSDFDWT6QSMmnB59jrj",
       "private_url": "https://drive.google.com/file/d/140sIOMF7m4WZTXSDFDWT6QSMmnB59jrj/view",
-      "sha256": "9fd5fdcbe37133878cb1a320cc59d20450444d01a2046c929da736eabba34ce1",
+      "sha256": "1062212e8cb1eb344c9e348259637c291dde863e4eaba933789b931d92b5b722",
       "codec": "H264",
       "resolution": "854x480",
       "audio": "none",
       "full_decode": "PASS",
-      "type": "STILL_HARD_CUT_DIAGNOSTIC_NOT_GENERATED_MOTION"
+      "type": "SCALE_NORMALIZED_NATIVE_STILL_CUT_TEST_NOT_GENERATED_MOTION",
+      "fps": 24,
+      "duration_seconds": 3.125,
+      "remote_sha256_readback": "PASS"
+    },
+    "c2_05A_shared_run": {
+      "drive_id": "1lbTd7VlYdYrURJjZlmNjRKEx622kfzyo",
+      "private_url": "https://drive.google.com/file/d/1lbTd7VlYdYrURJjZlmNjRKEx622kfzyo/view",
+      "sha256": "db5827a8ac376648b9980872eb5bb5ca754a7e99856a9f9413cd2a6482d04e02",
+      "codec": "H264",
+      "resolution": "854x480",
+      "fps": 24,
+      "duration_seconds": 3.125,
+      "audio": "none",
+      "full_decode": "PASS",
+      "type": "SCALE_NORMALIZED_NATIVE_STILL_CUT_TEST_NOT_GENERATED_MOTION",
+      "remote_sha256_readback": "PASS"
     }
   },
   "combined_native_480p_still_flipbook": {
     "drive_id": "1q1iT2wMAY9wTlp6RRaOVtPwjYEIGX-h_",
     "private_url": "https://drive.google.com/file/d/1q1iT2wMAY9wTlp6RRaOVtPwjYEIGX-h_/view",
-    "sha256": "683edc3a23e10d38d2a0151a8b4c7daf7cf905f0f91bb04730900a4f37a74d6f",
+    "sha256": "9f6a577d53bb306e09a8f4238c41c98c873c08e7e5b28eea4c9ea839be270bad",
     "codec": "H264",
     "resolution": "854x480",
-    "duration_seconds": 20.583333,
+    "duration_seconds": 19.375,
     "audio": "none",
     "full_decode": "PASS",
-    "type": "ONE_PANE_SILENT_HARD_CUT_TEST_NOT_GENERATED_EXERCISE_MOTION"
+    "type": "SIX_TRACK_NATIVE_STILL_CUT_TEST_NOT_GENERATED_MOTION",
+    "fps": 24,
+    "slot_count": 31,
+    "sequence_sha256": "1de1875cb69779cce4cb0f9dd156a63a6e72326492e42c2c073d58c49536d38e",
+    "remote_sha256_readback": "PASS"
   },
   "rejected_or_held_first_attempts": [
     {
@@ -626,7 +659,75 @@
   "limitations": [
     "Native high-res refers to independent imagegen photographic output, not enlargement of low-res card crops.",
     "Two airborne photos or still cuts do not establish actual airborne exchange physics or seamless motion.",
-    "Image body framing can vary among individually rendered phases; native-source 480p diagnostic should inspect scale and can reveal jumps.",
-    "Owner selected T01 and T05; independent still/form QA and full-chart approval remain open. No actual-motion video, publication or DONE."
-  ]
+    "Normalized derived previews are not edits to the native originals or anatomical measurement.",
+    "Owner selected T01 and T05; full-chart independent still/form QA and pre-video acceptance remain open. Shared run and frontal astride transition remains a HOLD. No paid motion, release or DONE."
+  ],
+  "motion_preparation": {
+    "status": "SOURCE_AND_REVIEW_PREPARATION_COMPLETE_INTERNAL_QA_ONLY_MOTION_HOLD",
+    "main_commit_reviewed": "8498ac2c410d7255aa2c22608770b2177acfd4d5",
+    "prior_chart2_commit": "e18691934b367e9961b1058b25d050535ed12eea",
+    "contract_pr": 168,
+    "exercise_order": [
+      "c2_01_toe_press",
+      "c2_02_full_situp",
+      "c2_03_both_leg_extension",
+      "c2_04_standard_pushup",
+      "c2_05A_shared_run",
+      "c2_05B_astride_jumps"
+    ],
+    "chart2_unique_stills": 17,
+    "shared_run_unique_stills": 3,
+    "all_source_slots": 31,
+    "shared_run": {
+      "manifest": "photo-traveler/chart1_v1x_native_video_inputs_TEST.json#05A_run_in_place",
+      "source_commit": "8498ac2c410d7255aa2c22608770b2177acfd4d5",
+      "frames": [
+        {
+          "phase": "R01",
+          "id": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze",
+          "file": "EX05A_R01.png",
+          "sha256": "c140dd73408ee57231bf1b1c0685ca5ad9906213117797c0a79600db6bbe9392"
+        },
+        {
+          "phase": "R02",
+          "id": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD",
+          "file": "EX05A_R02.png",
+          "sha256": "6bbf90562367694bf82b282aa6f937e3134ff9a1a33b64fcb81a7f7a0b2f2fb8"
+        },
+        {
+          "phase": "R03",
+          "id": "1-CD5FkaxYIjLDExKfPi18H87GywQxODl",
+          "file": "EX05A_R03.png",
+          "sha256": "fd4f4be88c966ce86c6d70d4921da6d49736a5ff549f30da42bb2f93cfa0f98c"
+        },
+        {
+          "phase": "R04",
+          "id": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD",
+          "file": "EX05A_R02.png",
+          "sha256": "6bbf90562367694bf82b282aa6f937e3134ff9a1a33b64fcb81a7f7a0b2f2fb8"
+        },
+        {
+          "phase": "R05",
+          "id": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze",
+          "file": "EX05A_R01.png",
+          "sha256": "c140dd73408ee57231bf1b1c0685ca5ad9906213117797c0a79600db6bbe9392"
+        }
+      ],
+      "qa": "REUSE_TEST; no generated motion approval; run to jump and return transition HOLD"
+    },
+    "sequence_sha256": "1de1875cb69779cce4cb0f9dd156a63a6e72326492e42c2c073d58c49536d38e",
+    "receipt": {
+      "drive_id": "183lt23Kka7-1vnGlnBG-u1JZ_UbpoQ63",
+      "sha256": "bc91644b9d2c9c01e21055d29a18a88646f45cb0e3b31391a9c159d79e5c4b6a",
+      "url": "https://drive.google.com/file/d/183lt23Kka7-1vnGlnBG-u1JZ_UbpoQ63/view",
+      "readback": "PASS"
+    },
+    "scale": "Isotropic per-source manual stable body landmarks; consistent per-exercise ground alignment; derived review white balance and edge feather only. Native originals unchanged.",
+    "run_jump_transition": "HOLD: shared 3/4 jog vs frontal astride. Proposed separate fixed-camera clips with controlled stop and grounded cuts in both directions. No verified transition stills; no cross-camera morph.",
+    "independent_specialist_qa": "PENDING (internal visual anatomy and movement screening only)",
+    "owner_pre_video_acceptance": "PENDING",
+    "paid_motion_allowed": false,
+    "publication_allowed": false,
+    "hosted_review": "Pending contract PR synchronization and deployment verification"
+  }
 }
