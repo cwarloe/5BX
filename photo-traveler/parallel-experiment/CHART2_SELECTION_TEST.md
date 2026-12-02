@@ -1,6 +1,6 @@
 # Chart 2 independent experiment — selection review (2026-12-02)
 
-Status: **v1.x TEST / selection review only / native generation HOLD.**
+Status: **v1.x TEST / selection review only / native generation pending selection/form QA.**
 No original production asset, PR #148, or original master was changed.
 
 ## Results
@@ -19,15 +19,19 @@ No original production asset, PR #148, or original master was changed.
 | EX05A low stationary run | 5/5 | 4 | True opposing leg poses, but lift excessive; identity and run/jump transition unresolved |
 | EX05B astride jumps | 3/5 | 2 | Outward and inward airborne phases missing; arms should be slightly above shoulders |
 
-## Source preflight
+## Historical production preflight investigation (superseded for alternate track)
 Main AGENTS.md blob `269f4a2d153a18dca494bfd83886e54a060017bf`, CLAUDE.md blob `0e17d451cc74501848c0664bd69be0ceb2c9da39` refreshed, recent commits and open PRs checked, booklet mechanics and current Drive Chart 2 QA read. Chart 2-specific manifest and validator are in draft #148 head `192b0dd64b27c8f72d9211e206fcd009d53e042c`, not on main when checked. Network-disabled container cannot check out GitHub; raw download also failed. No executable Chart 2 preflight PASS was produced; do not submit a new generation or fabricate a receipt.
 
 Actual approved Mark v1.6 master Drive `1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8` locally downloaded, visually checked, SHA-256 verified `1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe`. Actual push-up identity/floor anchor Drive `1WOuYB3U-_P1k_ckCo3Sa3wWWK4LPURof` locally downloaded, visually checked, SHA-256 verified `2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93`. These are actual identity anchors, not generated experimental results.
 
+## Owner clarification — 2026-12-02
+
+Do not use Mark v1.6 for this alternate workflow. The original production preflight blocker is not applicable here. Select and maintain the alternate character from the experimental cards, preserve the exact references and validate actual form/identity. No production changes or video approval.
+
 ## Next work
-1. Obtain a genuine executable checkout of Chart 2 preflight rules (without altering original production work); use current source anchors and an exact per-run PASS.
+1. Use the alternate character reference from the existing candidate cards; record the actual source and prompt. No Mark v1.6 attachment or production-preflight receipt is required in this alternate track.
 2. Generate the full EX04 low–middle–top–middle–low card and EX05B together–airborne out–land astride–airborne in–together card. Fix low run and material identity/form drift with full-card retries; harvest candidates and rebuild selection previews.
-3. Only after full sequence and identity QA, generate each distinct native high-res still using actual master, approved exercise anchor and traceable selected pose. Reuse exact return sources; inspect anatomy and movement, rebuild native-source flipbooks, update the isolated master and chart storyboard.
+3. Only after full sequence and identity QA, generate each distinct native high-res still using the alternate-character identity anchor and traceable selected pose. Reuse exact return sources; inspect anatomy and movement, rebuild native-source flipbooks, update the isolated master and chart storyboard.
 4. Keep motion video HOLD pending separate review/permission.
 
 No new spending, motion generation, release, or publication. Keep comparison based on verified native still yield and actual rework, not the candidate-slot count.
