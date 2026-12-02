@@ -1,8 +1,12 @@
 # Chart 6 — Mark v1.6 — production preparation (TEST)
 
-**NOT READY FOR OWNER REVIEW.** Current base checked, original master and ten exact anchor/reuse PNGs downloaded, SHA-verified against the committed manifests and visually inspected. No new images generated; no generation PASS receipt is claimed. Current chat does not expose a verified exact-image attachment workflow for these private originals. Do not bypass that gate or use a composite screenshot as identity. No paid video or public media permission.
+**NOT READY FOR OWNER REVIEW.** Current base checked, original master and ten exact anchor/reuse PNGs downloaded, SHA-verified against the committed manifests and visually inspected. Two image attempts produced multi-exercise infographic mockups rather than the requested single-exercise card; both rejected (second canceled). No accepted pose card or generation PASS receipt is claimed. Original Drive PNGs were retrieved as image assets, but delivery to the generator remains unverified. Owner approved documented manual preflight for Chart 6 still development if the script cannot execute; actual image attachment remains mandatory. Do not bypass that gate or use a composite screenshot as identity. No paid video or public media permission.
 
 The five high-knee run positions in the manifest reuse the four original Chart 4 PNGs, with the first repeated exactly; the new jack-jump transitions are still required. The five other exercises need complete low-res candidate cards, comparison/harvest, 480p selection QA, then SHA-locked native high-res individual generation. All candidate cards/rejects and receipts retained; clean high-res-only storyboard and combined exact-source 480p review only after QA. Update master hub in same handoff, do not mark Chart 6 ready in advance.
+
+## Output scope
+
+One prompt per exercise; never pass the overall storyboard request to image generation. Only plain photographic pose panels, no UI, captions, website layout, infographic or multi-exercise card. The storyboard is HTML assembled after native-source QA. See the artifact definitions in AGENTS.md.
 
 ## Full-card prompts
 
