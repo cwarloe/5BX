@@ -9,6 +9,8 @@
 
 **Follow-up (2026-11-24):** fixing poses by compositing, the Chart 1 scissor jump tries and the knee push-up loop are in `POSE_FIX_LESSONS.md`.
 
+**Follow-up (2026-11-28, v1.x testing):** generated jumps float (0.94–5.1 m/s² measured, against 9.81). Airtime formula, measurements, and the rules for animating hops from stills are in `JUMP_PHYSICS_LESSONS.md`.
+
 ---
 
 ## Character spec (locked by Charles, 2026-11-19)
