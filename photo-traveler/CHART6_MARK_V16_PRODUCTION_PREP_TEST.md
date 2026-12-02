@@ -4,6 +4,14 @@
 
 The five high-knee run positions in the manifest reuse the four original Chart 4 PNGs, with the first repeated exactly; the new jack-jump transitions are still required. The five other exercises need complete low-res candidate cards, comparison/harvest, 480p selection QA, then SHA-locked native high-res individual generation. All candidate cards/rejects and receipts retained; clean high-res-only storyboard and combined exact-source 480p review only after QA. Update master hub in same handoff, do not mark Chart 6 ready in advance.
 
+### Optional whole-chart concept study (owner feedback, December 1)
+
+A whole-chart illustrated concept board can be useful as an **optional early diagnostic**, not a required production stage or substitute for the single-exercise cards. Two unexpected Chart 6 overview generations yielded promising high-knee posture, chest-slap flight and airborne toe-touch silhouettes. Charles liked the overall presentation and specifically noted the pike sit-up was not a true pike. Treat these observations as motion/communication ideas only: the actor/outfit was wrong, reverse-clasp and prone press mechanics were misread, and the second board was canceled/incomplete. The airborne jump also needs feet-together pike geometry rather than a straddle, and the push-up needs both hands off the floor for the chest slap. Do not use these pixels as approved Mark v1.6 inputs.
+
+Possible benefit (hypothesis, not a confirmed cause): concise descriptions of the six related exercise families and clear start/peak/return comparisons encourage recognizable poses. Apply those principles to individual full exercise cards with actual verified Mark master and correct white exercise anchor attached. Do not request another multi-exercise mockup as a production card, nor let an optional concept study delay the standard workflow. The built-in generator returned no reproducible exact prompt/seed for these attempts; the broad-context explanation is a working hypothesis. Record actual attachment evidence, exact prompts and results in future deliberate trials.
+
+Diagnostic examples retained privately: [A](https://drive.google.com/file/d/1vbOPJ9JIIDIcbkvDacJVfccR9LGVY9zm/view), [B — canceled/incomplete](https://drive.google.com/file/d/1vENsD2Uw9U6ahRz0dohwRVGdJYFitXQ_/view). Neither is a real interactive HTML storyboard, a selected full pose card, a native source, or ready for video.
+
 ## Output scope
 
 One prompt per exercise; never pass the overall storyboard request to image generation. Only plain photographic pose panels, no UI, captions, website layout, infographic or multi-exercise card. The storyboard is HTML assembled after native-source QA. See the artifact definitions in AGENTS.md.
