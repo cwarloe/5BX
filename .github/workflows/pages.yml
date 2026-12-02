@@ -47,6 +47,26 @@ jobs:
             --exclude node_modules --exclude game --exclude specs
           cp -r game/dist-pages _site/game
 
+      # Keep experimental videos in source/private review storage, not in
+      # the public Pages artifact. The independent gate below still checks
+      # the final artifact, including disguised media and the pinned exception.
+      - name: Omit unpublished video files from Pages staging
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          root = Path("_site")
+          keep = "video/design/explorations/animation-abc-test.mp4"
+          extensions = set(".mp4 .m4v .mov .webm .ogv .avi .mkv .mpg .mpeg .3gp .3g2 .m3u8 .mpd .m4s .flv .wmv .vob .mts .m2ts".split())
+          removed = 0
+          for p in root.rglob("*"):
+              if p.is_symlink() or not p.is_file():
+                  continue
+              if p.relative_to(root).as_posix() != keep and p.suffix.lower() in extensions:
+                  p.unlink()
+                  removed += 1
+          print(f"Omitted {removed} unpublished video file(s) from Pages staging only.")
+          PY
+
       # The historical site reference is hash-pinned. No new photographic MP4
       # may be deployed until Charles approves an exact asset and a trusted
       # delivery-verification path is implemented.
