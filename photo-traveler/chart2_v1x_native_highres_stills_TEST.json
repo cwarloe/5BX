@@ -12,24 +12,35 @@
     "title": "00_CHART2_CURRENT_SINGLE_PANE_NATIVE_HIGHRES_TEST.html",
     "native_slots_visible": 26,
     "distinct_native_originals": 17,
-    "includes": ["combined 480p silent native still-cut", "five chapter-jump buttons", "26 chronological thumbnails", "per-exercise form watch", "collapsed historical low-resolution review"],
-    "status": "CURRENT_OWNER_PRIVATE_HIGHRES_STILL_TEST_NOT_MOTION_VIDEO"
+    "includes": [
+      "combined silent native still-cut",
+      "five chapter jump buttons",
+      "26 ordered native-source pose previews; EX01 uses six full-size originals in uniform portrait panels",
+      "per-exercise form QA",
+      "collapsed low-res history"
+    ],
+    "status": "CURRENT_OWNER_PRIVATE_HIGHRES_STILL_TEST_NOT_MOTION_VIDEO",
+    "sha256": "c67f8e6e8843b7cb530978f33f3675abd053b358f01276b0a8d7d6331293a5a0"
   },
   "identity_master": {
     "drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
     "sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe"
   },
-  "state": "17 DISTINCT NATIVE HIGH-RES PHOTOGRAPHIC TEST PNGs for 26 chronological slots. Current owner corrections: EX01 G shallower first fold T02 distinguished from F deep pulse T03, E straight soft-shoulder overhead T01/T05; EX04 deeper standard push-up U01 exactly repeated U05. All superseded native stills retained privately. Independent still anatomy/form and owner pose QA remain pending; no actual motion video or release approval.",
+  "state": "17 distinct native stills / 26 slots. EX01 owner-selected straight overhead and 10–15 degree target back reach; G first fold and F deeper pulse unchanged. EX04 deeper low pose retained. Still TEST; independent form QA and motion authorization remain open.",
   "selected_native_stills": {
     "EX01_T01_START_OVERHEAD": {
       "name": "EX01_T01_START_OVERHEAD",
-      "sha256": "7a7c9a111040fcce820fe254b3ca8a03846a64823d9ff71a2d00b1bdc95a46b0",
-      "drive_id": "1EYeLuiznDHBv_zTRYeFEK0qYv9EV0dpf",
-      "private_url": "https://drive.google.com/file/d/1EYeLuiznDHBv_zTRYeFEK0qYv9EV0dpf/view",
-      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T01_START_OVERHEAD_MARK_v1.6_NATIVE_HIRES_OWNER_FORM_E_TEST.png",
+      "sha256": "e8cf60ca00b3593f611d50c0d120088fde2d60b6b7a84cc9e88e5a598cc4dc03",
+      "drive_id": "1xY-1RaiQ0eUdzhfMkpebl2r9zKvXy4c-",
+      "private_url": "https://drive.google.com/file/d/1xY-1RaiQ0eUdzhfMkpebl2r9zKvXy4c-/view",
       "provider": "OpenAI built-in imagegen",
-      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
-      "note": "Owner E correction: arms straighter and nearly parallel instead of bowed outward; softer, narrower adolescent shoulders. Exact byte source for slots 4 and 6; independent identity/form QA open."
+      "qa": "OWNER_SELECTED_STILL_INDEPENDENT_FORM_QA_PENDING",
+      "note": "Owner approved straight vertical overhead reach, close parallel arms and soft shoulders; exact reused original in slots 4 and 6.",
+      "file": "EX01_T01_MARK_v1.6_OWNER_APPROVED_STRAIGHT_OVERHEAD.png",
+      "dimensions": [
+        1086,
+        1448
+      ]
     },
     "EX01_T02_FOLD_BETWEEN_FEET": {
       "name": "EX01_T02_FOLD_BETWEEN_FEET",
@@ -53,13 +64,17 @@
     },
     "EX01_T05_GENTLE_BACK_BEND": {
       "name": "EX01_T05_GENTLE_BACK_BEND",
-      "sha256": "ad38401fb968d5ac5b05aab8b719c0595b9cb764f8c7676d813a794770061f7a",
-      "drive_id": "11D1pag6KoUTp7owaxUB3uLxys0-MDTqi",
-      "private_url": "https://drive.google.com/file/d/11D1pag6KoUTp7owaxUB3uLxys0-MDTqi/view",
-      "repo_relative_original": "photo-traveler/experiments/2026-11-30-chart2/native_generated/EX01_T05_GENTLE_BACK_BEND_MARK_v1.6_NATIVE_HIRES_OWNER_FORM_E_TEST.png",
+      "sha256": "1f5ae4d69745d5aa8135068c819159a51af803a3ef02027eb04592c763bf365e",
+      "drive_id": "1_GqFpbcIlYI0Lq3LUP85ByRJrPddXy-l",
+      "private_url": "https://drive.google.com/file/d/1_GqFpbcIlYI0Lq3LUP85ByRJrPddXy-l/view",
       "provider": "OpenAI built-in imagegen",
-      "qa": "INTERNAL_VISUAL_FORM_PASS_TEST_NOT_OWNER_APPROVED",
-      "note": "Owner E correction: small back reach with same straight nearly parallel arm line and soft narrow deltoids as corrected T01. Phase-to-phase identity and scale provisional."
+      "qa": "OWNER_SELECTED_STILL_INDEPENDENT_FORM_QA_PENDING",
+      "note": "Owner approved modest whole upper torso/straight arms backward reach targeting 10–15 degrees, not isolated pelvis thrust. Angle is visual target, not a measured anatomical result.",
+      "file": "EX01_T05_MARK_v1.6_OWNER_APPROVED_BACK_REACH_10_15_DEG.png",
+      "dimensions": [
+        1086,
+        1448
+      ]
     },
     "EX02_S01_SUPINE_START": {
       "name": "EX02_S01_SUPINE_START",
@@ -203,8 +218,8 @@
         {
           "slot_index": 1,
           "source_name": "EX01_T01_START_OVERHEAD",
-          "source_sha256": "7a7c9a111040fcce820fe254b3ca8a03846a64823d9ff71a2d00b1bdc95a46b0",
-          "drive_id": "1EYeLuiznDHBv_zTRYeFEK0qYv9EV0dpf",
+          "source_sha256": "e8cf60ca00b3593f611d50c0d120088fde2d60b6b7a84cc9e88e5a598cc4dc03",
+          "drive_id": "1xY-1RaiQ0eUdzhfMkpebl2r9zKvXy4c-",
           "exact_repeat_of": null
         },
         {
@@ -224,22 +239,22 @@
         {
           "slot_index": 4,
           "source_name": "EX01_T01_START_OVERHEAD",
-          "source_sha256": "7a7c9a111040fcce820fe254b3ca8a03846a64823d9ff71a2d00b1bdc95a46b0",
-          "drive_id": "1EYeLuiznDHBv_zTRYeFEK0qYv9EV0dpf",
+          "source_sha256": "e8cf60ca00b3593f611d50c0d120088fde2d60b6b7a84cc9e88e5a598cc4dc03",
+          "drive_id": "1xY-1RaiQ0eUdzhfMkpebl2r9zKvXy4c-",
           "exact_repeat_of": 1
         },
         {
           "slot_index": 5,
           "source_name": "EX01_T05_GENTLE_BACK_BEND",
-          "source_sha256": "ad38401fb968d5ac5b05aab8b719c0595b9cb764f8c7676d813a794770061f7a",
-          "drive_id": "11D1pag6KoUTp7owaxUB3uLxys0-MDTqi",
+          "source_sha256": "1f5ae4d69745d5aa8135068c819159a51af803a3ef02027eb04592c763bf365e",
+          "drive_id": "1_GqFpbcIlYI0Lq3LUP85ByRJrPddXy-l",
           "exact_repeat_of": null
         },
         {
           "slot_index": 6,
           "source_name": "EX01_T01_START_OVERHEAD",
-          "source_sha256": "7a7c9a111040fcce820fe254b3ca8a03846a64823d9ff71a2d00b1bdc95a46b0",
-          "drive_id": "1EYeLuiznDHBv_zTRYeFEK0qYv9EV0dpf",
+          "source_sha256": "e8cf60ca00b3593f611d50c0d120088fde2d60b6b7a84cc9e88e5a598cc4dc03",
+          "drive_id": "1xY-1RaiQ0eUdzhfMkpebl2r9zKvXy4c-",
           "exact_repeat_of": 1
         }
       ],
@@ -426,7 +441,7 @@
     "c2_01_toe_press": {
       "drive_id": "13Wk4Ty566sfs72wn96YYHiP_OTudPSq7",
       "private_url": "https://drive.google.com/file/d/13Wk4Ty566sfs72wn96YYHiP_OTudPSq7/view",
-      "sha256": "707fa33ac0ca212712380ccb177a78c3371d480bb63259b6715113fa4278d6e8",
+      "sha256": "2761b45635d60a253b4801add4ec4e25fae9ae3521d9a69aa60b2e08772f9446",
       "codec": "H264",
       "resolution": "854x480",
       "audio": "none",
@@ -477,7 +492,7 @@
   "combined_native_480p_still_flipbook": {
     "drive_id": "1q1iT2wMAY9wTlp6RRaOVtPwjYEIGX-h_",
     "private_url": "https://drive.google.com/file/d/1q1iT2wMAY9wTlp6RRaOVtPwjYEIGX-h_/view",
-    "sha256": "d8c36365c4c60dbe8eb24a993c3d925002f0422e5a083e432b3bc6da12ab8e5b",
+    "sha256": "683edc3a23e10d38d2a0151a8b4c7daf7cf905f0f91bb04730900a4f37a74d6f",
     "codec": "H264",
     "resolution": "854x480",
     "duration_seconds": 20.583333,
@@ -486,6 +501,20 @@
     "type": "ONE_PANE_SILENT_HARD_CUT_TEST_NOT_GENERATED_EXERCISE_MOTION"
   },
   "rejected_or_held_first_attempts": [
+    {
+      "phase": "EX01_T05_GENTLE_BACK_BEND",
+      "status": "SUPERSEDED_BY_OWNER_SELECTED_STILL",
+      "sha256": "ad38401fb968d5ac5b05aab8b719c0595b9cb764f8c7676d813a794770061f7a",
+      "drive_id": "11D1pag6KoUTp7owaxUB3uLxys0-MDTqi",
+      "note": "Prior E selection preserved privately; replaced by Dec 1 owner-approved correction."
+    },
+    {
+      "phase": "EX01_T01_START_OVERHEAD",
+      "status": "SUPERSEDED_BY_OWNER_SELECTED_STILL",
+      "sha256": "7a7c9a111040fcce820fe254b3ca8a03846a64823d9ff71a2d00b1bdc95a46b0",
+      "drive_id": "1EYeLuiznDHBv_zTRYeFEK0qYv9EV0dpf",
+      "note": "Prior E selection preserved privately; replaced by Dec 1 owner-approved correction."
+    },
     {
       "phase": "EX04_U01_PRONE_LOW",
       "status": "SUPERSEDED_OWNER_DEEPER_PUSHUP_BOTTOM",
@@ -598,6 +627,6 @@
     "Native high-res refers to independent imagegen photographic output, not enlargement of low-res card crops.",
     "Two airborne photos or still cuts do not establish actual airborne exchange physics or seamless motion.",
     "Image body framing can vary among individually rendered phases; native-source 480p diagnostic should inspect scale and can reveal jumps.",
-    "No independent third-party still QA yet, no owner decision, no actual-motion video, no publication permission, no exercise DONE."
+    "Owner selected T01 and T05; independent still/form QA and full-chart approval remain open. No actual-motion video, publication or DONE."
   ]
 }
