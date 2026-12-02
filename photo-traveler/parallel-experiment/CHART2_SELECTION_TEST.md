@@ -35,3 +35,9 @@ Do not use Mark v1.6 for this alternate workflow. The original production prefli
 4. Keep motion video HOLD pending separate review/permission.
 
 No new spending, motion generation, release, or publication. Keep comparison based on verified native still yield and actual rework, not the candidate-slot count.
+
+## Alternate native-still progress — Dec 2
+
+Owner direction: use existing exercise cards, generate **one distinct full-resolution pose at a time**, no batch jobs, no interim approval requests, and present the completed storyboard for review. No Mark v1.6 attachment in this experiment.
+
+Current review contains 9 native original PNGs across EX01 and EX04; 8 distinct selected native sources cover 11 chronological slots. EX01 T01/T02/T03 frontal, T05 side-view: camera continuity HOLD; exact T01 reused for T04/T06. EX04 retains five originals and uses four selected originals plus exact U01 return. Remaining four exercises require native singles. 29/31 total mixed-source slots populated; two missing airborne astride-jump slots. Several sequential sit-up requests returned toe-touch images or composite boards; reject, do not promote. Rebuilt combined 480p still-cut decoded successfully; SHA-256 `3a4e8c3ba42a1103d2f9081c40b48e99cc7162069ef3fff120e79a3f036524d9`. Updated standalone Chart 2 and six-chart experimental master and source archive; hosted deployment not verified. No production files, motion approval or sharing changes.
