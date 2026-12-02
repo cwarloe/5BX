@@ -1,0 +1,16 @@
+{
+ "source": "365658119_1796169319035992.mp4 (Charles; Drive 1PR6uwTqJGGBsWYncbhDF1r44iS2p5vyr; SHA-256 9e2dc808d9bb4988\u2026)",
+ "stabilize": "vertical camera tilt ~93 px in first 2 s cancelled per frame (arm/chest edge-profile alignment)",
+ "crop": "720x580 band y600-1180 (stabilized coords)",
+ "scale": "1.24x lanczos to 898x720, white pad to 1280x720",
+ "whiten": "whiten.py",
+ "start": 19,
+ "end": 171,
+ "cycle_s": 6.33,
+ "joint": 2.62,
+ "verdict": "slight hitch",
+ "repeats": 3,
+ "seam_blend_frames": 6,
+ "joint_after_blend": 0.29,
+ "verdict_after_blend": "smooth"
+}
