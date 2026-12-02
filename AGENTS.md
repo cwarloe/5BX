@@ -1,5 +1,9 @@
 # 5BX photographic production — agent working guide
 
+## Required storyboard build and handoff contract (all six charts)
+
+Read and apply [STORYBOARD_REVIEW_CONTRACT.md](photo-traveler/STORYBOARD_REVIEW_CONTRACT.md) before building, retaking or handing off any storyboard or flipbook. One selected source manifest drives every chronological pose preview, original link, per-exercise flipbook, combined flipbook and master chart page. Never mix padded video thumbnails with native portrait originals; preserve per-exercise orientation, natural anatomical scale and contact alignment. Rebuild affected cuts on selection changes and validate matching source-order receipts; check the actual owner-facing browser view on mobile and desktop before handoff. Update private traveler, hosted chart and master hub together, keeping private media private. Run the shared contract regression checks; do not claim verified review if any required check is missing.
+
 ## Purpose
 
 Create a consistent, believable, high-quality 5BX workout series and carry it through to playable finished video. The real photographic Mark character is our current direction; the historical cartoon pipeline remains available as background reference.
