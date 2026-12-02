@@ -133,6 +133,15 @@ Nothing hazardous or impossible for an ordinary 12–13-year-old was found. Seam
 
 Per the AGENTS.md white-studio direction. `receipts/2026-12-01/whiten.py` fits a smooth quadratic backdrop per clip from backdrop pixels of the median frame. It lifts backdrop-like pixels to white by flat-field division and blends anything that differs from the backdrop (Mark, hair edges, contact shadow) back to its original value. These are separate `_WHITE` files; the loops and Flow originals are untouched. Measured: backdrop mean 225–249 → 253–254; pixels classed as subject changed by 0.0 in every clip. The visual before/after check showed a white seamless background, unchanged Mark and a kept small floor shadow. The white files were sent to Charles in chat because the desktop link disconnected before they could be written to Drive.
 
+## Charles-supplied EX03 candidate clips (2026-12-01 evening)
+
+Charles generated extra EX03 clips himself and put them in `00 USE THESE - Chart 1`. Agent QA (pulled through the Drive connector):
+
+- `1053788995_1796169333310516.mp4` and `1053788995_1796169373511984.mp4`: **byte-identical duplicates** (SHA-256 8564a0da…). 1280×720, 8 s. Two lifts, at ~1.7–2.3 s and ~4.3–5.0 s. **Not usable:** the lift is very high (~45–60°) with a clearly bent knee. The flat leg wears **black socks and grey shoes** (off-model; Mark has grey socks and blue shoes), and the second lift shows a grey sock and blue shoe, so the footwear changes mid-clip. Both lifts appear to come from behind the flat leg, so alternation is not demonstrated. Mark is small in frame.
+- `365658119_1796169319035992.mp4`: **portrait 720×1280**, 8 s. Two lifts, at ~1.7–2.3 s and ~4.7–5.3 s. **Not usable:** both lifts look like the same leg; the lift is very high (~60°), higher than the current loop's back leg, which was already flagged; Mark fills only a thin band at the bottom of a portrait frame, so a 16:9 crop would mean heavy upscaling.
+- `Boy_lifting_leg_on_floor_4e10c307.mp4` (new copy): the existing EX03 take 5.
+- Decision: keep the current EX03 loop (take 5 + take 4, PASS WITH NOTE). No new loop was built from these.
+
 ## Exact prompts (Ingredients runs)
 
 ### EX02 take 1
