@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-12-01T06:57:17.064Z",
+  "repo_head": "c790e15f2a33c32bac02e2c896707419a564ef35",
+  "manifest": "photo-traveler/chart1_v1x_native_video_inputs_TEST.json",
+  "manifest_sha256": "97ef009bd6ebaafaf09f7089b11a46fc30ee4112a5b5f902eaa1c35f911bddba",
+  "generation_mode": "video_input",
+  "exercise": "05B_small_scissors",
+  "identity_master_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+  "pose_drive_ids": [
+    "1V1SNdwPuh13QkiBMD4IH1_98JCrbptDv",
+    "1DBAXygCclxxyxukoj7DkgUgMLVydX70b",
+    "1ylBwkhSOenVpKgZyqb9a5S2AL8tzXo5f",
+    "1DBAXygCclxxyxukoj7DkgUgMLVydX70b",
+    "1V1SNdwPuh13QkiBMD4IH1_98JCrbptDv"
+  ],
+  "provider": "Google Flow",
+  "model": "Omni 1.2 Flash (Video, Ingredients, 16:9, 720p, 9 s, x1)",
+  "prompt_sha256": "ec4abb6ab30bef9eaed2af142b0be7d2e9ddff101601769878dd1916d479430c",
+  "visual_reviewer": "Claude (agent), contact-sheet review 2026-12-01",
+  "errors": []
+}

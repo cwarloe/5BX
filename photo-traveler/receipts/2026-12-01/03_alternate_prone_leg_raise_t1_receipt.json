@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-12-01T06:34:22.809Z",
+  "repo_head": "877463c272093c37d3d039233e2e68c7428d3c5c",
+  "manifest": "photo-traveler/chart1_v1x_native_video_inputs_TEST.json",
+  "manifest_sha256": "e7e34d60a872d0367d77c331f1f7edcbe4ca7d0212815fc06910551ff4f75a2c",
+  "generation_mode": "video_input",
+  "exercise": "03_alternate_prone_leg_raise",
+  "identity_master_drive_id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+  "pose_drive_ids": [
+    "15ya4bwWV0a1lHQWli1MXKA5ZpAiVuVo5",
+    "1saCXXHS9wXtct2_mFhNKWrPvnFH1aPKR",
+    "15ya4bwWV0a1lHQWli1MXKA5ZpAiVuVo5",
+    "1nv7eDK5EM2WEpYpytJdUHbAyLCjvViOq",
+    "15ya4bwWV0a1lHQWli1MXKA5ZpAiVuVo5"
+  ],
+  "provider": "Google Flow",
+  "model": "Omni 1.2 Flash (Video, Ingredients, 16:9, 720p, 9 s, x1)",
+  "prompt_sha256": "ca737dc9585eb7840a0117c0dfcd7247c1fdd7da11ad10bd844374e52d278b3a",
+  "visual_reviewer": "Claude (agent), contact-sheet review 2026-12-01",
+  "errors": []
+}
