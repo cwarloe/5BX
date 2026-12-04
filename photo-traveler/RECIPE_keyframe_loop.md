@@ -352,17 +352,20 @@ These are current clips with known faults to fix in post. Do not regenerate them
 
 - Symptom: the feet slide during the fold and return. Charles (3 December 2026): "His feet slide and I think it's actually the camera moving slightly but the back bend is fine he just does it twice. I'm certain we can clean that up after when we loop it with the script in the GitHub repo."
 - Planned fix: stabilize the feet (and any slight camera drift) with the repo loop script. Keep the current 8 s loop until that pass is done.
+- **Done, 4 December 2026 (Charles: looks good):** `tools/video_finish/post_fixes/ex01_foot_lock.py`. Tracks each ankle against frame 0 (right ankle drifted about 8 px, left about 3 px at 480p), bends each lower leg back so the ankle returns, then pastes the frame-0 shoes and floor below the ankle. The sideways turn during the bend stays; it is in the generated motion.
 
 ### EX02 partial sit-up v2: the shadow moves during the rep
 
 - Symptom: as he sits up and lowers, the contact shadow travels or changes shape instead of staying put under him.
 - Planned fix: lock or composite a constant shadow in post. Keep the v2 higher-lift still and loop until that pass is done.
+- **Done, 4 December 2026 (Charles: looks good):** `tools/video_finish/post_fixes/ex02_shadow_lock.py`. Left of the shorts, white floor and the grey cast shadow touching the floor become clean white with one fixed soft contact shadow on a straight floor line from the rest frame. Body pixels untouched. Inpainting and a rest-frame floor plate were tried first and failed (dark smear, ghost outline).
 
 ### EX04 knee push-up: zoom or scale wobble
 
 - Symptom: the floor appears to move or breathe under him, as if the canvas is zooming. Charles (3 December 2026): "It's zoom in some weird way but I am sure we can fix that post production when we loop it... like the canvas underneath him is moving." He confirmed this still needs work on 4 December 2026.
 - Cause: residual scale mismatch between the pinned stills, even after K02 and K03 were matched to K01, so the model interpolates a slight size pulse.
 - Planned fix: a scale lock in post with the repo loop script. Do not try to "fix" it by regenerating from unmatched stills (see also item 4 above).
+- **Resolved, 4 December 2026 (Charles: looks good):** use the December 1 loop instead (`ex04-knee-pushup-dec1-planted-loop-480p.mp4`; hands planted, floor still). A floor lock (rotation, scale and shift fitted to knee, shoes and far hand) did remove the ~2% shrink and ~1.5° tilt on the Dec 3 loop, but its near hand slides about 25 px and post cannot pin that. Check earlier versions before fixing a clip.
 
 ---
 
