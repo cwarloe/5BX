@@ -140,6 +140,22 @@ Static locked-off camera, no zoom, no pan, no reframing, no camera shake. Whole 
 
 </details>
 
+### Extend trick (Dec 3)
+
+After the first 6-second generation, use Grok Imagine Extend for another 6 seconds with a short prompt saying he keeps running in place. The good running-in-place motion starts about 4 seconds into the 12-second clip, and the extension keeps it going. The second 6 seconds were much better, with a settled rhythm. Grok Imagine wipes the prompt when you leave the screen, so copy the prompt out before leaving. Charles's exact extend wording on this run was lost for that reason.
+
+The extend join can jerk, so trim past it. On this 12.04-second, 24 fps, 1280x720 clip (289 frames), a 16 px bounding-box jump and a high frame-to-frame difference at 6.125 s (frames 147 to 148), plus a 1-second lag residual peak at 6.208 to 6.250 s, mark the seam. Do not let a loop span cross about 5.0 s to 6.2 s. The most stable stretch is about 7 s to 11 s.
+
+On this clip the loop kept is frames 168 through 286, starting at 7.000 s. The matching end frame is 287 at 11.958 s. That is 119 frames, 4.958 s, with a grayscale 320x180 mean absolute difference of 1.37 (full-resolution difference 1.52). Command:
+
+```
+ffmpeg -i in.mp4 -vf "select='gte(n,168)*lt(n,287)',setpts=N/24/TB" -r 24 -an -c:v libx264 -crf 16 -pix_fmt yuv420p out.mp4
+```
+
+Across those 119 frames the body stays in place. The non-white bounding-box centre x has a range of 46 px (std 10.0 px, 3.6% of the frame width) and the height has a range of 64 px (std 19.1 px), which is the stride bounce rather than a zoom. The mass centroid x is steadier still (range 25 px, std 5.6 px). Mean body width is about 15.5% of the frame.
+
+A tighter 3.042-second match exists at frames 154 to 226 (6.417 s to 9.458 s, 320x180 diff 0.95). The longer loop was preferred because the difference is still low and it covers more stride cycles inside the stable 7 s to 11 s stretch. A 4-to-5-second loop that starts around 4 s would cross the extend seam, so it was not used.
+
 ---
 
 ## What doesn't work (do not retry)
