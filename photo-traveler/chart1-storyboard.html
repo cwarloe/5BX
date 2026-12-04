@@ -408,6 +408,23 @@ const v16CurrentSequence=[
   document.getElementById("v16-dialog-close").addEventListener("click",()=>dialog.close());
   dialog.addEventListener("click",event=>{if(event.target===dialog)dialog.close()});
 })();
+// HTML Preview serves this page from htmlpreview.github.io with a <base> pointing at
+// raw.githubusercontent.com. Chrome blocks those assets (ERR_BLOCKED_BY_ORB). When
+// that base tag is present, reload the loop previews from jsDelivr, which serves
+// them as image/webp. Relative paths stay as they are on GitHub Pages and local files.
+(()=>{
+  const base=document.querySelector("base")?.href||"";
+  const m=base.match(/^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/(.+)\/photo-traveler\/[^/?#]+$/);
+  if(!m)return;
+  const cdn=`https://cdn.jsdelivr.net/gh/${m[1]}/${m[2]}@${encodeURIComponent(m[3])}/photo-traveler/`;
+  document.querySelectorAll(".v16-clip img, .v16-clips img").forEach(img=>{
+    const src=img.getAttribute("src")||"";
+    if(!src||/^https?:/i.test(src))return;
+    const rel=src.replace(/^\.\//,"");
+    if(!rel.startsWith("assets/mark-v16-latest/")||!rel.endsWith(".webp"))return;
+    img.src=cdn+rel;
+  });
+})();
 </script>
 <script>
 "use strict";
