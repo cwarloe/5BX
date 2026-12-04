@@ -2,7 +2,7 @@
 
 This file is the repeatable method for turning approved Chart 1 stills into loop videos with Grok Imagine. Repeatability matters more than finishing any one clip. The approved EX05B recipe is first so it can be reused immediately. The failure section still comes next so you do not spend a run on a path that already failed.
 
-Last updated 3 December 2026 (America/Boise). Charles approved an EX05B Grok Imagine clip as a win on that date. The working 05B recipe is in the section immediately below. The prompts and pin schedules for EX01 (toe touch), EX02 v2 (partial sit-up, higher lift), EX03 v9b (alternating prone leg raise), EX04 (knee push-up) and EX05A (run in place) are the versions that earlier worked in GenerateVideo. Prefer the Grok Imagine UI pattern from the 05B win when re-running those exercises.
+Last updated 3 December 2026 (America/Boise). Charles approved an EX05B Grok Imagine clip as a win on that date, and later the same day approved a usable EX05A run-in-place Grok Imagine clip. The working 05B and 05A recipes are in the sections immediately below. The prompts and pin schedules for EX01 (toe touch), EX02 v2 (partial sit-up, higher lift), EX03 v9b (alternating prone leg raise), EX04 (knee push-up) and the earlier EX05A GenerateVideo run are the versions that earlier worked in GenerateVideo. Prefer the Grok Imagine UI pattern from the 05B and 05A wins when re-running those exercises.
 
 All Chart 1 video remains v1.x TEST until Charles accepts it. Do not merge this file to `main` without his OK. Do not edit `video/design/NOTES.md`.
 
@@ -74,6 +74,68 @@ Charles's mapping on that run: `@9e600ced-c4ba-4713-9755-6e6f77f686a4` = first i
 Static locked-off camera, no zoom, no pan, no reframing, no camera shake. Whole body always fully visible with wide pure white margins. Pure white studio background. The same middle school boy does small continuous scissor hops in place with no pauses: he starts in the @9e600ced-c4ba-4713-9755-6e6f77f686a4 position, he springs lightly off the floor so both shoes leave the ground a few inches as in @d4bd9d0b-a34f-4be8-856b-724116759f42 , his legs pass each other front to back in the air, and he lands with the other foot forward as in @5e376dba-dfbd-48e6-83dd-a65eda78c3eb , then immediately springs again and switches back. The airborne moment is a quick pass, never a hover or freeze. Feet move only forward and backward, never sideways, never a wide split, never walking. Arms stay bent at his sides in a compact running carry, swinging slightly in opposition, no flailing. Slight natural knee bend on each landing. Same boy, same blue tank top, gray shorts, black wristband, blue shoes; no extra limbs.
 
 He does about 12 quick scissor hops in the 6 seconds, roughly two per second, at an even rhythm, starting and ending in the same pose as the first image @9e600ced-c4ba-4713-9755-6e6f77f686a4
+```
+
+</details>
+
+---
+
+## WORKING EX05A run-in-place Grok Imagine recipe (approved by Charles Dec 3, 2026)
+
+Charles ran this in Grok Imagine, tried a few prompt variants, and sent back a 6-second clip he called usable. The setup is the same pattern as the 05B win: the first image is the start pose, the other stills are tagged inline where their poses are described, and the clip loops back to the first image. Use this prompt, not the earlier draft that asked for a step count.
+
+### Setup
+
+Upload the small-on-white keyframes, not the full-size stills. Direct file links:
+
+1. First image, also the loop-back image: [KF1 R01, small on white](https://drive.google.com/file/d/1p0Jl52RAvNlRJPM-muh-I3tpvKQ-nV7f/view?usp=drivesdk) (Drive `1p0Jl52RAvNlRJPM-muh-I3tpvKQ-nV7f`). File name: `05A_KF1_R01_small_on_white.png`. Source still: `05A_R01.png` (Drive `11T7KKdY7ekxbnB6normV58MWd_0OQ9ze`). Far foot planted, near foot lifted a few inches behind.
+2. Also upload [KF2 R02, small on white](https://drive.google.com/file/d/10fH_B9qZCDOSjb1sQzZ5trW-JrwdnHN9/view?usp=drivesdk) (Drive `10fH_B9qZCDOSjb1sQzZ5trW-JrwdnHN9`). File name: `05A_KF2_R02_small_on_white.png`. Source still: `05A_R02.png` (Drive `1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD`). Mid-stride, feet passing close.
+3. Also upload [KF3 R03, small on white](https://drive.google.com/file/d/1uLOwhDPboU8w3l35IrpdqMAaStQn6WPv/view?usp=drivesdk) (Drive `1uLOwhDPboU8w3l35IrpdqMAaStQn6WPv`). File name: `05A_KF3_R03_small_on_white.png`. Source still: `05A_R03.png` (Drive `1-CD5FkaxYIjLDExKfPi18H87GywQxODl`). Near foot planted, far knee lifting moderately in front.
+4. Tag each image inline in the prompt at the sentence that describes that pose.
+5. Set the loop to return to the first image.
+6. Length: 6 seconds (the Grok Imagine minimum).
+
+The kit zip is [05A_Grok_Imagine_kit.zip](https://drive.google.com/file/d/1Di2jpFFs6aESEePJGyIIVyMxlKMQjYEv/view?usp=drivesdk) (Drive `1Di2jpFFs6aESEePJGyIIVyMxlKMQjYEv`). The prompt file in that kit ([05A_Grok_Imagine_prompt.txt](https://drive.google.com/file/d/10-E0zlUV9sq4pUB4EfO6hjsWzZHsdDmi/view?usp=drivesdk), Drive `10-E0zlUV9sq4pUB4EfO6hjsWzZHsdDmi`) is the earlier draft. Use the working prompt in this section instead.
+
+The `@` tags are the image IDs Grok assigns when you upload. In the prompt box they look like `@image1`, `@image2`, `@image3` as you type. Map them as follows:
+
+- `@image1` = R01 (start pose, also the loop-back image)
+- `@image2` = R02 (mid-stride)
+- `@image3` = R03 (near foot planted, far knee up)
+
+Alignment used to build these keyframes: scale each still so head top to feet is 769 px, feet at y=1000, head x about 948, on a pure white 1920x1080 canvas, with near-white soft-clipped to 255. After alignment, the head tops all sit at y=232. R02 needed a 2 px downward nudge so its floor matched R01 and R03. Body width is about 14% of the frame.
+
+### What changed from the draft, and why it worked
+
+The draft asked for "about 18 steps in the 6 seconds, roughly three steps per second, at an even rhythm, starting and ending in the same pose as the first image @image1." Charles removed that step count. He added "(and the ground does not move under him, the shadow is constant)" after "no travel forward," and he closed with "He keeps an even rhythm, starting and ending in the same pose as the first image." He also wrote "jogging in place in that same cycle," rather than only "jogging in that same cycle." Those changes, with a 6-second clip that loops on the first image, produced a usable run. The ground and shadow line helped: in the approved clip the camera is locked and the floor does not slide.
+
+### Prompt (copy this)
+
+Use the generic `@image1` / `@image2` / `@image3` tags below. After you upload, Grok may show a unique ID instead; that is the same tag, just renamed for that run. The wording is Charles's exact working prompt, with only those run-specific IDs replaced. The typo "joggging" and the spaces before some commas are left as he wrote them.
+
+```
+Static locked-off camera, no zoom, no pan, no reframing, no camera shake. Whole body always fully visible with wide pure white margins. Pure white studio background. The same middle school boy joggging in place in a relaxed, natural way, with no pauses and no travel forward (and the ground does not move under him, the shadow is constant): he starts in the @image1 position, with his far foot planted and his near foot lifted a few inches behind him. He steps through the mid-stride of @image2 feet passing close together and landing under his hips, then the far knee lifts moderately in front as in @image3 , with the near foot planted. He returns through @image2 and back to the starting pose of @image1 , then keeps jogging in place in that same cycle. Knees lift only moderately. Feet land under the hips, never stepping forward and never moving sideways. Arms stay bent and swing naturally in opposition to the legs, with no flailing. Slight natural body bounce, no extreme sway, no big back bend. Same boy, same blue tank top, gray shorts, black wristband, blue shoes; no extra limbs. He keeps an even rhythm, starting and ending in the same pose as the first image @image1
+```
+
+### Result notes
+
+The 6-second clip stays in place, the camera is locked, the floor does not slide, and the knees and arms look natural, at about 12 to 14 steps. There is a slight stutter in the rhythm, and his face and the shorts logo shift a little from frame to frame. The clip ends on the opposite foot from the start pose, so it does not loop cleanly as is.
+
+### Post fix (repeatable 3-second loop)
+
+Do not regenerate to fix the loop. Find the frame most similar to frame 0 after about 2 seconds, using a grayscale 320x180 mean absolute difference via ffmpeg `rawvideo` and numpy. On this clip, frame 72 at 24 fps (3.0 s, diff 3.76) was the match, so keep frames 0 through 71 for a clean 3-second loop:
+
+```
+ffmpeg -i in.mp4 -vf "select='lt(n,72)',setpts=N/24/TB" -an -c:v libx264 -crf 16 -pix_fmt yuv420p out.mp4
+```
+
+<details>
+<summary>Charles's raw prompt, with the image IDs Grok assigned on that run</summary>
+
+Charles's mapping on that run: `@30feb5b1-3e33-463e-ade8-b7d710badd27` = `@image1` / R01 (first image and loop-back image), `@48362440-7ca5-47f6-95e4-f623bbf372b9` = `@image2` / R02, `@51700de6-e565-43bf-9b4c-e20efd289f1e` = `@image3` / R03. He used R01 as the first image, tagged all three in the prompt where those poses are described, and set it to loop on the first image.
+
+```
+Static locked-off camera, no zoom, no pan, no reframing, no camera shake. Whole body always fully visible with wide pure white margins. Pure white studio background. The same middle school boy joggging in place in a relaxed, natural way, with no pauses and no travel forward (and the ground does not move under him, the shadow is constant): he starts in the @30feb5b1-3e33-463e-ade8-b7d710badd27 position, with his far foot planted and his near foot lifted a few inches behind him. He steps through the mid-stride of @48362440-7ca5-47f6-95e4-f623bbf372b9 feet passing close together and landing under his hips, then the far knee lifts moderately in front as in @51700de6-e565-43bf-9b4c-e20efd289f1e , with the near foot planted. He returns through @48362440-7ca5-47f6-95e4-f623bbf372b9 and back to the starting pose of @30feb5b1-3e33-463e-ade8-b7d710badd27 , then keeps jogging in place in that same cycle. Knees lift only moderately. Feet land under the hips, never stepping forward and never moving sideways. Arms stay bent and swing naturally in opposition to the legs, with no flailing. Slight natural body bounce, no extreme sway, no big back bend. Same boy, same blue tank top, gray shorts, black wristband, blue shoes; no extra limbs. He keeps an even rhythm, starting and ending in the same pose as the first image @30feb5b1-3e33-463e-ade8-b7d710badd27
 ```
 
 </details>
@@ -222,6 +284,12 @@ Charles's rule: failed paths must be written down so we stop repeating them. For
 - Cause: clips such as `EX05B_scissor_hops_TEST_loop.mp4`, the raw `Boy_doing_scissor_hops_*` Flow takes, and earlier `ex05b_run1` attempts were the wrong exercise. Cutting a few frames out does not change the direction of travel.
 - Fix: start from the front-to-back ChatGPT stills plus the C04 airborne still, and use the approved Grok Imagine recipe above.
 
+### 24. A requested step count in the EX05A Grok Imagine prompt
+
+- Symptom: a draft that asked for about 18 steps in 6 seconds, roughly three per second, was not the prompt that worked. Charles removed that count after trying a few things. The usable clip has a slight stutter and lands at about 12 to 14 steps, not 18.
+- Cause: a requested step count made the rhythm worse.
+- Fix: do not state a step count. Close with "He keeps an even rhythm, starting and ending in the same pose as the first image," and keep the ground and shadow line from the working prompt.
+
 ---
 
 ## The method that works
@@ -344,6 +412,8 @@ GenerateVideo prompt:
 Grok Imagine backup: upload the matched small-on-white K01 and K03 keyframes (optionally K02). Single clip (best): 8 s, 16:9, 720p, start and end on K01, middle images K03 at about 2 s, K01 at about 4 s, K03 at about 6 s, same prompt. If the UI only takes a start and an end: one rep per 4 s clip, start K01, end K01, middle image K03 at about 2 s. Prompt: "Static locked-off tripod camera, side-front view, no zoom, no pan. Pure white background, whole body always in frame with wide margins. The same boy is in a kneeling push-up: knees on the floor, shoes raised behind him, hands flat on the floor under his shoulders, body in one straight line from knees to head. He slowly bends both elbows and lowers his whole body in a straight line until his chest is just above the floor without pressing into it, then pushes back up until his arms are fully straight. Hands, knees and shoes stay planted and never slide. Same blue tank, gray shorts, black wristband, blue shoes." Then play it twice.
 
 ### EX05A run in place
+
+The approved, repeatable Grok Imagine recipe is at the top of this file: [WORKING EX05A run-in-place Grok Imagine recipe (approved by Charles Dec 3, 2026)](#working-ex05a-run-in-place-grok-imagine-recipe-approved-by-charles-dec-3-2026). This section keeps the earlier GenerateVideo pin schedule and the outdated Grok Imagine backup that assumed mid-clip pins.
 
 Stills:
 
