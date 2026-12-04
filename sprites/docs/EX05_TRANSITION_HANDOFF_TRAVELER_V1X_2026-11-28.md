@@ -1,8 +1,8 @@
 # Exercise 5 transition handoff and traveler — v1.x TESTING
 
-Updated 2026-11-28. This note is a future production aid. **Do not generate video from it now.** Do not rename any asset version 2 until a new finished video is accepted and posted.
+Updated 2026-11-28. **Superseded as the live transition path on 3 December 2026.** The current draft T1 (run to scissor) and T2 (scissor to run) Grok Imagine kit, prompts and stills are in [EX05 transitions Grok Imagine kit](https://drive.google.com/drive/folders/1LlF4eCamDOHVRTNFAlxYvSxY_4GFO0pL) and in [photo-traveler/RECIPE_keyframe_loop.md](../../photo-traveler/RECIPE_keyframe_loop.md). For T1, `@image2` should be SCISSOR_START (Drive `1wQR9XM_hzDDaRgj3JljynUfSNjM5SG3n`). Charles runs Grok Imagine. The November 28 cue-card plan, older stills and prompt seeds below are kept as history. Do not rename any asset version 2 until a new finished video is accepted and posted.
 
-## Current plan
+## Current plan (November 28, historical)
 
 Keep the production simple. Between 75 two-count running-in-place steps and 10 scissor hops, show a short cue card with the next starting pose. Do not require a seamless animated exercise-to-exercise transition for the current release.
 

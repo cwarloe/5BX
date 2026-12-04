@@ -4,7 +4,7 @@
 
 **[Open the master storyboard review hub](master-storyboard.html#chart-3)** to switch among all six current production charts from a phone or desktop. It combines the current storyboard link, in-pane 480p still-frame flipbook, exercise-level QA notes, source/traveler links and chart-specific review notes in one view. Local review notes stay in that browser; use **Copy chart feedback** to send them for an authoritative decision. There is no server-side approval or video publication action.
 
-- **Chart 1 and 4:** native-source photographic still QA; no completed video approval.
+- **Chart 1:** native stills remain the pose source map; EX05A and EX05B now have working Grok Imagine loops (see [RECIPE_keyframe_loop.md](RECIPE_keyframe_loop.md)). Transitions and session assembly are next. Chart 1 video remains v1.x TEST until Charles accepts the assembled session. **Chart 4:** native-source photographic still QA; no completed video approval.
 - **Chart 2:** latest private high-res storyboard from open draft [PR #148](https://github.com/cwarloe/5BX/pull/148); not yet merged into main.
 - **Chart 3:** current six-section low-res selection and combined specialist report; EX05↔EX06 transition remains a narrow hold.
 - **Charts 5 and 6:** no verified current Mark v1.6 storyboard; historical gallery is linked separately.
@@ -19,7 +19,7 @@
 
 ## Chart 1 working traveler
 
-**[Next actual-motion gate: Mark v1.6 Google Flow test runbook](CHART1_FLOW_MOTION_RUNBOOK_2026-12-01.md).** It records the six prepared first-pass exercise prompts, exact current input IDs, 18-source checksum verification, observed Flow settings and the preflight/approval hold before any paid motion. The current 480p native reels are still-frame QA previews, not generated movement clips.
+**Current motion path (3 December 2026):** Grok Imagine, run by Charles, from matched small-on-white keyframes. The source of truth is [RECIPE_keyframe_loop.md](RECIPE_keyframe_loop.md) (working prompts, the do-not-retry list, the 05B win, the 05A run recipe and extend-loop trim). EX05B scissor hops and EX05A run in place are solved. Next are the draft T1 run-to-scissor and T2 scissor-to-run transitions in the [EX05 transitions Grok Imagine kit](https://drive.google.com/drive/folders/1LlF4eCamDOHVRTNFAlxYvSxY_4GFO0pL), then session assembly (run, T1, scissor, T2, run). Older Google Flow or Frames credit runs, and the still-source flipbooks, are superseded as the live motion path. The [December 1 Flow test runbook](CHART1_FLOW_MOTION_RUNBOOK_2026-12-01.md) is kept as history. The current 480p native reels remain still-frame QA previews, not the solved 05A/05B motion clips.
 
 **[Open the current Mark v1.6 29-slot film storyboard](chart1-storyboard.html#v16-native-sequence)** for all six exercise movements in chronological order. Every visible pose opens its exact current native high-res TEST source PNG; intentional rest/return slots reuse the same file ID. EX02 S02 has an independent native intermediate-curl candidate. On November 30, EX01 T02 received three more full five-phase low-res cards with a stronger bent-knee, neutral-back hip hinge; Card C produced a new native TEST T02 selected by the assistant under Charles's instructions. Charles's earlier approved relaxed-reach C remains in the comparison archive. All 29 pose slots now have native TEST sources, **not owner-approved video frames or finished motion**.
 
