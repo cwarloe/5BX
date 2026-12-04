@@ -39,6 +39,8 @@ The EX03 loop is the GenerateVideo version the recipe records as working. Owner 
 A path typo in PR #174 pointed the storyboard's EX01 to EX04 video tags at filenames without `-loop`, so those four clips did not play in the page even though the files were in the folder. The paths are corrected here. 05A and 05B were already correct.
  No newer clip exists for those four exercises, and no Grok Imagine re-run of them has been made yet.
 
+The Chart 1 storyboard now shows each of those six loops as an animated WebP preview, with the source MP4 kept beside it in `assets/mark-v16-latest/`. HTML Preview loads the page through raw.githubusercontent.com, which serves MP4s as `application/octet-stream` with `nosniff`, and Chrome then blocks them (`ERR_BLOCKED_BY_ORB`, a format error). GitHub Pages also omits unpublished MP4s, so the live site only showed still posters. Images are not blocked that way, so the WebP previews play on GitHub Pages. In HTML Preview, if a preview still fails to load from raw.githubusercontent.com, the page falls back to the same file on jsDelivr, which serves it as image/webp. The Pages video approval guard was left unchanged.
+
 The December 1 stills traveler, storyboard links and USE THESE folder immediately below remain the pose-still source map.
 
 ## CURRENT MARK v1.6 — FILM STORYBOARD + POSE TRAVELER (DECEMBER 1)
