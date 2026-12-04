@@ -30,7 +30,15 @@ The source of truth for working prompts, pin schedules, loop trims and the do-no
 
 The EX03 loop is the GenerateVideo version the recipe records as working. Owner acceptance is not recorded, so it stays v1.x TEST. EX01, EX02 v2 and EX04 are current motion loops that still **Need work**, as in the open issues below.
 
-**Open issues (Needs work), 4 December 2026.**
+**Resolved, 4 December 2026 (later the same day).** Charles said the toe touch, sit-up and push-up look good, and the run in place too. These are the current clips in the storyboard:
+
+- **EX01 toe touch:** [feet-lock loop](assets/mark-v16-latest/ex01-toe-touch-loop-feetlock-480p.mp4) ([before and after](assets/mark-v16-latest/ex01-post-fix-before-after-480p.mp4)), made with `tools/video_finish/post_fixes/ex01_foot_lock.py`. He still turns sideways for the bend; that is in the generated motion.
+- **EX02 partial sit-up v2:** [shadow-lock loop](assets/mark-v16-latest/ex02-partial-situp-v2-loop-shadowlock-480p.mp4) ([before and after](assets/mark-v16-latest/ex02-post-fix-before-after-480p.mp4)), made with `tools/video_finish/post_fixes/ex02_shadow_lock.py`.
+- **EX04 knee push-up:** back to the [December 1 loop](assets/mark-v16-latest/ex04-knee-pushup-dec1-planted-loop-480p.mp4). Hands stay planted and the floor is still. The Dec 3 matched-still loop is retired: its floor wobble could be corrected in post, but its near hand slides and post cannot pin it. Lesson: before fixing a clip, check whether an earlier version already gets that part right.
+
+The EX01 and EX02 fixes were made on the 480p repo copies because the full-size originals are local only. Rerun the two scripts on the originals before final assembly (`python3 <script> in.mp4 out.mp4`; coordinates scale to the clip size). The EX04 December 1 loop has a 720p master from the December 1 Flow run.
+
+*Superseded issue list, kept for history:*
 
 - **EX01 toe touch.** Symptom: the feet slide, and Charles thought the camera may be moving slightly. He said the back bend is fine and that he does it twice. Planned fix: clean it with the repo loop script. This is a real 8 s motion loop, not only the flipbook.
 - **EX02 partial sit-up v2.** Symptom: the shadow moves during the rep. Planned fix: lock or composite a constant shadow later. Do not regenerate the clip just for this.
