@@ -6,7 +6,7 @@ Updated December 3, 2026. **Purpose: one page to see what exists, what to use, w
 
 The source of truth for working prompts, pin schedules, loop trims and the do-not-retry list is [photo-traveler/RECIPE_keyframe_loop.md](RECIPE_keyframe_loop.md). Production motion is now made in Grok Imagine, run by Charles, from matched small-on-white 1920x1080 keyframes. Older Google Flow or Frames credit runs, and the still-source sprite flipbooks, are superseded as the current motion path. They stay on this page as history. All Chart 1 video remains v1.x TEST until Charles accepts the assembled session.
 
-**EX01, EX02 v2, EX03 v9b and EX04.** Working GenerateVideo prompts and pin schedules are recorded in the recipe. Prefer the Grok Imagine UI pattern from the 05B and 05A wins when re-running those exercises.
+**EX01, EX02 v2, EX03 v9b and EX04.** Working GenerateVideo prompts and pin schedules are recorded in the recipe. Prefer the Grok Imagine UI pattern from the 05B and 05A wins when re-running those exercises. EX01, EX02 v2 and EX04 are current clips that still **Need work** (see the open issues below).
 
 **EX05B scissor hops: SOLVED.** Charles approved a Grok Imagine clip as a win on 3 December 2026. The win video is [EX05B_scissor_hops_Grok_Imagine_WIN_6s.mp4](https://drive.google.com/file/d/1V-ntbmVaVNCS1oZzT_OpXpnHoxSZhEi7/view) (Drive `1V-ntbmVaVNCS1oZzT_OpXpnHoxSZhEi7`). The working recipe was added in [PR #170](https://github.com/cwarloe/5BX/pull/170). The move is front-to-back foot switches, never side to side.
 
@@ -20,15 +20,22 @@ The source of truth for working prompts, pin schedules, loop trims and the do-no
 
 | Item | Repo copy | Original | Replaces |
 | --- | --- | --- | --- |
-| EX01 toe touch loop, 8 s | [clip](assets/mark-v16-latest/ex01-toe-touch-loop-480p.mp4) | Local only, not in Drive | Still-source flipbook (Drive `1HzQIryWjVrCXNS3iBTfT2WO4MqI4qtKo`) as the motion preview |
-| EX02 partial sit-up v2 loop, 8 s, plus the warped S03 still | [clip](assets/mark-v16-latest/ex02-partial-situp-v2-loop-480p.mp4), [S03 v2](assets/mark-v16-latest/ex02-s03-v2-higher-lift.webp), [before and after](assets/mark-v16-latest/ex02-s03-v2-before-after.webp) | Local only, not in Drive | The v1 small-lift loop and the original S03 as the motion source. Charles asked for the still change after calling v1 "really smooth," then said "yes" to moving on. |
+| EX01 toe touch loop, 8 s | [clip](assets/mark-v16-latest/ex01-toe-touch-loop-480p.mp4) | Local only, not in Drive | **Needs work:** the feet slide. Fix later with the repo loop script. This is a real motion loop, not only the still-source flipbook (Drive `1HzQIryWjVrCXNS3iBTfT2WO4MqI4qtKo`). |
+| EX02 partial sit-up v2 loop, 8 s, plus the warped S03 still | [clip](assets/mark-v16-latest/ex02-partial-situp-v2-loop-480p.mp4), [S03 v2](assets/mark-v16-latest/ex02-s03-v2-higher-lift.webp), [before and after](assets/mark-v16-latest/ex02-s03-v2-before-after.webp) | Local only, not in Drive | **Needs work:** the shadow moves during the rep. Fix later by locking or compositing a constant shadow. Replaces the v1 small-lift loop. |
 | EX03 leg raise v9b loop, 8 s | [clip](assets/mark-v16-latest/ex03-alt-leg-raise-v9b-loop-480p.mp4) | [Drive](https://drive.google.com/file/d/1_rhEvcflgrsEjAw3J6Qx6j9Z78SxtsqV/view) (`1_rhEvcflgrsEjAw3J6Qx6j9Z78SxtsqV`) | Still-source flipbook (Drive `1lXGtgxNwnCe6QP0Oz-nnBV1faXPoVQrC`) |
-| EX04 knee push-up loop, 8 s, plus matched K03 | [clip](assets/mark-v16-latest/ex04-knee-pushup-loop-480p.mp4), [matched K03](assets/mark-v16-latest/ex04-k03-v2-matched.webp), [alignment overlay](assets/mark-v16-latest/ex04-k03-matched-before-after.webp) | Local only, not in Drive | The unmatched K03 still as the video input. Charles asked to fix the off bottom still, then noted a remaining scale wobble to clean in post. |
+| EX04 knee push-up loop, 8 s, plus matched K03 | [clip](assets/mark-v16-latest/ex04-knee-pushup-loop-480p.mp4), [matched K03](assets/mark-v16-latest/ex04-k03-v2-matched.webp), [alignment overlay](assets/mark-v16-latest/ex04-k03-matched-before-after.webp) | Local only, not in Drive | **Needs work:** a zoom or scale wobble where the floor appears to move under him. Fix in post with a scale lock. |
 | EX05A run loop, 4.96 s (frames 168 to 286) | [clip](assets/mark-v16-latest/ex05a-run-grok-extend-loop-480p.mp4), [extend contact sheet](assets/mark-v16-latest/ex05a-extend-6-to-12s-contact-4fps.webp) | Local only, not in Drive | The raw 05A still card and the 3 s trim as the run preview |
 | EX05B scissor hops win, 6 s | [clip](assets/mark-v16-latest/ex05b-scissor-hops-grok-win-480p.mp4) | [Drive](https://drive.google.com/file/d/1V-ntbmVaVNCS1oZzT_OpXpnHoxSZhEi7/view) (`1V-ntbmVaVNCS1oZzT_OpXpnHoxSZhEi7`) | The raw scissor still cards as the scissor preview |
 | Transition kit stills (T1, T2) | [RUN_LOOP_START](assets/mark-v16-latest/t-run-loop-start-small-on-white.webp), [SCISSOR_START](assets/mark-v16-latest/t-scissor-start-small-on-white.webp), [AIR](assets/mark-v16-latest/05b-kf2-air-c04-small-on-white.webp), [side by side](assets/mark-v16-latest/transition-kit-stills-side-by-side.webp) | [Drive kit folder](https://drive.google.com/drive/folders/1LlF4eCamDOHVRTNFAlxYvSxY_4GFO0pL) | The re-used 05A and 05B review webps on the T1 and T2 panels |
 
-The EX01 and EX03 loops are the GenerateVideo versions the recipe records as working. Their owner acceptance is not recorded, so they stay v1.x TEST. EX02 v2 and EX04 used the later fixed stills from this chat, as in the table above.
+The EX03 loop is the GenerateVideo version the recipe records as working. Owner acceptance is not recorded, so it stays v1.x TEST. EX01, EX02 v2 and EX04 are current motion loops that still **Need work**, as in the open issues below.
+
+**Open issues (Needs work), 4 December 2026.**
+
+- **EX01 toe touch.** Symptom: the feet slide, and Charles thought the camera may be moving slightly. He said the back bend is fine and that he does it twice. Planned fix: clean it with the repo loop script. This is a real 8 s motion loop, not only the flipbook.
+- **EX02 partial sit-up v2.** Symptom: the shadow moves during the rep. Planned fix: lock or composite a constant shadow later. Do not regenerate the clip just for this.
+- **EX04 knee push-up.** Symptom: a zoom or scale wobble, so the floor appears to move under him. Planned fix: a scale lock in post, using the repo loop script. Charles confirmed this on 4 December 2026.
+
 A path typo in PR #174 pointed the storyboard's EX01 to EX04 video tags at filenames without `-loop`, so those four clips did not play in the page even though the files were in the folder. The paths are corrected here. 05A and 05B were already correct.
  No newer clip exists for those four exercises, and no Grok Imagine re-run of them has been made yet.
 

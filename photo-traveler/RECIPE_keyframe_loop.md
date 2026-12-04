@@ -344,6 +344,28 @@ Charles's rule: failed paths must be written down so we stop repeating them. For
 
 ---
 
+## Open issues (Needs work)
+
+These are current clips with known faults to fix in post. Do not regenerate them just for these faults, and do not treat them as finished.
+
+### EX01 toe touch: the feet slide
+
+- Symptom: the feet slide during the fold and return. Charles (3 December 2026): "His feet slide and I think it's actually the camera moving slightly but the back bend is fine he just does it twice. I'm certain we can clean that up after when we loop it with the script in the GitHub repo."
+- Planned fix: stabilize the feet (and any slight camera drift) with the repo loop script. Keep the current 8 s loop until that pass is done.
+
+### EX02 partial sit-up v2: the shadow moves during the rep
+
+- Symptom: as he sits up and lowers, the contact shadow travels or changes shape instead of staying put under him.
+- Planned fix: lock or composite a constant shadow in post. Keep the v2 higher-lift still and loop until that pass is done.
+
+### EX04 knee push-up: zoom or scale wobble
+
+- Symptom: the floor appears to move or breathe under him, as if the canvas is zooming. Charles (3 December 2026): "It's zoom in some weird way but I am sure we can fix that post production when we loop it... like the canvas underneath him is moving." He confirmed this still needs work on 4 December 2026.
+- Cause: residual scale mismatch between the pinned stills, even after K02 and K03 were matched to K01, so the model interpolates a slight size pulse.
+- Planned fix: a scale lock in post with the repo loop script. Do not try to "fix" it by regenerating from unmatched stills (see also item 4 above).
+
+---
+
 ## The method that works
 
 1. Start from the approved stills for that exercise (USE_THESE names and manifest hashes), or from a Charles-approved replacement still. Confirm SHA-256 when the file came from Drive.
