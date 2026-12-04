@@ -2,7 +2,7 @@
 
 This file is the repeatable method for turning approved Chart 1 stills into loop videos with Grok Imagine. Repeatability matters more than finishing any one clip. The approved EX05B recipe is first so it can be reused immediately. The failure section still comes next so you do not spend a run on a path that already failed.
 
-Last updated 3 December 2026 (America/Boise). Charles approved an EX05B Grok Imagine clip as a win on that date, and later the same day approved a usable EX05A run-in-place Grok Imagine clip. The working 05B and 05A recipes are in the sections immediately below. The prompts and pin schedules for EX01 (toe touch), EX02 v2 (partial sit-up, higher lift), EX03 v9b (alternating prone leg raise), EX04 (knee push-up) and the earlier EX05A GenerateVideo run are the versions that earlier worked in GenerateVideo. Prefer the Grok Imagine UI pattern from the 05B and 05A wins when re-running those exercises.
+Last updated 3 December 2026 (America/Boise). Charles approved an EX05B Grok Imagine clip as a win on that date, and later the same day approved a usable EX05A run-in-place Grok Imagine clip. The working 05B and 05A recipes are in the sections immediately below. A DRAFT, untested subsection for the T1 run-to-scissor and T2 scissor-to-run transitions follows the EX05A extend-trick notes. The prompts and pin schedules for EX01 (toe touch), EX02 v2 (partial sit-up, higher lift), EX03 v9b (alternating prone leg raise), EX04 (knee push-up) and the earlier EX05A GenerateVideo run are the versions that earlier worked in GenerateVideo. Prefer the Grok Imagine UI pattern from the 05B and 05A wins when re-running those exercises.
 
 All Chart 1 video remains v1.x TEST until Charles accepts it. Do not merge this file to `main` without his OK. Do not edit `video/design/NOTES.md`.
 
@@ -155,6 +155,42 @@ ffmpeg -i in.mp4 -vf "select='gte(n,168)*lt(n,287)',setpts=N/24/TB" -r 24 -an -c
 Across those 119 frames the body stays in place. The non-white bounding-box centre x has a range of 46 px (std 10.0 px, 3.6% of the frame width) and the height has a range of 64 px (std 19.1 px), which is the stride bounce rather than a zoom. The mass centroid x is steadier still (range 25 px, std 5.6 px). Mean body width is about 15.5% of the frame.
 
 A tighter 3.042-second match exists at frames 154 to 226 (6.417 s to 9.458 s, 320x180 diff 0.95). The longer loop was preferred because the difference is still low and it covers more stride cycles inside the stable 7 s to 11 s stretch. A 4-to-5-second loop that starts around 4 s would cross the extend seam, so it was not used.
+
+
+### Transitions run <-> scissor (DRAFT, untested)
+
+These two 6-second Grok Imagine clips are meant to join the approved run-in-place loop to the approved scissor-hop loop and back again. This section is a DRAFT. It has not been generated or reviewed yet. Charles runs the generations. Use only the small-on-white keyframes, never the full-size video frames.
+
+Kit folder: [EX05 transitions Grok Imagine kit](https://drive.google.com/drive/folders/1LlF4eCamDOHVRTNFAlxYvSxY_4GFO0pL) (`1LlF4eCamDOHVRTNFAlxYvSxY_4GFO0pL`), next to the 05B kit in [00 USE THESE - Chart 1](https://drive.google.com/drive/folders/1fNCtQju14F_ZS-azr4dRkr0MC4sRTIfx). The zip is [EX05_transitions_Grok_Imagine_kit.zip](https://drive.google.com/file/d/1kXc_s9G4M-wJs_luIGL6sMLQ6l_ioW0s/view?usp=drivesdk) (Drive `1kXc_s9G4M-wJs_luIGL6sMLQ6l_ioW0s`). The prompt file is [EX05_transitions_Grok_Imagine_prompts.txt](https://drive.google.com/file/d/15QLVOeMrW9xfGb9GxrCJRchmG75OWmCg/view?usp=drivesdk) (Drive `15QLVOeMrW9xfGb9GxrCJRchmG75OWmCg`).
+
+Stills, all 1920x1080 small on white:
+
+1. [T_RUN_LOOP_START_small_on_white.png](https://drive.google.com/file/d/1X2ruwtBc_KRd83VP2nNoVvj-QB35S829/view?usp=drivesdk) (Drive `1X2ruwtBc_KRd83VP2nNoVvj-QB35S829`). First frame of the approved EX05A run loop (frames 168 to 286 of the 12 s extend clip).
+2. [T_SCISSOR_START_small_on_white.png](https://drive.google.com/file/d/1wQR9XM_hzDDaRgj3JljynUfSNjM5SG3n/view?usp=drivesdk) (Drive `1wQR9XM_hzDDaRgj3JljynUfSNjM5SG3n`). First frame of the approved EX05B scissor win clip. Use this as T1 `@image2` and as T2 `@image1`.
+3. [05B_KF1_Foreground_Lead_small_on_white.png](https://drive.google.com/file/d/1L_s9LEOc7Dncte0fGYPGnNrBXDng_K8q/view?usp=drivesdk) (Drive `1L_s9LEOc7Dncte0fGYPGnNrBXDng_K8q`). Existing 05B landed still, foreground foot leads. Kept in the kit as a reference. For T1 `@image2`, use SCISSOR_START instead, because it is the exact first frame of the scissor win.
+4. [05B_KF2_AIR_C04_small_on_white.png](https://drive.google.com/file/d/1Dkt89wvFz1nDsCGi_gKZjmuFTR1MYbmR/view?usp=drivesdk) (Drive `1Dkt89wvFz1nDsCGi_gKZjmuFTR1MYbmR`). Existing 05B airborne still. A quick pass only, never held.
+
+A labeled contact of those four stills is [T_stills_side_by_side.png](https://drive.google.com/file/d/1mJ6yeMVk7YJrxeQ5vJUFi9Kkjwi5xZOG/view?usp=drivesdk) (Drive `1mJ6yeMVk7YJrxeQ5vJUFi9Kkjwi5xZOG`).
+
+On the raw 1280x720 frames, the scissor start was smaller and slightly offset from the run loop start: head to feet 513 px versus 563 px (8.9% shorter), feet 8 px higher (y=666 versus 674), head top 42 px lower (y=154 versus 112), and head x 16 px to the left (616 versus 632). Both were placed on white at about 769 px head to feet, floor y=1000, head x about 948, with near-white soft-clipped to 255. After placement they match each other to 1 px in height and floor, and 0.5 px in head x. They also sit within 1 px of floor and 3 px of head x of the existing 05B KF1 still.
+
+The `@` tags are the image IDs Grok assigns on upload. If the first 4 seconds look weak, use the Extend trick (another 6 seconds, a short "he keeps ..." prompt, copy the prompt out before leaving the screen, then trim past the extend seam).
+
+#### T1, run to scissor
+
+First image `@image1` = RUN_LOOP_START. Also upload `@image2` = SCISSOR_START and `@image3` = 05B KF2 AIR. Length: 6 seconds.
+
+```
+Static locked-off camera, no zoom, no pan, no reframing, no camera shake. Whole body always fully visible with wide pure white margins. Pure white studio background. The same middle school boy starts in the @image1 position, jogging in place in a relaxed, natural way, with no pauses and no travel forward (and the ground does not move under him, the shadow is constant). He keeps jogging in place for about two seconds. Then, on the beat, he hops into small front-to-back scissor switches: he lands with one foot forward and one back as in @image2 , and between landings both shoes leave the floor for a quick pass as in @image3 , never a hover or freeze. Feet move only forward and backward, never sideways, never a wide split, never walking. Knees lift only moderately. Arms stay bent and swing naturally in opposition to the legs, with no flailing. Slight natural body bounce, no extreme sway, no big back bend. Same boy, same blue tank top, gray shorts, black wristband, blue shoes; no extra limbs. He ends exactly in the landed @image2 pose, the start of the scissor loop. He keeps an even rhythm, starting in the first image @image1 and ending in the @image2 pose.
+```
+
+#### T2, scissor to run
+
+First image `@image1` = SCISSOR_START. Also upload `@image2` = RUN_LOOP_START. Length: 6 seconds.
+
+```
+Static locked-off camera, no zoom, no pan, no reframing, no camera shake. Whole body always fully visible with wide pure white margins. Pure white studio background. The same middle school boy starts in the @image1 position, a landed front-to-back scissor stance with one foot forward and one back, with no pauses and no travel forward (and the ground does not move under him, the shadow is constant). He does one or two small front-to-back scissor switches in place, with both shoes leaving the floor briefly on each switch, never sideways and never a wide split. Then he lands with his feet coming together and settles into jogging in place in a relaxed, natural way. He finishes exactly in the @image2 position, one foot planted and the other foot lifted, the start of the run loop. Knees lift only moderately. Arms stay bent and swing naturally in opposition to the legs, with no flailing. Slight natural body bounce, no extreme sway, no big back bend. Same boy, same blue tank top, gray shorts, black wristband, blue shoes; no extra limbs. He keeps an even rhythm, starting in the first image @image1 and ending in the same pose as @image2.
+```
 
 ---
 
