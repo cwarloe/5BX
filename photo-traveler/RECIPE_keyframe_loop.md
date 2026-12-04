@@ -1,8 +1,8 @@
 # Keyframe loop recipe for Mark v1.6, Chart 1
 
-This file is the repeatable method for turning approved Chart 1 stills into 8-second loop videos with Grok Imagine GenerateVideo. Repeatability matters more than finishing any one clip. Read the failure section first so you do not spend a run on a path that already failed.
+This file is the repeatable method for turning approved Chart 1 stills into loop videos with Grok Imagine. Repeatability matters more than finishing any one clip. The approved EX05B recipe is first so it can be reused immediately. The failure section still comes next so you do not spend a run on a path that already failed.
 
-Last updated 3 December 2026 (America/Boise). The prompts and pin schedules for EX01 (toe touch), EX02 v2 (partial sit-up, higher lift), EX03 v9b (alternating prone leg raise), EX04 (knee push-up) and EX05A (run in place) are the versions that worked. The EX05B v4 prompt and pin timings will be added here once Charles approves that clip. Until then, use only the EX05B lessons below.
+Last updated 3 December 2026 (America/Boise). Charles approved an EX05B Grok Imagine clip as a win on that date. The working 05B recipe is in the section immediately below. The prompts and pin schedules for EX01 (toe touch), EX02 v2 (partial sit-up, higher lift), EX03 v9b (alternating prone leg raise), EX04 (knee push-up) and EX05A (run in place) are the versions that earlier worked in GenerateVideo. Prefer the Grok Imagine UI pattern from the 05B win when re-running those exercises.
 
 All Chart 1 video remains v1.x TEST until Charles accepts it. Do not merge this file to `main` without his OK. Do not edit `video/design/NOTES.md`.
 
@@ -22,6 +22,64 @@ Do not use the old cartoon poses in `video/poses/chart1/`. Do not use pre-v1.6 i
 
 ---
 
+## EX05B scissor hops: WORKING Grok Imagine recipe (approved by Charles Dec 3, 2026)
+
+Charles ran this in Grok Imagine, called the result "pretty damn close," and asked for it to be saved here. Use this pattern for 05B, and reuse it for the other Chart 1 exercises.
+
+### Grok Imagine constraints
+
+- The minimum clip length is 6 seconds. Do not ask for a 2-second clip.
+- Sub-second keyframe timing is impossible. You cannot pin a mid pose at 0.5 s. Do not write a kit that depends on half-second pins. (A related GenerateVideo limit: pins closer than one third of a second are rejected as colliding with the 1/3-second keyframe grid.)
+- Put the rhythm in the prompt, and tag each still inline where its pose is described, instead of timing mid-clip keyframes.
+
+### Setup
+
+Kit folder: [05B v4 Grok Imagine kit](https://drive.google.com/drive/folders/1RRX0cuYbu6pyuUVxmiVl_luNjWNziugR) (`1RRX0cuYbu6pyuUVxmiVl_luNjWNziugR`). Upload the small-on-white keyframes, not the full-size stills.
+
+1. First image: [KF1, Foreground_Lead, landed, small on white](https://drive.google.com/file/d/1pfLQRBnGHZsnkcvrXM7rq9hvqHodM2ml/view?usp=drivesdk) (Drive `1pfLQRBnGHZsnkcvrXM7rq9hvqHodM2ml`). File name: `05B_v4_KF1_Foreground_Lead_small_on_white.png`. Source still: `05B_Foreground_Lead.png` (Drive `1x5XSs0QvgQdmlWOay2UNFvBJmZhD8-01`).
+2. Also upload [KF2 AIR, small on white](https://drive.google.com/file/d/1lroqKD7mbL3F27q9cKs6zlkA6x46O6v5/view?usp=drivesdk) (Drive `1lroqKD7mbL3F27q9cKs6zlkA6x46O6v5`). File name: `05B_v4_KF2_AIR_C04_small_on_white.png`. This is Charles's existing `05B_C04_Reverse_Hop_TEST.png` (Drive `1zQkBgDD2ifSVqw4H1Rbe6JmFYGgGSuAp`), matched to the landed stills. Do not hold this pose.
+3. Also upload [KF3, Background_Lead, landed, small on white](https://drive.google.com/file/d/1wTMby2EqmCLISF91XuQqkA0vLyV6Ts6S/view?usp=drivesdk) (Drive `1wTMby2EqmCLISF91XuQqkA0vLyV6Ts6S`). File name: `05B_v4_KF3_Background_Lead_small_on_white.png`. Source still: `05B_Background_Lead.png` (Drive `197YP3ln7qi5UQDJ-b5Y0u-IufSQMvscU`).
+4. Tag each image inline in the prompt at the sentence that describes that pose.
+5. Set the loop to return to the first image.
+6. Length: 6 seconds.
+
+The `@` tags are the image IDs Grok assigns when you upload. In the prompt box they look like `@image1`, `@image2`, `@image3` as you type. Map them as follows:
+
+- `@image1` = KF1 (first image, foreground foot leads, landed)
+- `@image2` = KF2 AIR (both shoes off the floor, a quick pass)
+- `@image3` = KF3 (background foot leads, landed)
+
+Alignment used to build these keyframes: scale the landed stills so head top to feet is 769 px (same as EX05A R01), feet at y=1000, head x about 948, on a pure white 1920x1080 canvas. AIR was scaled by a head-to-tank-bottom match (470 px, scale 0.544) and placed so its floor shadow sits where the landed shadow is, which gives about 33 px (about 2.5 inches) of shoe clearance.
+
+### Prompt (copy this)
+
+Use the generic `@image1` / `@image2` / `@image3` tags below. After you upload, Grok may show a unique ID instead; that is the same tag, just renamed for that run.
+
+```
+Static locked-off camera, no zoom, no pan, no reframing, no camera shake. Whole body always fully visible with wide pure white margins. Pure white studio background. The same middle school boy does small continuous scissor hops in place with no pauses: he starts in the @image1 position, he springs lightly off the floor so both shoes leave the ground a few inches as in @image2 , his legs pass each other front to back in the air, and he lands with the other foot forward as in @image3 , then immediately springs again and switches back. The airborne moment is a quick pass, never a hover or freeze. Feet move only forward and backward, never sideways, never a wide split, never walking. Arms stay bent at his sides in a compact running carry, swinging slightly in opposition, no flailing. Slight natural knee bend on each landing. Same boy, same blue tank top, gray shorts, black wristband, blue shoes; no extra limbs.
+
+He does about 12 quick scissor hops in the 6 seconds, roughly two per second, at an even rhythm, starting and ending in the same pose as the first image @image1
+```
+
+From a 6-second clip at about two hops per second, cut exactly 10 switches (5 each way) for the in-between inside the run-in-place segment, with no retiming of the hop itself.
+
+Approved result (Charles, 3 December 2026): [EX05B_scissor_hops_Grok_Imagine_WIN_6s.mp4](https://drive.google.com/file/d/1V-ntbmVaVNCS1oZzT_OpXpnHoxSZhEi7/view?usp=drivesdk) (Drive `1V-ntbmVaVNCS1oZzT_OpXpnHoxSZhEi7`), in the same kit folder. It is a 6.04 s, 1280x720, 24 fps clip.
+
+<details>
+<summary>Charles's raw prompt, with the image IDs Grok assigned on that run</summary>
+
+Charles's mapping on that run: `@9e600ced-c4ba-4713-9755-6e6f77f686a4` = first image KF1, `@d4bd9d0b-a34f-4be8-856b-724116759f42` = AIR, `@5e376dba-dfbd-48e6-83dd-a65eda78c3eb` = other-foot-forward KF3. He used KF1 as the first image, tagged all three in the prompt where those poses are described, and set it to loop on the first image.
+
+```
+Static locked-off camera, no zoom, no pan, no reframing, no camera shake. Whole body always fully visible with wide pure white margins. Pure white studio background. The same middle school boy does small continuous scissor hops in place with no pauses: he starts in the @9e600ced-c4ba-4713-9755-6e6f77f686a4 position, he springs lightly off the floor so both shoes leave the ground a few inches as in @d4bd9d0b-a34f-4be8-856b-724116759f42 , his legs pass each other front to back in the air, and he lands with the other foot forward as in @5e376dba-dfbd-48e6-83dd-a65eda78c3eb , then immediately springs again and switches back. The airborne moment is a quick pass, never a hover or freeze. Feet move only forward and backward, never sideways, never a wide split, never walking. Arms stay bent at his sides in a compact running carry, swinging slightly in opposition, no flailing. Slight natural knee bend on each landing. Same boy, same blue tank top, gray shorts, black wristband, blue shoes; no extra limbs.
+
+He does about 12 quick scissor hops in the 6 seconds, roughly two per second, at an even rhythm, starting and ending in the same pose as the first image @9e600ced-c4ba-4713-9755-6e6f77f686a4
+```
+
+</details>
+
+---
+
 ## What doesn't work (do not retry)
 
 Charles's rule: failed paths must be written down so we stop repeating them. For each item: the symptom, the cause, and the fix.
@@ -36,7 +94,7 @@ Charles's rule: failed paths must be written down so we stop repeating them. For
 
 - Symptom: the model treats them as a pile of look-alikes, mixes poses, zooms, or never hits the intended order.
 - Cause: untimed reference images are not the same thing as a start frame, an end frame, and mid-clip keyframes.
-- Fix: set `image_path` and `last_frame_path` to the rest or start pose, and attach the other stills as keyframes at explicit times. If the UI only accepts a start and an end, split the exercise into short clips that each start and end on the same pose, then join them.
+- Fix: in the Grok Imagine UI, set the first image to the start pose, tag each other still inline in the prompt at the sentence that describes that pose, loop back to the first image, and use a 6-second clip. That is the pattern that won for EX05B, and it should be reused for the other exercises. Do not dump all stills in as untagged references. The older GenerateVideo path (start and end on the rest pose, with mid keyframes only at times the engine accepts, never closer than 1/3 s) still describes the EX01 through EX05A runs below.
 
 ### 3. Full-size stills as keyframes (model zooms or crops)
 
@@ -90,7 +148,7 @@ Charles's rule: failed paths must be written down so we stop repeating them. For
 
 - Symptom: a clean white studio clip flickers or pulses to light gray mid-motion, especially through a switch or a lift. Older Flow TEST loops were also authored on light gray, which is not the Chart 1 white studio look.
 - Cause: the video model does not keep a hard 255 background even when the keyframes are pure white.
-- Fix: after generation, force near-white to 255 on every frame (soft-clip above about 238). Do not accept a light-gray studio as finished. Do not "fix" it by re-prompting the background alone if a per-frame clip will do.
+- Fix: after generation, force near-white to 255 on every frame (soft-clip above about 238), but only on low-saturation background pixels. Do not apply a global per-frame gain; that washes out skin and the tank (see failure 21). Do not accept a light-gray studio as finished. Do not "fix" it by re-prompting the background alone if a per-frame clip will do.
 
 ### 12. The model's lying or sitting bias on EX03
 
@@ -140,6 +198,30 @@ Charles's rule: failed paths must be written down so we stop repeating them. For
 - Cause: a strong pose still of the old Mark can dominate the identity.
 - Fix: attach Mark v1.6 identity stills from `photo-traveler/reference/mark-v1.6/`, and say in the prompt to copy only pose, camera, framing and subject size from any older form reference, not appearance or clothes.
 
+### 20. Sub-second keyframe pins in Grok Imagine, or pins closer than 1/3 s
+
+- Symptom: Grok Imagine will not accept a 2-second clip or a pin at 0.5 s. GenerateVideo may reject tight pins with an error that they collide with the 1/3-second keyframe grid. A 1-second clip cannot hold four pins.
+- Cause: the Grok Imagine UI has a 6-second minimum and no sub-second keyframe timing. GenerateVideo snaps pins to a 1/3-second grid.
+- Fix: use a 6-second clip, loop to the first image, tag the mid poses inline in the prompt, and state the rhythm in words (for 05B, about 12 hops in 6 seconds, two per second). Do not ship a kit that depends on 0.5 s pins.
+
+### 21. Global per-frame gain to whiten a gray background pulse
+
+- Symptom: skin, the blue tank, or the shorts look washed out on some frames after a "fix" pass.
+- Cause: a global gain or a lift of every bright pixel also bleaches the figure.
+- Fix: whiten only near-white, low-saturation pixels (soft-clip above about 238, and only where saturation is low). Leave the body alone.
+
+### 22. Building an airborne still by lifting a landed pose in PIL
+
+- Symptom: the floor contact shadow rises with the shoes, or a smeared sole is left hanging under a mid-air foot.
+- Cause: a simple vertical lift of a landed crop carries the shadow and the floor band with it unless that band is masked per shoe.
+- Fix: use the existing Drive still `05B_C04_Reverse_Hop_TEST.png` (Drive `1zQkBgDD2ifSVqw4H1Rbe6JmFYGgGSuAp`), matched to the landed pair. Do not invent a new airborne body if that still is available.
+
+### 23. Cutting "good" switches out of old side-to-side clips
+
+- Symptom: the trimmed hops still travel left and right, or the join looks like a dance step.
+- Cause: clips such as `EX05B_scissor_hops_TEST_loop.mp4`, the raw `Boy_doing_scissor_hops_*` Flow takes, and earlier `ex05b_run1` attempts were the wrong exercise. Cutting a few frames out does not change the direction of travel.
+- Fix: start from the front-to-back ChatGPT stills plus the C04 airborne still, and use the approved Grok Imagine recipe above.
+
 ---
 
 ## The method that works
@@ -147,13 +229,13 @@ Charles's rule: failed paths must be written down so we stop repeating them. For
 1. Start from the approved stills for that exercise (USE_THESE names and manifest hashes), or from a Charles-approved replacement still. Confirm SHA-256 when the file came from Drive.
 2. If two stills disagree on scale, floor line or torso center, align them with PIL first. If a pose only needs a small joint change, warp the approved still. Do not regenerate the whole body.
 3. Pre-scale every still onto a pure white 1920x1080 canvas so the body is at most about 50% of the frame width (typical scales: 0.46 to 0.72). Keep a shared floor line and a shared horizontal anchor. Soft-clip near-white to 255. Save these as `keyframe_*_small_on_white.png`. These are the files you upload, not the full-size stills.
-4. Call GenerateVideo (Grok Imagine): 8 seconds, 720p, 16:9 (1280x720). Set `image_path` and `last_frame_path` to the rest or start pose. Pin the mid poses at the times in the per-exercise section below. Use a static locked-off camera prompt: no zoom, no pan, no reframing, whole body always visible, wide white margins, head and feet never near the edge.
-5. Upscale the 720p result 1.5x to 1920x1080 (lanczos). Soft-clip near-white to 255 again.
-6. Before calling it done, check every frame: body bounding box (max width about 50%, head and feet never at the edge), drift of a stable landmark (head or hips), and the seam from the last frame to the first. Make a 4 fps full-frame contact sheet so a person can see the whole motion and the margins without scrubbing.
-7. Foot slide, small camera drift, and leftover floor-scale wobble can be cleaned later when looping with the repo script. Do not burn a new generation only to chase those if the motion itself is right.
-8. Keep the exact prompt, the pin times, the scale and the floor line in this file when a new version is approved.
-
-If Grok Imagine's UI cannot take mid-clip keyframes, use the backup instructions in each exercise section (usually two shorter clips that each start and end on the rest pose, then join them).
+4. For Grok Imagine (the path Charles runs, and the one to reuse): upload the small-on-white stills. Set the first image to the start or rest pose. Tag each other still inline in the prompt at the sentence that describes that pose (`@image1`, `@image2`, `@image3` as you type; Grok may rewrite those as unique IDs after upload). Set the loop to return to the first image. Use a 6-second clip, which is the minimum. State the rhythm in the prompt (for example, how many reps in 6 seconds). Do not use sub-second keyframe timings; they are impossible in this UI. This is the pattern that won for EX05B, and it should be reused for the other exercises.
+5. The older GenerateVideo path that produced EX01, EX02 v2, EX03 v9b, EX04 and EX05A was: 8 seconds, 720p, 16:9 (1280x720), `image_path` and `last_frame_path` set to the rest or start pose, mid poses pinned at the times in the per-exercise section below, then upscaled 1.5x to 1920x1080 (lanczos). Pins must not be closer than 1/3 s. Prefer the Grok Imagine UI pattern in step 4 when re-running those exercises. Our own GenerateVideo runs are slow and use limited credits; Charles runs Grok Imagine himself. Box work is prep of keyframes, the prompt, the timing or rhythm text, and QA of what comes back.
+6. Use a static locked-off camera prompt: no zoom, no pan, no reframing, whole body always visible, wide white margins, head and feet never near the edge.
+7. After generation, soft-clip near-white, low-saturation background pixels to 255. Do not apply a global gain.
+8. Before calling it done, check every frame: body bounding box (max width about 50%, head and feet never at the edge), drift of a stable landmark (head or hips), and the seam from the last frame to the first. Make a 4 fps full-frame contact sheet so a person can see the whole motion and the margins without scrubbing.
+9. Foot slide, small camera drift, and leftover floor-scale wobble can be cleaned later when looping with the repo script. Do not burn a new generation only to chase those if the motion itself is right.
+10. Keep the exact prompt, the image-tag map, the scale and the floor line in this file when a new version is approved.
 
 ---
 
@@ -168,7 +250,7 @@ Phase orders from the inventory, for reference:
 | 03 Alternate leg raise | L01, L02, L01, L04, L01 |
 | 04 Knee push-up | K01, K02, K03, K02, K01 |
 | 05A Run in place | R01, R02, R03, R02, R01 |
-| 05B Foot switches | C01, C02, C03, C02, C01 in the packet; current work uses the front-and-back ChatGPT pair, not C01-C03 |
+| 05B Foot switches | Packet order is C01, C02, C03, C02, C01, but those stills are the wrong (side-to-side) move. The approved recipe uses the ChatGPT front-and-back pair plus C04 AIR. |
 
 Midpoint stills (S02, K02, R02) were not pinned in the clips that worked. The model interpolated the in-between. Pin a midpoint only if the posture breaks (for example if a push-up pike or sag appears).
 
@@ -286,28 +368,28 @@ Grok Imagine backup: upload the small-on-white 05A keyframes, not the full-size 
 
 ---
 
-## EX05B lessons (front-to-back foot switches)
+## EX05B notes (front-to-back foot switches)
 
-Status on 3 December 2026: no approved 05B loop yet. Do not treat v1, v2 or v3 as finished. Add the v4 GenerateVideo prompt, pin times, scale and floor line to this section once Charles approves that clip.
+The approved, repeatable recipe is at the top of this file: [EX05B scissor hops: WORKING Grok Imagine recipe (approved by Charles Dec 3, 2026)](#ex05b-scissor-hops-working-grok-imagine-recipe-approved-by-charles-dec-3-2026). This section keeps the background and the dead ends so they are not retried.
 
-The move is a short in-between inside the run-in-place segment. Charles: it is "literally ten feet switches. Five each direction," then straight back to running. It is front to back (one foot forward, one back, then they switch), small and in place. It is not a side-to-side hop and not a wide split.
+The move is a short in-between inside the run-in-place segment. Charles: it is "literally ten feet switches. Five each direction," then straight back to running. It is front to back (one foot forward, one back, then they switch), small and in place. It is not a side-to-side hop and not a wide split. Feet must leave the floor briefly on every switch.
 
-Source stills for the current attempt, made by ChatGPT and placed in the Chart 1 Drive folder by Charles:
+Source stills, all in Drive:
 
-- `05B_Foreground_Lead.png`, Drive `1x5XSs0QvgQdmlWOay2UNFvBJmZhD8-01`
-- `05B_Background_Lead.png`, Drive `197YP3ln7qi5UQDJ-b5Y0u-IufSQMvscU`
+- `05B_Foreground_Lead.png`, Drive `1x5XSs0QvgQdmlWOay2UNFvBJmZhD8-01` (ChatGPT, landed)
+- `05B_Background_Lead.png`, Drive `197YP3ln7qi5UQDJ-b5Y0u-IufSQMvscU` (ChatGPT, landed)
+- `05B_C04_Reverse_Hop_TEST.png`, Drive `1zQkBgDD2ifSVqw4H1Rbe6JmFYGgGSuAp` (existing airborne still; better than lifting a landed pose in PIL)
 
-Align them to the EX05A run figure (769 px from head to feet, floor y=1000, head x about 948 on 1920x1080 white). Upload the small-on-white keyframes, not the full-size stills.
+Matched small-on-white keyframes and the approved 6 s result live in [05B v4 Grok Imagine kit](https://drive.google.com/drive/folders/1RRX0cuYbu6pyuUVxmiVl_luNjWNziugR).
 
-What already failed, in order, and should not be retried:
+What already failed, and should not be retried (see also failures 7, 8, 9, 10, 20, 21, 22 and 23):
 
 - Official packet `05B_C01.png` / `C02` / `C03` (Drive `1V1SNdwPuh13QkiBMD4IH1_98JCrbptDv`, `1DBAXygCclxxyxukoj7DkgUgMLVydX70b`, `1ylBwkhSOenVpKgZyqb9a5S2AL8tzXo5f`) and the older local folders `scissor-v3`, `scissor-v4`, `scissor-fix` and `scissor-fix-v2` encode a side-to-side or wide-lunge scissor. That is the wrong exercise.
-- The 1 December Drive clip `EX05B_scissor_hops_TEST_loop.mp4` (Edited TEST loops 2026-12-01), cut from a raw 9 s Flow clip, is Mark v1.6 and looks more in-place than the wide lunges, but the feet still travel side to side, the background is light gray, and nothing in Drive or this repo marks it approved. Charles rejected it: "he is going side to side and it's not that way."
+- The 1 December Drive clip `EX05B_scissor_hops_TEST_loop.mp4` (Edited TEST loops 2026-12-01), cut from a raw 9 s Flow clip, is Mark v1.6 and looks more in-place than the wide lunges, but the feet still travel side to side, the background is light gray, and Charles rejected it: "he is going side to side and it's not that way." Do not cut switches out of that clip or the raw `Boy_doing_scissor_hops_*` takes.
 - An early 8 s attempt with sparse pins fell apart mid-clip (see failure 6).
 - v3 (two landed poses only, pins every 0.5 s in a 2 s clip, looped 2.5 times) read as a foot shuffle, and the run-scissor-run splice read as a dance move (see failures 8 and 10). Playing a short clip 2.5 times can also make the repeat visible.
-- A held airborne pin pauses him in mid-air (see failure 9). The airborne still that already exists in Drive should be a brief passing peak (2 to 4 frames, eased).
-
-The intended fix, not yet approved: keep the two landed ChatGPT stills, pass through the existing airborne still between every switch, match arm carry at the run splices, and trim the segment to exactly ten switches (five each way).
+- A held airborne pin pauses him in mid-air (see failure 9). The C04 still must be a brief passing peak, never a hold.
+- A 2 s GenerateVideo kit with pins at 0.5 s is not something Charles can run in Grok Imagine (see failure 20). The approved path is the 6 s tagged-reference recipe at the top.
 
 ---
 
