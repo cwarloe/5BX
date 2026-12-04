@@ -16,6 +16,20 @@ The source of truth for working prompts, pin schedules, loop trims and the do-no
 
 **Then: assemble the session** in this order: run loop, T1, scissor loop, T2, run. Loop each block to its exercise time (about 1 minute per exercise; the final multi-exercise run-and-scissor block about 2 minutes).
 
+**Latest media (December 3 and 4), web-sized copies in this repo.** Each clip is a compressed 480p loop that autoplays in the [storyboard clip grid](https://cwarloe.github.io/5BX/photo-traveler/chart1-storyboard.html#v16-latest-clips). They are the best motion preview and supersede the still-source flipbooks for that purpose. The full-quality originals stay on the box or in Drive as noted.
+
+| Item | Repo copy | Original | Replaces |
+| --- | --- | --- | --- |
+| EX01 toe touch loop, 8 s | [clip](assets/mark-v16-latest/ex01-toe-touch-loop-480p.mp4) | Local only, not in Drive | Still-source flipbook (Drive `1HzQIryWjVrCXNS3iBTfT2WO4MqI4qtKo`) as the motion preview |
+| EX02 partial sit-up v2 loop, 8 s | [clip](assets/mark-v16-latest/ex02-partial-situp-v2-loop-480p.mp4) | Local only, not in Drive | Still-source flipbook (Drive `1KtpZyBbeJyTtxLG8T48monqoK8dQp8WN`) |
+| EX03 leg raise v9b loop, 8 s | [clip](assets/mark-v16-latest/ex03-alt-leg-raise-v9b-loop-480p.mp4) | [Drive](https://drive.google.com/file/d/1_rhEvcflgrsEjAw3J6Qx6j9Z78SxtsqV/view) (`1_rhEvcflgrsEjAw3J6Qx6j9Z78SxtsqV`) | Still-source flipbook (Drive `1lXGtgxNwnCe6QP0Oz-nnBV1faXPoVQrC`) |
+| EX04 knee push-up loop, 8 s | [clip](assets/mark-v16-latest/ex04-knee-pushup-loop-480p.mp4) | Local only, not in Drive | Still-source flipbook (Drive `18uQyA6xLpxNbXxL3cS_D8lV6fmwrSm-Y`) |
+| EX05A run loop, 4.96 s (frames 168 to 286) | [clip](assets/mark-v16-latest/ex05a-run-grok-extend-loop-480p.mp4), [extend contact sheet](assets/mark-v16-latest/ex05a-extend-6-to-12s-contact-4fps.webp) | Local only, not in Drive | The raw 05A still card and the 3 s trim as the run preview |
+| EX05B scissor hops win, 6 s | [clip](assets/mark-v16-latest/ex05b-scissor-hops-grok-win-480p.mp4) | [Drive](https://drive.google.com/file/d/1V-ntbmVaVNCS1oZzT_OpXpnHoxSZhEi7/view) (`1V-ntbmVaVNCS1oZzT_OpXpnHoxSZhEi7`) | The raw scissor still cards as the scissor preview |
+| Transition kit stills (T1, T2) | [RUN_LOOP_START](assets/mark-v16-latest/t-run-loop-start-small-on-white.webp), [SCISSOR_START](assets/mark-v16-latest/t-scissor-start-small-on-white.webp), [AIR](assets/mark-v16-latest/05b-kf2-air-c04-small-on-white.webp), [side by side](assets/mark-v16-latest/transition-kit-stills-side-by-side.webp) | [Drive kit folder](https://drive.google.com/drive/folders/1LlF4eCamDOHVRTNFAlxYvSxY_4GFO0pL) | The re-used 05A and 05B review webps on the T1 and T2 panels |
+
+The EX01 to EX04 loops are the GenerateVideo versions the recipe records as working. Their owner acceptance is not recorded, so they stay v1.x TEST. No newer clip exists for those four exercises, and no Grok Imagine re-run of them has been made yet.
+
 The December 1 stills traveler, storyboard links and USE THESE folder immediately below remain the pose-still source map.
 
 ## CURRENT MARK v1.6 — FILM STORYBOARD + POSE TRAVELER (DECEMBER 1)
