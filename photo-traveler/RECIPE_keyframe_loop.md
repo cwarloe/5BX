@@ -352,17 +352,20 @@ These are current clips with known faults to fix in post. Do not regenerate them
 
 - Symptom: the feet slide during the fold and return. Charles (3 December 2026): "His feet slide and I think it's actually the camera moving slightly but the back bend is fine he just does it twice. I'm certain we can clean that up after when we loop it with the script in the GitHub repo."
 - Planned fix: stabilize the feet (and any slight camera drift) with the repo loop script. Keep the current 8 s loop until that pass is done.
+- Post fix candidate, 4 December 2026 (owner review pending): `tools/video_finish/post_fixes/ex01_foot_lock.py`. Tracks each ankle (sock patch) against frame 0; during the bend the right ankle drifted about 8 px and the left about 3 px at 480p. Each lower leg is bent back so the ankle returns (full shift at the ankle, none at knee height), then the frame-0 shoes and floor are pasted below the ankle with a soft edge. Result: [feet-lock loop](assets/mark-v16-latest/ex01-toe-touch-loop-feetlock-480p.mp4), [before and after](assets/mark-v16-latest/ex01-post-fix-before-after-480p.mp4). Not fixable in post: he turns toward the side for the bend; that turn is in the generated motion. Made on the 480p web copy; rerun on the full-size original (`python3 ex01_foot_lock.py in.mp4 out.mp4`, coordinates scale to the clip size).
 
 ### EX02 partial sit-up v2: the shadow moves during the rep
 
 - Symptom: as he sits up and lowers, the contact shadow travels or changes shape instead of staying put under him.
 - Planned fix: lock or composite a constant shadow in post. Keep the v2 higher-lift still and loop until that pass is done.
+- Post fix candidate, 4 December 2026 (owner review pending): `tools/video_finish/post_fixes/ex02_shadow_lock.py`. Left of the shorts, every non-body pixel (white floor plus the grey cast shadow that touches the floor) is replaced by clean white with one fixed soft contact shadow on a straight floor line fitted to the rest frame. Body pixels are untouched. Result: [shadow-lock loop](assets/mark-v16-latest/ex02-partial-situp-v2-loop-shadowlock-480p.mp4), [before and after](assets/mark-v16-latest/ex02-post-fix-before-after-480p.mp4). Watch for a tiny white speck in the arm-to-side gap. Do not use inpainting or a rest-frame plate here: both left a dark smear or a ghost outline of the rest pose.
 
 ### EX04 knee push-up: zoom or scale wobble
 
 - Symptom: the floor appears to move or breathe under him, as if the canvas is zooming. Charles (3 December 2026): "It's zoom in some weird way but I am sure we can fix that post production when we loop it... like the canvas underneath him is moving." He confirmed this still needs work on 4 December 2026.
 - Cause: residual scale mismatch between the pinned stills, even after K02 and K03 were matched to K01, so the model interpolates a slight size pulse.
 - Planned fix: a scale lock in post with the repo loop script. Do not try to "fix" it by regenerating from unmatched stills (see also item 4 above).
+- Post fix candidate, 4 December 2026 (owner review pending): `tools/video_finish/post_fixes/ex04_floor_lock.py`. Tracks the knee floor contact, shoes and far-hand fingertips against frame 0 and fits one weighted rotation, scale and shift per frame. At the bottom of each rep the picture had shrunk about 2% and tilted about 1.5 degrees, so the floor slid. Result: [floor-lock loop](assets/mark-v16-latest/ex04-knee-pushup-loop-floorlock-480p.mp4), [before and after](assets/mark-v16-latest/ex04-post-fix-before-after-480p.mp4). Not fixable in post: the near (wristband) hand slides about 25 px toward the knees at the bottom; that is the generated hand moving.
 
 ---
 
