@@ -1,5 +1,7 @@
 # Video finishing: white-background clip → looping gym video
 
+For current white-studio exercise edits, start with [Edit exercise videos for natural motion](NATURAL_MOTION.md). It includes the reproducible Chart 2 astride-jump example and the checks to use on other exercises.
+
 Turns a white-background exercise clip of Mark (from Flow or Grok) into a looping review MP4 on the Charles Fit Club
 studio plate, sized by depth so every exercise is in proportion. Built and tested on the six Chart 1 white clips, 2026-11-27.
 
@@ -48,8 +50,8 @@ studio plate, sized by depth so every exercise is in proportion. Built and teste
 
 ## Mistakes already made (do not repeat)
 
-- **Cross-fading the loop joint.** Blending the end into the start made a ghosted double head when the head
-  turned slightly. Use a clean cut at the best-matching frame, or ping-pong.
+- **Cross-fading unaligned poses.** A slight head turn created a double head in the blend. Check a clean cut at
+  the best-matching frame first. For close, quiet poses, see the [motion-matched overlap](NATURAL_MOTION.md#how-to-choose-and-edit-a-take).
 - **One repetition is not enough** for a clean loop (toe touch, sit-up). Ask for more in the render (below).
 - **Alternating exercises** (leg raise): the shortest good loop held one leg only. Set `min_cycle_seconds` long
   enough for both sides.
