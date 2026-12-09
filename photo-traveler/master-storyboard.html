@@ -20,6 +20,26 @@
 <tbody id="production-rows"></tbody>
 </table>
 </section>
+<section class="panel pad production-status" id="timed-review" aria-labelledby="timed-review-title">
+<h2 id="timed-review-title">Charts 1 and 2 · timed workout review</h2>
+<p><strong>5BX-Charts-1-and-2-Workout-TEST.mp4</strong> is the 22:40 review cut in the 5BX Video workroom. It includes 22:00 of exercise and ten four-second cue cards. Each exercise has a name, a form cue and a countdown.</p>
+<table aria-labelledby="timed-review-title">
+<thead><tr><th scope="col">Chart</th><th scope="col">Exercise</th><th scope="col">Cue card</th><th scope="col">Exercise start</th><th scope="col">Duration</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Toe Touch</td><td>0:00</td><td>0:04</td><td>2:00</td></tr>
+<tr><td>1</td><td>Partial Sit-Up</td><td>2:04</td><td>2:08</td><td>1:00</td></tr>
+<tr><td>1</td><td>Alternate Leg Raise</td><td>3:08</td><td>3:12</td><td>1:00</td></tr>
+<tr><td>1</td><td>Knee Push-Up</td><td>4:12</td><td>4:16</td><td>1:00</td></tr>
+<tr><td>1</td><td>Run in Place + Scissor Hops</td><td>5:16</td><td>5:20</td><td>6:00</td></tr>
+<tr><td>2</td><td>Toe Touch with Press</td><td>11:20</td><td>11:24</td><td>2:00</td></tr>
+<tr><td>2</td><td>Full Sit-Up</td><td>13:24</td><td>13:28</td><td>1:00</td></tr>
+<tr><td>2</td><td>Back Extension</td><td>14:28</td><td>14:32</td><td>1:00</td></tr>
+<tr><td>2</td><td>Standard Push-Up</td><td>15:32</td><td>15:36</td><td>1:00</td></tr>
+<tr><td>2</td><td>Run in Place + Astride Jumps</td><td>16:36</td><td>16:40</td><td>6:00</td></tr>
+</tbody>
+</table>
+<p class="small muted">Chart 1 has five sets of ten front-to-back scissor hops. Chart 2 has four sets of ten astride jumps at demonstration pace, with camera cuts between running and jumping. Both have spoken countdown cues. Exact footfall counts and final form remain for review.</p>
+</section>
 <nav id="chartnav" class="chartnav" aria-label="Select a 5BX chart"></nav>
 <section class="panel pad chart-summary" id="selected-chart"><div class="row"><h2 id="charttitle"></h2><span id="status" class="status"></span></div><p class="summary" id="summary"></p><div id="actions" class="actions"></div><div class="notice" id="caveat"></div></section><section class="panel storyboard-panel" id="storyboard-panel" aria-label="Selected chart storyboard"><div id="storyboard"></div></section><div class="grid"><section class="panel pad"><div id="fallback-player"><div class="sectionlabel">Current combined flipbook</div><div class="player" id="player"></div></div><div class="sectionlabel">Exercise review</div><ul class="exercise-list" id="exercises"></ul></section>
 <aside><section class="panel pad"><h3 class="sidehead">Review and source links</h3><div class="links" id="links"></div></section><section class="panel pad" style="margin-top:17px"><h3 class="sidehead">Your review notes</h3><p class="small muted">Private to this browser unless you copy and share them. Saving here does not approve or publish a video.</p><label for="notes" class="small">Notes for selected chart</label><textarea id="notes" placeholder="Looks good, or describe the exercise and change needed…"></textarea><button class="copy" id="copy">Copy chart feedback</button><p id="copymsg" class="small" role="status"></p></section></aside>
@@ -31,22 +51,22 @@ const drive=id=>`https://drive.google.com/file/d/${id}/view`;
 const github=p=>`https://github.com/cwarloe/5BX/blob/main/photo-traveler/${p}`;
 const chartData=[
 {
-  n:1,stage:'Motion review',type:'good',status:'Ten-hop transition cut ready for review',
+  n:1,stage:'Timed cut review',type:'good',status:'All five timed exercises assembled',
   stills:'29 native pose slots. Two scissor lead stills are in the correction queue.',
-  next:'Six motion loops and a run → ten scissor hops → run cut exist. Review the joins before building the timed EX05 block.',
-  summary:'The run and scissor loops are solved. The new transition workprint joins the selected Grok takes around ten consecutive hops. The December 4 toe-touch, partial sit-up and knee push-up fixes are available in open PR #179. The current storyboard plays the six previews on main.',
-  caveat:'Review the December 4 fixes in PR #179 before choosing the session clips. The ten-hop workprint is a v1.x TEST review.',
+  next:'Review the timed workout, including the five ten-hop scissor sets and their countdown cues.',
+  summary:'All five exercises are in the combined review cut. The timed run uses the edited run-to-scissors bridge and five ten-hop sets.',
+  caveat:'Review cut remains v1.x TEST. The chart storyboard still shows the individual source previews.',
   story:'chart1-storyboard.html#v16-latest-clips',flip:drive('1Of9vIWONP79M37heM6Z555HNkc2dF1ph'),
   review:'chart1-storyboard.html#v16-transition-review',
   links:[['December 4 clip fixes · PR #179','https://github.com/cwarloe/5BX/pull/179'],['Native pose sequence','chart1-storyboard.html#v16-native-sequence'],['Pose traveler','chart1.html#mark-v16-current'],['Keyframe loop recipe',github('RECIPE_keyframe_loop.md')],['Open-first traveler',github('CHART1_OPEN_FIRST_TRAVELER.md')],['EX05 transitions kit','https://drive.google.com/drive/folders/1LlF4eCamDOHVRTNFAlxYvSxY_4GFO0pL'],['Source manifest',github('chart1_v1x_native_video_inputs_TEST.json')]],
   ex:[['01 · Toe touch','Foot-lock fix in PR #179.'],['02 · Partial sit-up','Fixed contact shadow in PR #179.'],['03 · Alternating leg raise','Keep the owner-selected leg raise and v9b loop.'],['04 · Knee push-up','Steadier December 1 loop restored in PR #179.'],['05A · Stationary run','Solved Grok Imagine loop.'],['05B · Scissor hops','Solved front-to-back Grok Imagine loop. Compare the paired stills only for future runs.'],['T1 / T2 transitions','Grok Take A exists for each direction. Review the edited joins and the return to running.']]
 },
 {
-  n:2,stage:'Stills and jump edit',type:'good',status:'Native stills · astride-jump review cut',
+  n:2,stage:'Timed cut review',type:'good',status:'All five timed exercises assembled',
   stills:'26 native pose slots across five exercise sections. Shared low-run sources are tracked separately.',
-  next:'The 10-rep astride-jump cut has been reviewed. Compare B03 and J03 candidates, check S03, then verify the run-to-jump join and remaining motion.',
-  summary:'PR #180 reconciled the hosted stills with the Drive selections. The 27.96-second astride-jump cut is the reference for natural-motion editing. Chart-wide form and identity review still needs completion.',
-  caveat:'The combined flipbook below shows still frames. The astride-jump edit is a separate review clip. Source and motion handoff PR #148 remains open.',
+  next:'Review toe-press clarity, motion form and the camera cuts into and out of the four astride-jump sets.',
+  summary:'All five exercises are in the combined review cut. The back extension and standard push-up use the recovered motion takes. The run section uses four sets of the reviewed astride-jump edit.',
+  caveat:'Review cut remains v1.x TEST. The Chart 2 run uses demonstration pacing. Form, identity and step-count review remain open.',
   story:'chart2-storyboard.html',flip:drive('1q1iT2wMAY9wTlp6RRaOVtPwjYEIGX-h_'),
   links:[['Merged storyboard reconciliation · PR #180','https://github.com/cwarloe/5BX/pull/180'],['Draft production handoff · PR #148','https://github.com/cwarloe/5BX/pull/148'],['Astride-jump edit recipe','https://github.com/cwarloe/5BX/blob/main/tools/video_finish/NATURAL_MOTION.md#reproduce-the-chart-2-astride-jump-review-cut'],['Chart 2 stills and prompts','https://drive.google.com/drive/folders/1XLaZbJfHz7f9pE59NpGJSgEhxyQHeVyW'],['Chart 2 review archive','https://drive.google.com/drive/folders/1UiXklO2z1b9deSm6AWVTN3i8L-KipSbG']],
   ex:[['01 · Toe touch and press','Shallow fold and deeper press are staged.'],['02 · Full sit-up','Compare S03 with the matched sequence for head and neck proportions.'],['03 · Back extension','Compare the B03 correction candidate with the selected peak.'],['04 · Standard push-up','The deep low pose is staged. Check depth and support in motion.'],['05A · Stationary run','Reuse the low-run sources. Check framing at the join into jumps.'],['05B · Astride jumps','Ten-rep motion cut reviewed. Compare J03 stills separately for future generation.']]
