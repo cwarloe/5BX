@@ -137,6 +137,7 @@ The boy from @Image3 (12 years old, slim pre-teen build, no body hair, same blue
 - **Take A `f4cfc373-b8c4-46c7-828b-4199d4373f36`:** feet together, hands on hips, steady half squats, full body in frame, camera locked. A couple of reps dip close to 90 degrees; the heel raise is hard to see at contact-sheet size. Drive `1q6HQqYlq1MSvUsKhX1aZlACvbF1jwmOZ`.
 - **Take B `38d1af4a-7b6b-46f7-accb-9fbcd4e7d310`:** same behavior, slightly more even depth. Drive `19rQisFq35zwRwSoiqxkErHbGe2T_iimX`.
 - Still to check in playback: heel raise at the top of each rep, and depth on the deepest reps.
+- **Loop A `b54be35c-710e-4421-b9ea-100d919160af`** (same prompt led by "Seamless loop starting and ending exactly on Image 1", H01 set to the *Loop* role): good reps, but the last frames snap to a torso close-up. Trim the tail before use. Downloaded as `C3_EX05_HalfKneeBends_LoopA_grok_b54be35c_TEST_trim-end.mp4`. A back-extension loop (B01 as *Loop*, Take D prompt) and a Chart 1 T2 retake (one-shoe-length stance wording added) were also generated at the end of the window but not yet reviewed; find them in the Grok library. Grok allows only a few generations in progress at once ("too many media generations in progress").
 
 ### Chart 3 EX04 — chin-forehead push-up, high-hip card (Dec 9) — LOW-RES CARDS
 
