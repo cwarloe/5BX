@@ -97,6 +97,12 @@
         "P04_FOREHEAD_BACK_LOW",
         "P05_PLANK_RETURN"
       ],
+      "native_still_pose_sources": {
+        "P01_PLANK": "9cbde4795c42612cdc5bbfdc015260adde30a22dbd8bcb80182b57665ea19029",
+        "P02_CHIN_FORWARD_LOW": "75685f6bd9f2e99c26dbe5c3879d5899698c137f48f4af71b525b79d42a0d501",
+        "P03_TRANSFER": "651ff5a5a794cd566579fea25998a989f23bb577240d5410f93d0fa7f155685f",
+        "P04_FOREHEAD_BACK_LOW": "d2fb45d1ce9f0e9c13adb0c7163385d34b39c3c2f07b5655958cd0ecd4d684f6"
+      },
       "notes": "Owner correction Dec 1: preserve the good P01 top and P02 chin-forward low phase. P03 must visibly shift rearward and raise the hips; P04 must show a pronounced high-hip inverted-V pike, similar to downward dog, with relatively straight legs and naturally bent elbows bringing the head toward the floor behind the hands. Keep palms and feet supporting the body, knees off floor, no head-weight support or forced neck flexion. Maintain identity, limb lengths, camera and body scale; P05 reuses P01. Generate a complete low-res comparison card before selecting corrected P03/P04; retain good existing phases. Owner form correction pending visual QA; no native promotion yet."
     },
     "05_run_in_place": {
