@@ -162,3 +162,60 @@ image was meant, this note is filed in the wrong place.
 on the way here, with the images themselves in `design/`. Read it before
 changing the style — several of the obvious-looking alternatives are already
 ruled out, some of them by the pipeline rather than by taste.
+
+## Photographic per-level renderer (`render_level.py`)
+
+`video/chart.py` above builds the cartoon Sprite Boy video from stills. `render_level.py` does the same job
+for the photographic Mark clips. It takes the looping studio MP4s from `tools/video_finish` and renders any
+Chart and level as a follow-along video, with a rep or step counter.
+
+```bash
+python3 tools/video_finish/video_finish.py all --work tools/video_finish/work --out tools/video_finish/out
+python3 video/render_level.py --chart 1 --level D- --out out/5bx_c1_D-.mp4
+python3 video/render_level.py --chart 1 --all --out-dir out/          # all 12 levels
+python3 video/render_level.py --chart 1 --level A+ --plan-only        # timeline only, no video
+python3 -m unittest discover -s video/tests
+```
+
+**White studio (current direction):** build the loops without the cut-out model, then point the renderer at them:
+
+```bash
+python3 tools/video_finish/video_finish.py all --white --work tools/video_finish/work --out tools/video_finish/out_white
+python3 video/render_level.py --chart 1 --all --clips-dir tools/video_finish/out_white --out-dir out/ \
+    --music music/bed.mp3 --music-credit "Track by Artist (licence)"
+```
+
+`--white` levels the studio backdrop to pure white with a smooth per-pixel fit (Flow/Grok backdrops are darker in
+the corners, which showed as a grey box on a white canvas) and feathers the frame edge. Size and position are the
+same as the gym version, so changing rooms later changes nothing else.
+
+**Every render also writes** (next to the MP4):
+
+| File | What it is |
+|---|---|
+| `.chapters.txt` | YouTube chapters, ready to paste. The first is 0:00 and each lasts at least 10 s (YouTube's rules); the 5 s opening folds into exercise 1 |
+| `.srt` | Captions: what the narrator will say (cards, 3-2-1, Go, halfway, ten seconds, scissor warnings, back to running), not every count |
+| `.description.md` | Ready-to-paste description: today's targets from the data, chapters, how to move up a level, credits and the music credit |
+| `.cues.json` | Timed narration cue sheet; the ids follow the voice line list (`card_1`, `cue_321`, `steps_75`…) for the recording step |
+
+**On screen:** a small pill above the counter gives the number to aim for: `GOAL 18 IN 1:00` for exercises 1–4
+and `PACE ~80 STEPS / MIN` for the run (from the same plan as the app). Alert banners sit top right under the
+timer, clear of standing and floor exercises.
+
+**Music:** `--music` loops any audio file under the whole video. It fades in over 2 s and out over 4 s, and is
+6 dB quieter during cards, where the narrator talks. `--music-db` sets the level (default -18 dB). Only use
+tracks whose licence allows YouTube monetisation, and put the credit in `--music-credit`.
+
+- **Numbers come only from `data/5bx-charts.json`:** seconds per exercise, reps and steps per level, the
+  jump rule, and the app's cadence floor/ceiling and transition seconds. Exercise 5 uses the same plan as
+  `app.js` (`Metro.plan`): a jump set after every full 75-step block except the one that finishes the target.
+- **Clips are never slowed down.** When a level needs fewer reps than fit, `--pacing spread` (default) puts
+  a rest hold, on the starting pose, after each rep. `--pacing front` does all reps first, then holds.
+  When a level needs a clip sped up more than `--max-speed` (1.6x), the render still fits the time but
+  writes a warning. Warnings mean the source clip is too slow for that level.
+- `level_clips.json` maps each exercise to its studio clip and says how many **counted** reps one loop
+  shows (ex3 counts one when the second leg comes down; ex5 counts left-foot landings).
+- `level_cards.json` holds the draft wording. Its long-term home is the exercise contract (see
+  `specs/production-framework`).
+- Each MP4 gets a `.build.json` next to it: input hashes, code revision, the full timeline, warnings and
+  the output hash. Every render is a review candidate; Charles approves final videos.

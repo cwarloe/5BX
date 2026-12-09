@@ -223,16 +223,92 @@ def composite(clip, src, out, cfg_path=None):
     return rep
 
 
+def white_gain(F, union, degree=4, step=8):
+    """Per-pixel gain that levels the studio background to pure white.
+
+    Flow/Grok studio backdrops fall off towards the corners (vignette), so one global gain leaves grey corners
+    that show as a box on a white canvas. Fit a smooth 2-D polynomial to the background (everything outside the
+    dilated union of Mark's silhouettes) on the median frame, per channel, and divide by it."""
+    from scipy import ndimage
+    med = np.median(F[:: max(1, len(F) // 15)], axis=0).astype(np.float32)
+    H, W = union.shape
+    keep = ~ndimage.binary_dilation(union, iterations=12)
+    ys, xs = np.mgrid[0:H:step, 0:W:step]
+    sel = keep[::step, ::step]
+    yn, xn = ys / H - 0.5, xs / W - 0.5
+    terms = [(i, j) for i in range(degree + 1) for j in range(degree + 1 - i)]
+    A = np.stack([xn[sel] ** i * yn[sel] ** j for i, j in terms], 1)
+    Yf, Xf = np.mgrid[0:H, 0:W]; Yf = Yf / H - 0.5; Xf = Xf / W - 0.5
+    gain = np.empty((H, W, 3), np.float32)
+    for ch in range(3):
+        coef, *_ = np.linalg.lstsq(A, med[::step, ::step, ch][sel], rcond=None)
+        model = sum(c * Xf ** i * Yf ** j for c, (i, j) in zip(coef, terms))
+        gain[..., ch] = 255.0 / np.clip(model, 60, 255)
+    return gain
+
+
+def edge_feather(h, w, px):
+    """Alpha 0 at the source frame's edge rising to 1 at `px` inside, so any residual edge fades into the white."""
+    y = np.minimum(np.arange(h), np.arange(h)[::-1]); x = np.minimum(np.arange(w), np.arange(w)[::-1])
+    return np.clip(np.minimum.outer(y, x) / max(1, px), 0, 1).astype(np.float32)
+
+
+def composite_white(clip, src, out, cfg_path=None):
+    """Same placement and loop as composite(), on a pure white canvas and without the cut-out model.
+
+    White studio on white canvas needs no matte: the source background is levelled to pure white and the
+    whole frame is scaled and placed. Mark's size and position match the gym version, so a later swap to a
+    room plate changes nothing else. Same report keys as composite()."""
+    cfg = load_config(cfg_path); c = cfg["clips"][clip]; C = cfg["canvas"]
+    from PIL import Image
+    W, H, fps = probe(src); L = c["loop"]
+    F = read_frames(src, L["start"], L["end"])
+    bg = np.median(np.concatenate([F[:, :8].reshape(-1, 3), F[:, :, :8].reshape(-1, 3), F[:, :, -8:].reshape(-1, 3)]), axis=0).astype(np.float32)
+    masks = np.abs(F.astype(np.int16) - bg.astype(np.int16)).max(axis=3) > cfg.get("white", {}).get("subject_diff", 28)
+    union = masks.any(0); ub = body_box(union.astype(np.float32))
+    s, ox, oy, sw, sh = placement(cfg, c, W, H, ub)
+    cuts = cut_lines(union, ox, oy, sw, sh, C["width"], C["height"])
+    gain = white_gain(F, union)
+    x0, y0, x1, y1 = max(ox, 0), max(oy, 0), min(ox + sw, C["width"]), min(oy + sh, C["height"])
+    sub = (slice(y0 - oy, y1 - oy), slice(x0 - ox, x1 - ox))
+    feather = edge_feather(sh, sw, cfg.get("white", {}).get("feather_px", 40))[sub][..., None]
+    comp, tops = [], []
+    for f, m in zip(F, masks):
+        lev = (f.astype(np.float32) * gain).clip(0, 255).astype(np.uint8)
+        fs = np.asarray(Image.fromarray(lev).resize((sw, sh), Image.LANCZOS), np.float32)
+        o = np.full((C["height"], C["width"], 3), 255, np.float32)
+        o[y0:y1, x0:x1] = feather * fs[sub] + (1 - feather) * 255
+        comp.append(o.clip(0, 255).astype(np.uint8))
+        t = hair_top(f, m.astype(np.float32))
+        if t is not None: tops.append(oy + t * s)
+    order = loop_order(len(comp), L["mode"]); N = max(2, math.ceil(cfg["loop"]["target_seconds"] * C["fps"] / len(order)))
+    write_video((comp[k] for _ in range(N) for k in order), out, C["width"], C["height"], C["fps"])
+    head = min(tops) if tops else None
+    rep = {"clip": clip, "out": out, "plate": "white", "scale": round(s, 4), "placed": [ox, oy, sw, sh], "frames": len(comp),
+           "loop": f"{L['mode']} x{N}", "seconds": round(N * len(order) / C["fps"], 1),
+           "body_length_on_canvas_px": round(target_length_px(cfg, c["body_kind"], contact_frac(cfg, c))),
+           "placement": c.get("placement", "standing"),
+           "head_top_y": None if head is None else round(head), "head_visible": head is not None and head >= 0,
+           "visible_cut_lines": cuts}
+    json.dump(rep, open(os.path.splitext(out)[0] + ".json", "w"), indent=1)
+    flag = []
+    if not rep["head_visible"]: flag.append("HEAD OUT OF FRAME")
+    if cuts: flag.append(f"source edge visible as a straight cut: {', '.join(cuts)}")
+    print(f"{clip} (white): {rep['seconds']}s, scale {s:.3f}, head top y={rep['head_top_y']}" + (" | " + "; ".join(flag) if flag else " | OK"))
+    return rep
+
+
 def cmd_composite(a, cfg):
-    composite(a.clip, a.src, a.out, a.config)
+    (composite_white if getattr(a, "white", False) else composite)(a.clip, a.src, a.out, a.config)
 
 
 def cmd_all(a, cfg):
-    jobs = [(k, os.path.join(a.work, k, "src.mp4"), os.path.join(a.out, f"{k}.mp4")) for k in cfg["clips"]]
+    jobs = [(k, os.path.join(a.work, k, "src.mp4"), os.path.join(a.out, f"{k}.mp4")) for k in cfg["clips"]
+            if not a.only or k in a.only.split(",")]
     missing = [j[1] for j in jobs if not os.path.exists(j[1])]
     if missing: sys.exit("missing sources (download each clip's drive_id first):\n  " + "\n  ".join(missing))
     with ProcessPoolExecutor(cfg["limits"]["parallel_jobs"]) as ex:
-        for r in ex.map(composite, *zip(*jobs), [a.config] * len(jobs)): pass
+        for r in ex.map(composite_white if a.white else composite, *zip(*jobs), [a.config] * len(jobs)): pass
 
 
 def main(argv=None):
@@ -242,7 +318,10 @@ def main(argv=None):
     m = sp.add_parser("measure"); m.add_argument("--clip"); m.add_argument("--src", required=True)
     l = sp.add_parser("loops"); l.add_argument("--clip", required=True); l.add_argument("--src", required=True); l.add_argument("--out")
     c = sp.add_parser("composite"); c.add_argument("--clip", required=True); c.add_argument("--src", required=True); c.add_argument("--out", required=True)
+    c.add_argument("--white", action="store_true", help="pure white canvas, no cut-out model (current white-first direction)")
     al = sp.add_parser("all"); al.add_argument("--work", required=True); al.add_argument("--out", required=True)
+    al.add_argument("--white", action="store_true", help="pure white canvas, no cut-out model")
+    al.add_argument("--only", help="comma-separated clip names")
     a = ap.parse_args(argv); cfg = load_config(a.config)
     {"measure": cmd_measure, "loops": cmd_loops, "composite": cmd_composite, "all": cmd_all}[a.cmd](a, cfg)
 
