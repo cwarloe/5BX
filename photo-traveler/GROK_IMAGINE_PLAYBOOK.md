@@ -18,6 +18,9 @@ All outputs below are **v1.x TEST**. Charles alone accepts finished video.
 - **Tool:** Grok Imagine at `https://grok.com/imagine`, Charles's account, driven from Claude in Chrome. Grok does not show a model version in the UI, so there is none to record. Record the date with each run.
 - **Video mode:** 720p, 6 s (the minimum), 16:9. Upload the stills, then type `@` in the prompt box and pick `Image 1`, `Image 2`, and so on to tag each still inline at the sentence that describes that pose. The first uploaded image is the start frame.
 - **Image mode:** set the aspect ratio to **16:9** before submitting. It defaults to Auto, and a portrait reference then gives a portrait output. There is a Speed / Quality 2.0 toggle; the stills below came from the default after clicking Quality.
+- **Per-image roles (found Dec 9, late):** hover an attached image in video mode to get a menu: *First frame*, *Intermediate frame*, *Last frame*, *Loop* (image starts and ends the video) and *Reference* (default). Every take below used the default *Reference*. *Loop* on the start still is the next thing to test for seamless loops.
+- **Phantom attachments:** in image mode, two blank grey attachment tiles sometimes appear after typing `@` tags, and the aspect ratio can flip back to Auto. Remove the blank tiles (hover, X) and reset 16:9 before submitting.
+- **Reference images already in Grok:** every image uploaded to Imagine stays fetchable at `assets.grok.com/users/<USERID>/<uuid>/content` (listed as `<img>` sources on the Library page). After the first upload, reload refs from there with `fetch(..., {credentials:'include'})` instead of the Drive bridge. Dec 9 IDs: Mark master `ba0d388b-8334-4f67-9d24-858113e204e7`, half-knee-bend card panels H01 standing `c11fd5e7-bc74-4ef0-968b-fe3381d3591c` and H03 half squat `1398ffbe-e5cb-46a9-a885-7b79cfbd4725`, back-extension card lifted panel `fc5b5b53-a5ce-47a3-b6ec-d582cbbda732`, B01 prone still `74b5cd6d-65da-42b1-9447-4af5be0a3c04`.
 - **Regenerate** (right panel on a result page) reruns the same prompt and inputs for another take. Each take is a separate generation.
 - **Weekly limit:** after about 12 video generations on Dec 9, Grok showed "halfway through your weekly limit." Plan takes accordingly.
 - **Loading Drive stills into Grok without manual uploads:** see [tools/grok_bridge/README.md](../tools/grok_bridge/README.md).
@@ -80,7 +83,7 @@ Prompts: the T1 and T2 prompts in [RECIPE_keyframe_loop.md](RECIPE_keyframe_loop
 
 T2 takes B and C read `T_SCISSOR_START` as a wide stance. If T2 is rerun, describe the start stance as "about one shoe length front to back" in words.
 
-### Chart 3 EX03 — back extension, hands behind back (Dec 9) — DRAFT TEST, two flawed takes
+### Chart 3 EX03 — back extension, hands behind back (Dec 9) — USABLE TEST (Take D)
 
 Book text: front lying, hands interlocked behind the back; lift head, shoulders, chest and both legs as high as possible; keep legs straight, raise chest and both thighs completely off floor.
 
@@ -104,11 +107,54 @@ Result: Grok `54910df2-6f3c-463c-8752-5168de1983eb`. Two reps, hands stay claspe
 
 **Video Take B** (resubmitted Take A's prompt from its result page): Grok `75e51736-3739-4a3d-ad3f-7777769de597`. The chest lifts more, but the knees bend; the book says keep the legs straight.
 
-Both are in Chart 3 - Mark 1.6 Drafts as TEST. A third prompt asking for "both ends of his body lift evenly ... the feet rise only about a foot off the floor" never generated (see failure 9). Next try: a fresh session with that wording.
+Both are in Chart 3 - Mark 1.6 Drafts as TEST.
 
-### Chart 3 EX05 — half knee bends (Dec 9) — NOT YET
+**Video Takes C and D (same prompt, "even lift" wording).** Uploads: `Image 1` = B01, `Image 2` = card lifted panel, `Image 3` = Mark master, all as *Reference*.
 
-The H01 still request (Mark master + the selected card's H01 panel, Drive card `1olAfVvxeEl1nJkSpc7oQ1WGU7oZ0iPn_`) returned, after a long delay, a boy standing straight with hands on hips: no knee bend. Grok `0e179bf6-2bcf-4a3a-a4df-82f337ddc75c`, rejected. A video from the two card panels (H01 half bend, H03 upright on toes) did not generate (failure 9). The prompt is in this session's log; rerun it in a fresh session.
+```
+Start exactly from @Image1 the first image: the same slim 12-year-old boy lying face down on a white studio floor, hands clasped behind his lower back, true side view, fixed camera. He performs a slow back extension: both ends of his body lift evenly at the same time. His chest and head rise off the floor while his straight legs lift only about a foot, knees locked straight, feet together, hands stay clasped behind his back, reaching the pose in @Image2 . He holds one second, then lowers slowly back flat. Two slow, even reps. Identity, clothing and proportions from @Image3 : a 12-year-old boy with a slim pre-teen build, no body hair, smooth hairless underarms. Legs never bend at the knee. Camera does not move, plain white background, no text.
+```
+
+- Take C `63ce773b-9db6-4316-9be7-c0be379cbf81`: **reject**, knees bend to 90 degrees (feet "rise a foot" read as shins up).
+- **Take D `4c54976e-2635-42e3-b552-d735367bd440`: USABLE TEST.** Legs stay straight, chest and legs lift together by a modest amount, two reps, starts and ends flat. Drive: `C3_EX03_BackExtension_TakeD_grok_4c54976e_TEST.mp4` (`1MMqL0BfPcUhwEcLmTDH7IftpiUJiwFsU`).
+
+**Take E (stiff-leg wording)** `f89177bd-51a8-4298-8211-44ca2b0e14e7`: legs straight, but the feet rise higher (about 30 degrees) than in D. Kept as an alternate, Drive `1LxIDJG7CfGTJysfrdvLgeU8ctSDmHGGN`. Key wording: "Superman-style back extension with rigid legs ... both legs lift straight from the hips, thighs coming a few inches off the floor. The knees stay fully locked the entire time: shins always in a straight line with the thighs, feet stay low and far behind him."
+
+Lesson: the same prompt gave C (bent knees) and D (good). Run at least two takes per prompt before rewording.
+
+### Chart 3 EX05 — half knee bends (Dec 9) — USABLE TEST (Takes A and B)
+
+Book text: feet together, hands on hips, knees bent to about 110 degrees, never past a right angle; straighten, raising heels off the floor; back upright, feet in contact with the floor.
+
+The H01 still request earlier in the day returned a boy standing straight (Grok `0e179bf6-…`, rejected; failure 8). Video worked directly from the card panels.
+
+Video mode, 720p, 6 s, 16:9. Uploads: `Image 1` = card panel H01 (standing, hands on hips), `Image 2` = card panel H03 (half squat), `Image 3` = Mark master, all *Reference*. Card: Drive `1olAfVvxeEl1nJkSpc7oQ1WGU7oZ0iPn_`.
+
+```
+The boy from @Image3 (12 years old, slim pre-teen build, no body hair, same blue tank, grey shorts, blue shoes) does half knee bends on a plain white studio floor, three-quarter front view, fixed camera, full body always in frame. Start standing tall, feet together, hands on hips as in @Image1 . Each rep: bend both knees to a half squat of about 110 degrees, back upright and straight, heels flat, hands stay on hips, as in @Image2 ; then straighten up and rise onto the balls of his feet with heels raised; then lower the heels back to the floor. Smooth steady rhythm, about one rep per second and a half, four reps. Never bend past a right angle, feet stay in contact with the floor, no jumping. Camera does not move, plain white background, no text.
+```
+
+- **Take A `f4cfc373-b8c4-46c7-828b-4199d4373f36`:** feet together, hands on hips, steady half squats, full body in frame, camera locked. A couple of reps dip close to 90 degrees; the heel raise is hard to see at contact-sheet size. Drive `1q6HQqYlq1MSvUsKhX1aZlACvbF1jwmOZ`.
+- **Take B `38d1af4a-7b6b-46f7-accb-9fbcd4e7d310`:** same behavior, slightly more even depth. Drive `19rQisFq35zwRwSoiqxkErHbGe2T_iimX`.
+- Still to check in playback: heel raise at the top of each rep, and depth on the deepest reps.
+
+### Chart 3 EX04 — chin-forehead push-up, high-hip card (Dec 9) — LOW-RES CARDS
+
+Book text: front lying, hands under shoulders; touch chin to floor in front of hands, touch forehead to floor behind hands, then straighten arms; three definite movements. Owner correction (Dec 1): P03/P04 need a much higher hip, like downward dog. No forced head contact.
+
+This is the card stage (complete low-res five-panel cards are allowed; native stills come one pose per request later).
+
+**Card A.** Image mode, 16:9. Uploads: `Image 1` = Mark master, `Image 2` = B01 prone still (floor/camera).
+
+```
+One wide 16:9 exercise reference card with five equal panels in a row, left to right, same boy, same true side view from his right side, same camera height and scale in every panel, plain white background, panel numbers 1 to 5 small at the bottom only. The boy is from @Image1 : 12 years old, slim pre-teen build, no body hair, blue tank, grey shorts, blue shoes, black wristband on right wrist; floor and camera like @Image2 . Exercise: chin-forehead push-up. Panel 1: straight-arm push-up plank, hands flat under shoulders, body in a straight line, legs straight, toes on floor. Panel 2: elbows bent, body lowered and slid slightly forward so his chin touches the floor just in front of his hands, hips low, body straight. Panel 3: pushing his hips up and back, arms bending, head passing between his hands, hips rising high. Panel 4: hips raised very high like a downward-dog pike, legs straight, body an upside-down V, elbows bent, head lowered so his forehead nears the floor just behind his hands. Panel 5: back to the straight-arm plank exactly like panel 1. Realistic natural joints, no text other than the panel numbers.
+```
+
+Result `552e8aec-3e32-4c7e-93da-4ebbdfd88cbb` (Drive `1KqMbjG8rgrfwp1AuqJZNX5-DTpWaY3Tj`): P1 plank good, P2 chin to floor in front of hands good, P3 hips rising high, P4 clear high-hip pike **but arms straight and head hanging** (forehead not near the floor), P5 plank.
+
+**Card B.** Uploads: `Image 1` = master, `Image 2` = Card A (layout reference). Same structure; panel 3 "arms still bent, head moving back between his hands", panel 4 "elbows clearly bent so his head is low and his forehead almost touches the floor just behind his hands, between his wrists and knees". Result `1fbf3954-672c-4e53-aecb-8d6be95c8f59` (Drive `1IzPQySnsE1MI6pJg7eJkT7DRWtk62kkP`): P3 is a better transition (low hips rising, arms bent, head back under shoulders); P4 again straight-armed.
+
+**Harvest so far:** P1/P5 from A, P2 from A or B, P3 from B (or A's higher-hip version as an extra in-between), P4 pike from A. Gap: a P4 with bent elbows and forehead near the floor. Card C (change only panel 4, "elbows deeply bent at about 90 degrees ... top of his forehead is just above the floor") was submitted at the end of the credit window and returned nothing.
 
 ### Chart 3 EX01 — toe touch stills (Dec 9) — PARTIAL, PAUSED
 
@@ -131,6 +177,7 @@ Matched to Drive by exact byte size, then filed in Chart 2 stills and prompts (`
 8. **Grok image mode for "lifted" or "bent" poses.** The back extension top (chest and legs up) came back flat or barely lifted, and the half knee bend came back standing straight. Upright, lying-flat and seated poses worked. For lifted or bent positions, tag the low-res card panel in the video prompt instead, or use another still tool.
 9. **Silent non-generation late in the day.** Several submissions cleared the prompt box and produced nothing, and one image appeared only after several minutes. Each time, the Glasp browser extension's panel had popped open while typing. It seems to fire on repeated `Down` key presses in the `@` picker and takes focus. Close the Glasp panel and confirm the prompt and chips are intact before submitting, or turn off Glasp on grok.com. Resubmitting a working prompt from its own result page (the send arrow under the video) did generate.
 10. **Assume a still request is slow, not blocked, before retrying.** Check the Library a few minutes later before spending another credit.
+11. **Grok stills for straight-armed vs bent-armed pike.** Two cards asked for bent elbows in the high-hip pike; both drew straight arms with the head hanging. Grok defaults to a yoga downward dog. Expect to need another tool or a pose-reference image for P4.
 
 ## Session log
 
@@ -146,3 +193,6 @@ Matched to Drive by exact byte size, then filed in Chart 2 stills and prompts (`
 | 2026-12-09 | C3 EX03 | stills | 4 | B01 |
 | 2026-12-09 | C3 EX03 | video | 3 | A, B (both flawed drafts) |
 | 2026-12-09 | C3 EX05 knee bends | still + video | 2 | none |
+| 2026-12-09 (late) | C3 EX03 | video | 3 (C, D, E) | D; E alternate |
+| 2026-12-09 (late) | C3 EX05 knee bends | video | 2 | A, B |
+| 2026-12-09 (late) | C3 EX04 push-up | low-res card | 3 (C blank) | A, B for harvest |
