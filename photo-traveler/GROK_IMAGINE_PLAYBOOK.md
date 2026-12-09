@@ -80,6 +80,36 @@ Prompts: the T1 and T2 prompts in [RECIPE_keyframe_loop.md](RECIPE_keyframe_loop
 
 T2 takes B and C read `T_SCISSOR_START` as a wide stance. If T2 is rerun, describe the start stance as "about one shoe length front to back" in words.
 
+### Chart 3 EX03 — back extension, hands behind back (Dec 9) — DRAFT TEST, two flawed takes
+
+Book text: front lying, hands interlocked behind the back; lift head, shoulders, chest and both legs as high as possible; keep legs straight, raise chest and both thighs completely off floor.
+
+**Still B01 (prone start).** Image mode, 16:9. Uploads: `Image 1` = Mark prone anchor (Drive `109IDtjt8fcqfAesEUsDB-F5PjXYlZklI`), `Image 2` = Mark master. This wording returned an image; the earlier wording "fingers interlocked behind his lower back resting on his buttocks" returned nothing.
+
+```
+One single photorealistic photograph, one person, one pose, not a collage. Keep exactly the camera, true side view, distance, scale, framing, white studio floor and lighting of @Image1 , head on the right side of the picture and feet on the left. Same boy as @Image2 , a 12-year-old boy with a slim, pre-teen build and completely smooth, hairless skin: no armpit hair, no body hair anywhere. Pose: lying face down flat on the floor for a back-extension exercise, legs straight and together, both hands clasped together resting on his lower back just above the waistband of his shorts, elbows bent and relaxed, chin just above the floor, chest and thighs resting on the floor. Whole body visible with wide white margins. No text or labels.
+```
+
+Result: Grok `dfb7d6da-7b14-4071-bd1d-70d2703466b1`, accepted. Drive: `Chart 3 - Ex 3 - Back Extension B01 - Mark 1.6 - Grok native TEST.jpg`.
+
+**Lifted still (B03): failed twice** (`3757a8aa-…` barely lifted; `2489f5b4-…` from the card-referenced retry came back flat and slow). See failure 8. The video below therefore uses the selected low-res card's lifted panel (Drive card `1UKxlPmGvP41u6P4TksBNu2ugMGrSDaQ7`, bottom-left quarter, cropped in the page) as the tagged top position. That is a pose reference for video only, not a native still.
+
+**Video Take A.** Video mode, 720p, 6 s, 16:9. Uploads: `Image 1` = B01, `Image 2` = card B03 crop, `Image 3` = Mark master.
+
+```
+Static locked-off camera, true side view, no zoom, no pan, no reframing, no camera shake. Whole body always fully visible with wide pure white margins. Pure white studio floor and background, small natural contact shadow. The exact same 12-year-old boy as @Image3 , slim pre-teen build, smooth hairless skin. He starts lying face down as in @Image1 , hands clasped together on his lower back, legs straight and together. Back extension: he lifts his head, shoulders and chest and both straight legs at the same time, until his chest and both thighs are clearly off the floor as in @Image2 , holds briefly, then lowers everything together back to the floor. Hips stay on the floor, hands stay clasped on his lower back, legs stay straight and lift together, never one at a time, gaze down so the neck is not strained, no extreme arch. Two or three smooth controlled repetitions in the six seconds, starting right away. The camera never moves. Same blue tank, gray shorts, black wristband, blue shoes; no extra limbs. He ends in the same pose as the first image @Image1
+```
+
+Result: Grok `54910df2-6f3c-463c-8752-5168de1983eb`. Two reps, hands stay clasped, legs together and straight, camera locked. **Flaw:** the legs lift very high (about 45 degrees) while the chest barely leaves the floor.
+
+**Video Take B** (resubmitted Take A's prompt from its result page): Grok `75e51736-3739-4a3d-ad3f-7777769de597`. The chest lifts more, but the knees bend; the book says keep the legs straight.
+
+Both are in Chart 3 - Mark 1.6 Drafts as TEST. A third prompt asking for "both ends of his body lift evenly ... the feet rise only about a foot off the floor" never generated (see failure 9). Next try: a fresh session with that wording.
+
+### Chart 3 EX05 — half knee bends (Dec 9) — NOT YET
+
+The H01 still request (Mark master + the selected card's H01 panel, Drive card `1olAfVvxeEl1nJkSpc7oQ1WGU7oZ0iPn_`) returned, after a long delay, a boy standing straight with hands on hips: no knee bend. Grok `0e179bf6-2bcf-4a3a-a4df-82f337ddc75c`, rejected. A video from the two card panels (H01 half bend, H03 upright on toes) did not generate (failure 9). The prompt is in this session's log; rerun it in a fresh session.
+
 ### Chart 3 EX01 — toe touch stills (Dec 9) — PARTIAL, PAUSED
 
 Charles has this exercise covered elsewhere (Dec 9), so the work is paused. Two usable native stills exist in Chart 3 - Mark 1.6 Drafts: **T01** overhead start (Grok `54f18d9a-43c8-40c5-9bf9-cb1e68f1706f`, uploads master + Chart 1 T01 `1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH` + selected card `1uo5xMcGwHNGwuYm9QRvPZeuRXGvvn2Fx`) and **T04** center press (Grok `4208aed7-cb3b-4821-9e01-6f8e33748817`). See failure 3 for the side touches.
@@ -96,7 +126,11 @@ Matched to Drive by exact byte size, then filed in Chart 2 stills and prompts (`
 4. **Grok's edit box for a pose change.** "Describe your edit" plus Apply re-renders from a new camera angle. Use a fresh image request with the accepted still attached as the camera reference instead.
 5. **Inpainting to remove body hair.** Washes out the area. Regenerate (rule 2).
 6. **Pressing Escape or browser Back on a Grok result page.** Escape jumps to the Imagine home; Back reloads the page and wipes anything loaded by script. Use the sidebar Imagine link.
-7. **Back-extension still with hands interlocked on the lower back** (Dec 9). The request never returned an image (nothing in the library). Possibly a filter. Retry with "hands clasped together resting on his lower back above the shorts waistband."
+7. **Back-extension still with "fingers interlocked behind his lower back resting on his buttocks"** (Dec 9). Returned no image. The wording "both hands clasped together resting on his lower back just above the waistband of his shorts" worked.
+
+8. **Grok image mode for "lifted" or "bent" poses.** The back extension top (chest and legs up) came back flat or barely lifted, and the half knee bend came back standing straight. Upright, lying-flat and seated poses worked. For lifted or bent positions, tag the low-res card panel in the video prompt instead, or use another still tool.
+9. **Silent non-generation late in the day.** Several submissions cleared the prompt box and produced nothing, and one image appeared only after several minutes. Each time, the Glasp browser extension's panel had popped open while typing. It seems to fire on repeated `Down` key presses in the `@` picker and takes focus. Close the Glasp panel and confirm the prompt and chips are intact before submitting, or turn off Glasp on grok.com. Resubmitting a working prompt from its own result page (the send arrow under the video) did generate.
+10. **Assume a still request is slow, not blocked, before retrying.** Check the Library a few minutes later before spending another credit.
 
 ## Session log
 
@@ -109,4 +143,6 @@ Matched to Drive by exact byte size, then filed in Chart 2 stills and prompts (`
 | 2026-12-09 | C3 EX01 | stills | 7 | T01, T04 |
 | 2026-12-09 | C3 EX02 | stills | 3 | S01, S03 v2 |
 | 2026-12-09 | C3 EX02 | video | 3 | C |
-| 2026-12-09 | C3 EX03 | still | 1 | none (no output) |
+| 2026-12-09 | C3 EX03 | stills | 4 | B01 |
+| 2026-12-09 | C3 EX03 | video | 3 | A, B (both flawed drafts) |
+| 2026-12-09 | C3 EX05 knee bends | still + video | 2 | none |
