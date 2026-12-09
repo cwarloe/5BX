@@ -100,8 +100,15 @@ function main() {
       assert(typeof plan.phase === 'string' && plan.phase.trim().length > 2,
         'Candidate needs a named exercise phase', errors);
       if ([3, 4].includes(chart)) {
-        assert(manifest.gate?.native_high_res_stills_allowed === true,
-          `Chart ${chart} native high-res stills need selected low-res sequence QA first`, errors);
+        const phaseSources = chart === 3 ? exercise?.native_still_pose_sources : undefined;
+        if (phaseSources) {
+          const selectedHash = Object.hasOwn(phaseSources, plan.phase) && phaseSources[plan.phase];
+          assert(selectedHash && plan.supplemental_candidate?.sha256 === selectedHash,
+            'Chart 3 requires the exact selected phase source for native generation', errors);
+        } else {
+          assert(manifest.gate?.native_high_res_stills_allowed === true,
+            `Chart ${chart} native high-res stills need selected low-res sequence QA first`, errors);
+        }
         assert(Boolean(plan.supplemental_candidate),
           `Chart ${chart} native high-res still needs same-exercise selected-card provenance`, errors);
       }
