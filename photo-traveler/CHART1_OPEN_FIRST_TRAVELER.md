@@ -1,8 +1,23 @@
 # 5BX Chart 1 — Video Production Traveler
 
-Updated December 3, 2026. **Purpose: one page to see what exists, what to use, what to do next.** This is a working handoff, not a collection of permanent rules. Final videos are subject to Charles's review. **Read the December 3 motion status first. The December 1 stills map and the November 29 inventory farther down are preserved for provenance and still-source decisions, not as the live motion path.**
+Updated December 9, 2026. **Purpose: one page to see what exists, what to use, what to do next.** This is a working handoff, not a collection of permanent rules. Final videos are subject to Charles's review. Read the December 9 transition handoff first. The December 1 stills map and November 29 inventory below document pose decisions.
 
-## CURRENT MOTION STATUS, DECEMBER 3 (read this first)
+## December 9 transition handoff
+
+Open **Chart 1 - Run 10 Scissors Run - TEST.mp4** in the EX05 transitions kit linked from the [Chart 1 storyboard](chart1-storyboard.html#v16-transition-review). The silent 1080p TEST cut runs 7.875 seconds at 24 fps. It uses three existing 720p Grok Imagine clips. The selected scissor take supplies ten consecutive airborne foot switches after the entry stance. Review the return-to-run join before inserting this in the timed EX05 block.
+
+| Source | Zero-based frames kept | SHA-256 |
+| --- | --- | --- |
+| T1 Take A | 6–63 | `54dda7dc67be57b065cd9ecce78597e1f7aaa35ee2e03143546878c034fb68ca` |
+| Selected scissor win | 23–135 | `01a4429cc604d4fc3e06d05aaefb49d24bc89f1d11efc3eeb2c34e59319531d0` |
+| T2 Take A | 73–95 | `4291dd955f85262b047355fd8d5990454cd77fafb029f9ab006c21cf7d9f1891` |
+
+Match scale and placement about source pixel (650, 630). T1 uses scale 0.986 and offset (−6.516, −12.24) px. T2 uses scale 1.008 and offset (+3.056, +4.584) px. Blend T1 59–63 against scissor 23–27 using the [natural-motion method](../tools/video_finish/NATURAL_MOTION.md), with warp columns 435 through 849. The clean exit cut starts at output frame 166. Tests with an exit blend showed a double edge on the arm or shoe.
+
+The ten counted flight frames in the scissor source are 33, 43, 56, 65, 77, 86, 98, 108, 120 and 132. Output SHA-256 is `6ac54e9baa3e9f7f407f2116bc93d78f7d0a73673c795713f395d35334104036`. The output is a transition review workprint. The separate running loop, cue timing and full EX05 assembly are the next stage.
+
+## December 3 motion status and loop sources
+
 
 The source of truth for working prompts, pin schedules, loop trims and the do-not-retry list is [photo-traveler/RECIPE_keyframe_loop.md](RECIPE_keyframe_loop.md). Production motion is now made in Grok Imagine, run by Charles, from matched small-on-white 1920x1080 keyframes. Older Google Flow or Frames credit runs, and the still-source sprite flipbooks, are superseded as the current motion path. They stay on this page as history. All Chart 1 video remains v1.x TEST until Charles accepts the assembled session.
 
@@ -11,10 +26,6 @@ The source of truth for working prompts, pin schedules, loop trims and the do-no
 **EX05B scissor hops: SOLVED.** Charles approved a Grok Imagine clip as a win on 3 December 2026. The win video is [EX05B_scissor_hops_Grok_Imagine_WIN_6s.mp4](https://drive.google.com/file/d/1V-ntbmVaVNCS1oZzT_OpXpnHoxSZhEi7/view) (Drive `1V-ntbmVaVNCS1oZzT_OpXpnHoxSZhEi7`). The working recipe was added in [PR #170](https://github.com/cwarloe/5BX/pull/170). The move is front-to-back foot switches, never side to side.
 
 **EX05A run in place: SOLVED.** The working Grok Imagine prompt is in the recipe ([PR #171](https://github.com/cwarloe/5BX/pull/171)). The extend trick and the loop trim at frames 168 through 286 (7.0 s to 11.96 s) of the 12 s extend clip are in [PR #172](https://github.com/cwarloe/5BX/pull/172). The local loop file is `mark16-ex05/grok_05A/EX05A_run_Grok_extend_loop.mp4` on the box. It is not in Drive yet.
-
-**NEXT: transitions T1 (run to scissor) and T2 (scissor to run).** The draft kit is in [EX05 transitions Grok Imagine kit](https://drive.google.com/drive/folders/1LlF4eCamDOHVRTNFAlxYvSxY_4GFO0pL) (Drive `1LlF4eCamDOHVRTNFAlxYvSxY_4GFO0pL`). Charles runs Grok Imagine. These prompts are draft and untested. For T1, `@image2` should be [SCISSOR_START](https://drive.google.com/file/d/1wQR9XM_hzDDaRgj3JljynUfSNjM5SG3n/view) (Drive `1wQR9XM_hzDDaRgj3JljynUfSNjM5SG3n`), the exact first frame of the scissor win, so the join is clean.
-
-**Then: assemble the session** in this order: run loop, T1, scissor loop, T2, run. Loop each block to its exercise time (about 1 minute per exercise; the final multi-exercise run-and-scissor block about 2 minutes).
 
 **Latest media (December 3 and 4), web-sized copies in this repo.** Each clip is a compressed 480p loop that autoplays in the [storyboard clip grid](https://cwarloe.github.io/5BX/photo-traveler/chart1-storyboard.html#v16-latest-clips). They are the best motion preview and supersede the still-source flipbooks for that purpose. The full-quality originals stay on the box or in Drive as noted.
 
