@@ -15,7 +15,7 @@ All outputs below are **v1.x TEST**. Charles alone accepts finished video.
 
 ## Tool and settings (what "worked on" means)
 
-- **Tool:** Grok Imagine at `https://grok.com/imagine`, Charles's account, driven from Claude in Chrome. Grok does not show a model version in the UI, so there is none to record. Record the date with each run.
+- **Tool:** Grok Imagine at `https://grok.com/imagine`, Charles's account, driven from Claude in Chrome. Grok does not show a model version in the UI, but its post API reports `modelName`: **`imagine_x_1` for video, `imagine_h_1` for images** (checked Dec 9). Record the date with each run.
 - **Video mode:** 720p, 6 s (the minimum), 16:9. Upload the stills, then type `@` in the prompt box and pick `Image 1`, `Image 2`, and so on to tag each still inline at the sentence that describes that pose. The first uploaded image is the start frame.
 - **Image mode:** set the aspect ratio to **16:9** before submitting. It defaults to Auto, and a portrait reference then gives a portrait output. There is a Speed / Quality 2.0 toggle; the stills below came from the default after clicking Quality.
 - **Per-image roles (found Dec 9, late):** hover an attached image in video mode to get a menu: *First frame*, *Intermediate frame*, *Last frame*, *Loop* (image starts and ends the video) and *Reference* (default). Every take below used the default *Reference*. *Loop* on the start still is the next thing to test for seamless loops.
@@ -169,6 +169,9 @@ Charles has this exercise covered elsewhere (Dec 9), so the work is paused. Two 
 Matched to Drive by exact byte size, then filed in Chart 2 stills and prompts (`1XLaZbJfHz7f9pE59NpGJSgEhxyQHeVyW`): full sit-up takes A (8 s) and B (10 s), and toe touch with arms overhead takes A and B (10 s each). The file `Chart 2 - Ex 1 - Toe Touch - Mark 1.6.mp4` has the same byte size as the Chart 1 `EX01_toe_touch_TEST_loop.mp4`, so it is probably a renamed copy, not a Chart 2 clip. The Chart 2 back extension, push-up and astride jump sources are in Charles's synced Downloads folder, not 5BX Video.
 
 ## What does not work (do not retry)
+
+The failed files themselves, with their exact prompts and verdicts, are logged in [grok-log/REJECTS_2026-12-09.md](grok-log/REJECTS_2026-12-09.md) and kept in Drive `Grok rejects 2026-12-09`.
+
 
 1. **One start image plus a text prompt for a multi-position exercise.** Grok invents the motion. Chart 3 toe touch from the Chart 1 T01 alone touched center only, put the hands on the head and came out portrait.
 2. **Video before stills on a new exercise.** Same cause as 1. Make and check the stills first.
