@@ -62,6 +62,9 @@ def main():
     ap.add_argument("src"); ap.add_argument("dst")
     ap.add_argument("--region", default="right", help="right|left|bottom|all: where to look for the anchor")
     ap.add_argument("--head", default="right", help="side of frame the head is on (shorts anchor only)")
+    ap.add_argument("--floor-y", type=float, default=None, help="place the locked floor at this y (standard placement)")
+    ap.add_argument("--center-x", type=float, default=None, help="place the anchor x at this x")
+    ap.add_argument("--height", type=float, default=None, help="scale so the frame-0 anchor size equals this (body anchor: floor-to-head height)")
     ap.add_argument("--window", type=int, default=12, help="frames per window for --anchor body (about 0.5 s)")
     ap.add_argument("--no-scale", action="store_true", help="translation only")
     ap.add_argument("--anchor", default="shoes", help="shoes (blue), shorts (light grey) or body (floor line + standing height, for running)")
@@ -137,10 +140,17 @@ def main():
             qx = s[i] * px + (ax[0] - s[i] * ax[i]); qy = s[i] * py + (ay[0] - s[i] * ay[i])
             gx0, gy0, gx1, gy1 = min(gx0, qx), min(gy0, qy), max(gx1, qx), max(gy1, qy)
     m = a.margin
-    fit = min(1.0, (w * (1 - 2 * m)) / max(1, gx1 - gx0), (h * (1 - 2 * m)) / max(1, gy1 - gy0))
-    # centre horizontally, keep a margin at the bottom (floor)
-    ox = (w - fit * (gx1 - gx0)) / 2 - fit * gx0
-    oy = h * (1 - m) - fit * gy1
+    if a.floor_y is not None:
+        # Place to a fixed standard: locked frame-0 scale kept (or set by --height),
+        # floor of frame 0 at floor_y, anchor x of frame 0 at center_x.
+        fit = 1.0 if not a.height else a.height / float(size[0])
+        ox = (a.center_x if a.center_x is not None else w / 2) - fit * ax[0]
+        oy = a.floor_y - fit * ay[0]
+    else:
+        fit = min(1.0, (w * (1 - 2 * m)) / max(1, gx1 - gx0), (h * (1 - 2 * m)) / max(1, gy1 - gy0))
+        # centre horizontally, keep a margin at the bottom (floor)
+        ox = (w - fit * (gx1 - gx0)) / 2 - fit * gx0
+        oy = h * (1 - m) - fit * gy1
     G = np.array([[fit, 0, ox], [0, fit, oy], [0, 0, 1]], np.float64)
 
     tmp = a.dst + ".tmp.mp4"
