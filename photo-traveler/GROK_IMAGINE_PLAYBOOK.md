@@ -250,3 +250,15 @@ The failed files themselves, with their exact prompts and verdicts, are logged i
 | 2026-12-09 (late) | C3 EX03 | video | 3 (C, D, E) | D; E alternate |
 | 2026-12-09 (late) | C3 EX05 knee bends | video | 2 | A, B |
 | 2026-12-09 (late) | C3 EX04 push-up | low-res card | 3 (C blank) | A, B for harvest |
+
+### Chart 1 T1/T2 keyframes pulled from existing EX05 videos (2026-12-09)
+
+Charles asked why we were generating new run/scissor stills when Chart 1 already had two exercise-5 videos. Fair point. Frames were cut from those videos, the person was cut out (rembg `u2net_human_seg`, alpha eroded 1 px, grey background un-mixed so there is no halo), and each was placed on white at the Chart 1 standard (769 px tall at 1080p, floor y 1000, head x 948). Drive folder `Chart 1 T1-T2 keyframes from existing EX05 videos 2026-12-09` (1VpvSpMhV2wKIRp09x4KCjoBiKE0h1V9V):
+
+| Still | Source | Use |
+|---|---|---|
+| C1_T1start_T2end_RUN_..._f000 | EX05A run loop frame 0 | T1 first frame / T2 last frame |
+| C1_T2start_T1end_SCISSOR_..._f032 | Flow `Boy_doing_scissor_hops_8207f373` frame 32 | T2 first frame / T1 last frame |
+| C1_RUN_alt_kneeup_..._f251 | EX05A run loop frame 251 | spare run phase (knee up) |
+
+Checks: the scissor frame is a front-to-back stance with the opposite arm forward (frames 28–36 of that take; the rest of it is smaller hops, so don't use other frames without looking). Build measured close to the master (thigh ~7.2 %, knee ~6.9 %, calf ~5.2–5.9 % of height). Wristband is on his right wrist, CFC is on his left leg, no body hair at 100 %. Lesson: **look at the approved videos you already have for keyframes before generating new stills.** A frame from an approved loop already matches the build, clothing and camera.
