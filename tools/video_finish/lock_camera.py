@@ -18,15 +18,24 @@ import numpy as np
 import cv2
 
 
-def shoe_box(frame, region):
+def shoe_box(frame, region, anchor="shoes"):
     h, w = frame.shape[:2]
     hsv = cv2.cvtColor(frame, cv2.COLOR_BGR2HSV)
-    # Shoe blue: hue ~100-125 (OpenCV 0-180), saturated, mid value
-    mask = cv2.inRange(hsv, (95, 90, 40), (130, 255, 230))
+    if anchor == "shorts":
+        # light grey shorts: low saturation, mid-high value (white background is brighter)
+        mask = cv2.inRange(hsv, (0, 0, 120), (180, 40, 222))
+    else:
+        # Shoe blue: hue ~100-125 (OpenCV 0-180), saturated, mid value
+        mask = cv2.inRange(hsv, (95, 90, 40), (130, 255, 230))
     if region == "right":
         mask[:, : int(w * 0.6)] = 0
     elif region == "left":
         mask[:, int(w * 0.4):] = 0
+    elif region == "bottom":
+        mask[: int(h * 0.7), :] = 0
+    elif region == "middle":
+        mask[:, : int(w * 0.3)] = 0
+        mask[:, int(w * 0.7):] = 0
     mask = cv2.morphologyEx(mask, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
     n, lab, stats, _ = cv2.connectedComponentsWithStats(mask)
     if n <= 1:
@@ -51,7 +60,11 @@ def smooth(a, k=5):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("src"); ap.add_argument("dst")
-    ap.add_argument("--region", default="right")
+    ap.add_argument("--region", default="right", help="right|left|bottom|all: where to look for the anchor")
+    ap.add_argument("--head", default="right", help="side of frame the head is on (shorts anchor only)")
+    ap.add_argument("--window", type=int, default=12, help="frames per window for --anchor body (about 0.5 s)")
+    ap.add_argument("--no-scale", action="store_true", help="translation only")
+    ap.add_argument("--anchor", default="shoes", help="shoes (blue), shorts (light grey) or body (floor line + standing height, for running)")
     ap.add_argument("--report", default="")
     ap.add_argument("--margin", type=float, default=0.05, help="fraction of frame kept clear on each side")
     a = ap.parse_args()
@@ -67,7 +80,25 @@ def main():
     h, w = frames[0].shape[:2]
     f0 = frames[0]
     bg = tuple(int(v) for v in np.median(np.concatenate([f0[:20, :20].reshape(-1, 3), f0[:20, -20:].reshape(-1, 3), f0[-20:, :20].reshape(-1, 3)]), axis=0))
-    boxes = [shoe_box(f, a.region) for f in frames]
+    if a.anchor == "body":
+        # Running/jumping: feet move, so pin the floor line (lowest body point over a
+        # short window, when some foot is down) and the standing height (floor to
+        # highest head point in the window). Both should be constant with a fixed camera.
+        B, T, C = [], [], []
+        for f in frames:
+            g = cv2.cvtColor(f, cv2.COLOR_BGR2GRAY)
+            ys, xs = np.where(g < 200)
+            B.append(ys.max()); T.append(ys.min()); C.append(np.median(xs))
+        B, T, C = map(np.asarray, (B, T, C))
+        k = a.window
+        n = len(frames)
+        fl = np.array([B[max(0, i - k // 2): i + k // 2 + 1].max() for i in range(n)], float)
+        hd = np.array([T[max(0, i - k // 2): i + k // 2 + 1].min() for i in range(n)], float)
+        cx = np.array([np.median(C[max(0, i - k // 2): i + k // 2 + 1]) for i in range(n)], float)
+        fl, hd, cx = smooth(fl, k), smooth(hd, k), smooth(cx, k)
+        boxes = [(int(cx[i]) - 1, int(hd[i]), int(cx[i]) + 1, int(fl[i])) for i in range(n)]
+    else:
+        boxes = [shoe_box(f, a.region, a.anchor) for f in frames]
     # fill gaps with previous
     last = next(b for b in boxes if b is not None)
     for i, b in enumerate(boxes):
@@ -75,11 +106,23 @@ def main():
             boxes[i] = last
         last = boxes[i]
     bx = np.array(boxes, float)
-    # anchor = bottom-right of shoes (toe tip / sole); scale from shoe box height+width
-    ax, ay = smooth(bx[:, 2]), smooth(bx[:, 3])
-    size = smooth((bx[:, 2] - bx[:, 0]) + (bx[:, 3] - bx[:, 1]))
+    # anchor point: bottom of the box; x = right edge (toe tip) for side views,
+    # centre for front views (region bottom) and for the shorts anchor
+    if a.anchor == "body":
+        ax = bx[:, 0] + 1
+    elif a.anchor == "shorts":
+        # waistband edge (x1 when the head is to the right, x0 when it is to the left)
+        ax = smooth(bx[:, 2] if a.head == "right" else bx[:, 0])
+    elif a.region in ("bottom", "all", "middle"):
+        ax = smooth((bx[:, 0] + bx[:, 2]) / 2)
+    else:
+        ax = smooth(bx[:, 2])
+    ay = smooth(bx[:, 3])
+    size = smooth((bx[:, 2] - bx[:, 0]) + (bx[:, 3] - bx[:, 1])) if a.anchor != "body" else (bx[:, 3] - bx[:, 1])
     s = size[0] / size  # zoom correction relative to frame 0
     s = smooth(s, 9)
+    if a.no_scale or a.anchor == "shorts":
+        s = np.ones_like(s)  # shorts box changes shape when legs lift; translation only
 
     # Locking can push parts of the body off-frame (Grok had been reframing to keep
     # them in). Find the full extent of the locked motion and apply ONE fixed

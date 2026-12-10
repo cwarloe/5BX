@@ -35,6 +35,21 @@ All outputs below are **v1.x TEST**. Charles alone accepts finished video.
 2. **Fix drift in post with [tools/video_finish/lock_camera.py](../tools/video_finish/lock_camera.py).** It finds the blue shoes every frame, undoes Grok's pan and zoom so they stay pinned, then applies one fixed fit so the whole motion stays in frame, and fills revealed edges with the clip's own background colour. Result on sit-up Take G: sole within 2 px, toe within 2 px over 145 frames (was 154 px and 39 px). Output name suffix `_camlock`; keep the `_raw` original next to it.
 3. **CFC logo placement follows the master** (`00_MARK_v1.6_MASTER_FRONT.png`): small blue "CFC", horizontal, low on the front of the wearer's **left** leg near the hem. Work out which leg faces the camera before writing the prompt. Head-left supine or seated facing right = his **right** side faces the camera, so the logo leg is the far leg and the near leg of the shorts must be plain. Grok copies a wrong logo from a reference image even when the prompt contradicts it; the edit box with "Remove the blue CFC lettering from the shorts so this near side of the shorts is plain light grey fabric. Change nothing else" fixed it without moving the camera (S01 v3 `2090c000-9252-4622-bf17-dec25ed5f570`, S03 v3 `0c93ca44-7b00-4f8c-9578-0ec213a587f4`).
 
+### Camera-drift audit of the other keepers (Dec 9)
+
+Measured, not eyeballed (floor line and figure height across every frame):
+
+| Clip | Floor drift | Verdict |
+|---|---|---|
+| C3 half knee bends A, B | 1 px; standing height ±3 px | Camera already fixed. Leave as is |
+| C3 back extension D | 1 px | Fixed. Leave as is |
+| C3 back extension Loop A | 4 px | Fixed. Leave as is |
+| C4 run A / B | about 7 / 16 px | Fixed, but head nearly touches the top in A and is clipped at the top in parts of B (framing, not fixable in post) |
+| C1 T1 run to scissor | 14 px | Mild drift; `lock_camera.py --anchor body --window 36` holds the floor within 10 px |
+| C1 T2 scissor to run | 24 px with an 8 to 9% zoom-out mid-clip | Cause: its two keyframe stills are at different scales, so Grok zooms to land on the end frame. Lock alone would break the join with the loops; normalise the whole Chart 1 run/scissor/transition chain to one figure height and floor line (video_finish placement) |
+
+Use `--anchor body` with a long window (36 frames, about 1.5 s) for running or jumping clips; a short window mistakes a jump for a zoom.
+
 ### Chart 3 sit-up — current keeper: Take G camlock
 
 Stills S01 v3 + S03 v3 + Mark master (S01 v3 as *Loop*), prompt with "Static surveillance-style shot from a camera bolted to the floor ... The floor line and his shoes stay at exactly the same pixels in every frame; when he sits up, his head rises toward the top of the frame instead of the camera moving" (Grok still moved the camera), "armpits smooth and hairless in every frame", "The near leg of his grey shorts is plain with no lettering". Grok `d24281ae-de1e-473b-ae86-ab0a41f008c0`: one full rep, armpits clean at 100% crop, near leg plain. Camera then locked in post. Drive: `C3_EX02_SitUp_TakeG_hairless_nologo_grok_d24281ae_TEST_camlock.mp4` (`1rW0W4OXo23-Kf-nehCBc9UiviuH3kpqm`), raw `1ZVyOpk1t0POiO2ywqAHAKMpFr1xOWeR0`. Takes E and F (near-leg logo, camera follows) moved to the rejects folder.
