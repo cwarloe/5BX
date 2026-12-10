@@ -1,3 +1,5 @@
+> **Current production process (owner-approved December 10, 2026):** [Production Workflow](photo-traveler/PRODUCTION_WORKFLOW.md) supersedes older mandatory low-resolution card, contact-sheet, harvest-and-fill, and card-first gates in this file. Generate individual high-resolution poses sequentially, reuse accepted footage, plan transitions before generation, and validate finished seamless motion. Retain the existing identity, safety, provenance, preflight, budget, versioning and owner-publication safeguards. Historical details below remain for provenance, not conflicting new-production instructions.
+
 # 5BX: project instructions
 
 ## Mandatory native-still generation rule — one pose at a time (owner, 2026-12-02)
