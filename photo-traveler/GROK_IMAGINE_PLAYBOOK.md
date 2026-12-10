@@ -20,7 +20,9 @@ All outputs below are **v1.x TEST**. Charles alone accepts finished video.
 - **Image mode:** set the aspect ratio to **16:9** before submitting. It defaults to Auto, and a portrait reference then gives a portrait output. There is a Speed / Quality 2.0 toggle; the stills below came from the default after clicking Quality.
 - **Per-image roles (found Dec 9, late):** hover an attached image in video mode to get a menu: *First frame*, *Intermediate frame*, *Last frame*, *Loop* (image starts and ends the video) and *Reference* (default). Every take below used the default *Reference*. *Loop* on the start still is the next thing to test for seamless loops.
 - **Phantom attachments:** in image mode, two blank grey attachment tiles sometimes appear after typing `@` tags, and the aspect ratio can flip back to Auto. Remove the blank tiles (hover, X) and reset 16:9 before submitting.
-- **Reference images already in Grok:** every image uploaded to Imagine stays fetchable at `assets.grok.com/users/<USERID>/<uuid>/content` (listed as `<img>` sources on the Library page). After the first upload, reload refs from there with `fetch(..., {credentials:'include'})` instead of the Drive bridge. Dec 9 IDs: Mark master `ba0d388b-8334-4f67-9d24-858113e204e7`, half-knee-bend card panels H01 standing `c11fd5e7-bc74-4ef0-968b-fe3381d3591c` and H03 half squat `1398ffbe-e5cb-46a9-a885-7b79cfbd4725`, back-extension card lifted panel `fc5b5b53-a5ce-47a3-b6ec-d582cbbda732`, B01 prone still `74b5cd6d-65da-42b1-9447-4af5be0a3c04`.
+- **Reference images already in Grok:** every image uploaded to Imagine stays fetchable at `assets.grok.com/users/<USERID>/<uuid>/content` (listed as `<img>` sources on the Library page). After the first upload, reload refs from there with `fetch(..., {credentials:'include'})` instead of the Drive bridge. Dec 9 IDs (the Mark master copy left after cleanup is `f022f9e7-d340-428a-bd82-cb39185cd83a`; `ba0d388b-…` was a duplicate and is deleted): Mark master `f022f9e7-d340-428a-bd82-cb39185cd83a`, half-knee-bend card panels H01 standing `c11fd5e7-bc74-4ef0-968b-fe3381d3591c` and H03 half squat `1398ffbe-e5cb-46a9-a885-7b79cfbd4725`, back-extension card lifted panel `fc5b5b53-a5ce-47a3-b6ec-d582cbbda732`, B01 prone still `74b5cd6d-65da-42b1-9447-4af5be0a3c04`.
+- **1080p:** the resolution menu offers 1080p only for text-only video prompts. With images attached it offers 480p and 720p (Dec 9). So keyframe-driven clips are 720p.
+- **Check stills at 100%:** armpit hair can be invisible on a reduced view. Crop each still's armpits at full size before using it.
 - **Library housekeeping:** each `__upload` creates a new library asset, even for identical bytes. On Dec 9 that left 51 duplicates (the Mark master 25 times). The list call is `GET /rest/assets?...&includeImagineFiles=true` and deletion is `DELETE /rest/assets/<assetId>` (permanent; ask Charles first). Better: reuse already-uploaded refs from `assets.grok.com/.../<uuid>/content` and attach them once per session.
 - **Regenerate** (right panel on a result page) reruns the same prompt and inputs for another take. Each take is a separate generation.
 - **Weekly limit:** after about 12 video generations on Dec 9, Grok showed "halfway through your weekly limit." Plan takes accordingly.
@@ -28,7 +30,15 @@ All outputs below are **v1.x TEST**. Charles alone accepts finished video.
 
 ## Working recipes
 
-### Chart 3 EX02 — sit-up, hands behind head (Take C, Dec 9) — USABLE TEST
+### Chart 3 EX02 — sit-up, hands behind head — Takes E/F USABLE TEST (Take C REJECTED, armpit hair)
+
+**Update (Dec 9 evening):** Charles found armpit hair in Take C. It came from S01, where it shows only at 100% crop. S01 was regenerated as **S01 v2** (Grok `c805df02-cc0b-4f07-9fb6-cdd5e866e57e`) with the hairless sentence and "The small blue CFC logo on the shorts is on the front of his left thigh only; nothing printed on the back or seat of the shorts." New videos from S01 v2 (S01 v2 set to the *Loop* role) + S03 v2 + Mark master, with the added wording "Locked-off tripod camera ... his hips and heels stay at exactly the same spot in the frame and his body stays exactly the same size the whole time" and "his armpits are completely smooth, bare and hairless like a young child's in every frame":
+
+- **Take E `0c054084-8ed9-498e-9204-ab3238ce1b6a`:** one full rep then a partial second rep; armpits clean at 100% crop; position steady.
+- **Take F `057a1520-1be2-4ad9-9725-4032146ad0dd`:** one complete rep with a long hold at the top; armpits clean; loops cleanly.
+- With the *Loop* role, both takes did one rep in 6 s instead of two.
+
+The original Take C notes below are kept for history.
 
 Book text (`5bx-charts.json`, chart 3, exercise 2): back lying, feet 6" apart, arms clasped behind head, knees bend slightly; sit up to vertical, keep feet on floor.
 
