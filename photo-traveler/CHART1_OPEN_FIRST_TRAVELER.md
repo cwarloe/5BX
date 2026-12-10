@@ -27,7 +27,17 @@ The source of truth for working prompts, pin schedules, loop trims and the do-no
 
 **EX05A run in place: SOLVED.** The working Grok Imagine prompt is in the recipe ([PR #171](https://github.com/cwarloe/5BX/pull/171)). The extend trick and the loop trim at frames 168 through 286 (7.0 s to 11.96 s) of the 12 s extend clip are in [PR #172](https://github.com/cwarloe/5BX/pull/172). The local loop file is `mark16-ex05/grok_05A/EX05A_run_Grok_extend_loop.mp4` on the box. It is not in Drive yet.
 
-**Latest media (December 3 and 4), web-sized copies in this repo.** Each clip is a compressed 480p loop that autoplays in the [storyboard clip grid](https://cwarloe.github.io/5BX/photo-traveler/chart1-storyboard.html#v16-latest-clips). They are the best motion preview and supersede the still-source flipbooks for that purpose. The full-quality originals stay on the box or in Drive as noted.
+**Selected motion loops · December 10, 2026.** Open the [Chart 1 storyboard](chart1-storyboard.html#v16-latest-clips) for the working folder link. The same three MP4s are linked individually in the private Drive traveler.
+
+| Exercise | File in the Chart 1 working folder | Review |
+| --- | --- | --- |
+| EX01 Toe touch | `01 Toe Touch - Selected Loop.mp4` | 19.46 s · Three reps. Overhead reach, fold, one gentle back bend, then back to neutral. |
+| EX02 Partial sit-up | `02 Partial Sit-Up - Selected Loop.mp4` | 16.50 s · The shoulders lift and lower while the legs stay straight. |
+| EX04 Knee push-up | `04 Knee Push-Up - Selected Loop.mp4` | 60.00 s · Hands and knees stay planted through a controlled lowering and press. |
+
+These are the v1.x TEST motion selections. Earlier clips and their QA stay in the history below.
+
+**December 3 and 4 motion history.** The following notes document the earlier repo previews and their known issues.
 
 | Item | Repo copy | Original | Replaces |
 | --- | --- | --- | --- |
