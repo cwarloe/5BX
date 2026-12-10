@@ -28,6 +28,17 @@ All outputs below are **v1.x TEST**. Charles alone accepts finished video.
 - **Weekly limit:** after about 12 video generations on Dec 9, Grok showed "halfway through your weekly limit." Plan takes accordingly.
 - **Loading Drive stills into Grok without manual uploads:** see [tools/grok_bridge/README.md](../tools/grok_bridge/README.md).
 
+
+## Hard rules added Dec 9 evening (Charles review)
+
+1. **Grok's camera follows the body. Measure it; never eyeball it.** In the sit-up takes the floor line under the shoes dropped 175 px of 720 and the toe slid 96 px while he sat up, even with "locked-off tripod camera ... hips and heels stay at exactly the same spot" in the prompt. Contact sheets hide this. Check every keeper by tracking an object that must not move (the planted shoes) across all frames.
+2. **Fix drift in post with [tools/video_finish/lock_camera.py](../tools/video_finish/lock_camera.py).** It finds the blue shoes every frame, undoes Grok's pan and zoom so they stay pinned, then applies one fixed fit so the whole motion stays in frame, and fills revealed edges with the clip's own background colour. Result on sit-up Take G: sole within 2 px, toe within 2 px over 145 frames (was 154 px and 39 px). Output name suffix `_camlock`; keep the `_raw` original next to it.
+3. **CFC logo placement follows the master** (`00_MARK_v1.6_MASTER_FRONT.png`): small blue "CFC", horizontal, low on the front of the wearer's **left** leg near the hem. Work out which leg faces the camera before writing the prompt. Head-left supine or seated facing right = his **right** side faces the camera, so the logo leg is the far leg and the near leg of the shorts must be plain. Grok copies a wrong logo from a reference image even when the prompt contradicts it; the edit box with "Remove the blue CFC lettering from the shorts so this near side of the shorts is plain light grey fabric. Change nothing else" fixed it without moving the camera (S01 v3 `2090c000-9252-4622-bf17-dec25ed5f570`, S03 v3 `0c93ca44-7b00-4f8c-9578-0ec213a587f4`).
+
+### Chart 3 sit-up — current keeper: Take G camlock
+
+Stills S01 v3 + S03 v3 + Mark master (S01 v3 as *Loop*), prompt with "Static surveillance-style shot from a camera bolted to the floor ... The floor line and his shoes stay at exactly the same pixels in every frame; when he sits up, his head rises toward the top of the frame instead of the camera moving" (Grok still moved the camera), "armpits smooth and hairless in every frame", "The near leg of his grey shorts is plain with no lettering". Grok `d24281ae-de1e-473b-ae86-ab0a41f008c0`: one full rep, armpits clean at 100% crop, near leg plain. Camera then locked in post. Drive: `C3_EX02_SitUp_TakeG_hairless_nologo_grok_d24281ae_TEST_camlock.mp4` (`1rW0W4OXo23-Kf-nehCBc9UiviuH3kpqm`), raw `1ZVyOpk1t0POiO2ywqAHAKMpFr1xOWeR0`. Takes E and F (near-leg logo, camera follows) moved to the rejects folder.
+
 ## Working recipes
 
 ### Chart 3 EX02 — sit-up, hands behind head — Takes E/F USABLE TEST (Take C REJECTED, armpit hair)

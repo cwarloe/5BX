@@ -75,3 +75,7 @@ studio plate, sized by depth so every exercise is in proportion. Built and teste
 See each clip's `notes` in `config.json`. In short: run loops smoothly; toe touch, knee push-up and scissor have a
 slight hitch; leg raise has a slight hitch with both legs in each loop; sit-up uses ping-pong. The toe touch needs a
 re-render with room above the hands; the scissor clip is a bounce, not the split-leg exchange.
+
+## lock_camera.py — undo AI camera drift (Dec 9)
+
+Grok Imagine zooms and tilts to follow the body even when told the camera is locked. For floor exercises the planted shoes must not move, so `lock_camera.py in.mp4 out.mp4 --report r.csv` pins them: per-frame scale and translation from the blue-shoe bounding box, then one fixed fit so the whole motion stays in frame, edges filled with the clip's background colour. Verify afterwards: sole and toe should stay within a few pixels for every frame. Use `--region left` when the feet are on the left of the frame.
