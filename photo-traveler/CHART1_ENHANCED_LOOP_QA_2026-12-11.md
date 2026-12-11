@@ -17,6 +17,17 @@ Six current edited-loop MP4s were fetched by their canonical Google Drive file I
 
 Original 1280×720, 24 fps; enhanced 1920×1080, 24 fps; same duration and original-frame timing. This is **upscaling, not native detail recovery**. No audio was introduced.
 
+## Additional Exercise 5A/5B transition enhancement candidates
+
+The two existing 6.0417-second transition MP4s were also fetched, sampled at eight timestamps each, and processed with the **same 1080p brightness/clarity filters**. Both are preserved as **TEST**. Contact-sheet samples do not establish that the precise support foot, arm phase, scissor-lead reversal, and loop endpoint are seamless at every join; no finished six-minute edit was assembled or approved.
+
+| Transition | Original Drive ID | Original SHA256 | Enhanced output SHA256 |
+|---|---|---|---|
+| 5A running → 5B scissor | `1DrjFyqbRaaoTtpIjOqDgITJQzPTlM0Sv` | `8596427b60cb1214a291dacb019169ceadcfd34b416b21f1a3a68378226c6d57` | `fd19483d74f3942f9009341e68b536e58c431faaa1d90ca6ee7ca76eb730c43b` |
+| 5B scissor → 5A running | `1SaIcRTRk7n56WDMXKdItbmNH8Q8Wrbtq` | `6b3953f2ad462071130bb862633b72a3f1c85ab3d5de3a1b11f2bd05bf2e592c` | `58e92c7782080e7a6909f0da049e73ac7a04b3e8a4f3a2d0958bf27cc8621e86` |
+
+An **eight-MP4 review package** (six loops plus both transitions and a revised JSON QA manifest) supersedes the earlier six-loop-only ZIP in the December 11 project chat. All outputs are local review candidates, not yet uploaded to Drive; do not invent permanent URLs. The original Drive objects remain unchanged.
+
 ## Processing recipe
 
 Non-destructive ffmpeg filtering:
