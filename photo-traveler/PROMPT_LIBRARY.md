@@ -18,6 +18,8 @@ Words that have misfired: *scissor*, *jump*, *astride*, *spread eagle*, *burpee*
 
 ## 2. Provider behaviour (tested)
 
+- **Stills provider: Google Nano Banana (owner decision, 2026-12-10).** Charles: very quick, very good and consistent for exercise poses, so new individual stills go to Nano Banana first. In Flow it is the image model ("Nano Banana 3", 1K/2K). Record each still in the attempt catalog with `--provider nanobanana` so its strengths and failures build up here.
+
 - **Grok Imagine (`imagine_x_1` video, `imagine_h_1` image)** holds Mark's build well when the master leads. **Its camera follows the body**: measure drift and fix it with `tools/video_finish/lock_camera.py`. Use the per-image roles (First, Last, Loop) for endpoint control.
 - **Google Flow (Omni 1.2 Flash, Frames mode, 720p, 8 s, x1 = 24 credits)** lands exactly on pinned Start/End frames, and its camera barely drifts (zoom correction under 1 %). **It thins Mark**: longer, narrower legs and arms, even with right-build start/end frames (`Boy_jogging_in_place_49a42a22`, compared with the scissor WIN in the T1-T2 folder). Its white has a faint green cast (corner 240/252/244 against 250/253/251); correct with a per-channel gain. Use Flow for short bridges where both ends are pinned. Don't use it for long sections whose build has to match Grok clips.
 - **Flow mid-clip drift**: with both ends pinned, the middle can wander. In the scissor-to-run bridge `0eabe522` he turned toward the camera halfway through, so only the first second was usable. Harvest the part you need; don't expect the whole 8 s to be good.
