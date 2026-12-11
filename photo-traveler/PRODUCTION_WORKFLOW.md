@@ -1,6 +1,6 @@
 # Workout video production workflow — approved direction (2026-12-10)
 
-> **Proven recipe for assembling a chart from accepted loops:** [RECIPE_CHART_ASSEMBLY.md](RECIPE_CHART_ASSEMBLY.md) (Chart 1, owner-approved workflow, 2026-12-11). Follow it for Charts 2–6.
+> **Proven recipe for assembling a chart from accepted loops:** [RECIPE_CHART_ASSEMBLY.md](RECIPE_CHART_ASSEMBLY.md) (Chart 1, owner-approved workflow, 2026-12-11). Use it as the baseline for Charts 2–6; other approaches are welcome if they are catalogued and compared against it.
 
 This is the authoritative process for new photographic workout production. Older card-first and harvest-and-fill requirements in historical documents are superseded where they conflict. Preserve historical assets and evidence.
 

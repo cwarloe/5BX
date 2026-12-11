@@ -1,6 +1,6 @@
 # Recipe: assemble a chart from accepted loops (proven on Chart 1, 2026-12-11)
 
-Owner verdict on the result: "Outstanding. This is a great workflow." This is the order of work that produced the Chart 1 set in Drive **Chart 1 Graded Loops (native studio, matched grey) 2026-12-11** (`1BPcLHdltZjYSa_JFBfDPJfB6iPntE8_v`). It sits inside the [Production Workflow](PRODUCTION_WORKFLOW.md). Prompts and provider behaviour are in [PROMPT_LIBRARY.md](PROMPT_LIBRARY.md), and every attempt is logged with `tools/attempts.py`.
+**One proven recipe, not the only allowed process.** Other approaches can be tried; log them in the attempt catalog and compare against this baseline. Owner verdict on the result: "Outstanding. This is a great workflow." This is the order of work that produced the Chart 1 set in Drive **Chart 1 Graded Loops (native studio, matched grey) 2026-12-11** (`1BPcLHdltZjYSa_JFBfDPJfB6iPntE8_v`). It sits inside the [Production Workflow](PRODUCTION_WORKFLOW.md). Prompts and provider behaviour are in [PROMPT_LIBRARY.md](PROMPT_LIBRARY.md), and every attempt is logged with `tools/attempts.py`.
 
 ## Principles (owner decisions)
 
