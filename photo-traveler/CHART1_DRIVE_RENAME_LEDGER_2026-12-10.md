@@ -35,3 +35,11 @@ drive_file_id,original_name,new_name,change_date,change_type
 ```
 
 Out of scope: ambiguous legacy copies, old multi-pose cards, existing finalized-looking assemblies, unknown video durations, other charts, and non-media files. Do not guess their approval or pose information from their names. Before future rename waves, reconcile file IDs and active manifest/traveler links.
+
+## Follow-up
+
+| Drive file ID | Previous name | Current name |
+| --- | --- | --- |
+| `12o31M75e2jHs2z3IIjVgUykwtSU5vWtU` | `C1_EX04_LOOP01_Mark1.6_TEST.mp4` | `C1_EX04_FULL60s_Mark1.6_TEST.mp4` |
+
+The selected knee push-up workprint is 60 seconds. Its Drive filename now identifies the exercise-length TEST. Drive reported the same file ID, parent folder and SHA-256 before and after the rename. The shorter knee push-up test loop retains its existing filename.
