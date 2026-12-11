@@ -1,0 +1,124 @@
+{
+ "_about": "Settings and per-clip data for tools/video_finish. Every number here was measured, not guessed; see README.md for how. Change a value here, not in the code.",
+ "canvas": {
+  "width": 1280,
+  "height": 720,
+  "fps": 24
+ },
+ "plate": {
+  "file": "(generated) pure white 1672x941, value 255",
+  "about": "Pure white (255) plate, owner request 2026-12-10: white background instead of the studio plate."
+ },
+ "proportion": {
+  "horizon_frac": 0.444,
+  "size_per_depth": {
+   "standing": 1.634,
+   "lying": 1.667,
+   "kneeling": 1.248
+  },
+  "contact_line_frac": {
+   "standing": 0.95,
+   "floor": 0.9
+  },
+  "center_x_frac": 0.5,
+  "about": "Size depends on depth: on-screen length = size_per_depth[body_kind] x (contact line - horizon), as fractions of frame height. Measured 2026-11-27 with the same cut-out model from Charles's white-background proportion check ('Five-position_exercise_scale_comparison.png', 1672x941; same layout as the in-room version, which the dumbbell rack spoils for cut-outs): prone 0.830 long at contact 0.942 and supine 0.530 long at 0.762 give the horizon at 0.444 and lying 1.667; standing arms-up boy 0.652 head to feet at 0.843 gives standing 1.634 (the runner agrees within 5%); kneeling boy 0.448 wide, feet to head, at 0.803 gives kneeling 1.248. body_kind 'kneeling' means body_length_px is the feet-to-head WIDTH in the push-up. Charles: standing moves at the very front of the frame; floor moves a small bit back (contact_line_frac). With these values standing Mark is ~0.83 of frame height, lying ~0.76 long, kneeling ~0.57 wide."
+ },
+ "loop": {
+  "joint_smooth_below": 1.5,
+  "joint_visible_above": 3.0,
+  "window_frames": 2,
+  "min_cycle_seconds": 1.0,
+  "must_cover_fraction_of_motion": 0.5,
+  "target_seconds": 30,
+  "about": "Joint score = change across the loop joint divided by the clip's median frame-to-frame change. Under 1.5 reads as continuous; 1.5-3 a slight hitch; over 3 a visible jump."
+ },
+ "matte": {
+  "model": "u2net_human_seg",
+  "about": "Brightness keying fails on these clips: Mark's grey shoes (~220) match the white studio backdrop (216-230) and the floor shadow is only slightly darker. The person-segmentation model separates both. ~1.1 s per 720p frame on CPU."
+ },
+ "limits": {
+  "parallel_jobs": 2,
+  "about": "Each job holds its frames in memory; six at once ran out of memory in a 7 GB workspace. Two at a time is safe."
+ },
+ "clips": {
+  "EX01": {
+   "title": "EX01",
+   "placement": "standing",
+   "drive_id": "1rPxOj7pLFvDJVG6MGswWu1s04Iutetp-",
+   "body_kind": "standing",
+   "body_length_px": 642,
+   "loop": {
+    "start": 0,
+    "end": 396,
+    "mode": "cut"
+   },
+   "measured": "video_finish measure (rembg, 12 frames) on Chart 1 Edited Loops, 2026-12-10"
+  },
+  "EX02": {
+   "title": "EX02",
+   "placement": "floor",
+   "drive_id": "1qyQGF-dhjmC8HSiJvF1INuYUCbHtlbCj",
+   "body_kind": "lying",
+   "body_length_px": 1188,
+   "loop": {
+    "start": 0,
+    "end": 396,
+    "mode": "cut"
+   },
+   "measured": "video_finish measure (rembg, 12 frames) on Chart 1 Edited Loops, 2026-12-10"
+  },
+  "EX03": {
+   "title": "EX03",
+   "placement": "floor",
+   "drive_id": "1pnmzpdF76ne7PaF7pejM2BTfBXGR292k",
+   "body_kind": "lying",
+   "body_length_px": 1215,
+   "loop": {
+    "start": 0,
+    "end": 384,
+    "mode": "cut"
+   },
+   "measured": "video_finish measure (rembg, 12 frames) on Chart 1 Edited Loops, 2026-12-10"
+  },
+  "EX04": {
+   "title": "EX04",
+   "placement": "floor",
+   "drive_id": "1CEwpp42APSzbH0f5sUvkzwBJFn6HO8gB",
+   "body_kind": "kneeling",
+   "body_length_px": 930,
+   "loop": {
+    "start": 170,
+    "end": 356,
+    "mode": "cut",
+    "joint": 1.09
+   },
+   "measured": "video_finish measure (rembg, 12 frames) on Chart 1 Edited Loops, 2026-12-10"
+  },
+  "EX05A": {
+   "title": "EX05A",
+   "placement": "standing",
+   "drive_id": "1YsdCulYEC6E9UWfdDii3xc6AXjRbuMu0",
+   "body_kind": "standing",
+   "body_length_px": 645,
+   "loop": {
+    "start": 0,
+    "end": 378,
+    "mode": "cut"
+   },
+   "measured": "video_finish measure (rembg, 12 frames) on Chart 1 Edited Loops, 2026-12-10"
+  },
+  "EX05B": {
+   "title": "EX05B",
+   "placement": "standing",
+   "drive_id": "16z1or13D6EFBC4HkoPRoOfiiG48X0biK",
+   "body_kind": "standing",
+   "body_length_px": 640,
+   "loop": {
+    "start": 0,
+    "end": 360,
+    "mode": "cut"
+   },
+   "measured": "video_finish measure (rembg, 12 frames) on Chart 1 Edited Loops, 2026-12-10"
+  }
+ }
+}
