@@ -1,17 +1,19 @@
 # Chart 1 · current files to use (v1.x TEST)
 
-**Start here:** [00 USE THESE - Chart 1, Google Drive](https://drive.google.com/drive/folders/1fNCtQju14F_ZS-azr4dRkr0MC4sRTIfx).
+**Start here** with the [Chart 1 working folder](https://drive.google.com/drive/folders/1fNCtQju14F_ZS-azr4dRkr0MC4sRTIfx) and the [source manifest](chart1_v1x_native_video_inputs_TEST.json). The folder contains the approved `00 Mark Master.png` and current working assets. For generation, use the manifest's exact Drive IDs and SHA-256 hashes. Repeated phases reuse the same source file.
 
-The folder is intentionally flat. It contains one approved `00_MARK_MASTER.png` plus the **18 distinct current native high-resolution PNGs** listed below. A phase used more than once in a sequence must use the **same file**, not a new lookalike. The [source manifest](chart1_v1x_native_video_inputs_TEST.json) controls exact file IDs, SHA-256 hashes and all 29 chronological uses.
+Drive's reported SHA-256 matched the master and all 18 distinct stills in the 29-slot manifest. The table lists the current filenames of those exact Drive objects. Parentheses mark the source phase reused for a later slot.
 
-| Exercise | Distinct source files | Chronological use |
+| Exercise | Pinned Drive filenames | Manifest order |
 | --- | --- | --- |
-| 01 Toe touch | `01_T01.png`, `01_T02.png`, `01_T04.png` | T01 → T02 → T01 → T04 → T01 |
-| 02 Partial sit-up | `02_S01.png`, `02_S02.png`, `02_S03.png` | S01 → S02 → S03 → S02 → S01 |
-| 03 Alternate leg raise | `03_L01.png`, `03_L02.png`, `03_L04.png` | L01 → L02 → L01 → L04 → L01 |
-| 04 Kneeling push-up | `04_K01.png`, `04_K02.png`, `04_K03.png` | K01 → **K02 higher midpoint** → **K03 bottom** → exact K02 → exact K01 |
-| 05A Run in place | `05A_R01.png`, `05A_R02.png`, `05A_R03.png` | See source manifest for 5 slots |
-| 05B Scissor hops | `05B_C01.png`, `05B_C02.png`, `05B_C03.png` | See source manifest for 5 slots |
+| 01 Toe touch | `C1_EX01_P01_Mark1.6_TEST.png`, `C1_EX01_P02_Mark1.6_TEST.png`, `C1_EX01_P04_Mark1.6_TEST.png` | T01 → T02 → T03 (T01) → T04 → T05 (T01) |
+| 02 Partial sit-up | `C1_EX02_P01_Mark1.6_TEST.png`, `C1_EX02_P02_Mark1.6_TEST.png`, `C1_EX02_P03_Mark1.6_TEST.png` | S01 → S02 → S03 → S04 (S01) |
+| 03 Alternating prone leg raise | `03_L01.png`, `03_L02.png`, `03_L04.png` | L01 → L02 → L03 (L01) → L04 → L05 (L01) |
+| 04 Kneeling push-up | `C1_EX04_P01_Mark1.6_TEST.png`, `C1_EX04_P02_Mark1.6_TEST.png`, `C1_EX04_P03_Mark1.6_TEST.png` | K01 → K02 → K03 → K04 (K02) → K05 (K01) |
+| 05A Run in place | `C1_EX05A_P01_Mark1.6_TEST.png`, `C1_EX05A_P02_Mark1.6_TEST.png`, `C1_EX05A_P03_Mark1.6_TEST.png` | R01 → R02 → R03 → R04 (R02) → R05 (R01) |
+| 05B Scissor hops | `05B_C01.png`, `05B_C02.png`, `05B_C03.png` | C01 → C02 → C03 → C04 (C02) → C05 (C01) |
+
+Some pinned EX03 and EX05B stills live outside the working folder. The `C1_EX03_P…` and `C1_EX05B_P…` files in the working folder have different Drive IDs and hashes from the corresponding manifest pins. Resolve the sources by ID before preparing an edit or a generation preflight.
 
 **Preview and review:** [Hosted storyboard](https://cwarloe.github.io/5BX/photo-traveler/chart1-storyboard.html#v16-native-sequence) · [Current six-exercise 480p still-frame reel](https://drive.google.com/file/d/1Of9vIWONP79M37heM6Z555HNkc2dF1ph/view) · [Chart 1 workroom — cards, plans and QA](https://drive.google.com/drive/folders/1xnJWdN60DOLc3NtURuBVN3pIh5lC-9SN) · [Archive — older high-res still candidates](https://drive.google.com/drive/folders/1i6eNkFNNI3NhTAGqFCBWrP5dd8rxg3Qu).
 
