@@ -166,6 +166,20 @@ try {
   assert.equal(c3VideoHold.status,1);
   assert.match(c3VideoHold.stdout,/video generation is not authorized/);
 
+  const pikeEx = chart3.exercises['04_chin_forehead_pushup'];
+  assert.deepEqual(Object.keys(pikeEx.native_still_pose_sources),pikeEx.card_slots.slice(0,-1),
+    'Only distinct selected push-up phases can render native stills');
+  const wrongPike = {...c3HighRes, exercise:'04_chin_forehead_pushup',
+    phase:'P03_TRANSFER', supplemental_candidate:{...support,parent_receipt:cardReceiptPath}};
+  fs.writeFileSync(planPath,JSON.stringify(wrongPike));
+  const wrongPikeResult=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(wrongPikeResult.status,1);
+  assert.match(wrongPikeResult.stdout,/exact selected phase source/);
+  fs.writeFileSync(planPath,JSON.stringify({...wrongPike,phase:'P05_PLANK_RETURN'}));
+  const redundantPikeReturn=cp.spawnSync(process.execPath,[script,'--plan',planPath],{encoding:'utf8'});
+  assert.equal(redundantPikeReturn.status,1);
+  assert.match(redundantPikeReturn.stdout,/exact selected phase source/);
+
   // Chart 4 uses only selected SHA-locked low-res phases for native stills; paid video stays held.
   assert.equal(chart4.identity_master.sha256,canonical.identity_master.sha256);
   assert.equal(chart4.gate.low_res_cards_allowed,true);
