@@ -77,6 +77,28 @@ def lookup(a):
     print(f"\n{len(sel)} attempts: " + ", ".join(f"{k} {n}" for k, n in v.items()))
     if c: print("most common defects: " + ", ".join(f"{t} ({n})" for t, n in c.most_common(5)))
 
+def worked(a):
+    """Human view: only what worked (keep/partial with a prompt or output), grouped by unit."""
+    recs = [r for r in load() if r.get("verdict") in ("keep", "partial")
+            and (not a.unit or r.get("unit", "").startswith(a.unit))]
+    by = {}
+    for r in recs:
+        by.setdefault(r.get("unit", "?"), []).append(r)
+    lines = ["# What worked", ""]
+    for unit in sorted(by):
+        lines.append(f"## {unit}")
+        for r in by[unit]:
+            out = f"https://drive.google.com/file/d/{r['output']}/view" if r.get("output") else ""
+            lines.append(f"- **{r.get('verdict')}** · {r.get('provider','')} {r.get('model','')} · {r.get('kind','')} · {out}")
+            if r.get("prompt"):
+                lines.append(f"  - prompt: {r['prompt']}")
+        lines.append("")
+    text = "\n".join(lines)
+    if a.out:
+        pathlib.Path(a.out).write_text(text); print("wrote", a.out)
+    else:
+        print(text)
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     s = p.add_subparsers(dest="cmd", required=True)
@@ -94,6 +116,9 @@ def main():
     lk = s.add_parser("lookup")
     lk.add_argument("--unit"); lk.add_argument("--provider"); lk.add_argument("--tag"); lk.add_argument("--verdict", choices=VERDICTS)
     lk.set_defaults(func=lookup)
+    wk = s.add_parser("worked", help="human view: prompts and clips that worked, by unit")
+    wk.add_argument("--unit"); wk.add_argument("--out")
+    wk.set_defaults(func=worked)
     tg = s.add_parser("tags"); tg.set_defaults(func=lambda a: [print(f"{k:14s} {v}") for k, v in TAGS.items()])
     a = p.parse_args(); a.func(a)
 
