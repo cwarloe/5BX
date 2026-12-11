@@ -1,3 +1,5 @@
+> **History, not current rules.** This is the Dec 9 session diary. Current, distilled guidance is in [PROMPT_LIBRARY.md](PROMPT_LIBRARY.md) and the process is [PRODUCTION_WORKFLOW.md](PRODUCTION_WORKFLOW.md). Rule 3 below (low-res card and 480p flipbook first) is superseded by the Dec 10 workflow.
+
 # Grok Imagine playbook — prompts, settings, results and lessons
 
 Started 9 December 2026 (America/Boise). This file records every Grok Imagine run that produced a usable clip or still, and every path that failed, so the next session can repeat a win instead of rediscovering it. Add to it after each session. The Chart 1 EX05A/EX05B loop recipes stay in [RECIPE_keyframe_loop.md](RECIPE_keyframe_loop.md).
