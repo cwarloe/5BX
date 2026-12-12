@@ -22,6 +22,7 @@
      "block": {"$comment": "jog phase 21 -> Flow bridge 1 -> scissor (EX05B 42-141 + 51-174, splice IoU 0.990, 10 jumps) -> Flow bridge 2 -> jog phase 22",
                "clip02": "/home/claude/el/graded/C1_EX05_CLIP02_Mark1.6_TEST.mp4", "clip02_drive_id": "1YxpuBT7x6uJQvjBjtaH0XwuKuONdRmLp",
                "scissor": "/home/claude/el/graded/EX05B.mp4", "scissor_drive_id": "12i-yjOjWxLKHhr37CbSst8BQ4Qfm3B9q",
-               "parts": [["clip02", 226, 302], ["scissor", 42, 142], ["scissor", 51, 175], ["clip02", 435, 510]]}}
+               "parts": [["clip02", 226, 302], ["scissor", 42, 142], ["scissor", 51, 175], ["clip02", 435, 510]],
+               "bg_match": true, "bg_keep_x": [380, 900], "$comment_bg": "r02 (owner 2026-12-12): background matched region by region to the jog, removing the blue/pink/yellow shifts"}}
   ]
 }

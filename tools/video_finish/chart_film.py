@@ -229,6 +229,11 @@ def run_stream(spec, chart):
               if (sp + k) % jog['cycle_frames'] in phases]
     srcs = {'clip02': blk['clip02'], 'scissor': blk['scissor']}
     block = [f for name, a, b in blk['parts'] for f in read_range(srcs[name], a, b)]
+    if blk.get('bg_match'):
+        # match the block's studio light, region by region, to the jog's (bg_match.py)
+        import bg_match
+        keep = tuple(blk.get('bg_keep_x', (380, 900)))
+        block = bg_match.match(block, bg_match.target_coef(stride, keep), keep, smooth=1)
     return stride, block, ex5['jumpEvery']
 
 
