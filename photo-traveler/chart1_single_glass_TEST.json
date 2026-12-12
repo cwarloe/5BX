@@ -1,0 +1,452 @@
+{
+  "schema": "5bx-chart1-single-glass/v2",
+  "version": "2026-12-12 / Mark v1.6 / TEST",
+  "purpose": "Results-first owner approval. All JPEG and MP4 web previews are hosted within GitHub Pages; no browser Drive authentication required.",
+  "base": "./assets/owner-review-20261211/",
+  "master": "./reference/mark-v1.6/01_front_a_pose.png",
+  "identity_sheet": "./reference/mark-v1.6/00_four_panel_detail.png",
+  "thumb_note": "EX01 thumbnails are exact frame extracts of the existing 1080p enhanced production loop, not standalone high-resolution native pose renders. Other stills are resized JPEG web previews of the original high-resolution PNGs. Original PNG/MP4s remain in private Drive. No AI images or videos generated for this review.",
+  "web_asset_git_blobs": {
+    "ex01_reach.jpg": "ac1dceef908a6eafe86980470e2b933b4012c928",
+    "ex01_bend.jpg": "4adfd73131799a2775ab1696a463c6b6541da1bb",
+    "ex01_back.jpg": "3d0bf2512a4713059cec1815c7ee7149c7af4c32",
+    "ex02_flat.jpg": "db54fa55e886a7d2f9a5cd038eebbb0174e6d00c",
+    "ex02_mid.jpg": "d04b70cf16dc8bd02b145aaa25230242bb9be8e6",
+    "ex02_lift.jpg": "3b89e2211d486074d7bad9c9ea502a486e99ff5e",
+    "ex03_rest.jpg": "149d50321082498a2dd92a094e03d7f720658e42",
+    "ex03_far.jpg": "014d16a92a92695215342c37882560ab5a3e2273",
+    "ex03_near.jpg": "2de15d515d5969b0b0b264108a33182199f60e8b",
+    "ex04_top.jpg": "0ea434e392fb95d3ea655e191e40297fa48b7d5e",
+    "ex04_mid.jpg": "cb10fadd96ef8f651107e42006ebb7625c1f1e77",
+    "ex04_low.jpg": "8aacf00a8c45376dcfb4a167d7798d978fae38f6",
+    "ex05a_left.jpg": "661443781283b3f2263ed11e325e746dece43441",
+    "ex05a_change.jpg": "a48fa676b920b8c74419f166ad03067d9914fe39",
+    "ex05a_right.jpg": "755016f06f60bd5f5d6b3cce6e84b7d74e4a17c2",
+    "ex05b_near.jpg": "c0e14069d405e5d8d0cebbe3e479a30b5348d43c",
+    "ex05b_air.jpg": "06491fb51699fb6d979a8bcf2473a480cf075f07",
+    "ex05b_far.jpg": "bed31f656cb1be3d8512d2611afef7139de7a0c0",
+    "ex01_loop.mp4": "b4ae991dd4f1588cbca869586509017ffc0ed07c",
+    "ex02_loop.mp4": "51c032607e9a4541a3f67d3492daa4733ec341ea",
+    "ex04_full60.mp4": "b3bb2ca03ffd1f0225cdb098ae27ef3f6d0910fd",
+    "ex05a_loop.mp4": "addd19e5a1eed5056aab947025c674c27bae903a",
+    "ex05b_loop.mp4": "1c1a547d9019ca24ad81641aec85b0c54d4b275d"
+  },
+  "exercises": [
+    {
+      "id": "EX01",
+      "name": "Toe touch and gentle backward stretch",
+      "status": "FOR REVIEW",
+      "stillsStatus": "Video-derived production stills — owner compare",
+      "hint": "These three stills are frames from the current successful moving loop. They replace the broad-shouldered standalone stills in this review; they are video-derived, not new native pose photographs.",
+      "slots": [
+        {
+          "label": "Arms raised",
+          "phase": "T01",
+          "image": "ex01_reach.jpg",
+          "origin": {
+            "kind": "video-frame",
+            "source_video": "C1_EX01_LOOP02_Mark1.6_TEST_1080p_ENH.mp4",
+            "seconds": 2
+          }
+        },
+        {
+          "label": "Bend forward",
+          "phase": "T02",
+          "image": "ex01_bend.jpg",
+          "origin": {
+            "kind": "video-frame",
+            "source_video": "C1_EX01_LOOP02_Mark1.6_TEST_1080p_ENH.mp4",
+            "seconds": 4.1
+          }
+        },
+        {
+          "label": "Return upright",
+          "phase": "T01",
+          "image": "ex01_reach.jpg",
+          "origin": {
+            "kind": "video-frame",
+            "source_video": "C1_EX01_LOOP02_Mark1.6_TEST_1080p_ENH.mp4",
+            "seconds": 2
+          }
+        },
+        {
+          "label": "Gentle backward lean",
+          "phase": "T04",
+          "image": "ex01_back.jpg",
+          "origin": {
+            "kind": "video-frame",
+            "source_video": "C1_EX01_LOOP02_Mark1.6_TEST_1080p_ENH.mp4",
+            "seconds": 6.2
+          }
+        },
+        {
+          "label": "Return upright",
+          "phase": "T01",
+          "image": "ex01_reach.jpg",
+          "origin": {
+            "kind": "video-frame",
+            "source_video": "C1_EX01_LOOP02_Mark1.6_TEST_1080p_ENH.mp4",
+            "seconds": 2
+          }
+        }
+      ],
+      "video": {
+        "path": "ex01_loop.mp4",
+        "source_drive_id": "1rPxOj7pLFvDJVG6MGswWu1s04Iutetp-",
+        "review_type": "Short loop TEST",
+        "review_note": "16.5-second working repeated-motion candidate; source-to-posed-still parentage remains partially unproven."
+      },
+      "hold_note": null
+    },
+    {
+      "id": "EX02",
+      "name": "Partial sit-up",
+      "status": "FOR REVIEW",
+      "stillsStatus": "Selected native high-res sources — owner compare",
+      "hint": "Small shoulder lift, not a full sit-up. Check head, shoulders, and straight legs.",
+      "slots": [
+        {
+          "label": "Flat on back",
+          "phase": "S01",
+          "image": "ex02_flat.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1a532qniijP8dO4wAXRrtbwp5z7rCrmqO",
+            "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa",
+            "filename": "EX02_S01.png"
+          }
+        },
+        {
+          "label": "Begin shoulder curl",
+          "phase": "S02",
+          "image": "ex02_mid.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1QHsRddcH8x6r12WJjuWPRJYXp6EmlugW",
+            "sha256": "af67bf0c11ad65f4f61f79bcc7aa384d7b31199a06cd81bf5d84f44b58871e56",
+            "filename": "EX02_S02_small_head_curl_NATIVE_HIGH_RES_TEST.png"
+          }
+        },
+        {
+          "label": "Shoulders raised",
+          "phase": "S03",
+          "image": "ex02_lift.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1efN4hs6ASEPzoR9Au9TwcN4i9v8IEJ4o",
+            "sha256": "58f935768f86b0b972c16e91e91706d892a27c15c4e184cd75e8f95f0aa65be2",
+            "filename": "EX02_S03.png"
+          }
+        },
+        {
+          "label": "Lower shoulders",
+          "phase": "S02",
+          "image": "ex02_mid.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1QHsRddcH8x6r12WJjuWPRJYXp6EmlugW",
+            "sha256": "af67bf0c11ad65f4f61f79bcc7aa384d7b31199a06cd81bf5d84f44b58871e56",
+            "filename": "EX02_S02_small_head_curl_NATIVE_HIGH_RES_TEST.png"
+          }
+        },
+        {
+          "label": "Flat return",
+          "phase": "S01",
+          "image": "ex02_flat.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1a532qniijP8dO4wAXRrtbwp5z7rCrmqO",
+            "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa",
+            "filename": "EX02_S01.png"
+          }
+        }
+      ],
+      "video": {
+        "path": "ex02_loop.mp4",
+        "source_drive_id": "1qyQGF-dhjmC8HSiJvF1INuYUCbHtlbCj",
+        "review_type": "Short loop TEST",
+        "review_note": "16.5-second edited loop; look at shoulder clearance and neck movement."
+      },
+      "hold_note": null
+    },
+    {
+      "id": "EX03",
+      "name": "Alternating prone leg raise",
+      "status": "HOLD — no qualifying motion video",
+      "stillsStatus": "Selected native high-res sources — owner compare",
+      "hint": "The v4 far- and near-leg stills are shown in correct order. No motion video currently passes the leg-alternation test.",
+      "slots": [
+        {
+          "label": "Both legs resting",
+          "phase": "L01",
+          "image": "ex03_rest.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1HvKUIXMcSJK38UWAYiIwNuutc7iCDRE_",
+            "sha256": "4ecd6d4642af9e14d867a5e1394bc0cc04785f51e1fce3d87bf087079622ddfa",
+            "filename": "03_L01_v4_rest.png"
+          }
+        },
+        {
+          "label": "Far leg lifts",
+          "phase": "L02",
+          "image": "ex03_far.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1MKYJhkHlNz3ZqjliMcbqpEeTv5FOuznd",
+            "sha256": "17319b58aebfa88c99e2d3080874023efef7c3f15170cec9442c6d08a3ba7c87",
+            "filename": "03_L02_v4_far_leg_up.png"
+          }
+        },
+        {
+          "label": "Both legs rest",
+          "phase": "L03",
+          "image": "ex03_rest.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1HvKUIXMcSJK38UWAYiIwNuutc7iCDRE_",
+            "sha256": "4ecd6d4642af9e14d867a5e1394bc0cc04785f51e1fce3d87bf087079622ddfa",
+            "filename": "03_L01_v4_rest.png"
+          }
+        },
+        {
+          "label": "Near leg lifts",
+          "phase": "L04",
+          "image": "ex03_near.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1S69kpZEspylULX8A5-eN91apcdLZUVPi",
+            "sha256": "1bca14714377b0f3637b53f772a69813f6a57757535ec07d06dfb1c5b106361f",
+            "filename": "03_L04_v4_near_leg_up.png"
+          }
+        },
+        {
+          "label": "Both legs rest",
+          "phase": "L05",
+          "image": "ex03_rest.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1HvKUIXMcSJK38UWAYiIwNuutc7iCDRE_",
+            "sha256": "4ecd6d4642af9e14d867a5e1394bc0cc04785f51e1fce3d87bf087079622ddfa",
+            "filename": "03_L01_v4_rest.png"
+          }
+        }
+      ],
+      "video": null,
+      "hold_note": "No acceptable leg-alternation video yet. Still sequence is for review only."
+    },
+    {
+      "id": "EX04",
+      "name": "Kneeling push-ups",
+      "status": "FOR REVIEW",
+      "stillsStatus": "Selected native high-res sources — owner compare",
+      "hint": "The selected full 60-second finished TEST loop is below. Review smooth repetition and youthful proportions.",
+      "slots": [
+        {
+          "label": "Arms extended",
+          "phase": "K01",
+          "image": "ex04_top.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt",
+            "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93",
+            "filename": "EX04_K01.png"
+          }
+        },
+        {
+          "label": "Partway down",
+          "phase": "K02",
+          "image": "ex04_mid.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "17pn5Vym4T5QzoDyDxRykW205S3LyFwDB",
+            "sha256": "7a8c50d6312e9bbad8d5e91f1a6cc4d4e2ddf8b235d2a7235d4b1780748f9183",
+            "filename": "EX04_K02.png"
+          }
+        },
+        {
+          "label": "Low point",
+          "phase": "K03",
+          "image": "ex04_low.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1678yxZ2UGLAq4U8kfXUNXlUM3_AwpNOu",
+            "sha256": "04c8a69cfa89415dc3e812144b05c26361bb3db5ee28c6149c0d2e45421c4fa8",
+            "filename": "EX04_K03.png"
+          }
+        },
+        {
+          "label": "Press upward",
+          "phase": "K02",
+          "image": "ex04_mid.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "17pn5Vym4T5QzoDyDxRykW205S3LyFwDB",
+            "sha256": "7a8c50d6312e9bbad8d5e91f1a6cc4d4e2ddf8b235d2a7235d4b1780748f9183",
+            "filename": "EX04_K02.png"
+          }
+        },
+        {
+          "label": "Arms extended",
+          "phase": "K01",
+          "image": "ex04_top.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt",
+            "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93",
+            "filename": "EX04_K01.png"
+          }
+        }
+      ],
+      "video": {
+        "path": "ex04_full60.mp4",
+        "source_drive_id": "12o31M75e2jHs2z3IIjVgUykwtSU5vWtU",
+        "review_type": "Full 60-second TEST",
+        "review_note": "Full 60-second selected review video; user previously praised its push-up looping."
+      },
+      "hold_note": null
+    },
+    {
+      "id": "EX05A",
+      "name": "Jog in place",
+      "status": "FOR REVIEW",
+      "stillsStatus": "Selected native high-res sources — owner compare",
+      "hint": "Compare face, age, build, feet lifting and cadence against the Mark master.",
+      "slots": [
+        {
+          "label": "Near foot lifted",
+          "phase": "R01",
+          "image": "ex05a_left.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze",
+            "sha256": "c140dd73408ee57231bf1b1c0685ca5ad9906213117797c0a79600db6bbe9392",
+            "filename": "EX05A_R01.png"
+          }
+        },
+        {
+          "label": "Feet passing",
+          "phase": "R02",
+          "image": "ex05a_change.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD",
+            "sha256": "6bbf90562367694bf82b282aa6f937e3134ff9a1a33b64fcb81a7f7a0b2f2fb8",
+            "filename": "EX05A_R02.png"
+          }
+        },
+        {
+          "label": "Far foot lifted",
+          "phase": "R03",
+          "image": "ex05a_right.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1-CD5FkaxYIjLDExKfPi18H87GywQxODl",
+            "sha256": "fd4f4be88c966ce86c6d70d4921da6d49736a5ff549f30da42bb2f93cfa0f98c",
+            "filename": "EX05A_R03.png"
+          }
+        },
+        {
+          "label": "Feet passing",
+          "phase": "R02",
+          "image": "ex05a_change.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD",
+            "sha256": "6bbf90562367694bf82b282aa6f937e3134ff9a1a33b64fcb81a7f7a0b2f2fb8",
+            "filename": "EX05A_R02.png"
+          }
+        },
+        {
+          "label": "Near foot lifted",
+          "phase": "R01",
+          "image": "ex05a_left.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze",
+            "sha256": "c140dd73408ee57231bf1b1c0685ca5ad9906213117797c0a79600db6bbe9392",
+            "filename": "EX05A_R01.png"
+          }
+        }
+      ],
+      "video": {
+        "path": "ex05a_loop.mp4",
+        "source_drive_id": "1YsdCulYEC6E9UWfdDii3xc6AXjRbuMu0",
+        "review_type": "Short loop TEST",
+        "review_note": "15.75-second edited loop; motion modest and some age/scale drift."
+      },
+      "hold_note": null
+    },
+    {
+      "id": "EX05B",
+      "name": "Small scissor hops / foot exchanges",
+      "status": "FOR REVIEW",
+      "stillsStatus": "Selected native high-res sources — owner compare",
+      "hint": "Watch both foot leads and the airborne phase. Check whether the boy's apparent age or size drifts.",
+      "slots": [
+        {
+          "label": "Near foot forward",
+          "phase": "C01",
+          "image": "ex05b_near.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1x5XSs0QvgQdmlWOay2UNFvBJmZhD8-01",
+            "sha256": "1d3eaf771c41611900e88dbe5e72da7df522dc3bf205030a861852d968ca8465",
+            "filename": "05B_Foreground_Lead.png"
+          }
+        },
+        {
+          "label": "Quick airborne exchange",
+          "phase": "C02",
+          "image": "ex05b_air.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1zQkBgDD2ifSVqw4H1Rbe6JmFYGgGSuAp",
+            "sha256": "e0f3b0d5780e7a07fc04be67a1f8e58bf05fe420254e56cd22b87c822163cbb9",
+            "filename": "05B_C04_Reverse_Hop_TEST.png"
+          }
+        },
+        {
+          "label": "Far foot forward",
+          "phase": "C03",
+          "image": "ex05b_far.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "197YP3ln7qi5UQDJ-b5Y0u-IufSQMvscU",
+            "sha256": "9b8877dc32909bea2cac13330910f5a18ac63654c8044a1a9312330cbad1f9a8",
+            "filename": "05B_Background_Lead.png"
+          }
+        },
+        {
+          "label": "Quick airborne exchange",
+          "phase": "C04",
+          "image": "ex05b_air.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1zQkBgDD2ifSVqw4H1Rbe6JmFYGgGSuAp",
+            "sha256": "e0f3b0d5780e7a07fc04be67a1f8e58bf05fe420254e56cd22b87c822163cbb9",
+            "filename": "05B_C04_Reverse_Hop_TEST.png"
+          }
+        },
+        {
+          "label": "Near foot forward",
+          "phase": "C05",
+          "image": "ex05b_near.jpg",
+          "origin": {
+            "kind": "native-high-res-PNG-preview",
+            "driveId": "1x5XSs0QvgQdmlWOay2UNFvBJmZhD8-01",
+            "sha256": "1d3eaf771c41611900e88dbe5e72da7df522dc3bf205030a861852d968ca8465",
+            "filename": "05B_Foreground_Lead.png"
+          }
+        }
+      ],
+      "video": {
+        "path": "ex05b_loop.mp4",
+        "source_drive_id": "16z1or13D6EFBC4HkoPRoOfiiG48X0biK",
+        "review_type": "Short loop TEST",
+        "review_note": "15-second edited sequence; later Grok motion may not derive from the exact currently selected still set."
+      },
+      "hold_note": null
+    }
+  ]
+}
