@@ -1,4 +1,6 @@
 # Chart 1 — Owner visual review handoff (2026-12-11)
+> **Updated visual-review front door (December 12):** [Open the one-pane no-Drive Chart 1 review](chart1-review.html) or choose Chart 1 on the [master portal](master-storyboard.html). All selected stills are displayed together and the current moving clips play directly on the page. **EX01** now uses visual stills extracted from the selected slimmer Mark 1.6 video instead of the broader-lat older pose photos. This document retains the previous December 11 selection and PNG manifests for source history; it is not the live front-end instruction.
+
 
 **Open either page:**
 - **[Storyboard — all six current review tracks](chart1-storyboard.html#owner-review)** (recommended)
