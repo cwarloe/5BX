@@ -14,7 +14,7 @@ function card(ex){
  +'<div class="exercise-content"><div class="poses"><h3>Selected stills · chronological order</h3><div class="pose-strip">'+ex.slots.map(function(s,i){return figure(ex,s,i);}).join("")+'</div>'
  +'<div class="flip-controls"><button type="button" data-action="play">▶ Flipbook</button><button type="button" data-action="pause">Pause</button><button type="button" data-action="prev">◀</button><button type="button" data-action="next">▶</button><span class="frame-name" data-phase></span></div><div class="flip-stage"><img data-big hidden alt=""></div></div>'
  +'<div class="film"><h3>'+(held?"No qualified moving clip":"Best working motion candidate")+'</h3>'
- +(held?'<div class="novideo">No qualifying moving video.<br>The near and far legs still need genuine alternation.</div>':'<video controls playsinline preload="none" aria-label="'+esc(ex.title+' current video')+'"></video><p class="load-status" aria-live="polite">Loading the TEST video directly from this site…</p>')
+ +(held?'<div class="novideo">No qualifying moving video.<br>The near and far legs still need genuine alternation.</div>':'<video controls muted loop playsinline preload="metadata" aria-label="'+esc(ex.title+' current video')+'"></video><p class="load-status" aria-live="polite">Loading the TEST video directly from this site…</p>')
  +'<div class="verdict"><label>My verdict</label><select data-decision aria-label="Review result for '+esc(ex.title)+'"><option value="">Not reviewed</option><option value="Yes">Yes — looks good</option><option value="Revise">Needs correction</option><option value="Hold">Hold</option></select><input data-note aria-label="Optional note" placeholder="Optional note"></div>'
  +'<details class="provenance"><summary>Source notes, only if needed</summary><p>'+esc(ex.stillSource)+'</p><p>'+esc(ex.review)+'</p>'+(ex.video?'<p>Original moving video source '+esc(ex.video.source)+' · '+esc(ex.video.sha256)+'</p>':'')+'<p>Exact source manifest: <a href="./chart1_single_glass_current_TEST.json">review record</a>.</p></details>'
  +'</div></div></article>';
@@ -60,13 +60,15 @@ async function startMedia(ex,node){
  if(!ex.video||loaded[ex.code])return;loaded[ex.code]=true;
  var status=node.querySelector(".load-status"),v=node.querySelector("video"),src;
  try{
-   src=await localVideo(ex);status.textContent="Ready to play here. No Google Drive login.";
+   if(ex.video.webPreview){src=ex.video.webPreview;status.textContent="Direct site-hosted TEST video; no sign-in needed.";}
+   else {src=await localVideo(ex);status.textContent="Ready to play here. No Google Drive login.";}
  }catch(error){
    src="./assets/mark-v16-latest/"+older[ex.code];
    status.textContent="Showing an older site-hosted fallback clip, not the currently selected TEST footage.";
  }
- v.src=src;v.preload="metadata";v.load();
- if(ex.code==="EX01"){
+ v.src=src;v.preload="metadata";v.muted=true;v.poster=ex.slots[0].src||"";v.load();
+ var rect=node.getBoundingClientRect();if(rect.top<window.innerHeight&&rect.bottom>0){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+ if(ex.code==="EX01" && ex.slots.some(function(s){return !s.src;})){
   try{
    var images=await capture(src,ex);items[ex.code].captures=images;
    node.querySelectorAll(".pose").forEach(function(p,i){
@@ -88,6 +90,8 @@ function init(d){
   entries.forEach(function(entry){if(entry.isIntersecting){var value=items[entry.target.dataset.code];startMedia(value.ex,value.node);observer.unobserve(entry.target);}});
  },{rootMargin:"500px 0px"});
  root.querySelectorAll(".exercise").forEach(function(node){observer.observe(node);});
+ var vis=new IntersectionObserver(function(entries){entries.forEach(function(entry){var v=entry.target.querySelector("video");if(!v||!v.src)return;if(entry.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){});}else v.pause();});},{threshold:.12});
+ root.querySelectorAll(".exercise").forEach(function(node){vis.observe(node);});
 }
 root.addEventListener("click",function(event){
  var button=event.target.closest("button");if(!button)return;
