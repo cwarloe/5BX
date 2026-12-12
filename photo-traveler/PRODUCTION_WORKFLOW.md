@@ -28,6 +28,10 @@ Owner preference (2026-12-11): **When two approaches perform equally well**, lea
 
 **Default output is horizontal 16:9.** Vertical is an optional format for a specific deliverable, not a parallel production requirement. **There is no requirement to generate both formats, create both camera angles, or maintain dual-format assets.** Use the one angle and format that best serve the successful footage. Consider future crop safety only when it is practically free; do not sacrifice framing, resolution, motion quality, production speed or credits for optional reframing. Record the actual tested angle/aspect ratio with each asset's prompt and outcome.
 
+## Chart 1 identity/pose source check (December 2026)
+
+Before starting another Chart 1 video, read the [direct Mark v1.6 pose audit](CHART1_MARK16_IDENTITY_POSE_AUDIT_2026-12-11.md). Its current source folder contains 17 high-resolution exercise PNGs while the older manifest describes 18; the current EX03 v4 and EX05B Grok keyframes do not match the pinned manifest IDs. Verify the exact selected source file IDs and hashes before preflight. This is a provenance/conditioning issue, **not a requirement to regenerate every high-resolution pose**. A multi-view identity card is supplemental appearance reference material, not a video start frame. Horizontal 16:9 remains the default; 30–45 degrees is a preference only when reliable footage results.
+
 ## Guardrails
 - Current Mark v1.6 approved identity and source preflight remain required for new 5BX production; do not use archived identity images as current inputs.
 - New stills are individual, not parallel. Independent non-generation tasks may be parallel.
