@@ -34,3 +34,7 @@
 | EX05 run ↔ jump | C1_EX05_CLIP02 | jog → 3 s bridge → EX05B → 3 s bridge → jog, graded |
 
 Cost: 18 Flow credits (two bridges, first take each). Everything else came from existing footage.
+
+## Step 10: the full chart film (added 2026-12-12)
+
+`python3 tools/video_finish/chart_film.py tools/video_finish/configs/chart1_film_2026-12-12.json OUT.mp4` builds the whole timed video from the graded loops: level-table opening card, a 10-second "next" card that already plays the exercise dimmed (with 3-2-1), each exercise for its booklet time with the B1 title/tip block, countdown ring and pencil head, then an end card. Times, names, the table and the jump rule come from `data/5bx-charts.json`. The run uses the jog stride retimed to the app's level C pace (one stillest frame dropped per stride) and inserts the bridge + 10 scissor jumps + bridge block after every 75 counts, never starting a set the clock would cut. Use `--still SECONDS ...` to check frames before a full render (~5 min on 2 CPUs). Chart 1 r01 is attempt A0032.

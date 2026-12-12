@@ -1,0 +1,27 @@
+{
+  "$comment": "Chart 1 full-length TEST film (2026-12-12). Local paths are the session copies of the Drive files named in drive_id. Counts, times, names and tips come from data/5bx-charts.json; nothing here repeats them.",
+  "chart": 1,
+  "fps": 24,
+  "size": [1280, 720],
+  "demo_level": "C",
+  "opening_seconds": 12,
+  "end_seconds": 6,
+  "exercises": [
+    {"n": 1, "src": "/home/claude/el/graded/EX01.mp4", "drive_id": "1qdkLf_ymtiT-5BSEwVwiUJNQ8Hghexx2", "label": "C1_EX01_LOOP02",
+     "tip": "Don't strain to keep the knees straight."},
+    {"n": 2, "src": "/home/claude/el/graded/EX02.mp4", "drive_id": "1mbhnxn3pr2zODx-kVuGIrSk8-f0HolBv", "label": "C1_EX02_LOOP02",
+     "tip": "Sit up just far enough to see your heels."},
+    {"n": 3, "src": "/home/claude/ex03nb/C1_EX03_LOOP05_NB_per_leg_peakcut_TEST.mp4", "drive_id": "1hP9s5fWEFH-NTwcydxndyKnt0fQwxg8e", "label": "C1_EX03_LOOP05",
+     "tip": "Keep the leg straight at the knee."},
+    {"n": 4, "src": "/home/claude/el/graded/EX04.mp4", "drive_id": "1c6YhR7cO4ycRzMEncOswHtFSi0zPktAK", "label": "C1_EX04_LOOP02",
+     "tip": "Body straight from the knees. Chest touches the floor."},
+    {"n": 5, "label": "run + jump sets", "tip": "Every {every} steps: {count} scissor jumps",
+     "jog": {"src": "/home/claude/el/graded/EX05A_jog.mp4", "drive_id": "1qmeibk62Ae0wf6APuGcWff_nqIGtqxw4",
+             "cycle_frames": 34, "drop_phase": 4, "start_phase": 22,
+             "$comment": "34-frame stride = one count (left foot). Dropping the stillest frame gives 33 frames = 43.6 counts/min, the app's level C pace (43.5)."},
+     "block": {"$comment": "jog phase 21 -> Flow bridge 1 -> scissor (EX05B 42-141 + 51-174, splice IoU 0.990, 10 jumps) -> Flow bridge 2 -> jog phase 22",
+               "clip02": "/home/claude/el/graded/C1_EX05_CLIP02_Mark1.6_TEST.mp4", "clip02_drive_id": "1YxpuBT7x6uJQvjBjtaH0XwuKuONdRmLp",
+               "scissor": "/home/claude/el/graded/EX05B.mp4", "scissor_drive_id": "12i-yjOjWxLKHhr37CbSst8BQ4Qfm3B9q",
+               "parts": [["clip02", 226, 302], ["scissor", 42, 142], ["scissor", 51, 175], ["clip02", 435, 510]]}}
+  ]
+}
