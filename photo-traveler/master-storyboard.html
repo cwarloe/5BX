@@ -10,7 +10,7 @@
 </style>
 </head>
 <body>
-<header class="mast"><div class="eyebrow">Charles Fit Club · photographic production</div><h1>Master Storyboard Review</h1><p><a style="color:#fff;text-decoration:underline" href="master-alternate-storyboard.html">Open Alternate B master · all six charts</a></p><p>Select a chart to review its entire pose storyboard and flipbook directly below. Inspect individual original PNGs when available.</p></header>
+<header class="mast"><div class="eyebrow">Charles Fit Club · photographic production</div><h1>Master Storyboard Review</h1><p><a style="color:#fff;text-decoration:underline" href="master-alternate-storyboard.html">Open Alternate B master · all six charts</a></p><p>Select a chart below. Chart 1 now has a concise, self-contained visual review with all stills and playable video in the same pane.</p></header>
 <main class="shell">
 <section class="panel pad production-status" id="production-status" aria-labelledby="production-title">
 <h2 id="production-title">Production status · all six charts</h2>
@@ -31,14 +31,14 @@ const drive=id=>`https://drive.google.com/file/d/${id}/view`;
 const github=p=>`https://github.com/cwarloe/5BX/blob/main/photo-traveler/${p}`;
 const chartData=[
 {
-  n:1,stage:'Motion review',type:'good',status:'Selected loops ready for review',
-  stills:'29 native pose slots. Two scissor lead stills are in the correction queue.',
-  next:'Open the selected toe touch, partial sit-up and knee push-up MP4s from the chart storyboard.',
-  summary:'The storyboard now points to the selected Chart 1 Drive loops for toe touch, partial sit-up and knee push-up. The run-to-scissors transition remains a separate ten-hop workprint.',
-  caveat:'The selected MP4s open in Google Drive with project access. Motion remains v1.x TEST.',
-  story:'chart1-storyboard.html#v16-latest-clips',flip:drive('1Of9vIWONP79M37heM6Z555HNkc2dF1ph'),
-  review:'chart1-storyboard.html#v16-transition-review',
-  links:[['December 4 clip fixes · PR #179','https://github.com/cwarloe/5BX/pull/179'],['Native pose sequence','chart1-storyboard.html#v16-native-sequence'],['Pose traveler','chart1.html#mark-v16-current'],['Keyframe loop recipe',github('RECIPE_keyframe_loop.md')],['Open-first traveler',github('CHART1_OPEN_FIRST_TRAVELER.md')],['EX05 transitions kit','https://drive.google.com/drive/folders/1LlF4eCamDOHVRTNFAlxYvSxY_4GFO0pL'],['Source manifest',github('chart1_v1x_native_video_inputs_TEST.json')]],
+  n:1,stage:'One-page visual review',type:'good',status:'Current poses + video clips on-site',
+  stills:'Five-position flipbooks for six tracks; EX01 frames come from the slim production video.',
+  next:'Inspect all six selected pose sequences and five moving videos right here. EX03 video remains HOLD.',
+  summary:'One review surface shows every selected still sequence, the actual moving TEST videos and your yes/no judgment. EX01 now uses stills drawn from its slimmer, better-looking video rather than the older broad-lat pose set.',
+  caveat:'Chart 1 images and selected TEST motion clips now play from the GitHub Pages site itself, without Google Drive authorization. Source still/video lineage is retained in the repo; no final workout is published.',
+  story:'chart1-review.html',flip:null,
+  review:null,
+  links:[['December 4 clip fixes · PR #179','https://github.com/cwarloe/5BX/pull/179'],['Native pose sequence','chart1-review.html'],['Pose traveler','chart1.html#mark-v16-current'],['Keyframe loop recipe',github('RECIPE_keyframe_loop.md')],['Open-first traveler',github('CHART1_OPEN_FIRST_TRAVELER.md')],['EX05 transitions kit','https://drive.google.com/drive/folders/1LlF4eCamDOHVRTNFAlxYvSxY_4GFO0pL'],['Source manifest',github('chart1_v1x_native_video_inputs_TEST.json')]],
   ex:[['01 · Toe touch','Selected three-rep loop with one back bend per rep.'],['02 · Partial sit-up','Selected straight-leg loop with visible shoulder lift.'],['03 · Alternating leg raise','Keep the owner-selected leg raise and v9b loop.'],['04 · Knee push-up','Selected one-minute loop with steady support and a deep lowering phase.'],['05A · Stationary run','Solved Grok Imagine loop.'],['05B · Scissor hops','Solved front-to-back Grok Imagine loop. Compare the paired stills only for future runs.'],['T1 / T2 transitions','Grok Take A exists for each direction. Review the edited joins and the return to running.']]
 },
 {
@@ -116,6 +116,6 @@ for (const chart of chartData) {
   row.insertCell().textContent = chart.stills;
   row.insertCell().textContent = chart.next;
 }
-const match=location.hash.match(/^#chart-([1-6])$/);render(match?Number(match[1]):3);
+const match=location.hash.match(/^#chart-([1-6])$/);render(match?Number(match[1]):1);
 </script>
 </body></html>
