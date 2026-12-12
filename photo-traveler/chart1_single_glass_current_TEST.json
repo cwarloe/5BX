@@ -3,7 +3,7 @@
   "date": "2026-12-12",
   "project": "5BX Chart 1 / Mark 1.6 v1.x TEST",
   "reviewNotRelease": true,
-  "policy": "All visuals self-hosted on GitHub Pages with same origin. No Google Drive login or navigation required. EX01 still captures come from selected loop instead of bulky older poses; rest use existing PNGs. Original assets and separate provenance preserved. Review fast path uses pre-rendered local JPEGs and MP4s; old multipart media remains archived for provenance.",
+  "policy": "All visuals self-hosted on GitHub Pages with same origin. No Google Drive login or navigation required. EX01 still captures come from selected loop instead of bulky older poses; rest use existing PNGs. Original assets and separate provenance preserved. Review fast path uses pre-rendered local JPEGs and MP4s; old multipart media remains archived for provenance. The GitHub Pages viewer publicly displays stills only; moving clips are available in a self-contained private offline HTML review delivered by ChatGPT. Public video media is not approved.",
   "identity": {
     "master": "./reference/mark-v1.6/01_front_a_pose.png",
     "detail": "./reference/mark-v1.6/00_four_panel_detail.png"
@@ -71,9 +71,8 @@
         "chunkPath": "./media/chart1-live/EX01_clip/",
         "kind": "current edited TEST, not final",
         "status": "Best available edited TEST (not final approval)",
-        "webPreview": "./assets/owner-review-20261211/ex01_loop.mp4",
         "webPreviewKind": "Fast 540p preview of the selected motion; exact original remains preserved in Drive and in the earlier multipart source history",
-        "webPreviewGitBlob": "b4ae991dd4f1588cbca869586509017ffc0ed07c"
+        "privateOfflineOnly": true
       }
     },
     {
@@ -143,9 +142,8 @@
         "chunkPath": "./media/chart1-live/EX02_clip/",
         "kind": "current edited TEST, not final",
         "status": "Best available edited TEST (not final approval)",
-        "webPreview": "./assets/owner-review-20261211/ex02_loop.mp4",
         "webPreviewKind": "Fast 540p preview of the selected motion; exact original remains preserved in Drive and in the earlier multipart source history",
-        "webPreviewGitBlob": "51c032607e9a4541a3f67d3492daa4733ec341ea"
+        "privateOfflineOnly": true
       }
     },
     {
@@ -275,10 +273,9 @@
         "chunkPath": "./media/chart1-live/EX04_clip/",
         "kind": "current edited TEST, not final",
         "status": "Best assembled one-minute TEST",
-        "webPreview": "./assets/owner-review-20261211/ex04_full60.mp4",
         "webPreviewKind": "Compressed 540p preview of the FULL 60-second assembled TEST video; this differs from the original 15.5-second loop provenance still recorded above",
         "webPreviewSourceDriveId": "12o31M75e2jHs2z3IIjVgUykwtSU5vWtU",
-        "webPreviewGitBlob": "b3bb2ca03ffd1f0225cdb098ae27ef3f6d0910fd"
+        "privateOfflineOnly": true
       }
     },
     {
@@ -348,9 +345,8 @@
         "chunkPath": "./media/chart1-live/EX05A_clip/",
         "kind": "current edited TEST, not final",
         "status": "Best working TEST loop (identity review)",
-        "webPreview": "./assets/owner-review-20261211/ex05a_loop.mp4",
         "webPreviewKind": "Fast 540p preview of the selected motion; exact original remains preserved in Drive and in the earlier multipart source history",
-        "webPreviewGitBlob": "addd19e5a1eed5056aab947025c674c27bae903a"
+        "privateOfflineOnly": true
       }
     },
     {
@@ -420,40 +416,34 @@
         "chunkPath": "./media/chart1-live/EX05B_clip/",
         "kind": "current edited TEST, not final",
         "status": "Best working TEST loop (identity review)",
-        "webPreview": "./assets/owner-review-20261211/ex05b_loop.mp4",
         "webPreviewKind": "Fast 540p preview of the selected motion; exact original remains preserved in Drive and in the earlier multipart source history",
-        "webPreviewGitBlob": "1c1a547d9019ca24ad81641aec85b0c54d4b275d"
+        "privateOfflineOnly": true
       }
     }
   ],
   "optimized_review_media": {
     "asset_directory": "./assets/owner-review-20261211/",
-    "description": "Direct ordinary same-origin JPEG previews and MP4 files; no video-part reconstruction, no Drive request, no EX01 browser-side frame extraction. All full source images/videos retained separately.",
+    "description": "18 direct local JPEG still previews; private offline HTML includes five MP4 review clips. No video files or disguised video parts may be hosted on public Pages before authenticated approval.",
     "web_image_count": 18,
-    "web_video_count": 5,
+    "web_video_count": 0,
     "web_git_blobs": {
       "ex01_back.jpg": "3d0bf2512a4713059cec1815c7ee7149c7af4c32",
       "ex01_bend.jpg": "4adfd73131799a2775ab1696a463c6b6541da1bb",
-      "ex01_loop.mp4": "b4ae991dd4f1588cbca869586509017ffc0ed07c",
       "ex01_reach.jpg": "ac1dceef908a6eafe86980470e2b933b4012c928",
       "ex02_flat.jpg": "db54fa55e886a7d2f9a5cd038eebbb0174e6d00c",
       "ex02_lift.jpg": "3b89e2211d486074d7bad9c9ea502a486e99ff5e",
-      "ex02_loop.mp4": "51c032607e9a4541a3f67d3492daa4733ec341ea",
       "ex02_mid.jpg": "d04b70cf16dc8bd02b145aaa25230242bb9be8e6",
       "ex03_far.jpg": "014d16a92a92695215342c37882560ab5a3e2273",
       "ex03_near.jpg": "2de15d515d5969b0b0b264108a33182199f60e8b",
       "ex03_rest.jpg": "149d50321082498a2dd92a094e03d7f720658e42",
-      "ex04_full60.mp4": "b3bb2ca03ffd1f0225cdb098ae27ef3f6d0910fd",
       "ex04_low.jpg": "8aacf00a8c45376dcfb4a167d7798d978fae38f6",
       "ex04_mid.jpg": "cb10fadd96ef8f651107e42006ebb7625c1f1e77",
       "ex04_top.jpg": "0ea434e392fb95d3ea655e191e40297fa48b7d5e",
       "ex05a_change.jpg": "a48fa676b920b8c74419f166ad03067d9914fe39",
       "ex05a_left.jpg": "661443781283b3f2263ed11e325e746dece43441",
-      "ex05a_loop.mp4": "addd19e5a1eed5056aab947025c674c27bae903a",
       "ex05a_right.jpg": "755016f06f60bd5f5d6b3cce6e84b7d74e4a17c2",
       "ex05b_air.jpg": "06491fb51699fb6d979a8bcf2473a480cf075f07",
       "ex05b_far.jpg": "bed31f656cb1be3d8512d2611afef7139de7a0c0",
-      "ex05b_loop.mp4": "1c1a547d9019ca24ad81641aec85b0c54d4b275d",
       "ex05b_near.jpg": "c0e14069d405e5d8d0cebbe3e479a30b5348d43c"
     }
   }
