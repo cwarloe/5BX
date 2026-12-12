@@ -22,6 +22,12 @@ Maintain a provider-specific prompt library with tested successful phrases, misl
 
 Before any new motion generation, follow the [prompt translation playbook](PROMPT_TRANSLATION_PLAYBOOK.md) to separate historical exercise labels from *what the camera should actually see*. Use short positive action descriptions; prefer credible middle-school motion over rigid textbook ROM, while maintaining safety, identifiable exercise mechanics, correct limb identity, stable camera and clear full-body framing. Distinguish **tested provider wording** from **proposed language**. [Chart 1 natural-motion draft prompts](CHART1_NATURAL_MOTION_PROMPTS_TEST.md) are untested communication candidates, not instructions to regenerate existing acceptable work. Preserve the actual original 11:30 white-studio prototype and its [retrospective](archive/CHART1_ORIGINAL_WHITE_STUDIO_RETROSPECTIVE_2026-12-11.md) for production lessons without reusing its archived character as a current model input.
 
+## Camera and format preferences — optional, not gates
+
+Owner preference (2026-12-11): **When two approaches perform equally well**, lean toward a **30°–45° three-quarter view**, because it may reveal near/far limbs and movement better. A **90° side profile is equally acceptable**, and should be used whenever it produces more reliable, readable or seamless footage. Choose the camera angle by the resulting motion quality, not by doctrinal consistency. A given exercise or provider may favor a different view.
+
+**Default output is horizontal 16:9.** Vertical is an optional format for a specific deliverable, not a parallel production requirement. **There is no requirement to generate both formats, create both camera angles, or maintain dual-format assets.** Use the one angle and format that best serve the successful footage. Consider future crop safety only when it is practically free; do not sacrifice framing, resolution, motion quality, production speed or credits for optional reframing. Record the actual tested angle/aspect ratio with each asset's prompt and outcome.
+
 ## Guardrails
 - Current Mark v1.6 approved identity and source preflight remain required for new 5BX production; do not use archived identity images as current inputs.
 - New stills are individual, not parallel. Independent non-generation tasks may be parallel.
