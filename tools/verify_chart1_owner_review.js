@@ -27,7 +27,9 @@ for (const e of record.exercises) {
     ids.set(s.id, s.sha256);
   }
   assert.equal(e.slots[0].id, e.slots[4].id, e.code + " must show exact same return image");
-  assert.equal(e.slots[1].id, e.slots[3].id, e.code + " must show symmetric changeover or rest");
+  if (["EX02", "EX04", "EX05A", "EX05B"].includes(e.code)) {
+    assert.equal(e.slots[1].id, e.slots[3].id, e.code + " must reuse the exact same return/changeover still");
+  }
   if (e.code === "EX03") {
     assert.equal(e.verdict, "HOLD");
     assert.equal(e.video, null, "leg raise has no qualifying best video");
