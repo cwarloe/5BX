@@ -160,6 +160,7 @@
 /* Chart 1 single-still + edited-loop review, 2026-12-11 */
 .c1live{margin:18px 0 24px;padding:18px;background:#fffdf7;color:#26352c;border:2px solid #6d866e;border-radius:12px;box-shadow:0 3px 12px #24331e19}.c1live h2{font-size:1.42rem;margin:0 0 10px;color:#263b2c}.c1live h2 small{font-size:.75rem;font-weight:600;color:#667466;display:inline-block}.c1live p{line-height:1.5;margin:10px 0}.c1live a{color:#245539}.c1live-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:16px}.c1live-card{border:1px solid #cbd4c6;border-radius:9px;padding:12px;background:#fff;min-width:0}.c1live-card h3{font-size:1.03rem;margin:0 0 9px}.c1live-card h3 small{font-size:.7rem;margin-left:4px;color:#9a572d}.c1live-poses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.c1live-pose{text-decoration:none;display:flex;flex-direction:column;gap:4px;border:1px solid #d5dcd2;border-radius:6px;padding:5px;background:#f9fbf8;min-width:0}.c1live-pose img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#fff}.c1live-pose strong{font-size:.73rem;line-height:1.2}.c1live-pose span{font-size:.75rem}.c1live-note{font-size:.86rem}.c1live-links{overflow-wrap:anywhere;font-size:.87rem}.c1live-links code{font-size:.72rem;display:block;margin-top:5px;color:#566452}.c1live-history{margin-top:10px;border-top:1px solid #d9ded3;padding-top:10px;font-size:.85rem}@media(max-width:760px){.c1live-grid{grid-template-columns:1fr}.c1live{padding:12px}}@media print{.c1live-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
+<link rel="stylesheet" href="./chart1-owner-review.css">
 </head>
 <body>
 <header class="mast"><div class="wrap">
@@ -169,11 +170,21 @@
   <nav class="mast-links"><a href="#v16-latest-clips">Latest clips</a><a href="#v16-native-sequence">Current 29-pose sequence</a><a href="#v16-cards">Low-res selection cards</a><a href="#v16-history">Historical film plan</a><a href="./chart1.html">Pose-decision traveler</a><a href="https://github.com/cwarloe/5BX/blob/main/data/5bx-charts.json">Original timing and counts</a></nav>
 </div></header>
 <main class="wrap">
+
+<!-- BEGIN CHART 1 OWNER REVIEW — selected set is loaded from the versioned JSON manifest -->
+<section class="c1or-wrap" id="owner-review" aria-labelledby="c1or-title">
+ <h2 id="c1or-title">Mark 1.6 · Chart 1 · selected-pose &amp; video review</h2>
+ <p>Review all six exercise tracks <strong>here on this page</strong>: the selected individual high-resolution poses in exact movement order, a playable still-frame flipbook, and the strongest currently available motion clip for each track. The clips are TEST candidates, not necessarily generated from the same PNGs. EX03 has no qualifying video. Review choices can be copied and sent back; no automatic GitHub write or publication.</p>
+ <div id="c1or-app"><p>Loading the exact pose/source selection… <a href="./chart1_owner_review_selected_TEST.json">Open the source manifest</a>.</p></div>
+</section>
+<!-- END CHART 1 OWNER REVIEW -->
+
 <!-- BEGIN C1 CURRENT LOOP REVIEW — canonical Drive IDs; do not use multi-pose reference cards -->
 <section class="c1live" id="current-loop-review" aria-label="Current Chart 1 stills and edited loops">
  <h2>Current Chart 1 · stills beside edited loops <small>December 11, 2026 · Mark 1.6 · TEST</small></h2>
  <p><strong>This is the current visual review surface.</strong> Each picture is a <strong>single high-resolution still</strong> stored in Google Drive; click it to inspect the original. The MP4 beside it is the current selected/edited motion for review. <strong>These stills document the intended pose sequence; their exact derivation from each MP4 has not been verified.</strong> No multi-pose cards are used as generation inputs. Older candidate cards, flipbooks, and experimental footage farther down this page are <strong>historical or legacy QA</strong>, not the current asset shortlist.</p>
  <p class="c1live-links"><a href="https://drive.google.com/drive/folders/1fNCtQju14F_ZS-azr4dRkr0MC4sRTIfx" target="_blank" rel="noopener">Current Chart 1 stills + selected loops</a> · <a href="https://drive.google.com/drive/folders/1q6wghBJn1OeWOukDPG0Kf_iB7ltpocz0" target="_blank" rel="noopener">Edited loops</a> · <a href="./chart1.html#current-loop-review">Traveler</a> · <a href="./chart1-storyboard.html#current-loop-review">Storyboard</a></p>
+  <p class="c1live-note"><strong>New source-selection review:</strong> The <a href="#owner-review">one-page Mark v1.6 decision board above</a> is the current provisional best-pose shortlist and in-browser flipbook; this older December 11 grid and the November 30 native-source reel remain as comparison history until the selection is accepted.</p>
  <p class="c1live-note"><strong>Provenance audit:</strong> The individual stills here are <strong>displayed pose references</strong>, not automatically proven generation inputs. The <a href="https://github.com/cwarloe/5BX/blob/main/photo-traveler/CHART1_LOOP_PROVENANCE_AUDIT_2026-12-11.md" target="_blank" rel="noopener">six-track source audit</a> distinguishes documented Grok keyframes, edited-loop frame windows, separate selected review loops, and unresolved source-to-output links. EX03 remains HOLD pending limb and wristband correction.</p>
  <p class="c1live-note"><strong>December 11 enhancement QA:</strong> Brighter 1080p <strong>local TEST candidates</strong> were created from six current edited loops, but have not been transferred into Drive or approved as finished footage. EX03 was visually inspected and remains <strong>HOLD</strong> for repeated far-leg movement and wristband discontinuity. <a href="https://github.com/cwarloe/5BX/blob/main/photo-traveler/CHART1_ENHANCED_LOOP_QA_2026-12-11.md" target="_blank" rel="noopener">Read processing settings, file hashes, and correction requirements.</a> Current Drive video links below remain the original unmodified loops.</p>\n <div class="c1live-grid"><article class="c1live-card" id="current-loop-ex01">
  <h3>EX01 · Toe touch <small>TEST / review</small></h3>
@@ -237,7 +248,8 @@
       <div class="v16-flags"><span>5 exercises / 6 movement tracks</span><span>29 ordered source slots · same-file returns</span><span>EX05A and EX05B: Grok Imagine loops solved</span><span>T1 / T2: ten-hop review cut</span><span>Native media: v1.x TEST</span></div>
     </div>
     <div class="v16-content">
-      <h3 id="v16-native-sequence">1 · Current production sequence · every pose in order</h3>
+      <h3 id="v16-native-sequence">1 · Older November 30 source sequence · comparison history</h3>
+      <p><strong>New review selection supersedes this earlier sequence for owner evaluation:</strong> <a href="#owner-review">Open the current 18-pose / six-track interactive decision board</a>. The older reel and 29-slot references below remain preserved, and do not incorporate newer v4 leg-lift or Grok scissor frames.</p>
       <p>The <strong>actual selected single</strong> is visible at each step; tap it for its full source. Identical reset poses link to the <strong>same exact PNG</strong>. All 29 slots have high-resolution TEST sources. In EX04, K02/K04 now use the new shallow midpoint; K01 and the true bottom K03 are preserved. The six current native 480p still flipbooks and combined reel were rebuilt from these exact IDs. All 19 required PNG inputs (18 distinct poses plus identity master) are in <a href="https://drive.google.com/drive/folders/1fNCtQju14F_ZS-azr4dRkr0MC4sRTIfx" target="_blank" rel="noopener">one flat USE THESE folder</a>. Frame anatomy and actual video motion remain TEST.</p>
       <div class="v16-native-tools"><a href="https://drive.google.com/drive/folders/1fNCtQju14F_ZS-azr4dRkr0MC4sRTIfx" target="_blank" rel="noopener">USE THESE — current inputs</a><a href="https://drive.google.com/file/d/1HzQIryWjVrCXNS3iBTfT2WO4MqI4qtKo/view" target="_blank" rel="noopener">EX01 current native 480p</a><a href="https://drive.google.com/file/d/1KtpZyBbeJyTtxLG8T48monqoK8dQp8WN/view" target="_blank" rel="noopener">EX02 native 480p</a><a href="https://drive.google.com/file/d/1lXGtgxNwnCe6QP0Oz-nnBV1faXPoVQrC/view" target="_blank" rel="noopener">EX03 native 480p</a><a href="https://drive.google.com/file/d/18uQyA6xLpxNbXxL3cS_D8lV6fmwrSm-Y/view" target="_blank" rel="noopener">EX04 new native 480p</a></div>
       <div class="hires-board v16-native-board" id="v16-native-board" aria-label="Twenty-nine chronological Mark v1.6 individual pose source slots"></div>
@@ -675,6 +687,7 @@ document.getElementById("dialog-close").addEventListener("click",()=>document.ge
  renderHighResTraveler();
 render("D-");
 </script>
+<script src="./chart1-owner-review.js" defer></script>
 </body>
 </html>
 

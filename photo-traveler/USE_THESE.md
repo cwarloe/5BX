@@ -2,7 +2,9 @@
 
 **Start here:** [00 USE THESE - Chart 1, Google Drive](https://drive.google.com/drive/folders/1fNCtQju14F_ZS-azr4dRkr0MC4sRTIfx).
 
-The folder is intentionally flat. It contains one approved `00_MARK_MASTER.png` plus the **18 distinct current native high-resolution PNGs** listed below. A phase used more than once in a sequence must use the **same file**, not a new lookalike. The [source manifest](chart1_v1x_native_video_inputs_TEST.json) controls exact file IDs, SHA-256 hashes and all 29 chronological uses.
+> **Current review selection (December 11):** The [single-page owner review](chart1-storyboard.html#owner-review) and its [18-source, six-track provisional manifest](chart1_owner_review_selected_TEST.json) are now the recommended human-eyeballs comparison. This November 30 handoff and its [older 29-slot production manifest](chart1_v1x_native_video_inputs_TEST.json) are **preserved**, not silently replaced. The currently listed flat Drive folder has 17 individual exercise PNGs plus Mark's master, and the 18th review PNG (the scissor airborne frame) is filed separately in Drive. EX03 v4 source frames and the later Grok scissor frames are different from older pinned manifest references. Do not assume the old 480p MP4 flipbooks reflect this newer selection.
+
+The folder is intentionally flat. It once contained the 18 selected high-res PNGs in this historical handoff; **the current listing has 17 exercise PNGs plus Mark's master**, with a separately filed scissor airborne image used in the newer provisional owner review. The table below records the November 30 selection and is not the newly reviewed shortlist. A phase used more than once in a sequence must use the **same file**, not a new lookalike. The [source manifest](chart1_v1x_native_video_inputs_TEST.json) controls exact file IDs, SHA-256 hashes and all 29 chronological uses.
 
 | Exercise | Distinct source files | Chronological use |
 | --- | --- | --- |

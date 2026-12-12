@@ -1,0 +1,336 @@
+{
+  "schema": "5bx-chart1-owner-review/v1",
+  "review_date": "2026-12-11",
+  "version": "Mark v1.6 / project v1.x TEST",
+  "status": "PROVISIONAL HUMAN VISUAL REVIEW — NOT A PRODUCTION INPUT REPLACEMENT",
+  "master": {
+    "id": "1yN0G7CvGrnbW_dUBRT9pZR6VDERkRKa8",
+    "sha256": "1e07bdbe918164345e126775a1cb813bd764bf423c5a5f8bcad8ca5c6e7c8bbe",
+    "label": "Mark 1.6 owner approved master"
+  },
+  "detail": {
+    "id": "1v0QctLge1fa5_PZ13A3_CpHIVC8Jyqog",
+    "label": "Four-panel face, side and three-quarter reference"
+  },
+  "policy": "Existing active input manifest remains untouched until owner accepts replacements. Selected stills are not necessarily proven parents of selected videos.",
+  "default_aspect": "horizontal 16:9; 30-45deg optional preference, 90deg acceptable",
+  "flipbook": {
+    "type": "interactive still-image phase player (not interpolated motion)",
+    "hold_ms": 525,
+    "loops": 3,
+    "render_python": "tools/preview_chart1_flipbook.py --sequence-file PATH"
+  },
+  "exercises": [
+    {
+      "code": "EX01",
+      "number": "01",
+      "title": "Toe touch and gentle backward stretch",
+      "verdict": "REVIEW",
+      "status": "Good pose set; candidate loop",
+      "review": "Check one backward lean per cycle, a comfortable fold and stable boy size.",
+      "slots": [
+        {
+          "phase": "T01",
+          "label": "Arms raised",
+          "id": "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH",
+          "sha256": "69310d6ccdbd2c7d144751789886cb0c79140aecc80b97383fc532222bfbaecc",
+          "filename": "T01_EX01.png"
+        },
+        {
+          "phase": "T02",
+          "label": "Bend forward",
+          "id": "1LYQzfEohWip47CFuTWfYwY1INHoTNbwj",
+          "sha256": "66e0f69590e2992a0920a759fa7f80fb7afb685f7c06a8cab4a41f6b1daae210",
+          "filename": "EX01_T02_knee_flatback_NATIVE_HIGH_RES_SELECTED_TEST.png"
+        },
+        {
+          "phase": "T01",
+          "label": "Return upright",
+          "id": "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH",
+          "sha256": "69310d6ccdbd2c7d144751789886cb0c79140aecc80b97383fc532222bfbaecc",
+          "filename": "T01_EX01.png"
+        },
+        {
+          "phase": "T04",
+          "label": "Gentle backward lean",
+          "id": "1DqPkZbTRQh_58bfjkmKcolVvV0PN3S23",
+          "sha256": "49ae7b57d04f7022c05035447fe59854f1b7e6cf83ff3759943dec54ce4f7721",
+          "filename": "T04_EX01.png"
+        },
+        {
+          "phase": "T01",
+          "label": "Return upright",
+          "id": "1zNEJgbo5wm-24kSOxJ47FRsZrD_WRMbH",
+          "sha256": "69310d6ccdbd2c7d144751789886cb0c79140aecc80b97383fc532222bfbaecc",
+          "filename": "T01_EX01.png"
+        }
+      ],
+      "video": {
+        "id": "1rPxOj7pLFvDJVG6MGswWu1s04Iutetp-",
+        "name": "C1_EX01_LOOP02_Mark1.6_TEST.mp4",
+        "status": "Best available edited TEST (not final approval)",
+        "note": "16.5-second working repeated-motion candidate; source-to-posed-still parentage remains partially unproven."
+      }
+    },
+    {
+      "code": "EX02",
+      "number": "02",
+      "title": "Partial sit-up",
+      "verdict": "REVIEW",
+      "status": "Good pose set; candidate loop",
+      "review": "Ensure the head and shoulders rise together; keep legs straight and hips grounded.",
+      "slots": [
+        {
+          "phase": "S01",
+          "label": "Flat on back",
+          "id": "1a532qniijP8dO4wAXRrtbwp5z7rCrmqO",
+          "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa",
+          "filename": "EX02_S01.png"
+        },
+        {
+          "phase": "S02",
+          "label": "Begin shoulder curl",
+          "id": "1QHsRddcH8x6r12WJjuWPRJYXp6EmlugW",
+          "sha256": "af67bf0c11ad65f4f61f79bcc7aa384d7b31199a06cd81bf5d84f44b58871e56",
+          "filename": "EX02_S02_small_head_curl_NATIVE_HIGH_RES_TEST.png"
+        },
+        {
+          "phase": "S03",
+          "label": "Shoulders raised",
+          "id": "1efN4hs6ASEPzoR9Au9TwcN4i9v8IEJ4o",
+          "sha256": "58f935768f86b0b972c16e91e91706d892a27c15c4e184cd75e8f95f0aa65be2",
+          "filename": "EX02_S03.png"
+        },
+        {
+          "phase": "S02",
+          "label": "Lower shoulders",
+          "id": "1QHsRddcH8x6r12WJjuWPRJYXp6EmlugW",
+          "sha256": "af67bf0c11ad65f4f61f79bcc7aa384d7b31199a06cd81bf5d84f44b58871e56",
+          "filename": "EX02_S02_small_head_curl_NATIVE_HIGH_RES_TEST.png"
+        },
+        {
+          "phase": "S01",
+          "label": "Flat return",
+          "id": "1a532qniijP8dO4wAXRrtbwp5z7rCrmqO",
+          "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa",
+          "filename": "EX02_S01.png"
+        }
+      ],
+      "video": {
+        "id": "1qyQGF-dhjmC8HSiJvF1INuYUCbHtlbCj",
+        "name": "C1_EX02_LOOP02_Mark1.6_TEST.mp4",
+        "status": "Best available edited TEST (not final approval)",
+        "note": "16.5-second edited loop; look at shoulder clearance and neck movement."
+      }
+    },
+    {
+      "code": "EX03",
+      "number": "03",
+      "title": "Alternating prone leg raise",
+      "verdict": "HOLD",
+      "status": "No qualifying motion video",
+      "review": "Decide whether these v4 poses genuinely distinguish the near and far physical legs; do not label the flawed loop as a working video.",
+      "slots": [
+        {
+          "phase": "L01",
+          "label": "Both legs resting",
+          "id": "1HvKUIXMcSJK38UWAYiIwNuutc7iCDRE_",
+          "sha256": "4ecd6d4642af9e14d867a5e1394bc0cc04785f51e1fce3d87bf087079622ddfa",
+          "filename": "03_L01_v4_rest.png"
+        },
+        {
+          "phase": "L02",
+          "label": "Far leg lifts",
+          "id": "1MKYJhkHlNz3ZqjliMcbqpEeTv5FOuznd",
+          "sha256": "17319b58aebfa88c99e2d3080874023efef7c3f15170cec9442c6d08a3ba7c87",
+          "filename": "03_L02_v4_far_leg_up.png"
+        },
+        {
+          "phase": "L03",
+          "label": "Both legs rest",
+          "id": "1HvKUIXMcSJK38UWAYiIwNuutc7iCDRE_",
+          "sha256": "4ecd6d4642af9e14d867a5e1394bc0cc04785f51e1fce3d87bf087079622ddfa",
+          "filename": "03_L01_v4_rest.png"
+        },
+        {
+          "phase": "L04",
+          "label": "Near leg lifts",
+          "id": "1S69kpZEspylULX8A5-eN91apcdLZUVPi",
+          "sha256": "1bca14714377b0f3637b53f772a69813f6a57757535ec07d06dfb1c5b106361f",
+          "filename": "03_L04_v4_near_leg_up.png"
+        },
+        {
+          "phase": "L05",
+          "label": "Both legs rest",
+          "id": "1HvKUIXMcSJK38UWAYiIwNuutc7iCDRE_",
+          "sha256": "4ecd6d4642af9e14d867a5e1394bc0cc04785f51e1fce3d87bf087079622ddfa",
+          "filename": "03_L01_v4_rest.png"
+        }
+      ],
+      "video": null,
+      "diagnostic": {
+        "id": "1pnmzpdF76ne7PaF7pejM2BTfBXGR292k",
+        "name": "EX03 flawed loop (diagnostic only)",
+        "note": "Far/back leg raised twice, wristband discontinuity. Do not treat as candidate approved video."
+      }
+    },
+    {
+      "code": "EX04",
+      "number": "04",
+      "title": "Kneeling push-ups",
+      "verdict": "REVIEW",
+      "status": "Good poses and strong video candidate",
+      "review": "Watch full support on both knees, normal shoulder height and any near-edge foot clipping.",
+      "slots": [
+        {
+          "phase": "K01",
+          "label": "Arms extended",
+          "id": "1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt",
+          "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93",
+          "filename": "EX04_K01.png"
+        },
+        {
+          "phase": "K02",
+          "label": "Partway down",
+          "id": "17pn5Vym4T5QzoDyDxRykW205S3LyFwDB",
+          "sha256": "7a8c50d6312e9bbad8d5e91f1a6cc4d4e2ddf8b235d2a7235d4b1780748f9183",
+          "filename": "EX04_K02.png"
+        },
+        {
+          "phase": "K03",
+          "label": "Low point",
+          "id": "1678yxZ2UGLAq4U8kfXUNXlUM3_AwpNOu",
+          "sha256": "04c8a69cfa89415dc3e812144b05c26361bb3db5ee28c6149c0d2e45421c4fa8",
+          "filename": "EX04_K03.png"
+        },
+        {
+          "phase": "K02",
+          "label": "Press upward",
+          "id": "17pn5Vym4T5QzoDyDxRykW205S3LyFwDB",
+          "sha256": "7a8c50d6312e9bbad8d5e91f1a6cc4d4e2ddf8b235d2a7235d4b1780748f9183",
+          "filename": "EX04_K02.png"
+        },
+        {
+          "phase": "K01",
+          "label": "Arms extended",
+          "id": "1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt",
+          "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93",
+          "filename": "EX04_K01.png"
+        }
+      ],
+      "video": {
+        "id": "12o31M75e2jHs2z3IIjVgUykwtSU5vWtU",
+        "name": "C1_EX04_FULL60s_Mark1.6_TEST.mp4",
+        "status": "Best assembled one-minute TEST",
+        "note": "Full 60-second selected review video; user previously praised its push-up looping."
+      },
+      "alternative": {
+        "id": "1CEwpp42APSzbH0f5sUvkzwBJFn6HO8gB",
+        "name": "EX04 edited short loop",
+        "note": "15.5-second source-loop candidate."
+      }
+    },
+    {
+      "code": "EX05A",
+      "number": "05A",
+      "title": "Jog in place",
+      "verdict": "REVIEW",
+      "status": "Working motion, identity needs review",
+      "review": "Check face/age and body scale, whether the feet lift enough to read as jogging, and the handoff to scissor hops.",
+      "slots": [
+        {
+          "phase": "R01",
+          "label": "Near foot lifted",
+          "id": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze",
+          "sha256": "c140dd73408ee57231bf1b1c0685ca5ad9906213117797c0a79600db6bbe9392",
+          "filename": "EX05A_R01.png"
+        },
+        {
+          "phase": "R02",
+          "label": "Feet passing",
+          "id": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD",
+          "sha256": "6bbf90562367694bf82b282aa6f937e3134ff9a1a33b64fcb81a7f7a0b2f2fb8",
+          "filename": "EX05A_R02.png"
+        },
+        {
+          "phase": "R03",
+          "label": "Far foot lifted",
+          "id": "1-CD5FkaxYIjLDExKfPi18H87GywQxODl",
+          "sha256": "fd4f4be88c966ce86c6d70d4921da6d49736a5ff549f30da42bb2f93cfa0f98c",
+          "filename": "EX05A_R03.png"
+        },
+        {
+          "phase": "R02",
+          "label": "Feet passing",
+          "id": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD",
+          "sha256": "6bbf90562367694bf82b282aa6f937e3134ff9a1a33b64fcb81a7f7a0b2f2fb8",
+          "filename": "EX05A_R02.png"
+        },
+        {
+          "phase": "R01",
+          "label": "Near foot lifted",
+          "id": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze",
+          "sha256": "c140dd73408ee57231bf1b1c0685ca5ad9906213117797c0a79600db6bbe9392",
+          "filename": "EX05A_R01.png"
+        }
+      ],
+      "video": {
+        "id": "1YsdCulYEC6E9UWfdDii3xc6AXjRbuMu0",
+        "name": "C1_EX05A_LOOP01_Mark1.6_TEST.mp4",
+        "status": "Best working TEST loop (identity review)",
+        "note": "15.75-second edited loop; motion modest and some age/scale drift."
+      }
+    },
+    {
+      "code": "EX05B",
+      "number": "05B",
+      "title": "Small scissor hops / foot exchanges",
+      "verdict": "REVIEW",
+      "status": "Working video, source identity needs review",
+      "review": "Watch both actual airborne foot exchanges and whether he grows older/leaner in motion. Confirm the return into running.",
+      "slots": [
+        {
+          "phase": "C01",
+          "label": "Near foot forward",
+          "id": "1x5XSs0QvgQdmlWOay2UNFvBJmZhD8-01",
+          "sha256": "1d3eaf771c41611900e88dbe5e72da7df522dc3bf205030a861852d968ca8465",
+          "filename": "05B_Foreground_Lead.png"
+        },
+        {
+          "phase": "C02",
+          "label": "Quick airborne exchange",
+          "id": "1zQkBgDD2ifSVqw4H1Rbe6JmFYGgGSuAp",
+          "sha256": "e0f3b0d5780e7a07fc04be67a1f8e58bf05fe420254e56cd22b87c822163cbb9",
+          "filename": "05B_C04_Reverse_Hop_TEST.png"
+        },
+        {
+          "phase": "C03",
+          "label": "Far foot forward",
+          "id": "197YP3ln7qi5UQDJ-b5Y0u-IufSQMvscU",
+          "sha256": "9b8877dc32909bea2cac13330910f5a18ac63654c8044a1a9312330cbad1f9a8",
+          "filename": "05B_Background_Lead.png"
+        },
+        {
+          "phase": "C04",
+          "label": "Quick airborne exchange",
+          "id": "1zQkBgDD2ifSVqw4H1Rbe6JmFYGgGSuAp",
+          "sha256": "e0f3b0d5780e7a07fc04be67a1f8e58bf05fe420254e56cd22b87c822163cbb9",
+          "filename": "05B_C04_Reverse_Hop_TEST.png"
+        },
+        {
+          "phase": "C05",
+          "label": "Near foot forward",
+          "id": "1x5XSs0QvgQdmlWOay2UNFvBJmZhD8-01",
+          "sha256": "1d3eaf771c41611900e88dbe5e72da7df522dc3bf205030a861852d968ca8465",
+          "filename": "05B_Foreground_Lead.png"
+        }
+      ],
+      "video": {
+        "id": "16z1or13D6EFBC4HkoPRoOfiiG48X0biK",
+        "name": "C1_EX05B_LOOP01_Mark1.6_TEST.mp4",
+        "status": "Best working TEST loop (identity review)",
+        "note": "15-second edited sequence; later Grok motion may not derive from the exact currently selected still set."
+      }
+    }
+  ]
+}
