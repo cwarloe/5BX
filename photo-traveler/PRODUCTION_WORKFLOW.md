@@ -18,6 +18,10 @@ The traveler is the human-readable visual status board (poses, clips, stage, pas
 
 Maintain a provider-specific prompt library with tested successful phrases, misleading trigger words, limb-alternation pitfalls and example asset IDs. For example, historical “scissor jump” may prompt exaggerated jumping; describe the actual low alternating fore-aft foot shuffle and opposite arm swing. Mark observations as tested only with supporting results; do not assume wording transfers across Flow, Grok or other models.
 
+## Prompt communication: turn intent into plausible visible motion
+
+Before any new motion generation, follow the [prompt translation playbook](PROMPT_TRANSLATION_PLAYBOOK.md) to separate historical exercise labels from *what the camera should actually see*. Use short positive action descriptions; prefer credible middle-school motion over rigid textbook ROM, while maintaining safety, identifiable exercise mechanics, correct limb identity, stable camera and clear full-body framing. Distinguish **tested provider wording** from **proposed language**. [Chart 1 natural-motion draft prompts](CHART1_NATURAL_MOTION_PROMPTS_TEST.md) are untested communication candidates, not instructions to regenerate existing acceptable work. Preserve the actual original 11:30 white-studio prototype and its [retrospective](archive/CHART1_ORIGINAL_WHITE_STUDIO_RETROSPECTIVE_2026-12-11.md) for production lessons without reusing its archived character as a current model input.
+
 ## Guardrails
 - Current Mark v1.6 approved identity and source preflight remain required for new 5BX production; do not use archived identity images as current inputs.
 - New stills are individual, not parallel. Independent non-generation tasks may be parallel.
