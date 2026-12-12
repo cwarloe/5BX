@@ -12,6 +12,10 @@ Mark's age, face, youthful proportions, outfit, blue shirt, gray shorts, CFC det
 
 **Grok-specific option:** When using the *documented tested Dec 3 keyframe workflow*, the prepared images for EX05A and EX05B have explicit @image1/@image2/@image3 mappings. Place the @ tags inline beside their *actual* named phase and use the **existing exact tested recipe** for a true replication. The new prose below is an alternative hypothesis and has **not** been validated merely because the keyframes were.
 
+## Optional camera/format choice for these untested candidates
+
+The 90°/side-view phrasing in individual candidates inherits earlier reference-shot choices; **it is not an owner-required camera angle**. If a comparable 30°–45° three-quarter input gives clearer movement and a more reliable clip, it is preferred as a *tie-breaker*. If 90° works better, keep 90°. Likewise, horizontal and vertical are both possible deliverable formats; **do not generate both unless the actual task separately calls for both**. Select one appropriate format and preserve full-body visibility, identity and framing. When evaluating prompt variants, record the actual camera/view and aspect ratio instead of assuming they are interchangeable.
+
 ## EX01 — bending forward and returning
 
 **Human goal:** An easy, recognizable standing toe-touch sequence. One gentle backward lean, not two; ordinary flexibility, no exaggerated folding.
