@@ -25,6 +25,10 @@ Owner preference (2026-12-11): **If multiple camera angles work comparably, favo
 
 **Default to horizontal 16:9.** Use vertical only when the particular deliverable benefits from it. **Neither a paired horizontal/vertical output nor dual-angle generation is required.** Do not add alternate deliverables or new generations simply to hedge for future formats. If possible without compromising the good source, leave enough subject margin for the target crop. When cropping would hide hands, feet or movement, keep the successful original composition. Record actual view angle and aspect ratio as part of the provider run metadata; compare output quality first.
 
+## Identity card versus motion start frame
+
+The [Mark 1.6 direct pose audit](CHART1_MARK16_IDENTITY_POSE_AUDIT_2026-12-11.md) distinguishes animation-stage body/face drift from existing usable source stills. When a provider supports separate reference roles, a four-panel face/side/three-quarter identity card is **appearance-only**, while a single selected action pose is the **video starting frame**. A nine-panel identity sheet should not be used as the only starting frame: generators may interpret several people or movements. Adding another identity reference to the successful three-keyframe Grok motion recipe is untested. When separate roles are unavailable, first correct the standalone action keyframes to the identity master, then retain the already tested motion prompt. Compare only one changed variable and judge normal-speed output.
+
 ## Minimal video-prompt grammar
 
 Use this order. Not all models accept the same references or duration. This is a *template*, not a verbatim previously tested prompt.
