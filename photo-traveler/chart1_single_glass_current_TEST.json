@@ -1,0 +1,318 @@
+{
+  "schema": "5bx-chart1-single-glass-review/v1",
+  "date": "2026-12-12",
+  "project": "5BX Chart 1 / Mark 1.6 v1.x TEST",
+  "reviewNotRelease": true,
+  "policy": "All visuals self-hosted on GitHub Pages with same origin. No Google Drive login or navigation required. EX01 still captures come from selected loop instead of bulky older poses; rest use existing PNGs. Original assets and separate provenance preserved.",
+  "identity": {
+    "master": "./reference/mark-v1.6/01_front_a_pose.png",
+    "detail": "./reference/mark-v1.6/00_four_panel_detail.png"
+  },
+  "exercises": [
+    {
+      "code": "EX01",
+      "title": "Toe touch and gentle backward stretch",
+      "review": "Check one backward lean per cycle, a comfortable fold and stable boy size.",
+      "verdict": "REVIEW",
+      "stillSource": "From current production loop, 1280×720 video frames; this replaces the old broad-shouldered posed stills as the actor-look reference, not as native high-resolution photos",
+      "slots": [
+        {
+          "phase": "T01",
+          "label": "Arms raised",
+          "frameTime": 1.1
+        },
+        {
+          "phase": "T02",
+          "label": "Comfortable forward fold",
+          "frameTime": 3.95
+        },
+        {
+          "phase": "T01",
+          "label": "Return upright",
+          "frameTime": 1.1
+        },
+        {
+          "phase": "T04",
+          "label": "Gentle backward reach",
+          "frameTime": 2.2
+        },
+        {
+          "phase": "T01",
+          "label": "Return upright",
+          "frameTime": 1.1
+        }
+      ],
+      "video": {
+        "parts": 12,
+        "size": 4330191,
+        "sha256": "534b58ff2ce31a5e957904d0cb8ba54fdee81e340eb06d6b37034a18acfdc849",
+        "source": "1rPxOj7pLFvDJVG6MGswWu1s04Iutetp-",
+        "duration": 16.5,
+        "chunkPath": "./media/chart1-live/EX01_clip/",
+        "kind": "current edited TEST, not final",
+        "status": "Best available edited TEST (not final approval)"
+      }
+    },
+    {
+      "code": "EX02",
+      "title": "Partial sit-up",
+      "review": "Ensure the head and shoulders rise together; keep legs straight and hips grounded.",
+      "verdict": "REVIEW",
+      "stillSource": "Selected existing Mark v1.6 native PNGs, shown directly on this page",
+      "slots": [
+        {
+          "phase": "S01",
+          "label": "Flat on back",
+          "src": "./media/chart1-live/EX02_S01.png",
+          "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa",
+          "sourceId": "1a532qniijP8dO4wAXRrtbwp5z7rCrmqO"
+        },
+        {
+          "phase": "S02",
+          "label": "Begin shoulder curl",
+          "src": "./media/chart1-live/EX02_S02.png",
+          "sha256": "af67bf0c11ad65f4f61f79bcc7aa384d7b31199a06cd81bf5d84f44b58871e56",
+          "sourceId": "1QHsRddcH8x6r12WJjuWPRJYXp6EmlugW"
+        },
+        {
+          "phase": "S03",
+          "label": "Shoulders raised",
+          "src": "./media/chart1-live/EX02_S03.png",
+          "sha256": "58f935768f86b0b972c16e91e91706d892a27c15c4e184cd75e8f95f0aa65be2",
+          "sourceId": "1efN4hs6ASEPzoR9Au9TwcN4i9v8IEJ4o"
+        },
+        {
+          "phase": "S02",
+          "label": "Lower shoulders",
+          "src": "./media/chart1-live/EX02_S02.png",
+          "sha256": "af67bf0c11ad65f4f61f79bcc7aa384d7b31199a06cd81bf5d84f44b58871e56",
+          "sourceId": "1QHsRddcH8x6r12WJjuWPRJYXp6EmlugW"
+        },
+        {
+          "phase": "S01",
+          "label": "Flat return",
+          "src": "./media/chart1-live/EX02_S01.png",
+          "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa",
+          "sourceId": "1a532qniijP8dO4wAXRrtbwp5z7rCrmqO"
+        }
+      ],
+      "video": {
+        "parts": 10,
+        "size": 3605943,
+        "sha256": "da04abdf909355b85ee9407eb801c8ebe1441a4d084262dcc6851b91971d555a",
+        "source": "1qyQGF-dhjmC8HSiJvF1INuYUCbHtlbCj",
+        "duration": 16.5,
+        "chunkPath": "./media/chart1-live/EX02_clip/",
+        "kind": "current edited TEST, not final",
+        "status": "Best available edited TEST (not final approval)"
+      }
+    },
+    {
+      "code": "EX03",
+      "title": "Alternating prone leg raise",
+      "review": "Decide whether these v4 poses genuinely distinguish the near and far physical legs; do not label the flawed loop as a working video.",
+      "verdict": "HOLD",
+      "stillSource": "Selected existing Mark v1.6 native PNGs, shown directly on this page",
+      "slots": [
+        {
+          "phase": "L01",
+          "label": "Both legs resting",
+          "src": "./media/chart1-live/EX03_L01_v4.png",
+          "sha256": "4ecd6d4642af9e14d867a5e1394bc0cc04785f51e1fce3d87bf087079622ddfa",
+          "sourceId": "1HvKUIXMcSJK38UWAYiIwNuutc7iCDRE_"
+        },
+        {
+          "phase": "L02",
+          "label": "Far leg lifts",
+          "src": "./media/chart1-live/EX03_L02_far_v4.png",
+          "sha256": "17319b58aebfa88c99e2d3080874023efef7c3f15170cec9442c6d08a3ba7c87",
+          "sourceId": "1MKYJhkHlNz3ZqjliMcbqpEeTv5FOuznd"
+        },
+        {
+          "phase": "L03",
+          "label": "Both legs rest",
+          "src": "./media/chart1-live/EX03_L01_v4.png",
+          "sha256": "4ecd6d4642af9e14d867a5e1394bc0cc04785f51e1fce3d87bf087079622ddfa",
+          "sourceId": "1HvKUIXMcSJK38UWAYiIwNuutc7iCDRE_"
+        },
+        {
+          "phase": "L04",
+          "label": "Near leg lifts",
+          "src": "./media/chart1-live/EX03_L04_near_v4.png",
+          "sha256": "1bca14714377b0f3637b53f772a69813f6a57757535ec07d06dfb1c5b106361f",
+          "sourceId": "1S69kpZEspylULX8A5-eN91apcdLZUVPi"
+        },
+        {
+          "phase": "L05",
+          "label": "Both legs rest",
+          "src": "./media/chart1-live/EX03_L01_v4.png",
+          "sha256": "4ecd6d4642af9e14d867a5e1394bc0cc04785f51e1fce3d87bf087079622ddfa",
+          "sourceId": "1HvKUIXMcSJK38UWAYiIwNuutc7iCDRE_"
+        }
+      ],
+      "video": null
+    },
+    {
+      "code": "EX04",
+      "title": "Kneeling push-ups",
+      "review": "Watch full support on both knees, normal shoulder height and any near-edge foot clipping.",
+      "verdict": "REVIEW",
+      "stillSource": "Selected existing Mark v1.6 native PNGs, shown directly on this page",
+      "slots": [
+        {
+          "phase": "K01",
+          "label": "Arms extended",
+          "src": "./media/chart1-live/EX04_K01.png",
+          "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93",
+          "sourceId": "1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt"
+        },
+        {
+          "phase": "K02",
+          "label": "Partway down",
+          "src": "./media/chart1-live/EX04_K02.png",
+          "sha256": "7a8c50d6312e9bbad8d5e91f1a6cc4d4e2ddf8b235d2a7235d4b1780748f9183",
+          "sourceId": "17pn5Vym4T5QzoDyDxRykW205S3LyFwDB"
+        },
+        {
+          "phase": "K03",
+          "label": "Low point",
+          "src": "./media/chart1-live/EX04_K03.png",
+          "sha256": "04c8a69cfa89415dc3e812144b05c26361bb3db5ee28c6149c0d2e45421c4fa8",
+          "sourceId": "1678yxZ2UGLAq4U8kfXUNXlUM3_AwpNOu"
+        },
+        {
+          "phase": "K02",
+          "label": "Press upward",
+          "src": "./media/chart1-live/EX04_K02.png",
+          "sha256": "7a8c50d6312e9bbad8d5e91f1a6cc4d4e2ddf8b235d2a7235d4b1780748f9183",
+          "sourceId": "17pn5Vym4T5QzoDyDxRykW205S3LyFwDB"
+        },
+        {
+          "phase": "K01",
+          "label": "Arms extended",
+          "src": "./media/chart1-live/EX04_K01.png",
+          "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93",
+          "sourceId": "1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt"
+        }
+      ],
+      "video": {
+        "parts": 5,
+        "size": 3330656,
+        "sha256": "235599e3e70decc40140488689ff442dce4e2c5f29fef52f87789adaf45c4153",
+        "source": "1CEwpp42APSzbH0f5sUvkzwBJFn6HO8gB",
+        "duration": 15.5,
+        "chunkPath": "./media/chart1-live/EX04_clip/",
+        "kind": "current edited TEST, not final",
+        "status": "Best assembled one-minute TEST"
+      }
+    },
+    {
+      "code": "EX05A",
+      "title": "Jog in place",
+      "review": "Check face/age and body scale, whether the feet lift enough to read as jogging, and the handoff to scissor hops.",
+      "verdict": "REVIEW",
+      "stillSource": "Selected existing Mark v1.6 native PNGs, shown directly on this page",
+      "slots": [
+        {
+          "phase": "R01",
+          "label": "Near foot lifted",
+          "src": "./media/chart1-live/EX05A_R01.png",
+          "sha256": "c140dd73408ee57231bf1b1c0685ca5ad9906213117797c0a79600db6bbe9392",
+          "sourceId": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze"
+        },
+        {
+          "phase": "R02",
+          "label": "Feet passing",
+          "src": "./media/chart1-live/EX05A_R02.png",
+          "sha256": "6bbf90562367694bf82b282aa6f937e3134ff9a1a33b64fcb81a7f7a0b2f2fb8",
+          "sourceId": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD"
+        },
+        {
+          "phase": "R03",
+          "label": "Far foot lifted",
+          "src": "./media/chart1-live/EX05A_R03.png",
+          "sha256": "fd4f4be88c966ce86c6d70d4921da6d49736a5ff549f30da42bb2f93cfa0f98c",
+          "sourceId": "1-CD5FkaxYIjLDExKfPi18H87GywQxODl"
+        },
+        {
+          "phase": "R02",
+          "label": "Feet passing",
+          "src": "./media/chart1-live/EX05A_R02.png",
+          "sha256": "6bbf90562367694bf82b282aa6f937e3134ff9a1a33b64fcb81a7f7a0b2f2fb8",
+          "sourceId": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD"
+        },
+        {
+          "phase": "R01",
+          "label": "Near foot lifted",
+          "src": "./media/chart1-live/EX05A_R01.png",
+          "sha256": "c140dd73408ee57231bf1b1c0685ca5ad9906213117797c0a79600db6bbe9392",
+          "sourceId": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze"
+        }
+      ],
+      "video": {
+        "parts": 5,
+        "size": 3509944,
+        "sha256": "9e4ed2fb911262124ac57a1c4a1f44341d22a0e61da29dee5fc17eae73cb5dc6",
+        "source": "1YsdCulYEC6E9UWfdDii3xc6AXjRbuMu0",
+        "duration": 15.75,
+        "chunkPath": "./media/chart1-live/EX05A_clip/",
+        "kind": "current edited TEST, not final",
+        "status": "Best working TEST loop (identity review)"
+      }
+    },
+    {
+      "code": "EX05B",
+      "title": "Small scissor hops / foot exchanges",
+      "review": "Watch both actual airborne foot exchanges and whether he grows older/leaner in motion. Confirm the return into running.",
+      "verdict": "REVIEW",
+      "stillSource": "Selected existing Mark v1.6 native PNGs, shown directly on this page",
+      "slots": [
+        {
+          "phase": "C01",
+          "label": "Near foot forward",
+          "src": "./media/chart1-live/EX05B_C01.png",
+          "sha256": "1d3eaf771c41611900e88dbe5e72da7df522dc3bf205030a861852d968ca8465",
+          "sourceId": "1x5XSs0QvgQdmlWOay2UNFvBJmZhD8-01"
+        },
+        {
+          "phase": "C02",
+          "label": "Quick airborne exchange",
+          "src": "./media/chart1-live/EX05B_C02_AIR.png",
+          "sha256": "e0f3b0d5780e7a07fc04be67a1f8e58bf05fe420254e56cd22b87c822163cbb9",
+          "sourceId": "1zQkBgDD2ifSVqw4H1Rbe6JmFYGgGSuAp"
+        },
+        {
+          "phase": "C03",
+          "label": "Far foot forward",
+          "src": "./media/chart1-live/EX05B_C03.png",
+          "sha256": "9b8877dc32909bea2cac13330910f5a18ac63654c8044a1a9312330cbad1f9a8",
+          "sourceId": "197YP3ln7qi5UQDJ-b5Y0u-IufSQMvscU"
+        },
+        {
+          "phase": "C04",
+          "label": "Quick airborne exchange",
+          "src": "./media/chart1-live/EX05B_C02_AIR.png",
+          "sha256": "e0f3b0d5780e7a07fc04be67a1f8e58bf05fe420254e56cd22b87c822163cbb9",
+          "sourceId": "1zQkBgDD2ifSVqw4H1Rbe6JmFYGgGSuAp"
+        },
+        {
+          "phase": "C05",
+          "label": "Near foot forward",
+          "src": "./media/chart1-live/EX05B_C01.png",
+          "sha256": "1d3eaf771c41611900e88dbe5e72da7df522dc3bf205030a861852d968ca8465",
+          "sourceId": "1x5XSs0QvgQdmlWOay2UNFvBJmZhD8-01"
+        }
+      ],
+      "video": {
+        "parts": 5,
+        "size": 3736741,
+        "sha256": "0aab3de417f7fc84d56d6d5feddd40143d0bd4636e5e73d192aae1723df3cfcc",
+        "source": "16z1or13D6EFBC4HkoPRoOfiiG48X0biK",
+        "duration": 15,
+        "chunkPath": "./media/chart1-live/EX05B_clip/",
+        "kind": "current edited TEST, not final",
+        "status": "Best working TEST loop (identity review)"
+      }
+    }
+  ]
+}
