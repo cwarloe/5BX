@@ -19,6 +19,12 @@ This does **not** authorize mislabeled exercises, dangerous technique, physicall
 
 **Do not send the source exercise manual, image-generation prompt, internal QA checklist and video instructions as one giant undifferentiated video prompt.** Those artifacts have different jobs. Exercise names can appear in the storyboard/title card without appearing in the generation prompt when the name encourages the wrong visual motion.
 
+## Camera angle and aspect ratio are choices, not compliance checks
+
+Owner preference (2026-12-11): **If multiple camera angles work comparably, favor 30°–45° three-quarter** to make opposing arms/legs, body depth and movement easier to see. Do not insist on that view: a stable **90° profile** is preferable when it is the angle that actually works. Start with the selected reference pose's successful camera, not a reflexive new angle. One scene should keep its chosen camera orientation stable.
+
+Video may be produced horizontal **or** vertical depending on the actual use. **Neither a paired horizontal/vertical output nor dual-angle generation is required.** Do not add alternate deliverables or new generations simply to hedge for future formats. If possible without compromising the good source, leave enough subject margin for the target crop. When cropping would hide hands, feet or movement, keep the successful original composition. Record actual view angle and aspect ratio as part of the provider run metadata; compare output quality first.
+
 ## Minimal video-prompt grammar
 
 Use this order. Not all models accept the same references or duration. This is a *template*, not a verbatim previously tested prompt.
