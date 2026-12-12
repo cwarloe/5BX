@@ -1,5 +1,8 @@
 # 5BX photographic pilot: mobile production traveler
 
+
+**Start with the [single-pane Chart 1 visual approval page](chart1-review.html)** or the [master all-chart portal](master-storyboard.html). Chart 1 now shows all five chronological positions per track and plays five best-available TEST clips on the page using local media. EX03 is on HOLD. You should not need to open private Google Drive images to review the visuals. Historical traveler pages remain for source and production troubleshooting.
+
 ## Master storyboard review hub — Charts 1–6
 
 **[Open the master storyboard review hub](master-storyboard.html#chart-3)** to switch among all six current production charts from a phone or desktop. It combines the current storyboard link, in-pane 480p still-frame flipbook, exercise-level QA notes, source/traveler links and chart-specific review notes in one view. Local review notes stay in that browser; use **Copy chart feedback** to send them for an authoritative decision. There is no server-side approval or video publication action.
