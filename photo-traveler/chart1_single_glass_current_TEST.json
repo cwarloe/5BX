@@ -3,7 +3,7 @@
   "date": "2026-12-12",
   "project": "5BX Chart 1 / Mark 1.6 v1.x TEST",
   "reviewNotRelease": true,
-  "policy": "All visuals self-hosted on GitHub Pages with same origin. No Google Drive login or navigation required. EX01 still captures come from selected loop instead of bulky older poses; rest use existing PNGs. Original assets and separate provenance preserved.",
+  "policy": "All visuals self-hosted on GitHub Pages with same origin. No Google Drive login or navigation required. EX01 still captures come from selected loop instead of bulky older poses; rest use existing PNGs. Original assets and separate provenance preserved. Review fast path uses pre-rendered local JPEGs and MP4s; old multipart media remains archived for provenance.",
   "identity": {
     "master": "./reference/mark-v1.6/01_front_a_pose.png",
     "detail": "./reference/mark-v1.6/00_four_panel_detail.png"
@@ -14,32 +14,47 @@
       "title": "Toe touch and gentle backward stretch",
       "review": "Check one backward lean per cycle, a comfortable fold and stable boy size.",
       "verdict": "REVIEW",
-      "stillSource": "From current production loop, 1280×720 video frames; this replaces the old broad-shouldered posed stills as the actor-look reference, not as native high-resolution photos",
+      "stillSource": "Direct local JPEGs extracted from the current naturally proportioned Mark 1.6 motion video at 2.0, 4.1 and 6.2 seconds; broad-lat standalone images are not used for owner review. These are derived frames, not new native high-resolution stills.",
       "slots": [
         {
           "phase": "T01",
           "label": "Arms raised",
-          "frameTime": 1.1
+          "frameTime": 2,
+          "src": "./assets/owner-review-20261211/ex01_reach.jpg",
+          "renderedFromVideo": true,
+          "sourceKind": "1080p enhanced TEST video frame; not native high-resolution still"
         },
         {
           "phase": "T02",
           "label": "Comfortable forward fold",
-          "frameTime": 3.95
+          "frameTime": 4.1,
+          "src": "./assets/owner-review-20261211/ex01_bend.jpg",
+          "renderedFromVideo": true,
+          "sourceKind": "1080p enhanced TEST video frame; not native high-resolution still"
         },
         {
           "phase": "T01",
           "label": "Return upright",
-          "frameTime": 1.1
+          "frameTime": 2,
+          "src": "./assets/owner-review-20261211/ex01_reach.jpg",
+          "renderedFromVideo": true,
+          "sourceKind": "1080p enhanced TEST video frame; not native high-resolution still"
         },
         {
           "phase": "T04",
           "label": "Gentle backward reach",
-          "frameTime": 2.2
+          "frameTime": 6.2,
+          "src": "./assets/owner-review-20261211/ex01_back.jpg",
+          "renderedFromVideo": true,
+          "sourceKind": "1080p enhanced TEST video frame; not native high-resolution still"
         },
         {
           "phase": "T01",
           "label": "Return upright",
-          "frameTime": 1.1
+          "frameTime": 2,
+          "src": "./assets/owner-review-20261211/ex01_reach.jpg",
+          "renderedFromVideo": true,
+          "sourceKind": "1080p enhanced TEST video frame; not native high-resolution still"
         }
       ],
       "video": {
@@ -50,7 +65,9 @@
         "duration": 16.5,
         "chunkPath": "./media/chart1-live/EX01_clip/",
         "kind": "current edited TEST, not final",
-        "status": "Best available edited TEST (not final approval)"
+        "status": "Best available edited TEST (not final approval)",
+        "webPreview": "./assets/owner-review-20261211/ex01_loop.mp4",
+        "webPreviewKind": "Fast 540p preview of the selected motion; exact original remains preserved in Drive and in the earlier multipart source history"
       }
     },
     {
@@ -63,37 +80,47 @@
         {
           "phase": "S01",
           "label": "Flat on back",
-          "src": "./media/chart1-live/EX02_S01.png",
+          "src": "./assets/owner-review-20261211/ex02_flat.jpg",
           "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa",
-          "sourceId": "1a532qniijP8dO4wAXRrtbwp5z7rCrmqO"
+          "sourceId": "1a532qniijP8dO4wAXRrtbwp5z7rCrmqO",
+          "originalNativeSrc": "./media/chart1-live/EX02_S01.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "S02",
           "label": "Begin shoulder curl",
-          "src": "./media/chart1-live/EX02_S02.png",
+          "src": "./assets/owner-review-20261211/ex02_mid.jpg",
           "sha256": "af67bf0c11ad65f4f61f79bcc7aa384d7b31199a06cd81bf5d84f44b58871e56",
-          "sourceId": "1QHsRddcH8x6r12WJjuWPRJYXp6EmlugW"
+          "sourceId": "1QHsRddcH8x6r12WJjuWPRJYXp6EmlugW",
+          "originalNativeSrc": "./media/chart1-live/EX02_S02.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "S03",
           "label": "Shoulders raised",
-          "src": "./media/chart1-live/EX02_S03.png",
+          "src": "./assets/owner-review-20261211/ex02_lift.jpg",
           "sha256": "58f935768f86b0b972c16e91e91706d892a27c15c4e184cd75e8f95f0aa65be2",
-          "sourceId": "1efN4hs6ASEPzoR9Au9TwcN4i9v8IEJ4o"
+          "sourceId": "1efN4hs6ASEPzoR9Au9TwcN4i9v8IEJ4o",
+          "originalNativeSrc": "./media/chart1-live/EX02_S03.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "S02",
           "label": "Lower shoulders",
-          "src": "./media/chart1-live/EX02_S02.png",
+          "src": "./assets/owner-review-20261211/ex02_mid.jpg",
           "sha256": "af67bf0c11ad65f4f61f79bcc7aa384d7b31199a06cd81bf5d84f44b58871e56",
-          "sourceId": "1QHsRddcH8x6r12WJjuWPRJYXp6EmlugW"
+          "sourceId": "1QHsRddcH8x6r12WJjuWPRJYXp6EmlugW",
+          "originalNativeSrc": "./media/chart1-live/EX02_S02.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "S01",
           "label": "Flat return",
-          "src": "./media/chart1-live/EX02_S01.png",
+          "src": "./assets/owner-review-20261211/ex02_flat.jpg",
           "sha256": "790afb759efed4376e1d6f62eb0cb00620651b56c5b7735a1b53c784bc4d9cfa",
-          "sourceId": "1a532qniijP8dO4wAXRrtbwp5z7rCrmqO"
+          "sourceId": "1a532qniijP8dO4wAXRrtbwp5z7rCrmqO",
+          "originalNativeSrc": "./media/chart1-live/EX02_S01.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         }
       ],
       "video": {
@@ -104,7 +131,9 @@
         "duration": 16.5,
         "chunkPath": "./media/chart1-live/EX02_clip/",
         "kind": "current edited TEST, not final",
-        "status": "Best available edited TEST (not final approval)"
+        "status": "Best available edited TEST (not final approval)",
+        "webPreview": "./assets/owner-review-20261211/ex02_loop.mp4",
+        "webPreviewKind": "Fast 540p preview of the selected motion; exact original remains preserved in Drive and in the earlier multipart source history"
       }
     },
     {
@@ -117,37 +146,47 @@
         {
           "phase": "L01",
           "label": "Both legs resting",
-          "src": "./media/chart1-live/EX03_L01_v4.png",
+          "src": "./assets/owner-review-20261211/ex03_rest.jpg",
           "sha256": "4ecd6d4642af9e14d867a5e1394bc0cc04785f51e1fce3d87bf087079622ddfa",
-          "sourceId": "1HvKUIXMcSJK38UWAYiIwNuutc7iCDRE_"
+          "sourceId": "1HvKUIXMcSJK38UWAYiIwNuutc7iCDRE_",
+          "originalNativeSrc": "./media/chart1-live/EX03_L01_v4.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "L02",
           "label": "Far leg lifts",
-          "src": "./media/chart1-live/EX03_L02_far_v4.png",
+          "src": "./assets/owner-review-20261211/ex03_far.jpg",
           "sha256": "17319b58aebfa88c99e2d3080874023efef7c3f15170cec9442c6d08a3ba7c87",
-          "sourceId": "1MKYJhkHlNz3ZqjliMcbqpEeTv5FOuznd"
+          "sourceId": "1MKYJhkHlNz3ZqjliMcbqpEeTv5FOuznd",
+          "originalNativeSrc": "./media/chart1-live/EX03_L02_far_v4.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "L03",
           "label": "Both legs rest",
-          "src": "./media/chart1-live/EX03_L01_v4.png",
+          "src": "./assets/owner-review-20261211/ex03_rest.jpg",
           "sha256": "4ecd6d4642af9e14d867a5e1394bc0cc04785f51e1fce3d87bf087079622ddfa",
-          "sourceId": "1HvKUIXMcSJK38UWAYiIwNuutc7iCDRE_"
+          "sourceId": "1HvKUIXMcSJK38UWAYiIwNuutc7iCDRE_",
+          "originalNativeSrc": "./media/chart1-live/EX03_L01_v4.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "L04",
           "label": "Near leg lifts",
-          "src": "./media/chart1-live/EX03_L04_near_v4.png",
+          "src": "./assets/owner-review-20261211/ex03_near.jpg",
           "sha256": "1bca14714377b0f3637b53f772a69813f6a57757535ec07d06dfb1c5b106361f",
-          "sourceId": "1S69kpZEspylULX8A5-eN91apcdLZUVPi"
+          "sourceId": "1S69kpZEspylULX8A5-eN91apcdLZUVPi",
+          "originalNativeSrc": "./media/chart1-live/EX03_L04_near_v4.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "L05",
           "label": "Both legs rest",
-          "src": "./media/chart1-live/EX03_L01_v4.png",
+          "src": "./assets/owner-review-20261211/ex03_rest.jpg",
           "sha256": "4ecd6d4642af9e14d867a5e1394bc0cc04785f51e1fce3d87bf087079622ddfa",
-          "sourceId": "1HvKUIXMcSJK38UWAYiIwNuutc7iCDRE_"
+          "sourceId": "1HvKUIXMcSJK38UWAYiIwNuutc7iCDRE_",
+          "originalNativeSrc": "./media/chart1-live/EX03_L01_v4.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         }
       ],
       "video": null
@@ -162,37 +201,47 @@
         {
           "phase": "K01",
           "label": "Arms extended",
-          "src": "./media/chart1-live/EX04_K01.png",
+          "src": "./assets/owner-review-20261211/ex04_top.jpg",
           "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93",
-          "sourceId": "1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt"
+          "sourceId": "1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt",
+          "originalNativeSrc": "./media/chart1-live/EX04_K01.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "K02",
           "label": "Partway down",
-          "src": "./media/chart1-live/EX04_K02.png",
+          "src": "./assets/owner-review-20261211/ex04_mid.jpg",
           "sha256": "7a8c50d6312e9bbad8d5e91f1a6cc4d4e2ddf8b235d2a7235d4b1780748f9183",
-          "sourceId": "17pn5Vym4T5QzoDyDxRykW205S3LyFwDB"
+          "sourceId": "17pn5Vym4T5QzoDyDxRykW205S3LyFwDB",
+          "originalNativeSrc": "./media/chart1-live/EX04_K02.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "K03",
           "label": "Low point",
-          "src": "./media/chart1-live/EX04_K03.png",
+          "src": "./assets/owner-review-20261211/ex04_low.jpg",
           "sha256": "04c8a69cfa89415dc3e812144b05c26361bb3db5ee28c6149c0d2e45421c4fa8",
-          "sourceId": "1678yxZ2UGLAq4U8kfXUNXlUM3_AwpNOu"
+          "sourceId": "1678yxZ2UGLAq4U8kfXUNXlUM3_AwpNOu",
+          "originalNativeSrc": "./media/chart1-live/EX04_K03.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "K02",
           "label": "Press upward",
-          "src": "./media/chart1-live/EX04_K02.png",
+          "src": "./assets/owner-review-20261211/ex04_mid.jpg",
           "sha256": "7a8c50d6312e9bbad8d5e91f1a6cc4d4e2ddf8b235d2a7235d4b1780748f9183",
-          "sourceId": "17pn5Vym4T5QzoDyDxRykW205S3LyFwDB"
+          "sourceId": "17pn5Vym4T5QzoDyDxRykW205S3LyFwDB",
+          "originalNativeSrc": "./media/chart1-live/EX04_K02.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "K01",
           "label": "Arms extended",
-          "src": "./media/chart1-live/EX04_K01.png",
+          "src": "./assets/owner-review-20261211/ex04_top.jpg",
           "sha256": "2d735b9d6fd1d261b1b7c838d99a99fc62ca60d07f9cce7e6f30c642c1dd9b93",
-          "sourceId": "1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt"
+          "sourceId": "1sWokg4077tpDPnPBXcyKCEcSbmjsUAlt",
+          "originalNativeSrc": "./media/chart1-live/EX04_K01.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         }
       ],
       "video": {
@@ -203,7 +252,10 @@
         "duration": 15.5,
         "chunkPath": "./media/chart1-live/EX04_clip/",
         "kind": "current edited TEST, not final",
-        "status": "Best assembled one-minute TEST"
+        "status": "Best assembled one-minute TEST",
+        "webPreview": "./assets/owner-review-20261211/ex04_full60.mp4",
+        "webPreviewKind": "Compressed 540p preview of the FULL 60-second assembled TEST video; this differs from the original 15.5-second loop provenance still recorded above",
+        "webPreviewSourceDriveId": "12o31M75e2jHs2z3IIjVgUykwtSU5vWtU"
       }
     },
     {
@@ -216,37 +268,47 @@
         {
           "phase": "R01",
           "label": "Near foot lifted",
-          "src": "./media/chart1-live/EX05A_R01.png",
+          "src": "./assets/owner-review-20261211/ex05a_left.jpg",
           "sha256": "c140dd73408ee57231bf1b1c0685ca5ad9906213117797c0a79600db6bbe9392",
-          "sourceId": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze"
+          "sourceId": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze",
+          "originalNativeSrc": "./media/chart1-live/EX05A_R01.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "R02",
           "label": "Feet passing",
-          "src": "./media/chart1-live/EX05A_R02.png",
+          "src": "./assets/owner-review-20261211/ex05a_change.jpg",
           "sha256": "6bbf90562367694bf82b282aa6f937e3134ff9a1a33b64fcb81a7f7a0b2f2fb8",
-          "sourceId": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD"
+          "sourceId": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD",
+          "originalNativeSrc": "./media/chart1-live/EX05A_R02.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "R03",
           "label": "Far foot lifted",
-          "src": "./media/chart1-live/EX05A_R03.png",
+          "src": "./assets/owner-review-20261211/ex05a_right.jpg",
           "sha256": "fd4f4be88c966ce86c6d70d4921da6d49736a5ff549f30da42bb2f93cfa0f98c",
-          "sourceId": "1-CD5FkaxYIjLDExKfPi18H87GywQxODl"
+          "sourceId": "1-CD5FkaxYIjLDExKfPi18H87GywQxODl",
+          "originalNativeSrc": "./media/chart1-live/EX05A_R03.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "R02",
           "label": "Feet passing",
-          "src": "./media/chart1-live/EX05A_R02.png",
+          "src": "./assets/owner-review-20261211/ex05a_change.jpg",
           "sha256": "6bbf90562367694bf82b282aa6f937e3134ff9a1a33b64fcb81a7f7a0b2f2fb8",
-          "sourceId": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD"
+          "sourceId": "1KxIn16n1uaQy-qtmKRus428-xZ-T2HSD",
+          "originalNativeSrc": "./media/chart1-live/EX05A_R02.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "R01",
           "label": "Near foot lifted",
-          "src": "./media/chart1-live/EX05A_R01.png",
+          "src": "./assets/owner-review-20261211/ex05a_left.jpg",
           "sha256": "c140dd73408ee57231bf1b1c0685ca5ad9906213117797c0a79600db6bbe9392",
-          "sourceId": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze"
+          "sourceId": "11T7KKdY7ekxbnB6normV58MWd_0OQ9ze",
+          "originalNativeSrc": "./media/chart1-live/EX05A_R01.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         }
       ],
       "video": {
@@ -257,7 +319,9 @@
         "duration": 15.75,
         "chunkPath": "./media/chart1-live/EX05A_clip/",
         "kind": "current edited TEST, not final",
-        "status": "Best working TEST loop (identity review)"
+        "status": "Best working TEST loop (identity review)",
+        "webPreview": "./assets/owner-review-20261211/ex05a_loop.mp4",
+        "webPreviewKind": "Fast 540p preview of the selected motion; exact original remains preserved in Drive and in the earlier multipart source history"
       }
     },
     {
@@ -270,37 +334,47 @@
         {
           "phase": "C01",
           "label": "Near foot forward",
-          "src": "./media/chart1-live/EX05B_C01.png",
+          "src": "./assets/owner-review-20261211/ex05b_near.jpg",
           "sha256": "1d3eaf771c41611900e88dbe5e72da7df522dc3bf205030a861852d968ca8465",
-          "sourceId": "1x5XSs0QvgQdmlWOay2UNFvBJmZhD8-01"
+          "sourceId": "1x5XSs0QvgQdmlWOay2UNFvBJmZhD8-01",
+          "originalNativeSrc": "./media/chart1-live/EX05B_C01.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "C02",
           "label": "Quick airborne exchange",
-          "src": "./media/chart1-live/EX05B_C02_AIR.png",
+          "src": "./assets/owner-review-20261211/ex05b_air.jpg",
           "sha256": "e0f3b0d5780e7a07fc04be67a1f8e58bf05fe420254e56cd22b87c822163cbb9",
-          "sourceId": "1zQkBgDD2ifSVqw4H1Rbe6JmFYGgGSuAp"
+          "sourceId": "1zQkBgDD2ifSVqw4H1Rbe6JmFYGgGSuAp",
+          "originalNativeSrc": "./media/chart1-live/EX05B_C02_AIR.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "C03",
           "label": "Far foot forward",
-          "src": "./media/chart1-live/EX05B_C03.png",
+          "src": "./assets/owner-review-20261211/ex05b_far.jpg",
           "sha256": "9b8877dc32909bea2cac13330910f5a18ac63654c8044a1a9312330cbad1f9a8",
-          "sourceId": "197YP3ln7qi5UQDJ-b5Y0u-IufSQMvscU"
+          "sourceId": "197YP3ln7qi5UQDJ-b5Y0u-IufSQMvscU",
+          "originalNativeSrc": "./media/chart1-live/EX05B_C03.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "C04",
           "label": "Quick airborne exchange",
-          "src": "./media/chart1-live/EX05B_C02_AIR.png",
+          "src": "./assets/owner-review-20261211/ex05b_air.jpg",
           "sha256": "e0f3b0d5780e7a07fc04be67a1f8e58bf05fe420254e56cd22b87c822163cbb9",
-          "sourceId": "1zQkBgDD2ifSVqw4H1Rbe6JmFYGgGSuAp"
+          "sourceId": "1zQkBgDD2ifSVqw4H1Rbe6JmFYGgGSuAp",
+          "originalNativeSrc": "./media/chart1-live/EX05B_C02_AIR.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         },
         {
           "phase": "C05",
           "label": "Near foot forward",
-          "src": "./media/chart1-live/EX05B_C01.png",
+          "src": "./assets/owner-review-20261211/ex05b_near.jpg",
           "sha256": "1d3eaf771c41611900e88dbe5e72da7df522dc3bf205030a861852d968ca8465",
-          "sourceId": "1x5XSs0QvgQdmlWOay2UNFvBJmZhD8-01"
+          "sourceId": "1x5XSs0QvgQdmlWOay2UNFvBJmZhD8-01",
+          "originalNativeSrc": "./media/chart1-live/EX05B_C01.png",
+          "sourceKind": "web JPEG preview of exact saved native high-resolution PNG"
         }
       ],
       "video": {
@@ -311,8 +385,16 @@
         "duration": 15,
         "chunkPath": "./media/chart1-live/EX05B_clip/",
         "kind": "current edited TEST, not final",
-        "status": "Best working TEST loop (identity review)"
+        "status": "Best working TEST loop (identity review)",
+        "webPreview": "./assets/owner-review-20261211/ex05b_loop.mp4",
+        "webPreviewKind": "Fast 540p preview of the selected motion; exact original remains preserved in Drive and in the earlier multipart source history"
       }
     }
-  ]
+  ],
+  "optimized_review_media": {
+    "asset_directory": "./assets/owner-review-20261211/",
+    "description": "Direct ordinary same-origin JPEG previews and MP4 files; no video-part reconstruction, no Drive request, no EX01 browser-side frame extraction. All full source images/videos retained separately.",
+    "web_image_count": 18,
+    "web_video_count": 5
+  }
 }
