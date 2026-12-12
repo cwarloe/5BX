@@ -161,6 +161,11 @@
 .c1live{margin:18px 0 24px;padding:18px;background:#fffdf7;color:#26352c;border:2px solid #6d866e;border-radius:12px;box-shadow:0 3px 12px #24331e19}.c1live h2{font-size:1.42rem;margin:0 0 10px;color:#263b2c}.c1live h2 small{font-size:.75rem;font-weight:600;color:#667466;display:inline-block}.c1live p{line-height:1.5;margin:10px 0}.c1live a{color:#245539}.c1live-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:16px}.c1live-card{border:1px solid #cbd4c6;border-radius:9px;padding:12px;background:#fff;min-width:0}.c1live-card h3{font-size:1.03rem;margin:0 0 9px}.c1live-card h3 small{font-size:.7rem;margin-left:4px;color:#9a572d}.c1live-poses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.c1live-pose{text-decoration:none;display:flex;flex-direction:column;gap:4px;border:1px solid #d5dcd2;border-radius:6px;padding:5px;background:#f9fbf8;min-width:0}.c1live-pose img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#fff}.c1live-pose strong{font-size:.73rem;line-height:1.2}.c1live-pose span{font-size:.75rem}.c1live-note{font-size:.86rem}.c1live-links{overflow-wrap:anywhere;font-size:.87rem}.c1live-links code{font-size:.72rem;display:block;margin-top:5px;color:#566452}.c1live-history{margin-top:10px;border-top:1px solid #d9ded3;padding-top:10px;font-size:.85rem}@media(max-width:760px){.c1live-grid{grid-template-columns:1fr}.c1live{padding:12px}}@media print{.c1live-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <link rel="stylesheet" href="./chart1-owner-review.css">
+<script>
+if (location.hash === "#owner-review" || location.hash === "#current-loop-review") {
+  location.replace("./chart1-review.html" + location.search);
+}
+</script>
 </head>
 <body>
 <header class="mast"><div class="wrap">
@@ -170,6 +175,8 @@
   <nav class="mast-links"><a href="#v16-latest-clips">Latest clips</a><a href="#v16-native-sequence">Current 29-pose sequence</a><a href="#v16-cards">Low-res selection cards</a><a href="#v16-history">Historical film plan</a><a href="./chart1.html">Pose-decision traveler</a><a href="https://github.com/cwarloe/5BX/blob/main/data/5bx-charts.json">Original timing and counts</a></nav>
 </div></header>
 <main class="wrap">
+<div style="background:#ffffff;border:2px solid #3c7750;border-radius:10px;padding:14px 17px;margin:12px 0 16px;font-weight:700"><a href="./chart1-review.html" style="color:#20583b">Open the simplified one-page Chart 1 visual review — all poses and videos together, without Drive pop-ups</a><div style="font-size:.78rem;font-weight:400;margin-top:5px">This older long-form page is preserved for production history.</div></div>
+
 
 <!-- BEGIN CHART 1 OWNER REVIEW — selected set is loaded from the versioned JSON manifest -->
 <section class="c1or-wrap" id="owner-review" aria-labelledby="c1or-title">
