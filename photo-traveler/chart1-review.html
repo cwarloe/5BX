@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#192c30">
+<meta name="description" content="Single-page Chart 1 Mark v1.6 production review: source poses in sequence and actual video beside them. No Drive prompts.">
+<title>Chart 1 • Visual production review • 5BX</title>
+<style>
+:root{font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:#203330;background:#f3f5f2}*{box-sizing:border-box}
+body{margin:0}a{color:#215f53}button,select,textarea{font:inherit}button{cursor:pointer}
+header{background:#182b2d;color:white;padding:16px clamp(13px,3.5vw,34px)}
+header h1{font-size:clamp(1.38rem,3.2vw,2.15rem);line-height:1.17;margin:5px 0 7px}
+header p{margin:0 0 10px;color:#deebe5;max-width:950px}
+header a{color:#e4f4ed;text-underline-offset:3px}header nav{display:flex;gap:15px;flex-wrap:wrap;font-size:.81rem}
+main{max-width:1640px;margin:0 auto;padding:14px clamp(10px,2.3vw,29px) 60px}
+.preamble{display:flex;gap:12px;justify-content:space-between;align-items:center;background:#fff;border:1px solid #c8d3cd;border-radius:11px;padding:10px 15px;margin-bottom:13px}
+.preamble strong{font-size:.97rem}.preamble p{margin:4px 0 0;color:#5d6b65;font-size:.84rem}
+.identity{display:flex;gap:9px;flex-shrink:0}.identity figure{width:92px;margin:0;text-align:center}.identity img{width:92px;height:68px;object-fit:contain;background:#f7f7f7;border:1px solid #d8dcd9;border-radius:6px}.identity figcaption{font-size:.67rem}
+.toolbar{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:10px 0 17px}
+.toolbar button{background:#e6eee6;border:1px solid #7c9787;color:#234b3d;border-radius:7px;padding:7px 12px;font-weight:650}
+.toolbar small{color:#52655a}
+.exercise{background:#fff;border:1px solid #cad5cd;border-radius:11px;margin:14px 0 20px;overflow:hidden;box-shadow:0 1px 4px #17312715}
+.exercise-head{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:11px 16px;background:#e8efea;border-bottom:1px solid #c7d5ca}
+.exercise-head h2{margin:0;font-size:1.22rem;line-height:1.25}
+.exercise-head span{font-size:.72rem;font-weight:800;padding:4px 8px;border-radius:5px;background:#dae8dc;color:#244a33}
+.exercise-head span.hold{background:#f7e6d9;color:#85401e}
+.exercise-content{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(290px,.95fr);gap:16px;padding:15px}
+.poses,.film{min-width:0}h3{font-size:.91rem;margin:0 0 9px;color:#31483e}
+.pose-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;min-height:142px}
+.pose{min-width:0;margin:0;position:relative}
+.pose-image{aspect-ratio:4/3;background:#f3f4f3;border:1px solid #d6ddd8;border-radius:6px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.pose img{display:block;width:100%;height:100%;object-fit:contain}.pose figcaption{font-size:.69rem;line-height:1.22;color:#43564b;margin-top:5px;text-align:center;overflow-wrap:break-word}
+.pose strong{display:block;color:#314e3e;font-size:.77rem}
+.pose.placeholder .pose-image:after{content:"Extracting frame";font-size:.73rem;color:#597165;text-align:center}
+.pose.placeholder img{display:none}
+.pose.same{opacity:.94}
+.flip-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0 4px}
+.flip-controls button{border:1px solid #7ca08d;background:#e9f1ec;border-radius:7px;color:#1c503e;padding:7px 10px;font-weight:700}
+.flip-controls .frame-name{font-size:.78rem;color:#4b5e52;flex:1}
+.flip-stage{background:#f4f6f3;border:1px solid #d3dfd7;border-radius:6px;aspect-ratio:16/9;width:100%;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.flip-stage img{width:100%;height:100%;object-fit:contain}
+.film video{display:block;background:#151918;width:100%;aspect-ratio:16/9;border-radius:7px}
+.load-status{font-size:.78rem;color:#687a6c;min-height:18px;margin:6px 0 0}
+.novideo{aspect-ratio:16/9;background:#f5ede7;border:1px solid #e8cdbd;border-radius:7px;display:flex;align-items:center;justify-content:center;text-align:center;color:#803c1c;padding:16px;font-weight:700}
+.verdict{display:flex;gap:8px;align-items:center;flex-wrap:wrap;border-top:1px solid #e1e7e2;margin-top:13px;padding-top:11px}
+.verdict label{font-size:.83rem;font-weight:700;color:#435b4a}
+.verdict select{border:1px solid #9fb3a6;border-radius:6px;padding:7px;color:#274c37;background:#fff}
+.verdict input{flex:1;min-width:160px;padding:7px;border:1px solid #afc0b3;border-radius:6px;color:#274c37}
+.provenance{margin-top:10px;color:#53695e;font-size:.77rem}
+.provenance summary{cursor:pointer}.provenance p{margin:6px 0}
+.sourcepill{display:inline-block;color:#5e6d65;font-size:.71rem;margin-left:5px}
+footer{max-width:1450px;margin:16px auto;font-size:.8rem;color:#63756b}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #da7136;outline-offset:2px}
+.expanded .exercise-content{grid-template-columns:1fr}.expanded .pose-image{aspect-ratio:16/9;min-height:180px}.expanded .pose-strip{gap:12px}.expanded .film{max-width:900px}
+@media(max-width:830px){.exercise-content{grid-template-columns:1fr}.preamble{align-items:flex-start}.identity figure{width:64px}.identity img{width:64px;height:64px}}
+@media(max-width:490px){.pose-strip{gap:3px}.pose figcaption{font-size:.62rem}.pose strong{font-size:.67rem}.exercise-content{padding:10px}.identity{display:none}.flip-controls .frame-name{width:100%}}
+</style>
+</head>
+<body>
+<header><h1>5BX · Chart 1 · production review</h1>
+<p>One page. All selected poses in order, the working video right beside them, and a simple yes/no decision. No Google Drive windows, sign-ins or file-hunting.</p>
+<nav><a href="./master-storyboard.html">All charts</a><a href="./chart1-storyboard.html#owner-review">Detailed Chart 1 storyboard</a><a href="./chart1.html#owner-review">Production traveler</a></nav></header>
+<main>
+<div class="preamble">
+<div><strong>What matters: does this look like Mark, is the movement believable, and would you use this video?</strong>
+<p>Exercise 1 uses frames taken directly from the slimmer actor in the selected video; the older broad-lat pose stills are not the preferred reference. Other exercises use current Mark v1.6 photos.</p></div>
+<div class="identity"><figure><img src="./reference/mark-v1.6/01_front_a_pose.png" alt="Mark v1.6 original standing master"><figcaption>Mark master</figcaption></figure><figure><img src="./reference/mark-v1.6/00_four_panel_detail.png" alt="Mark close-up, side and three-quarter reference"><figcaption>Face / side</figcaption></figure></div>
+</div>
+<div class="toolbar"><button type="button" id="copy">Copy my review</button><button type="button" id="show-all-stills">Enlarge all poses</button><small id="overall">Six exercise tracks · five candidate videos · one hold</small></div>
+<div id="exercise-root"><p>Loading self-hosted production images…</p></div>
+<footer>No video or still here is a published final. Your review decisions stay in this browser until copied. Supporting notes and source hashes are available under each exercise if you need them; they are not part of the normal review path.</footer>
+</main>
+<script src="./chart1-single-glass.js" defer></script>
+</body></html>

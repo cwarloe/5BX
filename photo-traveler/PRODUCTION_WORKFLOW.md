@@ -13,6 +13,14 @@ Deliver safe, anatomically believable, visually consistent, high-resolution, sea
 5. **VALIDATE:** Review full sequence at normal speed for safety, believable anatomy, character continuity, true detail, timing and seamless joins. Diagnose failures and return *only* to the responsible stage. Repeated failures trigger method review rather than endless prompt retries.
 6. **DELIVER:** Update traveler/storyboard with current accepted assets and unresolved issues; present finished TEST workout for owner acceptance. No final publication, privacy change, or new spending authorization is implied.
 
+## Owner's visual acceptance surface — no context-switching
+
+**Default for Chart 1:** [the single-glass review](chart1-review.html), reached from the [master all-chart portal](master-storyboard.html). Show the five chronological pose slots for **all six movement tracks**, one embedded current TEST moving clip for each track that has a usable candidate, and a plain **NO QUALIFYING VIDEO** when none exists. Review decisions are yes/no/correct with optional notes. Keep the human-facing surface **visual and concise**; move experiment history, prompt logs, exact hashes and rejected variants to linked documentation, not the top of the review page.
+
+**Do not make the reviewer leave for Google Drive, accept an account prompt, or open separate images to understand the sequence.** Site-hosted TEST stills and motion previews are staged under `photo-traveler/media/chart1-live/`, and the exact current selection is pinned in [the self-contained review manifest](chart1_single_glass_current_TEST.json). The raw original source IDs/hashes remain traceable. Do not label motion-extracted frames as native high-resolution pose inputs. If an accepted video actor differs visibly from older posed stills, flag the discrepancy and prefer showing the actual video actor for visual review, rather than silently retaining the older stills.
+
+Keep the historically detailed storyboard/traveler and old source manifest as read-only comparison until owner-approved promotion. Future charts should adopt the **same single-pane review pattern**, but this note doesn't authorize generating or publishing any new clips or require both vertical/horizontal formats.
+
 ## Production traveler and traceability
 The traveler is the human-readable visual status board (poses, clips, stage, pass/hold, blockers, previews). A machine-readable asset registry links each short asset ID to file URI/Drive ID, SHA where available, exact prompt, provider/model/version, generation settings/seed where available, ordered reference IDs, parent/derived asset IDs, edit history and pass/reject reason. Use short filenames such as `C1_E4_K02.png` and a separate metadata record keyed by asset ID; do not pack metadata into filenames. Keep rejects and useful experiments findable but out of the active handoff. No claims of deterministic reproducibility.
 

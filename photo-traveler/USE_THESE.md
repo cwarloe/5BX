@@ -1,4 +1,6 @@
 # Chart 1 · current files to use (v1.x TEST)
+> **For visual approval, start with [Chart 1 one-pane review](chart1-review.html), not the links below.** Its stills and five selected TEST moving previews are self-hosted and require no Google Drive login. The current EX01 appearance is taken from its better-looking production video; this older list documents high-res source options that are not automatically promoted. The original master and source IDs remain intact.
+
 
 **Start here:** [00 USE THESE - Chart 1, Google Drive](https://drive.google.com/drive/folders/1fNCtQju14F_ZS-azr4dRkr0MC4sRTIfx).
 
