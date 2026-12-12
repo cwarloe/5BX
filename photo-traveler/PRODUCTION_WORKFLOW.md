@@ -1,5 +1,8 @@
 # Workout video production workflow — approved direction (2026-12-10)
 
+
+> **Chart 1 owner visual checkpoint (December 12, 2026):** Use [the self-hosted single-pane review](chart1-review.html), with 18 selected pose previews, 30 chronological positions and five inline TEST videos. No Google Drive navigation or login is necessary. EX03 remains HOLD; Exercise 1's active review stills come from the successful natural-build loop, **not** the older broad-lat standalone photos. These motion-derived frames are **not native newly generated high-resolution stills** and should not silently replace generation inputs. The exact local website media and origins are pinned in [chart1_single_glass_TEST.json](chart1_single_glass_TEST.json) and checked by [the reviewer test](../tools/verify_chart1_single_glass.cjs). Keep the old pose manifest and historical traveler intact until the owner explicitly accepts a new source selection.
+
 This is the authoritative process for new photographic workout production. Older card-first and harvest-and-fill requirements in historical documents are superseded where they conflict. Preserve historical assets and evidence.
 
 ## Goal and priority
