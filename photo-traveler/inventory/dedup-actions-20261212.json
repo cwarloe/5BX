@@ -1,0 +1,42 @@
+{
+  "records": [
+    {
+      "label": "Half knee bends Take A",
+      "canonical_id": "1zL6ozO9JrNgpfER2MXGinUyGG6XLpztM",
+      "duplicate_id": "1q6HQqYlq1MSvUsKhX1aZlACvbF1jwmOZ",
+      "sha256": "351b8be82ac4b6faf03ce95676f0bc36ba3b4cb81dfc1f158a785530b78d2ba8",
+      "canonical_path_before": "5BX Video/New Videos that might work/C3_EX05_HalfKneeBends_TakeA_grok_f4cfc373_TEST.mp4",
+      "duplicate_path_before": "5BX Video/Chart 3 - Mark 1.6 Drafts/C3_EX05_HalfKneeBends_TakeA_grok_f4cfc373_TEST.mp4",
+      "action": "planned: trash duplicate then move canonical into Chart 3 - Mark 1.6 Drafts"
+    },
+    {
+      "label": "Half knee bends Take B",
+      "canonical_id": "1YGoRC0T9XM4ifFZ3WB7U8QodwhPqPiGY",
+      "duplicate_id": "19rQisFq35zwRwSoiqxkErHbGe2T_iimX",
+      "sha256": "46e4889ddcefca71f53a04fa24fd089b813c58c6b2e50d6d81d68450de969c65",
+      "canonical_path_before": "5BX Video/New Videos that might work/C3_EX05_HalfKneeBends_TakeB_grok_38d1af4a_TEST.mp4",
+      "duplicate_path_before": "5BX Video/Chart 3 - Mark 1.6 Drafts/C3_EX05_HalfKneeBends_TakeB_grok_38d1af4a_TEST.mp4",
+      "action": "planned: trash duplicate then move canonical into Chart 3 - Mark 1.6 Drafts"
+    },
+    {
+      "label": "Back extension Take D",
+      "canonical_id": "1vd4BZdfYIYNbOKDLDOYwPHU7xkwHmaKt",
+      "duplicate_id": "1MMqL0BfPcUhwEcLmTDH7IftpiUJiwFsU",
+      "sha256": "195adf0010691300447e07cc413a6d91761bd9c0bd66d166114954c2315117c1",
+      "canonical_path_before": "5BX Video/New Videos that might work/C3_EX03_BackExtension_TakeD_grok_4c54976e_TEST.mp4",
+      "duplicate_path_before": "5BX Video/Chart 3 - Mark 1.6 Drafts/C3_EX03_BackExtension_TakeD_grok_4c54976e_TEST.mp4",
+      "action": "planned: trash duplicate then move canonical into Chart 3 - Mark 1.6 Drafts"
+    },
+    {
+      "label": "Back extension Take E",
+      "canonical_id": "1Vcj_dHij8LkT7NnCFDAFBIL2s6wBBOSw",
+      "duplicate_id": "1LxIDJG7CfGTJysfrdvLgeU8ctSDmHGGN",
+      "sha256": "f36a564df98165a7cf79a0f8e3f5bf064dedb384a7ff6b16f49cfe0f9bebb8a8",
+      "canonical_path_before": "5BX Video/New Videos that might work/C3_EX03_BackExtension_TakeE_grok_f89177bd_TEST.mp4",
+      "duplicate_path_before": "5BX Video/Chart 3 - Mark 1.6 Drafts/C3_EX03_BackExtension_TakeE_grok_f89177bd_TEST.mp4",
+      "action": "planned: trash duplicate then move canonical into Chart 3 - Mark 1.6 Drafts"
+    }
+  ],
+  "status": "planned",
+  "policy": "recoverable Trash only, retain current traveler-referenced IDs as canonical"
+}
