@@ -14,7 +14,7 @@ Mark's age, face, youthful proportions, outfit, blue shirt, gray shorts, CFC det
 
 ## Optional camera/format choice for these untested candidates
 
-The 90°/side-view phrasing in individual candidates inherits earlier reference-shot choices; **it is not an owner-required camera angle**. If a comparable 30°–45° three-quarter input gives clearer movement and a more reliable clip, it is preferred as a *tie-breaker*. If 90° works better, keep 90°. Likewise, horizontal and vertical are both possible deliverable formats; **do not generate both unless the actual task separately calls for both**. Select one appropriate format and preserve full-body visibility, identity and framing. When evaluating prompt variants, record the actual camera/view and aspect ratio instead of assuming they are interchangeable.
+The 90°/side-view phrasing in individual candidates inherits earlier reference-shot choices; **it is not an owner-required camera angle**. If a comparable 30°–45° three-quarter input gives clearer movement and a more reliable clip, it is preferred as a *tie-breaker*. If 90° works better, keep 90°. **Default to horizontal 16:9.** Vertical is optional only when a specific deliverable calls for it; **do not generate both unless explicitly requested**. Select one appropriate format and preserve full-body visibility, identity and framing. When evaluating prompt variants, record the actual camera/view and aspect ratio instead of assuming they are interchangeable.
 
 ## EX01 — bending forward and returning
 
