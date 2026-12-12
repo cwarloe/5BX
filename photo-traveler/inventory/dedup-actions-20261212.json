@@ -7,7 +7,10 @@
       "sha256": "351b8be82ac4b6faf03ce95676f0bc36ba3b4cb81dfc1f158a785530b78d2ba8",
       "canonical_path_before": "5BX Video/New Videos that might work/C3_EX05_HalfKneeBends_TakeA_grok_f4cfc373_TEST.mp4",
       "duplicate_path_before": "5BX Video/Chart 3 - Mark 1.6 Drafts/C3_EX05_HalfKneeBends_TakeA_grok_f4cfc373_TEST.mp4",
-      "action": "planned: trash duplicate then move canonical into Chart 3 - Mark 1.6 Drafts"
+      "action": "completed",
+      "duplicate_in_trash": true,
+      "canonical_path_after": "5BX Video/Chart 3 - Mark 1.6 Drafts/C3_EX05_HalfKneeBends_TakeA_grok_f4cfc373_TEST.mp4",
+      "canonical_id_unchanged": true
     },
     {
       "label": "Half knee bends Take B",
@@ -16,7 +19,10 @@
       "sha256": "46e4889ddcefca71f53a04fa24fd089b813c58c6b2e50d6d81d68450de969c65",
       "canonical_path_before": "5BX Video/New Videos that might work/C3_EX05_HalfKneeBends_TakeB_grok_38d1af4a_TEST.mp4",
       "duplicate_path_before": "5BX Video/Chart 3 - Mark 1.6 Drafts/C3_EX05_HalfKneeBends_TakeB_grok_38d1af4a_TEST.mp4",
-      "action": "planned: trash duplicate then move canonical into Chart 3 - Mark 1.6 Drafts"
+      "action": "completed",
+      "duplicate_in_trash": true,
+      "canonical_path_after": "5BX Video/Chart 3 - Mark 1.6 Drafts/C3_EX05_HalfKneeBends_TakeB_grok_38d1af4a_TEST.mp4",
+      "canonical_id_unchanged": true
     },
     {
       "label": "Back extension Take D",
@@ -25,7 +31,10 @@
       "sha256": "195adf0010691300447e07cc413a6d91761bd9c0bd66d166114954c2315117c1",
       "canonical_path_before": "5BX Video/New Videos that might work/C3_EX03_BackExtension_TakeD_grok_4c54976e_TEST.mp4",
       "duplicate_path_before": "5BX Video/Chart 3 - Mark 1.6 Drafts/C3_EX03_BackExtension_TakeD_grok_4c54976e_TEST.mp4",
-      "action": "planned: trash duplicate then move canonical into Chart 3 - Mark 1.6 Drafts"
+      "action": "completed",
+      "duplicate_in_trash": true,
+      "canonical_path_after": "5BX Video/Chart 3 - Mark 1.6 Drafts/C3_EX03_BackExtension_TakeD_grok_4c54976e_TEST.mp4",
+      "canonical_id_unchanged": true
     },
     {
       "label": "Back extension Take E",
@@ -34,9 +43,12 @@
       "sha256": "f36a564df98165a7cf79a0f8e3f5bf064dedb384a7ff6b16f49cfe0f9bebb8a8",
       "canonical_path_before": "5BX Video/New Videos that might work/C3_EX03_BackExtension_TakeE_grok_f89177bd_TEST.mp4",
       "duplicate_path_before": "5BX Video/Chart 3 - Mark 1.6 Drafts/C3_EX03_BackExtension_TakeE_grok_f89177bd_TEST.mp4",
-      "action": "planned: trash duplicate then move canonical into Chart 3 - Mark 1.6 Drafts"
+      "action": "completed",
+      "duplicate_in_trash": true,
+      "canonical_path_after": "5BX Video/Chart 3 - Mark 1.6 Drafts/C3_EX03_BackExtension_TakeE_grok_f89177bd_TEST.mp4",
+      "canonical_id_unchanged": true
     }
   ],
-  "status": "planned",
+  "status": "4 duplicate Drive items moved to recoverable Trash; 4 referenced canonical files moved into Chart 3 - Mark 1.6 Drafts",
   "policy": "recoverable Trash only, retain current traveler-referenced IDs as canonical"
 }
