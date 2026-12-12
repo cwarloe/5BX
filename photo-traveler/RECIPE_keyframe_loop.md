@@ -159,7 +159,7 @@ A tighter 3.042-second match exists at frames 154 to 226 (6.417 s to 9.458 s, 32
 
 ### Transitions run <-> scissor (DRAFT, untested)
 
-These two 6-second Grok Imagine clips are meant to join the approved run-in-place loop to the approved scissor-hop loop and back again. This section is a DRAFT. It has not been generated or reviewed yet. Charles runs the generations. Use only the small-on-white keyframes, never the full-size video frames.
+These two 6-second Grok Imagine clips are meant to join the approved run-in-place loop to the approved scissor-hop loop and back again. This section is a DRAFT. **First generated December 9, 2026:** T1 take A and T2 take A are draft keepers; the other takes and their failure reasons are in [GROK_IMAGINE_PLAYBOOK.md](GROK_IMAGINE_PLAYBOOK.md#chart-1-t1-run--scissor-and-t2-scissor--run-dec-9--draft-test). Claude runs the generations in Charles's Grok account (Dec 9 onward). Use only the small-on-white keyframes, never the full-size video frames.
 
 Kit folder: [EX05 transitions Grok Imagine kit](https://drive.google.com/drive/folders/1LlF4eCamDOHVRTNFAlxYvSxY_4GFO0pL) (`1LlF4eCamDOHVRTNFAlxYvSxY_4GFO0pL`), next to the 05B kit in [00 USE THESE - Chart 1](https://drive.google.com/drive/folders/1fNCtQju14F_ZS-azr4dRkr0MC4sRTIfx). The zip is [EX05_transitions_Grok_Imagine_kit.zip](https://drive.google.com/file/d/1kXc_s9G4M-wJs_luIGL6sMLQ6l_ioW0s/view?usp=drivesdk) (Drive `1kXc_s9G4M-wJs_luIGL6sMLQ6l_ioW0s`). The prompt file is [EX05_transitions_Grok_Imagine_prompts.txt](https://drive.google.com/file/d/15QLVOeMrW9xfGb9GxrCJRchmG75OWmCg/view?usp=drivesdk) (Drive `15QLVOeMrW9xfGb9GxrCJRchmG75OWmCg`).
 
