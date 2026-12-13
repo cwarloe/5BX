@@ -92,6 +92,26 @@
         "$comment_bg": "r02 (owner 2026-12-12): background matched region by region to the jog, removing the blue/pink/yellow shifts"
       },
       "grok_pair": {
+        "$comment": "r07 (2026-12-13, overnight): sharper sources. Run = Flow jog from Nano Banana 16:9 re-render of EX05A P02 (A0050, owner 'fantastic'), loop 36-104 (68 frames = 2 counts). Switches = Grok A0056 (toned-down build, 3/4 angle, owner 'finally working'), portrait 768x1152 padded to 16:9 (sw4_16x9.mp4). Block 37-133 = 10 foot positions, start/end IoU 0.906; entry/exit at run 85/86 (IoU 0.786). INTERIM: hair clipped at the top of each hop in the Grok source (needs the headroom re-run from post 1996cf03).",
+        "run": "/home/claude/flowrun/jog.mp4",
+        "run_drive_id": "1Zno-frPrpUGcZv3nSfaEFoXQXdQxPPMz",
+        "scissor": "/home/claude/flowrun/sw4_16x9.mp4",
+        "scissor_drive_id": "1XXvgFXAku7VOlReLifXjRbep4lOd-a6C (portrait original)",
+        "run_loop": [
+          36,
+          104
+        ],
+        "insert_at": 86,
+        "block": [
+          [
+            37,
+            134
+          ]
+        ],
+        "frames_per_count": 34,
+        "center_x": 640
+      },
+      "grok_pair_r06": {
         "$comment": "r06 (owner 2026-12-12): approved Grok pair. Run frames 106-154 only. Switch clip scaled to the run's size and floor (x1.037, +15 px). After every 75 two-count strides: run 113 -> switch 39-131 + 34-38 (98 frames, 10 foot positions) -> run 114. Entry and exit are the same matched pair (run 113 ~ switch 39, IoU 0.77 after size match).",
         "run": "/home/claude/grokpair/run_WIN.mp4",
         "run_drive_id": "1m_YFgLa6kPsXv6lxuUmJaHpYI49u0TCX",

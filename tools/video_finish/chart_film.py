@@ -289,8 +289,9 @@ def grok_pair(spec):
     spec = dict(spec, frames_per_count=spec['frames_per_count'] * len(loop) / n0)
     # one grade for both clips: white studio -> the chart's grey (same target as grade_match.py)
     tgt = np.array(spec.get('grade_to', [221, 223, 224]), np.float32)
-    bg = np.median(np.concatenate([f[:120].reshape(-1, 3) for f in loop[::12]]), 0).astype(np.float32)
-    luts = [np.clip(np.arange(256) * g, 0, 255).astype(np.uint8) for g in tgt / bg]
+    def lut_for(frames):    # each clip graded from its own background (r07: Flow and Grok whites differ)
+        bg = np.median(np.concatenate([f[:120].reshape(-1, 3) for f in frames[::12]]), 0).astype(np.float32)
+        return [np.clip(np.arange(256) * g, 0, 255).astype(np.uint8) for g in tgt / bg]
     def stats(frames):
         xs, hs, fl = [], [], []
         for f in frames:
@@ -300,6 +301,7 @@ def grok_pair(spec):
         return np.array(xs), np.median(hs), np.median(fl)
     _, run_h, run_floor = stats(loop)
     def fix(frames):
+        luts = lut_for(frames)
         # hold the body on one spot (Grok's run sways ~50 px) and give both clips the run's
         # size and floor line (the switch clip is 3.6 % smaller and 15 px higher)
         out = []
