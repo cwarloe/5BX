@@ -267,15 +267,23 @@ def grok_pair(spec):
     tgt = np.array(spec.get('grade_to', [221, 223, 224]), np.float32)
     bg = np.median(np.concatenate([f[:120].reshape(-1, 3) for f in loop[::12]]), 0).astype(np.float32)
     luts = [np.clip(np.arange(256) * g, 0, 255).astype(np.uint8) for g in tgt / bg]
-    def fix(frames):
-        # hold the body on one spot: Grok's run sways ~50 px side to side
-        out = []; xs = []
+    def stats(frames):
+        xs, hs, fl = [], [], []
         for f in frames:
             m = (765 - f.astype(np.int16).sum(2)) > 60; m[:20] = False
-            xs.append(np.median(np.nonzero(m)[1]))
+            ys, x = np.nonzero(m)
+            xs.append(np.median(x)); hs.append(ys.max() - ys.min()); fl.append(np.percentile(ys, 99.5))
+        return np.array(xs), np.median(hs), np.median(fl)
+    _, run_h, run_floor = stats(loop)
+    def fix(frames):
+        # hold the body on one spot (Grok's run sways ~50 px) and give both clips the run's
+        # size and floor line (the switch clip is 3.6 % smaller and 15 px higher)
+        out = []
+        xs, h, floor = stats(frames)
+        z = run_h / h
         xs = np.convolve(np.pad(xs, 6, mode='edge'), np.ones(13) / 13, 'valid')
         for f, x in zip(frames, xs):
-            M = np.float32([[1, 0, spec['center_x'] - x], [0, 1, 0]])
+            M = np.float32([[z, 0, spec['center_x'] - x * z], [0, z, run_floor - floor * z]])
             g = cv2.warpAffine(f, M, (f.shape[1], f.shape[0]), borderMode=cv2.BORDER_REPLICATE)
             out.append(cv2.merge([cv2.LUT(c, l) for c, l in zip(cv2.split(g), luts)]))
         return out

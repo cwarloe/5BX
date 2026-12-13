@@ -92,7 +92,7 @@
         "$comment_bg": "r02 (owner 2026-12-12): background matched region by region to the jog, removing the blue/pink/yellow shifts"
       },
       "grok_pair": {
-        "$comment": "r04 (owner 2026-12-12): approved Grok pair. Run uses only frames 106-154 (2 strides, lowest knee lift, no hanging-leg frames; loops 155->106 IoU 0.85). After every 75 two-count strides (24 frames each): cut at run 111 -> foot-switch clip 33-131 + 34-39 = 105 frames = 10 landings (5 each foot forward, ~11 frames apart) -> back to run 112 (cuts IoU 0.73/0.72).",
+        "$comment": "r06 (owner 2026-12-12): approved Grok pair. Run frames 106-154 only. Switch clip scaled to the run's size and floor (x1.037, +15 px). After every 75 two-count strides: run 113 -> switch 39-131 + 34-38 (98 frames, 10 foot positions) -> run 114. Entry and exit are the same matched pair (run 113 ~ switch 39, IoU 0.77 after size match).",
         "run": "/home/claude/grokpair/run_WIN.mp4",
         "run_drive_id": "1m_YFgLa6kPsXv6lxuUmJaHpYI49u0TCX",
         "scissor": "/home/claude/grokpair/scissor_WIN.mp4",
@@ -101,15 +101,15 @@
           106,
           154
         ],
-        "insert_at": 112,
+        "insert_at": 114,
         "block": [
           [
-            33,
+            39,
             132
           ],
           [
             34,
-            40
+            39
           ]
         ],
         "frames_per_count": 24,
