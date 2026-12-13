@@ -261,8 +261,32 @@ def grok_pair(spec):
             fr.append(f)
     run, sc = rd(spec['run']), rd(spec['scissor'])
     a, b = spec['run_loop']
-    loop = run[a:b + 1]
-    block = [f for x, y in spec['block'] for f in sc[x:y]]
+    loop_idx = list(range(a, b + 1))
+    blk_idx = [i for x, y in spec['block'] for i in range(x, y)]
+    def head(f):
+        m = (765 - f.astype(np.int16).sum(2)) > 60; m[:20] = False
+        return -float(np.nonzero(m)[0].min())
+    def trim(frames, idx, offset, guard):
+        # gravity check (owner 2026-12-12: "he looks like he is hovering"): Grok holds each bounce's
+        # top ~1 frame longer than a body falling at 9.8 m/s^2 would. Drop one frame per bounce
+        # beside the apex (offset +1 = on the way down, -1 = on the way up).
+        h = [head(frames[i]) for i in idx]
+        drop = set()
+        for k in range(1, len(h) - 1):
+            if h[k] >= h[k - 1] and h[k] > h[k + 1] and guard <= k + offset < len(h) - guard:
+                drop.add(k + offset)
+        return [i for k, i in enumerate(idx) if k not in drop]
+    n0 = len(loop_idx)
+    loop = [run[i] for i in loop_idx]
+    block = [sc[i] for i in blk_idx]
+    ins_pos = next(k for k, i in enumerate(loop_idx) if i >= spec['insert_at'])
+    sp = spec.get('speed')             # gravity check (owner 2026-12-12, "he looks like he is hovering"):
+    if sp:                             # measured head arcs vs 9.8 m/s^2; speed up with flow in-betweens
+        import morph
+        n1 = round(len(loop) / sp['run']); ins_pos = round(ins_pos * n1 / len(loop))
+        loop = morph.retime(loop, n1, cyclic=True)
+        block = morph.retime(block, round(len(block) / sp['switch']))
+    spec = dict(spec, frames_per_count=spec['frames_per_count'] * len(loop) / n0)
     # one grade for both clips: white studio -> the chart's grey (same target as grade_match.py)
     tgt = np.array(spec.get('grade_to', [221, 223, 224]), np.float32)
     bg = np.median(np.concatenate([f[:120].reshape(-1, 3) for f in loop[::12]]), 0).astype(np.float32)
@@ -287,7 +311,7 @@ def grok_pair(spec):
             g = cv2.warpAffine(f, M, (f.shape[1], f.shape[0]), borderMode=cv2.BORDER_REPLICATE)
             out.append(cv2.merge([cv2.LUT(c, l) for c, l in zip(cv2.split(g), luts)]))
         return out
-    return fix(loop), fix(block), spec['insert_at'] - a, spec['frames_per_count']
+    return fix(loop), fix(block), ins_pos, spec['frames_per_count']
 
 
 def pair_frames(loop, block, ins, fpc, every, total, start=0):
