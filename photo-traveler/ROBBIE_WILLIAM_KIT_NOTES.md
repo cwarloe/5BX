@@ -84,3 +84,7 @@ December 12, 2026 · Charts 1–3 · Visually reviewed TEST stills. Motion conti
 Gemini’s completion text sometimes described a correction that the pixels still contradicted. Wait for the image under the newest prompt, inspect it, and record the defect before using a take as the next reference. In the synced Downloads workflow, match one completed download to its pose before starting the next. Gemini’s generic download name and numbered suffixes do not identify the exercise.
 
 **Gemini usage observation.** Charles reported much less apparent usage pressure in this session than in his earlier sessions that reached the cap. This run used one still per request, reused images already in the conversation, and retried individual poses after visual inspection. No before-and-after quota readings, matched model settings, or per-image costs were recorded. For a future comparison, record the displayed model/mode, quota or cap notice if available, total generation requests including retries, and usable stills saved.
+
+## William 1980 Chart 1 working reference
+
+Use the existing slate-blue top, cream shorts, and white shoes for William’s Chart 1. For Exercise 3, use [`Will-C1-EX03-P03-LegRaise-DRAFT.webp`](https://drive.google.com/file/d/107sv3tzu5vgZVu8VnV2e_VPlRMeBuUbe/view) as the working far-leg-up reference. The flat prone start and reciprocal camera-side lift remain open. Match the reference’s framing, body scale, wristband, shoes, and light when filling those two slots.
