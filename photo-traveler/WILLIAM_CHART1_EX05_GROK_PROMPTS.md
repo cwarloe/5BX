@@ -60,3 +60,9 @@ Six-second silent full-body shot from the supplied William still. Use the exact 
 - Use the same one-side-per-job rule for other paired movements. Compare the corresponding contact poses before joining the clips.
 
 [Earlier limb-switch trial record](../sprites/docs/MARK_V1_5G_EX05_THREE_ATTEMPTS_2026-11-28.md)
+
+## Still generation and neutral joins
+
+Generate each left or right still as its own image request, using [William’s standing reference](https://drive.google.com/file/d/1z5Ucamy72hMo8OxKOpJHKBcnDH4b28QF/view) as the sole visual input for this trial. Describe one stance, including which thigh is in front, which shoe carries weight, and where the banded right wrist sits. Apply this to both jog poses, both scissor landings and both prone lift peaks. Inspect the hip-to-shoe line before selecting a take. The [identity-only near-foot retry](https://drive.google.com/file/d/1uTg7qQo3r1j3RFRJdQC6NG2xdZgG99nX/view) gets the side right, with more lift than the low-jog target.
+
+For motion assembly, return to a matched neutral pose before joining the other side. Use the [both-shoes-down jog changeover draft](https://drive.google.com/file/d/1Yr3J1bjs-xH9N-HwwYrVxKAb3BIzFX2v/view?usp=drivesdk) as a comparison frame, and the both-legs-down prone still for the prone lift join. For scissor clips, compare the centered changeover phase with corresponding foot clearance, body height and travel direction. Preview the seam in motion before using it. The one-side video prompts above are optional isolation tests when a clip fails to switch physical sides.
