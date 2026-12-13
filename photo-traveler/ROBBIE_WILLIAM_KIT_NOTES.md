@@ -53,6 +53,11 @@ Provide a **verified direct downloadable HTML** (or ZIP including the HTML) in t
 
 The flipbook's main stage and thumbnails must **contain the full original frame** at all subject scales (`object-fit: contain`, no cover crop). Keep the stage generous and responsive, including standing vs. floor poses. Support Play/Pause, Previous/Next and a sensible playback speed control. Explicitly say if photos are fetched online and may require Drive authentication; merely referencing Drive thumbnails inside a local HTML file does **not** make it an offline self-contained image package. Verify actual image loading and playback where possible, and report any untested dependencies.
 
+
+## Exploratory combined flipbooks for transitions (owner clarification, December 12, 2026)
+
+**Preserve source-kit provenance, but permit and encourage an exploratory combined flipbook when evaluating transitions.** In particular, Robbie Chart 2 EX05A and EX05B remain separately identifiable source groups, **and** the owner wants a combined EX05A → EX05B playback showing their chronological candidate poses together. This is useful for checking whether exercise 5 is likely to connect naturally when motion clips and bridge transitions are generated. Label every frame with its source group; keep independent EX05A and EX05B sections as well. Treat the combined sequence as a transition *hypothesis*, not an already-approved merge or evidence of seamless movement. If motion reveals continuity problems, adjust the bridge, prompt, timing, or in-kit source as appropriate. Never suppress the combined preview merely because source groups must remain traceable.
+
 ## Next production QA gate
 
 1. Read current Drive folders and provenance/kit manifests; update the asset map with exact file IDs, pose IDs, and kit IDs.
