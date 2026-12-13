@@ -1,24 +1,62 @@
-# William 1980 Chart 1 Exercise 5 — Grok Imagine video prompts
+# William 1980 Chart 1 — Grok Imagine one-side video tests
 
-Status: TEST prompts written for the four selected draft stills. Grok output has yet to be tested. Use six seconds where the interface offers that duration.
+These are draft prompts for independent six-second tests. Run one job at a time. Upload only the starting still listed for that job and paste its prompt. The opposite side gets a fresh job with its own instructions. Each scissor job tests one landing, with the same lead leg on takeoff and landing. Assemble alternation during editing after each side passes review.
 
-| Motion | Image 1, opening/reference | Image 2, opposite phase |
-| --- | --- | --- |
-| Run in place | [Near right foot raised](https://drive.google.com/file/d/15OTElEvwGspARANogfo6CXhR3B3LfeS9/view) | [Far left foot raised](https://drive.google.com/file/d/1WKW6eT0QPFgGXrk0Ijl46zhAbwrUoebv/view) |
-| Scissor hops | [Near right leg forward](https://drive.google.com/file/d/1kQW6gacPemruEz7zRWb3MLJDzvnJS0EY/view) | [Far left leg forward](https://drive.google.com/file/d/1CnNV5HEwcj-Pm-qjDUzPMzFeDcWldS5p/view) |
+For prone lifts, both jobs use the same neutral both-legs-down still independently. The raised leg is specified in text. This gives the hip and knee a common starting position for motion review.
 
-If the mode accepts one image, upload Image 1 and use the same motion description. If it offers first and last frames only, use Image 1 at both ends and describe the opposite posture as a phase during the repetition. Test each motion independently.
+## EX05A — Near-foot jog step
 
-## EX05A — Low stationary jog
+[Starting still](https://drive.google.com/file/d/15OTElEvwGspARANogfo6CXhR3B3LfeS9/view)
 
 ```text
-Six-second continuous full-body exercise shot. Start from the provided near-right-foot-up photo. William faces screen right and jogs gently in place at about 80 foot contacts per minute. His near right foot lands beneath his near hip as his far left foot lifts about four inches; then the far foot lands beneath its own hip as the near foot lifts again. The leg leading alternates physically at each step. The far thigh emerges from behind his body on its turn. The right wristband hand comes forward with the far left knee and swings back with the near right knee. Keep elbows close, strides short, torso upright, and body position fixed. Match William’s face, proportions, slate-blue top, cream shorts with thin tank-color trim at the pocket opening, single right wristband, stripe socks and shoes. Locked right-side camera, fixed framing, clean white studio. Keep head and shoes visible. End on the same near-right-foot-up phase for a loop candidate. Silent.
+Six-second silent full-body shot from the supplied William still. Use the exact same fixed camera, body scale, studio, clothing and shoes. William faces screen right. View his right side. The far left shoe stays beneath the far hip and bears his weight. The visible near right thigh comes slightly forward and its shoe rises about four inches. Lower that same right shoe toward its floor mark. His bare left wrist moves slightly forward and his banded right wrist stays slightly behind. One compact step in place.
 ```
 
-## EX05B — Low fore-aft foot switches
+## EX05A — Far-foot jog step
+
+[Starting still](https://drive.google.com/file/d/1WKW6eT0QPFgGXrk0Ijl46zhAbwrUoebv/view)
 
 ```text
-Six-second continuous full-body exercise shot. Start in the supplied split stance with near right foot forward and the banded right arm behind. William performs small hops in place, only about three to four inches upward. At the next landing, the far left foot is forward and the near right foot is behind; the banded near right hand swings forward as the bare far hand swings back. At the following landing, switch back to the original physical lead leg and opposite arm. Repeat the same compact rhythm. Each landing uses about one shoe length of fore-aft separation and soft knees. Keep William’s head and torso level, his floor position fixed, and his arms relaxed below shoulder height. Match face, outfit, shoes, white studio, right-side angle, and full-body framing in the source. End at the original landing for a loop candidate. Silent.
+Six-second silent full-body shot from the supplied William still. Use the exact same fixed camera, body scale, studio, clothing and shoes. William faces screen right. View his right side. The foreground right leg runs continuously from his near hip down to its planted shoe. The left thigh emerges from behind the near hip. Its shoe rises about four inches and lowers toward its own floor mark. His banded right wrist is slightly forward. One compact step in place.
 ```
 
-Review the first opposite pair in slow motion. Follow each thigh down to its shoe and check the right wristband for arm timing. Compare the opening and closing phases and inspect the join before looping. The [earlier EX05 trial record](../sprites/docs/MARK_V1_5G_EX05_THREE_ATTEMPTS_2026-11-28.md) documents false switches in which clothing markers moved while limb geometry repeated.
+## EX05B — Near leg leads on landing
+
+[Starting still](https://drive.google.com/file/d/1kQW6gacPemruEz7zRWb3MLJDzvnJS0EY/view)
+
+```text
+Six-second silent full-body shot from the supplied William still. Use the exact same fixed camera, body scale, studio, clothing and shoes. William faces screen right in a small split stance. Follow the near right thigh down to the forward shoe. His far left shoe stays behind. The bare left wrist points forward and the banded right wrist points back. Make one shallow hop of about three to four inches and land in those same tracks in the same split with soft knees.
+```
+
+## EX05B — Far leg leads on landing
+
+[Starting still](https://drive.google.com/file/d/1CnNV5HEwcj-Pm-qjDUzPMzFeDcWldS5p/view)
+
+```text
+Six-second silent full-body shot from the supplied William still. Use the exact same fixed camera, body scale, studio, clothing and shoes. William faces screen right in a small split stance. The near right thigh runs down and back to the trailing shoe. The far left thigh emerges from behind his hips and continues to the forward shoe. His banded right wrist points forward. Make one shallow hop of about three to four inches and land in those same tracks in the same split with soft knees.
+```
+
+## EX03 — Near prone leg lift
+
+[Starting still](https://drive.google.com/file/d/1Q40PHqaAHt61FOqhtrM42yxhh_9RSmUB/view)
+
+```text
+Six-second silent full-body shot from the supplied William still. Use the exact same fixed camera, body scale, studio, clothing and shoes. William starts prone on the studio floor, head at screen left. The far thigh, shin and toe box stay in contact with the floor. Raise the near leg a few inches by lifting the whole visible near thigh away from the floor at the hip. The knee stays fully extended and rises with the thigh. The shin and gently pointed shoe follow as one line. Lower that same leg fully. Pelvis stays down, palms under thighs, neck relaxed. One repetition.
+```
+
+## EX03 — Far prone leg lift
+
+[Starting still](https://drive.google.com/file/d/1Q40PHqaAHt61FOqhtrM42yxhh_9RSmUB/view)
+
+```text
+Six-second silent full-body shot from the supplied William still. Use the exact same fixed camera, body scale, studio, clothing and shoes. William starts prone on the studio floor, head at screen left. The near thigh, shin and toe box stay in contact with the floor. Lift only the far thigh from the far hip. The far thigh is partly occluded by the near hip, but its straight knee visibly rises with the thigh. Shin and gently pointed shoe follow as one line. Lower that same leg fully. Pelvis stays down, palms under thighs, neck relaxed. One repetition.
+```
+
+## Review before assembly
+
+- Trace the active thigh from the hip to its shoe. The shorts and wristband help with orientation, while the thigh and shoe positions establish leg ownership.
+- On prone lifts, verify that the thigh clears the floor and the knee itself rises. A heel rising by itself indicates a knee curl.
+- For each hop, check the fore-aft order at landing and compare the foot spacing across results.
+- Use the same one-side-per-job rule for other paired movements. Compare the corresponding contact poses before joining the clips.
+
+[Earlier limb-switch trial record](../sprites/docs/MARK_V1_5G_EX05_THREE_ATTEMPTS_2026-11-28.md)
