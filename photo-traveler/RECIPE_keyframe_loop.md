@@ -553,3 +553,29 @@ What already failed, and should not be retried (see also failures 7, 8, 9, 10, 2
 ## How to update this file
 
 When a new clip is approved, add its exact GenerateVideo prompt, Grok Imagine backup, pin times, scale, floor line, and still names (repo path or Drive file ID) under that exercise. When a new path fails, add a failure entry at the top with symptom, cause and fix. Do not remove a failure because a later fix worked; the point is to stop other people from retrying it. Do not commit the full-size stills or the small-on-white keyframes in a recipe pull request. Web-sized 480p preview loops and posters live in `photo-traveler/assets/mark-v16-latest/` for the storyboard; full-quality clips stay in Drive or on the box.
+
+
+---
+
+## Dec 12, 2026: sharper run + foot switches (Flow run, Grok switches) - CURRENT BEST PATH
+
+Why: the Dec 3 Grok run/switch clips are 1280x720 at ~1.1 Mbps; the face is blotchy/grainy (source compression, not our edits). AI upscale (Real-ESRGAN) cleans edges but makes the face plastic; Flow's own "1080p Upscaled" download adds almost nothing. Fix = regenerate from sharp native stills.
+
+### Run in place (DONE, owner: "fantastic") - A0050
+1. Native still `C1_EX05A_P02_Mark1.6_TEST.png` (owner-supplied, 1024x1536) -> Flow Nano Banana 3, Image, 16:9, 2K, x1, prompt: "Recreate this exact photograph as a wide 16:9 landscape image. Same boy, same pose, same camera angle, same lighting, same outfit, nothing changed about him. Show his whole body ... he fills about 85% of the image height. Extend the plain white studio background ... Sharp, crisp ... One person, one image, no text." (0 credits; Flow named it "Boy standing in studio").
+2. Flow Video, Frames, Start = End = that still, 16:9, 720p, 8 s (24 credits), MOVEMENT-ONLY prompt (camera locked, jogs in place, quick light steps ~2/s, knees low, feet a few inches, never floats, "Everything else stays exactly as in the image"). Result: Drive `1Zno-frPrpUGcZv3nSfaEFoXQXdQxPPMz`. Loop 36-104 (68 frames, joint 1.08) or 32-63 (31 frames, 0.91). ~31 frames per stride.
+- NEVER describe his arms, shoulders or clothing in a Flow prompt: two refusals under Flow's minor-safety policy (A0049). A portrait still in a 16:9 Flow video is center-CROPPED (head/feet cut, A0048): make a 16:9 still first.
+
+### Foot switches (Grok, IN PROGRESS, owner: "finally working") - A0053-A0056
+- Flow cannot do them: Start/End in opposite split stances gives 3 big leaps, head out of frame (A0051-A0052, 18 credits). Stop using Flow for switches.
+- Grok bulks Mark up and drifts the angle. Recipe that works (A0056):
+  1. Grok Imagine, Image mode, upload native `C1_EX05B_P01_Mark1.6_TEST.png`, edit: "Edit this photo. Two changes only. First, tone his build down a little: arms and shoulders a bit less muscular and less defined, like an ordinary active 12-year-old boy, but not skinny, still healthy and normal. Second, zoom the camera out slightly so there is clear white space above the top of his hair and below his shoes. Keep everything else exactly the same ..." (A full 'slim, slight' edit was too skinny - fine for later charts as he gets fitter.)
+  2. Zoom out more for hop headroom: Image-mode edit "Zoom the camera out ... about two thirds of the image height ..." (post 1996cf03). CHECK the composer is in Image mode (it defaults to Video on a post; Return then makes a video).
+  3. On the still's post: side panel > Make Video > Add Prompt (720p, 6 s, aspect follows the 2:3 still -> 768x1152, ~3 Mbps). Prompt: "Static locked-off camera ... The boy keeps exactly the camera angle and body direction of this image for the whole clip: a three-quarter view, his face and chest turned partly toward the camera. He never turns sideways into profile, never turns his back, and never walks or moves away. He stays on the same spot ... Starting from this pose, with one foot in front and one behind, he does small, quick hops in place with no pauses. On each hop his feet trade places front to back and he lands with the other foot in front, then hops again and trades back. The hops are low and quick ... never a hover or freeze. Feet move only forward and backward, never sideways, never a wide split. Slight natural knee bend ... Same boy, same build and outfit as the image, no extra limbs. About 12 quick hops in the 6 seconds, roughly two per second, at an even rhythm."
+  - Do NOT add the front-facing master as a second reference: it swung him to a full side profile (A0054). Do not say "scissor".
+- NEXT: run step 3 from post 1996cf03 (more headroom), cut 10 foot positions, size/colour-match to the Flow run, rebuild the film (chart_film.py grok_pair -> point run at the Flow jog, switches at the new Grok clip; frames_per_count from the Flow stride, 31).
+
+### Tooling notes
+- Downloads land in the owner's Windows Downloads; read-only device access works; hard-linked files (nlink 2) won't stage, so pull them from Drive (they sync there) with the Drive connector.
+- Chrome side-panel uploads only accept files the owner attached in chat; Flow/Grok-generated images can't be moved across by Claude. Do edits inside the tool that will make the video.
+- Gravity check (A0046): switches already fall at ~9.8 m/s^2; Grok run floated ~1 frame. Frame drops overcorrect; optical-flow retime ghosts. Fix by regeneration, not retiming.
