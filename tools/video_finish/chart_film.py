@@ -250,6 +250,49 @@ def run_frames(stride, block, every, total):
                 yield f; n += 1
 
 
+def grok_pair(spec):
+    """Run section from the approved Grok run + scissor pair (same angle, build, background).
+    Returns (run_loop_frames, jump_block_frames, insert_index_in_loop, frames_per_count)."""
+    def rd(path):
+        cap = cv2.VideoCapture(path); fr = []
+        while True:
+            ok, f = cap.read()
+            if not ok: return fr
+            fr.append(f)
+    run, sc = rd(spec['run']), rd(spec['scissor'])
+    a, b = spec['run_loop']
+    loop = run[a:b + 1]
+    block = [f for x, y in spec['block'] for f in sc[x:y]]
+    # one grade for both clips: white studio -> the chart's grey (same target as grade_match.py)
+    tgt = np.array(spec.get('grade_to', [221, 223, 224]), np.float32)
+    bg = np.median(np.concatenate([f[:120].reshape(-1, 3) for f in loop[::12]]), 0).astype(np.float32)
+    luts = [np.clip(np.arange(256) * g, 0, 255).astype(np.uint8) for g in tgt / bg]
+    def fix(frames):
+        # hold the body on one spot: Grok's run sways ~50 px side to side
+        out = []; xs = []
+        for f in frames:
+            m = (765 - f.astype(np.int16).sum(2)) > 60; m[:20] = False
+            xs.append(np.median(np.nonzero(m)[1]))
+        xs = np.convolve(np.pad(xs, 6, mode='edge'), np.ones(13) / 13, 'valid')
+        for f, x in zip(frames, xs):
+            M = np.float32([[1, 0, spec['center_x'] - x], [0, 1, 0]])
+            g = cv2.warpAffine(f, M, (f.shape[1], f.shape[0]), borderMode=cv2.BORDER_REPLICATE)
+            out.append(cv2.merge([cv2.LUT(c, l) for c, l in zip(cv2.split(g), luts)]))
+        return out
+    return fix(loop), fix(block), spec['insert_at'] - a, spec['frames_per_count']
+
+
+def pair_frames(loop, block, ins, fpc, every, total, start=0):
+    n = 0; i = start; since = 0
+    while n < total:
+        yield loop[i]; n += 1; since += 1
+        i = (i + 1) % len(loop)
+        if i == ins and since >= every * fpc and n + len(block) <= total:
+            for f in block:
+                yield f; n += 1
+            since = 0
+
+
 # ---------- assembly ----------
 def build(cfg, out, stills=None):
     chart = DATA['charts'][cfg['chart'] - 1]
@@ -270,7 +313,11 @@ def build(cfg, out, stills=None):
         run = None
         for i, (e, c) in enumerate(zip(chart['exercises'], cfg['exercises'])):
             total = secs[i] * fps
-            if 'jog' in c:
+            if 'grok_pair' in c:
+                loop, block, ins, fpc = grok_pair(c['grok_pair'])
+                card_src = iter([loop[(ins - card_n + k) % len(loop)] for k in range(card_n)])
+                body = pair_frames(loop, block, ins, fpc, e['jumpEvery'], total, start=ins)
+            elif 'jog' in c:
                 stride, block, every = run_stream(c, chart)
                 lead = stride * (card_n // len(stride) + 1)
                 card_src = iter(lead[-card_n:])
