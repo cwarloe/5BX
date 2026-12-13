@@ -293,6 +293,32 @@ def pair_frames(loop, block, ins, fpc, every, total, start=0):
             since = 0
 
 
+def zoomed(frames, z, anchor_y, keep=(300, 980)):
+    """Back the camera off: shrink the frame by z around (W/2, anchor_y) and fill the new
+    border with the frame's own studio-light map (bg_match.fit), feathered so no edge shows."""
+    import bg_match
+    w, h = int(W * z), int(H * z)
+    x0, y0 = int(W / 2 - W / 2 * z), int(anchor_y - anchor_y * z)
+    ramp = np.zeros((H, W), np.float32)
+    ramp[y0:y0 + h, x0:x0 + w] = 1
+    ramp = cv2.GaussianBlur(ramp, (0, 0), 6)
+    ramp[y0 + 12:y0 + h - 12, x0 + 12:x0 + w - 12] = 1
+    a = ramp[..., None]
+    rows = np.arange(36)
+    use = (rows < 3) | (rows > 32)          # floor moves: wall above him, floor below him
+    for f in frames:
+        sm = cv2.resize(f, (64, 36), interpolation=cv2.INTER_AREA).astype(np.float32)
+        m = sm.copy()
+        for c in range(64):
+            for k in range(3):
+                m[~use, c, k] = np.interp(rows[~use], rows[use], sm[use, c, k])
+        m = cv2.GaussianBlur(m, (0, 0), 1.5)
+        bg = bg_match.surface(m, W, H)
+        canvas = bg.copy()
+        canvas[y0:y0 + h, x0:x0 + w] = cv2.resize(f, (w, h), interpolation=cv2.INTER_AREA)
+        yield (canvas * a + bg * (1 - a)).astype(np.uint8)
+
+
 # ---------- assembly ----------
 def build(cfg, out, stills=None):
     chart = DATA['charts'][cfg['chart'] - 1]
@@ -324,6 +350,8 @@ def build(cfg, out, stills=None):
                 body = run_frames(stride, block, every, total)
             else:
                 src = loop_from(c['src'], 0)
+                if c.get('zoom'):
+                    src = zoomed(src, c['zoom'], c.get('zoom_anchor_y', 620))
                 card_src = src; body = src
             panel = next_panel(e['n'], e['name'], tips[i], secs[i])
             for k in range(card_n):

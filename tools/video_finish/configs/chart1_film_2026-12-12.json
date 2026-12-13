@@ -22,21 +22,27 @@
       "src": "/home/claude/el/graded/EX02.mp4",
       "drive_id": "1mbhnxn3pr2zODx-kVuGIrSk8-f0HolBv",
       "label": "C1_EX02_LOOP02",
-      "tip": "Sit up just far enough to see your heels."
+      "tip": "Sit up just far enough to see your heels.",
+      "zoom": 0.85,
+      "zoom_anchor_y": 620
     },
     {
       "n": 3,
       "src": "/home/claude/ex03nb/C1_EX03_LOOP05_NB_per_leg_peakcut_TEST.mp4",
       "drive_id": "1hP9s5fWEFH-NTwcydxndyKnt0fQwxg8e",
       "label": "C1_EX03_LOOP05",
-      "tip": "Keep the leg straight at the knee."
+      "tip": "Keep the leg straight at the knee.",
+      "zoom": 0.85,
+      "zoom_anchor_y": 620
     },
     {
       "n": 4,
       "src": "/home/claude/el/graded/EX04.mp4",
       "drive_id": "1c6YhR7cO4ycRzMEncOswHtFSi0zPktAK",
       "label": "C1_EX04_LOOP02",
-      "tip": "Body straight from the knees. Chest touches the floor."
+      "tip": "Body straight from the knees. Chest touches the floor.",
+      "zoom": 0.85,
+      "zoom_anchor_y": 620
     },
     {
       "n": 5,
@@ -86,16 +92,16 @@
         "$comment_bg": "r02 (owner 2026-12-12): background matched region by region to the jog, removing the blue/pink/yellow shifts"
       },
       "grok_pair": {
-        "$comment": "r03 (owner 2026-12-12): back to the approved Grok pair - run A0002 + scissor WIN A0001, same angle/build/background, direct cuts at run frame 86 (IoU 0.74/0.76), scissor loops 132->34 (0.94). Block = 10 foot exchanges (~22 frames each).",
+        "$comment": "r04 (owner 2026-12-12): approved Grok pair. Run uses only frames 106-154 (2 strides, lowest knee lift, no hanging-leg frames; loops 155->106 IoU 0.85). After every 75 two-count strides (24 frames each): cut at run 111 -> foot-switch clip 33-131 + 34-39 = 105 frames = 10 landings (5 each foot forward, ~11 frames apart) -> back to run 112 (cuts IoU 0.73/0.72).",
         "run": "/home/claude/grokpair/run_WIN.mp4",
         "run_drive_id": "1m_YFgLa6kPsXv6lxuUmJaHpYI49u0TCX",
         "scissor": "/home/claude/grokpair/scissor_WIN.mp4",
         "scissor_drive_id": "1V-ntbmVaVNCS1oZzT_OpXpnHoxSZhEi7",
         "run_loop": [
-          43,
-          226
+          106,
+          154
         ],
-        "insert_at": 86,
+        "insert_at": 112,
         "block": [
           [
             33,
@@ -103,16 +109,13 @@
           ],
           [
             34,
-            132
-          ],
-          [
-            34,
-            56
+            40
           ]
         ],
         "frames_per_count": 24,
         "center_x": 640
       }
     }
-  ]
+  ],
+  "$comment_zoom": "Owner 2026-12-12: floor exercises (2-4) were framed too tight; backed off 15% around the floor line, border filled with each frame's own studio-light map."
 }
