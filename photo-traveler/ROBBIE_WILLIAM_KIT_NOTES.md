@@ -69,3 +69,16 @@ The flipbook's main stage and thumbnails must **contain the full original frame*
 5. Do not declare a clip/video final until tested moving continuity and owner approval are recorded.
 
 **Scope:** These notes capture lessons and corrected selection policy. They do not change Drive organization, permissions, original assets, character identity selection for the primary Mark v1.6 track, or publication policy.
+
+## Gemini still-image trials with Robbie’s blue-ringed shirt
+
+December 12, 2026 · Charts 1–3 · Visually reviewed TEST stills. Motion continuity remains untested.
+
+| Observed result | What to put in the next prompt | What to check in the photograph |
+| --- | --- | --- |
+| The Chart 2 overhead image already in the Gemini chat gave Chart 3 a consistent starting point. | Name the exact source frame in the same conversation. Ask for one edit and specify the fixed features: shirt rings, shoes, camera, scale, light and mat position. | Compare shoes and fingertips against the frame edges. Use the mat corners, wall bars and bleachers to spot camera drift. Robbie’s gym is intentional. |
+| A request to reach the shoe produced a rounded back. Asking for a shallow hinge produced a useful halfway frame. | For the endpoint, cue hips back, knees slightly bent, torso tipping from the hips as a unit, neck aligned. Let the hands stop at lower-shin height. | Check torso angle and hand height separately. Keep a good intermediate under its own name. [Rounded take](https://drive.google.com/open?id=1apCWgLBnkuTj6_gun-MYLaqJjJqOpaBW) · [Intermediate](https://drive.google.com/open?id=16SJVRjyRyP7KXGUEZcC107YYreTNwTys) · [Left reach](https://drive.google.com/open?id=15ldkJja1Y8imdHDWbBSMizNesX05nVsA) |
+| Gemini called an offset reach centered. | For center, ask for fingertips together over the visible gap between the shoes. For a side, specify both Robbie’s side and the viewer’s side. Keep each shoe on its floor mark. | Check both hands against the inside edges of the shoes. [Offset take](https://drive.google.com/open?id=114JNEj2Z7tn0E0T4Evrs-NV0s2_fEhfq) · [Corrected center](https://drive.google.com/open?id=1I93-vTgQul7ukncoEzzg2yPcRF0MmFMc) |
+| Asking for natural feet left a sneaker pointing down as though Robbie were standing. | Cue a swimmer gently pointing his toes. The raised shoe continues the diagonal of its shin. Describe the grounded shoe’s toe-box contact and allow a shoe-width of lateral separation. For the reciprocal frame, say which thigh passes behind the near hip. | Trace each leg from shorts to ankle to toe, then inspect the shoes enlarged. Check that the opposite physical leg rises. [Twisted take](https://drive.google.com/open?id=17W5veLON1acLIhg7rJkfn7o45igpPjyZ) · [Near leg up](https://drive.google.com/open?id=18Qik1pSlq8EU9WkQTG43Q0RyICB-02iv) · [Far leg up](https://drive.google.com/open?id=1_TO5ha6blAfhNDSuMyHGK0dXKxkH_35v) |
+
+Gemini’s completion text sometimes described a correction that the pixels still contradicted. Wait for the image under the newest prompt, inspect it, and record the defect before using a take as the next reference. In the synced Downloads workflow, match one completed download to its pose before starting the next. Gemini’s generic download name and numbered suffixes do not identify the exercise.
