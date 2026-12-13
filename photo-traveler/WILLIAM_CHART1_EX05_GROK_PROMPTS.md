@@ -1,6 +1,6 @@
 # William 1980 Chart 1 — Grok Imagine one-side video tests
 
-These are draft prompts for independent six-second tests. Run one job at a time. Upload only the starting still listed for that job and paste its prompt. The opposite side gets a fresh job with its own instructions. Each scissor job tests one landing, with the same lead leg on takeoff and landing. Assemble alternation during editing after each side passes review.
+These are draft prompts for independent six-second tests. Run one job at a time. Upload only the starting still listed for that job and paste its prompt. The opposite side gets a fresh job with its own instructions. Each split-stance hop job tests one landing, with the same lead leg on takeoff and landing. Assemble alternation during editing after each side passes review.
 
 For prone lifts, both jobs use the same neutral both-legs-down still independently. The raised leg is specified in text. This gives the hip and knee a common starting position for motion review.
 
@@ -20,7 +20,7 @@ Six-second silent full-body shot from the supplied William still. Use the exact 
 Six-second silent full-body shot from the supplied William still. Use the exact same fixed camera, body scale, studio, clothing and shoes. William faces screen right. View his right side. The foreground right leg runs continuously from his near hip down to its planted shoe. The left thigh emerges from behind the near hip. Its shoe rises about four inches and lowers toward its own floor mark. His banded right wrist is slightly forward. One compact step in place.
 ```
 
-## EX05B — Near leg leads on landing
+## EX05B — Near foot in front, far foot behind
 
 [Starting still](https://drive.google.com/file/d/1kQW6gacPemruEz7zRWb3MLJDzvnJS0EY/view)
 
@@ -28,7 +28,7 @@ Six-second silent full-body shot from the supplied William still. Use the exact 
 Six-second silent full-body shot from the supplied William still. Use the exact same fixed camera, body scale, studio, clothing and shoes. William faces screen right in a small split stance. Follow the near right thigh down to the forward shoe. His far left shoe stays behind. The bare left wrist points forward and the banded right wrist points back. Make one shallow hop of about three to four inches and land in those same tracks in the same split with soft knees.
 ```
 
-## EX05B — Far leg leads on landing
+## EX05B — Far foot in front, near foot behind
 
 [Starting still](https://drive.google.com/file/d/1CnNV5HEwcj-Pm-qjDUzPMzFeDcWldS5p/view)
 
@@ -65,6 +65,16 @@ Six-second silent full-body shot from the supplied William still. Use the exact 
 
 Generate each left or right still as its own image request, using [William’s standing reference](https://drive.google.com/file/d/1z5Ucamy72hMo8OxKOpJHKBcnDH4b28QF/view) as the sole visual input for this trial. Describe one stance, including which thigh is in front, which shoe carries weight, and where the banded right wrist sits. Apply this to both jog poses, both scissor landings and both prone lift peaks. Inspect the hip-to-shoe line before selecting a take. The [identity-only near-foot retry](https://drive.google.com/file/d/1uTg7qQo3r1j3RFRJdQC6NG2xdZgG99nX/view) gets the side right, with more lift than the low-jog target.
 
-For motion assembly, return to a matched neutral pose before joining the other side. Use the [both-shoes-down jog changeover draft](https://drive.google.com/file/d/1Yr3J1bjs-xH9N-HwwYrVxKAb3BIzFX2v/view?usp=drivesdk) as a comparison frame, and the both-legs-down prone still for the prone lift join. For scissor clips, compare the centered changeover phase with corresponding foot clearance, body height and travel direction. Preview the seam in motion before using it. The one-side video prompts above are optional isolation tests when a clip fails to switch physical sides.
+For motion assembly, return to a matched neutral pose before joining the other side. Use the [both-shoes-down jog changeover draft](https://drive.google.com/file/d/1Yr3J1bjs-xH9N-HwwYrVxKAb3BIzFX2v/view?usp=drivesdk) as a comparison frame, and the both-legs-down prone still for the prone lift join. For split-stance hop clips, compare the centered changeover phase with corresponding foot clearance, body height and travel direction. Preview the seam in motion before using it. The one-side video prompts above are optional isolation tests when a clip fails to switch physical sides.
 
 **Camera and motion wording.** Prefer a fixed view from William’s front-right quarter, roughly 30–45 degrees toward his chest from a side profile, facing screen right. Show the front of his tank, both shoulders and both shoes. A true side profile is usable when it reads clearly. A rear-quarter view or a turn away during the shot fails this preference. In video prompts, describe visible actions such as “lift one shoe a few inches, set it down under the hip, then lift the other shoe.” A continuous clip is usable when it actually alternates and returns cleanly to neutral. Use independent video clips as a fallback and join on matched neutral frames. Still generation always stays one pose per request. A front-quarter identity-only iteration improved visibility and reduced foot clearance, but the far shoe lifted instead of the requested near shoe. Verify the leg from hip to shoe rather than relying on the caption or band.
+
+## EX05B — Plain-language movement prompt
+
+For the stills, use one independent request per landing. Describe only the specified arrangement: “Right foot a little in front, left foot a little behind, both touching the floor” or “Left foot a little in front, right foot a little behind, both touching the floor.” Include the opposite arm forward, soft knees, and one shoe length of spacing. Use William’s identity reference as the sole image input for each independent still test.
+
+For a continuous video test, start with one landing image and describe the action directly:
+
+```text
+William faces screen right, turned slightly toward the camera, with his right foot a little in front and his left foot a little behind. He makes a small hop in place and trades their positions: the left foot lands in front and the right foot lands behind. Both feet land softly. The opposite arm comes forward with each landing. Keep the space between the shoes compact, about one shoe length, and keep the torso upright and the camera fixed. Repeat once, returning to the opening foot positions. Full body in frame, six seconds, silent.
+```
