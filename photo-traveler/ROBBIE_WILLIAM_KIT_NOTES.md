@@ -1,0 +1,64 @@
+# Robbie 1961 and William 1980 — kit-matched pose review notes
+
+**Updated:** 2026-12-12 (Boise local time) · **Status:** working TEST review guidance, not an approval of stills or generated video.
+
+## Non-negotiable production insight: kit boundaries control motion inputs
+
+A kit is an internally consistent actor, outfit, visual setting, camera/look, and pose family meant to feed the *same* video-generation sequence. **Do not mix kits to fill a missing pose**, even when files seem to represent the same historical 5BX exercise. A mixed flipbook can look complete while the video morphs the actor, wardrobe, background, angle or body scale.
+
+- Display a separate **storyboard and playable flipbook for each kit and each exercise**. Keep its phases in physical motion order, not merely upload-date order.
+- If a source slot has no suitable image *from that same kit*, keep a clearly labeled **MISSING / NEEDS MATCHING STILL** slot. Do not silently borrow a frame from another kit.
+- Keep alternate character/outfit/reference collections separately labeled. Only combine clips or poses across kits after an explicit decision to treat them as compatible, supported by visual checks; absent that decision, keep them separate.
+- File names describe intended exercises/phases and are provisional evidence, **not proof of correct anatomy or motion**. Verify actual pixels before approving a pose or declaring a mapped sequence complete.
+- **DRAFT means provisional, not excluded.** Show DRAFT photos in their own kit's working flipbook, with a PROVISIONAL label; they can be video-generation candidates after normal identity/form/continuity QA. **REJ** remains excluded from the active production sequence, but findable for diagnostics. Alternates should remain visible for comparisons without being silently promoted.
+- A return/lowering phase may reuse the exact source still where physically correct; clearly identify reuse and check loop seams on video, not just static poses.
+
+## Current Drive source groups (do not relabel across groups without QA)
+
+| Character / kit | Drive folder | Observed contents | How to present |
+|---|---|---|---|
+| **Robbie 1961 — Chart 1** | [Robbie 1961](https://drive.google.com/drive/folders/1pJdkBKUgbI3KSuUzhStDcrVCyjH0v5fQ) | 18 Chart 1 PNGs with a few v1/v2 pose alternatives | Group by actual C1 exercise/phase; leave alternates distinct. |
+| **Robbie 1961 — Chart 2 unfiled** | [Robbie - Unfiled](https://drive.google.com/drive/folders/1dFYTaTMMFPoe_NsGhBZB6dXI5oXbFmda) | 16 JPEGs named C2_EX01 through C2_EX05B | Use filename-derived exercise grouping as an *attempted match*; confirm physical sequence/pose identities visually. Never merge EX05A and EX05B automatically. |
+| **William 1980 — Chart 1** | [Chart 1](https://drive.google.com/drive/folders/1X2GmTU6TsvOWTJA_DEZvJs8bbqYxvRqp) | 2 leg-raise DRAFT candidates plus 2 standing references | Keep separate from William's Chart 3 and alternate kit; no substitute for an entire Chart 1 motion library. |
+| **William 1980 — Chart 3 main** | [Chart 3](https://drive.google.com/drive/folders/1fbT0rzgBnrYcTBz1erjH9KukqPKfNqet) | 23 JPEGs including DRAFT poses, alternates, and 2 rejected pike push-up images | Group by EX01–EX05, treat DRAFT as provisional, keep REJ outside the active motion flipbook. |
+| **William 1980 — Alt-Kit** | [Alt-Kit](https://drive.google.com/drive/folders/1z-HZURsdQM5YEtSVKxyoycgc0UlyX4X6) | 12 images including a family/reference and alternate exercise poses | **Separate from William Chart 3 main kit**: do not use Alt-Kit poses to complete main-kit motion. |
+| **William 1980 — Reference** | [Reference](https://drive.google.com/drive/folders/1Loc2rOkKvHiHqXr2O8lbQ_-HPMTZrVmM) | 17 reference sheets, outfit variants, character views | Use for identity and visual comparison, not assumed exercise motion keyframes. |
+
+*These are folder inventory counts from the December 12 review, not verified counts of approved or distinct usable movement poses. New files may have been added since then. Read Drive live before future production.*
+
+## Robbie's 16 unfiled Chart 2 JPEGs: initial exercise match
+
+The filenames strongly indicate the following grouping:
+
+- **EX01**: `C2_EX01_P01`, `P02`, `P03` — likely Chart 2 toe touch and press.
+- **EX02**: `C2_EX02_P01`, `P02`, `P03` — likely full sit-up.
+- **EX03**: `C2_EX03_P01`, `P02` — likely both-leg back extension.
+- **EX04**: `C2_EX04_P01`, `P02`, `P03` — likely standard push-up.
+- **EX05A**: `C2_EX05A_P01`, `P02`, `P03` — **its own sub-kit/sequence** until physical form is confirmed.
+- **EX05B**: `C2_EX05B_P01`, `P02` — **its own sub-kit/sequence** until physical form is confirmed.
+
+**Important correction to an earlier review experiment:** Do **not** join EX05A P01–P03 and EX05B P01–P02 into a fabricated five-step Chart 2 “astride jumps” animation simply because that adds up to five. The underlying two sequences and motion identities must first be checked individually. The historical exercise naming comes from the approved 5BX chart data, not an inferred filename expansion. No Drive files were renamed or moved by this attempted mapping.
+
+## William's DRAFT / alternate source handling
+
+- Main **Chart 3** DRAFTs (toe-touch overhead and center reaches, back-extension intermediate, push-up plank and low, run stride and recovery) are **provisional candidates** for their respective main-kit exercises and should play in the matching main-kit flipbooks.
+- **William Alt-Kit** toe-touch reaches, sit-up, back extension, push-up and half-knee-bend/standing poses must be shown **only in Alt-Kit flipbooks**. They are **not** automatic in-between frames for the main Chart 3 sequence.
+- For ambiguous files such as `Will-EX05-...`, check exercise meaning and kit ownership against live folder and source image before assigning them to a higher-confidence sequence. Don't infer a complete Chart 3 EX06 from an Alt-Kit EX05 label without review.
+- The two `Will-EX04-PushUp-Pike-...-REJ.jpeg` files remain **REJECTED**, even if they resemble useful transitions.
+- Never describe a mixed-kit proof-of-concept as a completed exercise storyboard or an authorized generation input.
+
+## Human review deliverable: portable visual UI
+
+Provide a **verified direct downloadable HTML** (or ZIP including the HTML) in the answer, not raw HTML, a Drive file-view link, or a GitHub source page as the only deliverable. For each kit, show labeled exercise sequences, current image IDs, known gaps, provisional/rejected status, and the original Drive link. The storyboard and flipbook must show the **same exact assets in the same order**.
+
+The flipbook's main stage and thumbnails must **contain the full original frame** at all subject scales (`object-fit: contain`, no cover crop). Keep the stage generous and responsive, including standing vs. floor poses. Support Play/Pause, Previous/Next and a sensible playback speed control. Explicitly say if photos are fetched online and may require Drive authentication; merely referencing Drive thumbnails inside a local HTML file does **not** make it an offline self-contained image package. Verify actual image loading and playback where possible, and report any untested dependencies.
+
+## Next production QA gate
+
+1. Read current Drive folders and provenance/kit manifests; update the asset map with exact file IDs, pose IDs, and kit IDs.
+2. Confirm within each kit that the actor, clothing, backdrop, camera and body scale match; match images to the correct historical movement and physical phase.
+3. Play **each exercise** in chronological order. Note missing in-kit phases, rejected poses, and inconsistent return/transition frames without filling gaps from elsewhere.
+4. Generate new individual stills **only where needed** for a confirmed in-kit gap, sequentially and under the usual budget/source gates. Different characters/alternate kits may have separate identity masters; do not assume Mark v1.6 is the intended actor for Robbie/William experimental tracks.
+5. Do not declare a clip/video final until tested moving continuity and owner approval are recorded.
+
+**Scope:** These notes capture lessons and corrected selection policy. They do not change Drive organization, permissions, original assets, character identity selection for the primary Mark v1.6 track, or publication policy.
