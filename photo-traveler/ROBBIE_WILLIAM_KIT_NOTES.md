@@ -88,3 +88,26 @@ Gemini’s completion text sometimes described a correction that the pixels stil
 ## William 1980 Chart 1 working reference
 
 Use the existing slate-blue top, cream shorts, and white shoes for William’s Chart 1. For Exercise 3, use [`Will-C1-EX03-P03-LegRaise-DRAFT.webp`](https://drive.google.com/file/d/107sv3tzu5vgZVu8VnV2e_VPlRMeBuUbe/view) as the working far-leg-up reference. The flat prone start and reciprocal camera-side lift remain open. Match the reference’s framing, body scale, wristband, shoes, and light when filling those two slots.
+
+
+## Robbie 1961 — Chart 1 / EX01 toe touch — Gemini video drafts (2026-12-13)
+
+**Status: DRAFT / original MP4 download pending.** Two generated clips are visible in the Robbie 1961 Gemini conversation. Both players display 0:10 although the prompts requested about six seconds and Gemini's completion text describes six seconds. Actual MP4 duration, codec, hash and frame-level QA are not yet verified. Keep original video bytes in the private Robbie 1961 Chart 1 EX01 media archive per repository policy; register their exact Drive IDs and SHA-256 here or in the exercise asset manifest after transfer. No clip has been archived or promoted by this note.
+
+| Proposed original filename | Segment | Review / next edit |
+| --- | --- | --- |
+| `Robbie-C1-EX01-Clip01-BackwardStretch-DRAFT.mp4` | Gentle backward stretch, upright to upright | Candidate for the brief backward portion of the full repetition; inspect endpoints and trim/retime as needed. |
+| `Robbie-C1-EX01-Clip02-ForwardReach-DRAFT.mp4` | Forward reach and return, upright to upright | Owner: very close; ascent incorrectly sweeps arms around the body. Hands should retrace their descent path and return overhead without an outward sweep. Preserve the useful descent. |
+
+### Verbatim submitted prompts
+
+**Backward stretch:** Generate one playable six-second video loop, Robbie 1961, Chart 1 Exercise 1, gentle backward stretch only. Attached image 1 is the exact upright start and finish; image 2 shows the shallow peak. Begin with both shoes flat and arms overhead. Lift his chest slightly, let shoulders and hands move a little behind his hips, then return to the exact upright posture. One unhurried repetition. At the end his feet, hands and posture match frame one for a seamless loop. Locked camera and unchanged vintage gym, mat, shirt, face and shoes. Entire body visible, silent, no titles. Use six seconds if available.
+
+**Forward reach:** Generate a playable video, around six seconds. Robbie 1961 Chart 1 Exercise 1 forward reach and return. Match attached upright arms-overhead photo as the exact opening and closing posture. Keep his feet planted apart in the same spots. Hips move back and both knees bend slightly as he hinges forward from the hips, spine long, hands reaching down between his shoes to ankle height or lower. Reach once, then smoothly rise to upright with arms overhead. Hold briefly there for an edit join. Preserve the same face, shirt, shoes, mat, gym and fixed full-body camera. One continuous motion, silent.
+
+### Later editing experiment (not performed)
+
+- Preserve original MP4s unchanged and generate a separately named DRAFT edit.
+- Extract the successful descent and test reversing it for the ascent, avoiding duplicated turnaround frames and checking believable cloth/body motion. Match the upright overhead endpoint to the backward stretch.
+- Make the backward reach brief relative to the forward reach; connect the two parts into one smooth repetition, then test at least three consecutive cycles. Check hands, feet, identity, framing and velocity across joins before promotion.
+- Do not spend additional generation credits merely to repair a potentially editable segment. No new generation, release approval or publication is implied.
