@@ -581,3 +581,12 @@ Why: the Dec 3 Grok run/switch clips are 1280x720 at ~1.1 Mbps; the face is blot
 - Downloads land in the owner's Windows Downloads; read-only device access works; hard-linked files (nlink 2) won't stage, so pull them from Drive (they sync there) with the Drive connector.
 - Chrome side-panel uploads only accept files the owner attached in chat; Flow/Grok-generated images can't be moved across by Claude. Do edits inside the tool that will make the video.
 - Gravity check (A0046): switches already fall at ~9.8 m/s^2; Grok run floated ~1 frame. Frame drops overcorrect; optical-flow retime ghosts. Fix by regeneration, not retiming.
+
+
+### Dec 14: match run and switches by using ONE start still (r08) - CURRENT
+- Owner: the r07 run (Flow) and switches (Grok) read as two different boys at two angles, and the cuts looked odd. Fix: make BOTH clips in Grok from the same start still (post 1996cf03: toned-down build, zoomed out, 3/4 angle).
+  - Run: Make Video > Add Prompt, angle-holding jog prompt (post 60a16992).
+  - Switches: same still, the A0056 prompt (post 95b5fd6b).
+  - Result: same body, angle and background; cuts at matched poses (IoU ~0.83) look continuous.
+- Grok Extend does NOT change the movement: extending the jog with switch wording either kept jogging (gentle wording) or produced lunge-jumps (emphatic wording, capitals, "bounce/land", "BOTH feet"). A0058-A0060.
+- Owner rule (Dec 13, firm): never describe the exercise itself and never use strong or emphatic words ("scissor", "jump", "STOP", capitals). Describe calm body positions; let the start still carry the pose.

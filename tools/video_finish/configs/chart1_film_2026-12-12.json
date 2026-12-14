@@ -92,23 +92,23 @@
         "$comment_bg": "r02 (owner 2026-12-12): background matched region by region to the jog, removing the blue/pink/yellow shifts"
       },
       "grok_pair": {
-        "$comment": "r07 (2026-12-13, overnight): sharper sources. Run = Flow jog from Nano Banana 16:9 re-render of EX05A P02 (A0050, owner 'fantastic'), loop 36-104 (68 frames = 2 counts). Switches = Grok A0056 (toned-down build, 3/4 angle, owner 'finally working'), portrait 768x1152 padded to 16:9 (sw4_16x9.mp4). Block 37-133 = 10 foot positions, start/end IoU 0.906; entry/exit at run 85/86 (IoU 0.786). INTERIM: hair clipped at the top of each hop in the Grok source (needs the headroom re-run from post 1996cf03).",
-        "run": "/home/claude/flowrun/jog.mp4",
-        "run_drive_id": "1Zno-frPrpUGcZv3nSfaEFoXQXdQxPPMz",
-        "scissor": "/home/claude/flowrun/sw4_16x9.mp4",
-        "scissor_drive_id": "1XXvgFXAku7VOlReLifXjRbep4lOd-a6C (portrait original)",
+        "$comment": "r08 (2026-12-14): run and switches from the SAME Grok start still (post 1996cf03, toned-down build, zoomed out), so body, angle and light match. Run = Grok jog post 60a16992 (first 6 s of onetake1), loop 45-112 = 3 strides (22.3 frames each, autocorr). Switches = Grok post 95b5fd6b (A0056 prompt, no clipping), block 39-122, start/end IoU 0.86; entry/exit at run 95/96 (IoU 0.83). Both portrait 704x1280 padded to 16:9.",
+        "run": "/home/claude/flowrun/gjog_16x9.mp4",
+        "run_drive_id": "1KVqIZB4G2w-kDbrqGlIaBj7RICzt3AB3 (12 s one-take; first 6 s = jog)",
+        "scissor": "/home/claude/flowrun/gsw5_16x9.mp4",
+        "scissor_drive_id": "1IuVJ9Qn6rYsPV9VHOSXWZhObGshgvErT",
         "run_loop": [
-          36,
-          104
+          45,
+          111
         ],
-        "insert_at": 86,
+        "insert_at": 96,
         "block": [
           [
-            37,
-            134
+            39,
+            123
           ]
         ],
-        "frames_per_count": 34,
+        "frames_per_count": 22.33,
         "center_x": 640
       },
       "grok_pair_r06": {
@@ -133,6 +133,26 @@
           ]
         ],
         "frames_per_count": 24,
+        "center_x": 640
+      },
+      "grok_pair_r07": {
+        "$comment": "r07 (2026-12-13, overnight): sharper sources. Run = Flow jog from Nano Banana 16:9 re-render of EX05A P02 (A0050, owner 'fantastic'), loop 36-104 (68 frames = 2 counts). Switches = Grok A0056 (toned-down build, 3/4 angle, owner 'finally working'), portrait 768x1152 padded to 16:9 (sw4_16x9.mp4). Block 37-133 = 10 foot positions, start/end IoU 0.906; entry/exit at run 85/86 (IoU 0.786). INTERIM: hair clipped at the top of each hop in the Grok source (needs the headroom re-run from post 1996cf03).",
+        "run": "/home/claude/flowrun/jog.mp4",
+        "run_drive_id": "1Zno-frPrpUGcZv3nSfaEFoXQXdQxPPMz",
+        "scissor": "/home/claude/flowrun/sw4_16x9.mp4",
+        "scissor_drive_id": "1XXvgFXAku7VOlReLifXjRbep4lOd-a6C (portrait original)",
+        "run_loop": [
+          36,
+          104
+        ],
+        "insert_at": 86,
+        "block": [
+          [
+            37,
+            134
+          ]
+        ],
+        "frames_per_count": 34,
         "center_x": 640
       }
     }
