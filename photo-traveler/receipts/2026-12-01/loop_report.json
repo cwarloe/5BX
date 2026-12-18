@@ -1,0 +1,56 @@
+{
+ "EX01_toe_touch": {
+  "source": "ex01_clean",
+  "start": 41,
+  "end": 140,
+  "cycle_s": 4.12,
+  "joint": 1.14,
+  "verdict": "smooth",
+  "repeats": 4
+ },
+ "EX02_partial_situp": {
+  "source": "ex02_trim",
+  "start": 5,
+  "end": 71,
+  "cycle_s": 2.75,
+  "joint": 0.88,
+  "verdict": "smooth",
+  "repeats": 6
+ },
+ "EX03_leg_raise": {
+  "source": "ex03_join",
+  "start": 0,
+  "end": 384,
+  "cycle_s": 16.0,
+  "joint": 1.32,
+  "verdict": "smooth",
+  "repeats": 2
+ },
+ "EX04_knee_pushup": {
+  "source": "ex04_trim",
+  "start": 49,
+  "end": 142,
+  "cycle_s": 3.88,
+  "joint": 1.86,
+  "verdict": "slight hitch",
+  "repeats": 4
+ },
+ "EX05A_run_in_place": {
+  "source": "ex05a_trim",
+  "start": 118,
+  "end": 145,
+  "cycle_s": 1.12,
+  "joint": 1.09,
+  "verdict": "smooth",
+  "repeats": 14
+ },
+ "EX05B_scissor_hops": {
+  "source": "ex05b_trim",
+  "start": 104,
+  "end": 149,
+  "cycle_s": 1.88,
+  "joint": 1.12,
+  "verdict": "smooth",
+  "repeats": 8
+ }
+}
