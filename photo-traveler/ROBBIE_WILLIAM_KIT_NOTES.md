@@ -111,3 +111,96 @@ Use the existing slate-blue top, cream shorts, and white shoes for William’s C
 - Extract the successful descent and test reversing it for the ascent, avoiding duplicated turnaround frames and checking believable cloth/body motion. Match the upright overhead endpoint to the backward stretch.
 - Make the backward reach brief relative to the forward reach; connect the two parts into one smooth repetition, then test at least three consecutive cycles. Check hands, feet, identity, framing and velocity across joins before promotion.
 - Do not spend additional generation credits merely to repair a potentially editable segment. No new generation, release approval or publication is implied.
+
+## Robbie 1961 — Chart 1 Gemini video loops: what worked (2026-12-23)
+
+Status: TEST. Loops for EX01 (toe touch + backward stretch), EX02 (partial sit-up), EX03 (alternating leg raise) and EX04 (knee push-up) were built from Gemini clips and reviewed by Charles in chat. They are not accepted finals and are not yet archived to Drive. Tool: Gemini web app, **Helium** mode, video generation in the chat (10.0 s, 1280×720, 24 fps, 240 frames, silent).
+
+### The gym background is not a problem in Gemini
+
+Gemini generated Robbie's stills in the 1961 school gym and then animated them with the gym intact. Every clip measured under 0.5 px of camera drift across all 240 frames (phase correlation). No white-studio plate, cut-out or compositing step was needed. This is the opposite of the Flow/white-background route in `tools/video_finish/`. For Robbie, generate the still in the gym and animate the still.
+
+### Prompt format that works
+
+One standalone prompt, in a **fresh chat**, with **only one image attached**: the pose the exercise starts and ends on. Structure:
+
+1. `Generate one 10-second photorealistic video based on the attached photo of a boy [doing X] on a mat in a 1961 school gym.`
+2. Opening pose, described literally: `The video opens on exactly this position: …`
+3. `Hold still for N seconds.` Then the movement, described body part by body part, with its limit: `rising to exactly the position shown in the photo and no higher`.
+4. A count: `Exactly one lift.` / `exactly two knee push-ups at a steady, even pace`.
+5. Return: `ending in exactly the position shown in the photo. Hold still for the final N seconds.`
+6. What must not move: `His knees and hands stay in the same spots on the mat…`
+7. Fixed footer: `Locked tripod camera: no zoom, no pan, no drift. Keep the boy, his navy Chuck Taylor high-top sneakers, white T-shirt with navy trim, navy shorts, the mat and the gym exactly as they look in the photo. Silent, one continuous shot.`
+
+Kit fix that worked on stills: add `His shoes are Chuck Taylor high tops` to the image prompt.
+
+### What did not work, and why
+
+| Result | Cause | Rule |
+| --- | --- | --- |
+| Asked for a variation in the same chat; got the previous clip back almost pixel for pixel (`e636fc4e`). | Gemini reused its own earlier video in the conversation. | Any new take runs in a fresh chat. To use an edited still, put it in Drive first, then attach it from Drive. |
+| Front-leg images attached for a far-leg prompt; wrong leg lifted. | The other leg's images were in context. | One image only: the peak pose of the limb being animated. Never mention the other leg. |
+| Lifts went too high, then bounced. | No ceiling on the movement. | `to exactly the height in the photo and no higher`; hold at both ends. |
+| Frozen-looking body in the two-rep push-up. | Prompt only described the push-up. | Ask for small independent movement: feet flex or wiggle, ankles cross and uncross, a breath and a slight shift at the top. It reads as far more real. Too much is possible (feet dropped at the end of `66f55e97`), so use the part before it happens. |
+| Image edit "make his legs full size" barely changed the legs. | Edits keep the composition; the legs were roughly right. | Judge proportions in the video, not the still. Remake from scratch if a still is really wrong. |
+| First request sometimes refused ("I'm having a hard time…"). | Intermittent. | Click Try again once. |
+
+Chart 1 note: the boy is a beginner. Uneven depth between reps (one shallow push-up among three) is acceptable and helps it look real.
+
+### Editing: from a 10-second clip to a minute
+
+Charles's rules: use the **full** movement, keep the natural body motion, no bounce, no unneeded pause. Tool: `tools/video_finish/gemini_loop.py` (seam search, drift check, optical-flow morph, fixed-length output, seam contact sheet).
+
+- **Seam:** pick the best-matching rest frames near the start and end, and join with an 8–10 frame optical-flow morph at rest. A plain crossfade ghosts.
+- **Don't trim reps to make the seam easy.** For EX04, a segment chosen only for its seam score cut the reps to half depth, and alternating forward/reversed plays threw away the natural motion. Both were rejected. Loop the whole clip forward, ending just before any end-of-clip settling.
+- **Speed:** EX01 played at 1.5× with the pause at the top removed. Charles: "doesn't need to go so slow".
+- **Bounce:** when a take rises past the target, use the clean rise and its time-reverse as the descent rather than the take's own descent.
+- **Two clips, one movement** (EX01 toe touch → backward stretch; EX03 front leg → back leg): trim each to rest, morph rest to rest between them, and morph back to the first frame.
+- Always check a contact sheet across the seam before handing off.
+
+### Clips used (Charles's Downloads, synced to Drive "Downloads")
+
+| Exercise | Source clip | Cut | Output |
+| --- | --- | --- | --- |
+| EX01 | `3a7440d4` toe touch + `89bf1138` backward stretch | A[18:172] → 6-frame morph → S[24:107] → 8-frame morph → A[18], 1.5× | `C1_EX01_Robbie_ToeTouch_BackStretch_LOOP.mp4` (7.0 s) |
+| EX02 | `65822a82` (Drive `13V3kHl0t6kEtyqEVP4bBja5Qp86yVzEI`), SHA-256 `8aa39b8284e4b9f1…` | full clip 36→204, 10-frame morph | `C1_EX02_Robbie_PartialSitUp_LOOP.mp4` (7.5 s) |
+| EX03 | "ROBBIE LEG RAISE USE THESE": `FRONT_LEG UP` + `0743ba1e` back leg | front rest + rise + reverse; morph; back B[59:193]; morph | `C1_EX03_Robbie_Alternating_HighTops_LOOP.mp4` (11.4 s) |
+| EX04 | `66f55e97`, SHA-256 `34dce2634626eae5…` (three reps, natural foot motion) | frames 0→185, 10-frame morph | `C1_EX04_Robbie_KneePushUp_LOOP.mp4` (8.2 s), `_1min.mp4` |
+
+EX04 still: the leg-proportion edit is in Drive Chart 1 as `C1_EX04_P01_Robbie.jpeg` (`1XxDBh6kmH3gYkP_qIkSLQ1g-k9IjSIcA`, SHA-256 `50616d22d8c9c7fb…`).
+
+### Verbatim prompts that produced usable clips
+
+**EX02 partial sit-up** (attached `C1_EX02_P02_Robbie` only): Generate one 10-second photorealistic video based on the attached photo of a boy on a mat in a 1961 school gym. The video opens with him lying flat on his back on the mat, head resting on the mat, legs straight, arms along his sides. Hold still for 2 seconds. Then he lifts his head and shoulders off the mat to look at his heels, rising to exactly the position shown in the photo and no higher. Hold briefly, then lower his head and shoulders back down until he is lying flat again. Hold still, lying flat, for the final 2 seconds. Exactly one lift. Arms stay along his sides, and his legs and feet stay flat on the mat the whole time. Locked tripod camera: no zoom, no pan, no drift. Keep the boy, his navy Chuck Taylor high-top sneakers, white T-shirt with navy trim, navy shorts, the mat and the gym exactly as they look in the photo. Silent, one continuous shot.
+
+**EX04 knee push-up with natural movement** (attached `C1_EX04_P01_Robbie.jpeg` only, fresh chat): Generate one 10-second photorealistic video based on the attached photo of a boy doing knee push-ups on a mat in a 1961 school gym. The video opens on exactly this position: knees on the mat, lower legs raised with his feet in the air behind him, arms straight, hands flat on the mat under his shoulders. He does exactly two knee push-ups at a steady, even pace, lowering his chest until it nearly touches the mat and pushing back up until his arms are straight, ending in exactly the position shown in the photo. He looks alive, not frozen: his raised feet and lower legs move a little on their own the whole time, independent of each other and of his body. One foot flexes or wiggles, his ankles cross and uncross slightly, his lower legs sway a little. At the top of each push-up he settles for a moment with a small breath and a slight shift of his shoulders and head. Keep these movements small and natural. His knees and hands stay in the same spots on the mat, and his body stays straight from head to knees during each push-up. Locked tripod camera: no zoom, no pan, no drift. Keep the boy, his navy Chuck Taylor high-top sneakers, white T-shirt with navy trim, navy shorts, the mat and the gym exactly as they look in the photo. Silent, one continuous shot.
+
+Gemini gave three push-ups, not two. Count instructions are approximate; the clip was still usable.
+
+### Practical notes for running Gemini through Claude in Chrome
+
+- A fresh chat defaults to Helium; attach from Drive (+ → Add from Drive → search the exact filename). The picker sometimes hangs on skeleton tiles; close it and reopen.
+- New downloads are hardlinked for the first minute or so and can't be staged from the PC. Wait about 40 seconds, or fetch the Drive copy.
+- Edited images can take a long time to reach Drive. Upload the still to the Chart folder through the Drive connector instead of waiting.
+- The video download arrow appears on hover; if a click doesn't produce a file, have Charles click it.
+
+### Drive copies (TEST) — 2026-12-23
+
+Folder: [Robbie 1961 › Chart 1 Videos - Robbie TEST](https://drive.google.com/drive/folders/1gXy4vocnN1Dzf9AhURw6MOwozblspjFK)
+
+| File | Drive ID | SHA-256 |
+| --- | --- | --- |
+| `C1_EX01_Robbie_ToeTouch_BackStretch_LOOP.mp4` | `1AB4R-AfEGkfJr82olZxv8RTYd5_wm9JO` | `c5e28d1a89ec8c72…` |
+| `C1_EX02_Robbie_PartialSitUp_LOOP.mp4` | `1a5AdML6CXNzFcm_WKVrdEJEMLN5hyPUT` | `b72c2d9793fc72d0…` |
+| `C1_EX03_Robbie_Alternating_HighTops_LOOP.mp4` | `1NuoJenv1FzBqWII0c8XmyWN2VzQsPQU0` | `f0f3f563875cf677…` |
+| `C1_EX04_Robbie_KneePushUp_LOOP.mp4` | `1ar5PfKFGDulsHNt_DVORSCVIAjZKMmka` | `ee904ccbe1b580ee…` |
+| `C1_EX04_Robbie_KneePushUp_1min_Mixed.mp4` (re-encoded under the connector's ~7 MB upload limit) | `1nkw3hiAiToArvx7Gv44HeTjJh8ZmFiDr` | `89b643bbb2d43dee…` |
+
+### Mixed minute: calm first, lively reps later (Charles's idea)
+
+Two takes of the same push-up, mixed:
+
+- **Calm:** `30d6005f` (two reps, little foot movement). Its second rep, A[88:156], loops almost invisibly (seam difference 2.5).
+- **Lively:** `66f55e97` (three reps, feet moving on their own).
+
+Layout: about 24 s of calm reps, then lively pairs inserted at roughly 24–29 s, 38–47 s and 52–60 s, separated by calm reps, so the movement increases toward the end of the exercise. Joins use the closest matching frames between the two takes (A146→B92, B198→A93, B185→B0, B98→A90; differences 3.9–5.1) with 10-frame optical-flow morphs. Recipe and frame plan: `calm*7 + L1 + calm + L2 + L1`, where `L1 = A[88:146] → B[92:198] → A[93:156]` and `L2 = A[88:146] → B[92:185] → B[0:98] → A[90:156]`.
