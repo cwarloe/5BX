@@ -183,3 +183,24 @@ Gemini gave three push-ups, not two. Count instructions are approximate; the cli
 - New downloads are hardlinked for the first minute or so and can't be staged from the PC. Wait about 40 seconds, or fetch the Drive copy.
 - Edited images can take a long time to reach Drive. Upload the still to the Chart folder through the Drive connector instead of waiting.
 - The video download arrow appears on hover; if a click doesn't produce a file, have Charles click it.
+
+### Drive copies (TEST) — 2026-12-23
+
+Folder: [Robbie 1961 › Chart 1 Videos - Robbie TEST](https://drive.google.com/drive/folders/1gXy4vocnN1Dzf9AhURw6MOwozblspjFK)
+
+| File | Drive ID | SHA-256 |
+| --- | --- | --- |
+| `C1_EX01_Robbie_ToeTouch_BackStretch_LOOP.mp4` | `1AB4R-AfEGkfJr82olZxv8RTYd5_wm9JO` | `c5e28d1a89ec8c72…` |
+| `C1_EX02_Robbie_PartialSitUp_LOOP.mp4` | `1a5AdML6CXNzFcm_WKVrdEJEMLN5hyPUT` | `b72c2d9793fc72d0…` |
+| `C1_EX03_Robbie_Alternating_HighTops_LOOP.mp4` | `1NuoJenv1FzBqWII0c8XmyWN2VzQsPQU0` | `f0f3f563875cf677…` |
+| `C1_EX04_Robbie_KneePushUp_LOOP.mp4` | `1ar5PfKFGDulsHNt_DVORSCVIAjZKMmka` | `ee904ccbe1b580ee…` |
+| `C1_EX04_Robbie_KneePushUp_1min_Mixed.mp4` (re-encoded under the connector's ~7 MB upload limit) | `1nkw3hiAiToArvx7Gv44HeTjJh8ZmFiDr` | `89b643bbb2d43dee…` |
+
+### Mixed minute: calm first, lively reps later (Charles's idea)
+
+Two takes of the same push-up, mixed:
+
+- **Calm:** `30d6005f` (two reps, little foot movement). Its second rep, A[88:156], loops almost invisibly (seam difference 2.5).
+- **Lively:** `66f55e97` (three reps, feet moving on their own).
+
+Layout: about 24 s of calm reps, then lively pairs inserted at roughly 24–29 s, 38–47 s and 52–60 s, separated by calm reps, so the movement increases toward the end of the exercise. Joins use the closest matching frames between the two takes (A146→B92, B198→A93, B185→B0, B98→A90; differences 3.9–5.1) with 10-frame optical-flow morphs. Recipe and frame plan: `calm*7 + L1 + calm + L2 + L1`, where `L1 = A[88:146] → B[92:198] → A[93:156]` and `L2 = A[88:146] → B[92:185] → B[0:98] → A[90:156]`.
