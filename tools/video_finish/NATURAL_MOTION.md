@@ -76,6 +76,8 @@ $work = "C:\temp\rife-test"
 $rife = "C:\tools\rife\rife-ncnn-vulkan.exe"
 $model = "C:\tools\rife\rife-v4.6"
 
+# Clear leftover frames from an earlier test so a shorter clip cannot pick up old PNGs.
+Remove-Item -Recurse -Force "$work\src", "$work\out" -ErrorAction SilentlyContinue
 New-Item -ItemType Directory -Force "$work\src", "$work\out" | Out-Null
 
 ffprobe -v error -select_streams v:0 -show_entries stream=r_frame_rate -of default=nw=1:nk=1 $clip
