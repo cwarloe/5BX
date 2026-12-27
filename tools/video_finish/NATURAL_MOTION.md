@@ -45,3 +45,55 @@ python3 -m tools.video_finish.blend_loop \
 The reviewed output SHA-256 is `14ee650422a6ed609461436bd5f856f709bf7d37bbcf7873d4f48fcdd2518358`. Encoder and dependency versions can affect the output hash. Check the decoded frame count, rep count, join behavior, and exit pose before using a new render.
 
 For another exercise, choose its own source frame ranges, repeats, and overlap from the original movement. Seven frames worked for this standing recovery at 24 fps. Use the amount its motion needs. A hard cut or an unedited sequence can be the best choice when it plays naturally.
+
+## Optional smoothing (RIFE)
+
+RIFE is an optional last polish for an already-approved clip. It is not a fix for generation drift, coloring, or exercise form, and it does not replace the current upscaling.
+
+Use it only when an approved slower Robbie 1961 loop still looks choppy at its native frame rate (usually 24 fps). On the Dec 25 test of `C1_EX01_CLIP02_Robbie1961_TEST.mp4` (a slower toe-touch rise and arm raise), RIFE 2x from 24 fps to 48 fps kept the in-between frames clean, with no heavy hand or arm warping, and midframe sharpness averaged about 94% of the source frames.
+
+Do not use it on faster moves such as jogs, hops, or running in place. On those clips the in-between frames smeared and warped limbs.
+
+Keep the current `realesr-general-x4v3` blend with light grain for upscaling. Photographic Real-ESRGAN (`x4plus`) smoothed skin compared with that blend and was much slower, so it is not part of this optional step. Video2X is not part of it either.
+
+Comparison files from the Robbie 1961 test are in [Tool Eval - Robbie 1961 (Dec 25)](https://drive.google.com/drive/folders/1AJzxU1w-AK0TkO5UjpU8gjjHKLiogVZ7).
+
+### Windows PowerShell (CPU)
+
+One-time setup:
+
+```powershell
+winget install Gyan.FFmpeg
+```
+
+Close and reopen PowerShell so `ffmpeg` and `ffprobe` are on PATH. Download the Windows zip from [rife-ncnn-vulkan (20221029)](https://github.com/nihui/rife-ncnn-vulkan/releases/tag/20221029) and extract it to `C:\tools\rife` so that `C:\tools\rife\rife-ncnn-vulkan.exe` exists.
+
+Run a 2x test. Replace `$clip` with the approved MP4. `-t 3` keeps the first pass to a 3-second segment. `-g -1` forces the CPU. If the PC has a Vulkan-capable GPU, `-g 0` is faster. The per-pair loop avoids dropping the last frames.
+
+```powershell
+$clip = "G:\My Drive\5BX Video\Robbie 1961\your_clip.mp4"
+$work = "C:\temp\rife-test"
+$rife = "C:\tools\rife\rife-ncnn-vulkan.exe"
+$model = "C:\tools\rife\rife-v4.6"
+
+New-Item -ItemType Directory -Force "$work\src", "$work\out" | Out-Null
+
+ffprobe -v error -select_streams v:0 -show_entries stream=r_frame_rate -of default=nw=1:nk=1 $clip
+
+ffmpeg -y -i $clip -t 3 "$work\src\frame_%05d.png"
+
+$frames = Get-ChildItem "$work\src\frame_*.png" | Sort-Object Name
+$idx = 1
+for ($i = 0; $i -lt $frames.Count - 1; $i++) {
+    Copy-Item $frames[$i].FullName ("$work\out\f_{0:D5}.png" -f $idx)
+    $idx++
+    & $rife -0 $frames[$i].FullName -1 $frames[$i + 1].FullName -o ("$work\out\f_{0:D5}.png" -f $idx) -m $model -g -1
+    $idx++
+}
+Copy-Item $frames[-1].FullName ("$work\out\f_{0:D5}.png" -f $idx)
+
+# Double the source frame rate: 48 if the source was 24, or 60 if the source was 30.
+ffmpeg -y -framerate 48 -i "$work\out\f_%05d.png" -c:v libx264 -pix_fmt yuv420p -crf 18 "$work\output_rife_48fps.mp4"
+```
+
+Watch the result against the original before treating it as a candidate. Charles still accepts each final video.
