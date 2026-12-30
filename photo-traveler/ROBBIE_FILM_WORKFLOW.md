@@ -57,11 +57,18 @@ Charles saw it in the finished film and chose not to redo it.
 
 Our check used stills several frames apart, so it missed this. Fast movement needs every frame checked.
 
+### Doubled hand in the EX01 loop
+Frames 103-106 of the toe-touching loop (about 1/6 second, once per 7-second repeat) show his raised hand twice, from a blended join between poses that did not match. Found after the film was accepted. **Prevention:** blend only near-identical poses; otherwise use a generated transition. Check every frame of a join, hands included, before repeating a loop.
+
 ### Smaller notes
 - Exercises 2-4 reuse parts of one tune. Consider a second tune for Chart 2.
 - 28 of the 146 run steps per round were placed by even spacing because the far foot was hard to track.
 - Do not use automatic loudness (`loudnorm`) on the final mix; it flattened voice against music. Use the fixed level in the script README.
 - The picture build should run alone. Other heavy work at the same time ran out of memory and stopped it.
+
+## YouTube thumbnail
+
+`thumb.py` makes it from the EX01 loop. "5BX" is the headline and "Chart One" the second line; "11-minute" goes only in the bottom strip (Charles: 5BX matters more than the 11 minutes). Keep the bottom-right corner clear for YouTube's time stamp. For Chart 2, change the chart name and pose.
 
 ## Cost
 
