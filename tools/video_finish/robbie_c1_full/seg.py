@@ -20,6 +20,8 @@ def loop(i):
     if i==1:
         p=patch1(f[0]).astype(np.float32);m=np.zeros((H,W),np.float32);cv2.ellipse(m,(1160,600),(31,30),0,0,360,1,-1);m=cv2.GaussianBlur(m,(0,0),2)[...,None]
         f=[(x*(1-m)+p*m+.5).astype(np.uint8) for x in f]
+        for k in range(103,108):
+            if os.path.exists(f'aud/L1_{k}.png'):f[k]=cv2.imread(f'aud/L1_{k}.png')
     return f
 def dur(n,est):
     f=f'aud/v{n}.mp3'
@@ -43,13 +45,9 @@ def cards(o,figs):
     bg=np.full((H,W),62,np.float32);n=84
     g=text([('ROBBIE','BoldCond',150,150,232),('in','Bold',44,322,215),('CHART ONE','BoldCond',150,372,232)],bg)
     for i in range(n):o.put(film(fade(g,i,n),300+i))
-    # title: multiple exposure of Robbie's own poses
-    base=np.full((H,W),188,np.float32)
-    for k,(m,x,op) in enumerate(figs):base=base*(1-m*op)+x*m*op
-    base[560:]=22;t=text([('The Five Basic Exercises','Bold',84,590,232)],base,False)
+    # title: the YouTube thumbnail design (thumb.py) in black and white
+    t=cv2.cvtColor(cv2.imread('C1_YouTube_Thumbnail_Robbie.png'),cv2.COLOR_BGR2GRAY).astype(np.float32);t=(t-36)*1.0+20
     n=120
-    im=Image.new('L',(W,H),0);d=ImageDraw.Draw(im);d.polygon([(0,70),(400,56),(400,206),(0,190)],fill=255);b=np.asarray(im)/255.;t=t*(1-b)+22*b
-    im=Image.new('L',(W,H),0);d=ImageDraw.Draw(im);d.text((205,130),'5BX Plan',font=ft('BoldItalic',86),fill=255,anchor='mm');b=np.asarray(im)/255.;t=t*(1-b)+232*b
     for i in range(n):o.put(film(fade(t.astype(np.float32),i,n),400+i))
 def excard(o,num,name,mins,still):
     n=78;g=cv2.GaussianBlur(bw(still),(0,0),7)*.36

@@ -1,7 +1,7 @@
 # How the Robbie Chart 1 film was made (repeat this for Chart 2)
 
 **Finished:** December 30, 2026 · **File:** `C1_FULL_Robbie_Chart1_TEST.mp4`, 14:03, 1280x720, 60 fps
-**Owner decision:** accepted by Charles on December 30, 2026: "Fantastic. Good to go." Not posted to YouTube yet, so the project stays v1.x under [VERSIONING.md](../VERSIONING.md).
+**Owner decision:** accepted by Charles on December 30, 2026: "Fantastic. Good to go." He then asked for the hand fix and the matching title card, both added the same day. Not posted to YouTube yet, so the project stays v1.x under [VERSIONING.md](../VERSIONING.md).
 
 Clip prompts: [ROBBIE_FLOW_PLAYBOOK.md](ROBBIE_FLOW_PLAYBOOK.md). Scripts, narration, music prompts and sound levels: [robbie_c1_full](../tools/video_finish/robbie_c1_full/README.md).
 
@@ -26,7 +26,7 @@ Clip prompts: [ROBBIE_FLOW_PLAYBOOK.md](ROBBIE_FLOW_PLAYBOOK.md). Scripts, narra
 | Part | Picture | Sound |
 |---|---|---|
 | Countdown, 8 s | Our own 8-to-3 film leader (the 1959 upload has none) | Projector, one beep |
-| Titles, 8.5 s | "Robbie in Chart One", then a multiple exposure of his own poses | Brass fanfare |
+| Titles, 8.5 s | "Robbie in Chart One", then the YouTube thumbnail design in black and white | Brass fanfare |
 | Opening, about 32 s | Black-and-white clips; he looks at the camera on "Say hello to Robbie" | Narration over theme |
 | Each exercise | Card, black-and-white demonstration, cut to colour right after "begin!" | Instructions, then music and coach calls |
 | End, 17 s | Tired finish, "Well done", "The End" | Closing line, last bars of the theme |
@@ -58,7 +58,7 @@ Charles saw it in the finished film and chose not to redo it.
 Our check used stills several frames apart, so it missed this. Fast movement needs every frame checked.
 
 ### Doubled hand in the EX01 loop
-Frames 103-106 of the toe-touching loop (about 1/6 second, once per 7-second repeat) show his raised hand twice, from a blended join between poses that did not match. Found after the film was accepted. **Prevention:** blend only near-identical poses; otherwise use a generated transition. Check every frame of a join, hands included, before repeating a loop.
+Frames 103-106 of the toe-touching loop (about 1/6 second, once per 7-second repeat) show his raised hand twice, from a blended join between poses that did not match. **Fixed December 30, 2026** before posting: `handfix.py` cuts him out of the clean frames on each side (102 and 108), moves the arms between the two poses with matched points, and places him on the clean gym. **Prevention:** blend only near-identical poses; otherwise use a generated transition. Check every frame of a join, hands included, before repeating a loop.
 
 ### Smaller notes
 - Exercises 2-4 reuse parts of one tune. Consider a second tune for Chart 2.
@@ -69,6 +69,10 @@ Frames 103-106 of the toe-touching loop (about 1/6 second, once per 7-second rep
 ## YouTube thumbnail
 
 `thumb.py` makes it from the EX01 loop. "5BX" is the headline and "Chart One" the second line; "11-minute" goes only in the bottom strip (Charles: 5BX matters more than the 11 minutes). Keep the bottom-right corner clear for YouTube's time stamp. For Chart 2, change the chart name and pose.
+
+## Posting to YouTube
+
+Robbie looks like a real person, so answer **Yes** to the AI question in YouTube Studio during upload (Attributes > **AI use**; older screens call it **Altered content**). Say it in the description too.
 
 ## Cost
 
