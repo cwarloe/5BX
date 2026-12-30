@@ -4,9 +4,12 @@ def track(x):                       # x: 1062x492 crop. returns face centre/size
     b,g,r=[x[...,i].astype(np.int16) for i in range(3)]
     dark=(x.max(2)<78);col=np.arange(492)
     navy=dark&(b>=r)
-    hair=dark[60:330,120:400];ys=np.where(hair.sum(1)>18)[0]
+    hair=dark[0:330,120:400];n=hair.sum(1);run=np.convolve(n>22,np.ones(28),'full')[27:27+len(n)]
+    ys=np.where((n>22)&(run>=26))[0]
     if not len(ys):return None
-    top=60+ys[0];xs=np.where(hair[ys[0]:ys[0]+70].sum(0)>8)[0]+120;cx=float((xs.min()+xs.max())/2)
+    top=int(ys[0]);xs=np.where(hair[top:top+70].sum(0)>14)[0]+120
+    if len(xs)<20:return None
+    cx=float((xs.min()+xs.max())/2)
     # collar = first navy band below the face
     band=x[top+130:top+260,int(cx)-70:int(cx)+80];d=(band.max(2)<85);yy,xx=np.where(d)
     cy=top+130+np.percentile(yy,85) if len(yy)>40 else top+205
