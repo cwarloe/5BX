@@ -1,6 +1,7 @@
 """Storyboard + flipbook for the revised Chart 1 film. Stills only."""
 from seg import *
 import base64,html
+from lead import target,dots
 SB='aud/sb/';FILM='C1_FULL_Robbie_Chart1_TEST.mp4'
 def excard2(name,still,seed):      # new exercise card: Chart 1 + exercise name, nothing else
     g=cv2.GaussianBlur(bw(still),(0,0),7)*.36
@@ -20,7 +21,9 @@ if __name__=='__main__':
         n=len(S)+1;cv2.imwrite(f'{SB}{n:02d}.jpg',cv2.resize(img,(960,540),interpolation=cv2.INTER_AREA),[1,84]);S.append(dict(n=n,sec=sec,t=t[0],d=d,title=title,see=see,hear=hear,tag=tag));t[0]+=d
     O='Opening'
     tc=cv2.cvtColor(cv2.imread('C1_YouTube_Thumbnail_Robbie.png'),cv2.COLOR_BGR2GRAY).astype(np.float32)-16
-    for n in(5,4,3,2,1):add(O,count(n),1,f'Countdown {n}','Film leader, one second per number.','Projector noise'+(', one beep.' if n==1 else '.'),'FIRST')
+    add(O,film(target(),21,2.),1.7,'Timing target','Our own version of the target that opens the 1959 film.','Projector starts up.','NEW')
+    add(O,film(dots(),22,2.),.3,'Punched dots','A quick flash, like the lab marks in the original.','Projector noise.','NEW')
+    for n in(3,2,1):add(O,count(n),1,f'Countdown {n}','One second per number.','Projector noise'+(', one beep.' if n==1 else '.'),'SHORTER')
     add(O,film(tc,31),8,'Title card','Your thumbnail in black and white, on screen for 8 seconds instead of 5.','Brass fanfare, which is 8 seconds long.','LONGER')
     r=at('p2_round.mp4',20.1)
     for i,(im,nm,h) in enumerate(((L[1][50],'Toe touching',"“Eleven minutes a day. That's all it takes!”"),(L[2][75],'Partial sit-up','“No fancy equipment. No gymnasium membership.”'),(L[3][150],'Leg raise','“Just you, a patch of floor, and a little get-up-and-go.”'),(L[4][25],'Knee push-up','“These are the Five Basic Exercises…”'),(r,'Running in place','“…and this is Chart One, where everybody begins.”'))):

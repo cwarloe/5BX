@@ -21,24 +21,28 @@ Clip prompts: [ROBBIE_FLOW_PLAYBOOK.md](ROBBIE_FLOW_PLAYBOOK.md). Scripts, narra
 12. **Check:** still frames across the whole film, sound level by section, and a transcript of the finished mix.
 13. **Charles watches it** at full speed with sound and decides.
 
-## Film structure
+## Film structure (first cut; see the revised cut below)
 
 | Part | Picture | Sound |
 |---|---|---|
-| Countdown, 8 s | Our own 8-to-3 film leader (the 1959 upload has none) | Projector, one beep |
+| Countdown, 8 s | First cut only: our own 8-to-3 film leader | Projector, one beep |
 | Titles, 8.5 s | "Robbie in Chart One", then the YouTube thumbnail design in black and white | Brass fanfare |
 | Opening, about 32 s | Black-and-white clips; he looks at the camera on "Say hello to Robbie" | Narration over theme |
 | Each exercise | Card, black-and-white demonstration, cut to colour right after "begin!" | Instructions, then music and coach calls |
 | End, 17 s | Tired finish, "Well done", "The End" | Closing line, last bars of the theme |
 
-## Revised cut (storyboard stage, December 30, 2026)
+## Revised cut: the one to post (14:05, rendered December 30, 2026)
 
-Charles asked for changes before posting, and for a **storyboard before any new render**. The cut above is no longer the one to post.
-- 5-second countdown, then the title card for 8 seconds (countdown first is the period order), then short clips of the five exercises in workout order.
-- Ending follows the 1959 film: he looks pleased, the title card returns, and "The End" appears over it before a fade to black.
+Charles approved the storyboard, then the film was rendered from it. The full render still needs his viewing. Do this for Chart 2: **storyboard first, render second.**
+- **Start:** timing target 1.7 s, punched dots 0.3 s, then 3-2-1. Modeled on the 1959 film's own leader, drawn by us (`lead.py`).
+- **Title card** for 8 seconds, matching the 8-second fanfare.
+- **Opening clips** in workout order, then he looks at the camera, jogs, catches his breath and smiles, each on its matching line.
+- **Exercise cards** say only "Chart 1" and the exercise name. No card says "Robbie"; the narrator introduces him.
+- **Ending** follows the 1959 film: he looks pleased, the title card returns, "The End" appears over it, fade to black. The last 11 seconds leave room for YouTube end-screen links.
 - "Chart 1", not "Chart One", on every card and the thumbnail.
-- Exercise cards say only "Chart 1" and the exercise name. No card says "Robbie"; the narrator introduces him.
-- `board.py` builds the storyboard and flipbook (`C1_Robbie_Storyboard_v2_TEST.html`) from still frames. **Render only after he approves it.** Do this first for Chart 2.
+
+Build order: `chart1.py full` (demonstrations and exercise loops), `board.py` (storyboard), `cut2.py` (final picture), `mix.py` (sound), then the join command in the script README.
+Chapters: 0:00 titles, 0:13 meet Robbie, 0:44, 3:11, 4:29, 5:53, 7:16 exercises 1-5, 13:47 end.
 
 ## What worked
 

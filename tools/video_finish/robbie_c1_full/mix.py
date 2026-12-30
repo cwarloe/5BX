@@ -16,7 +16,7 @@ def put(B,x,t,g=1.):
     n=min(len(x),N-i);B[i:i+n]+=x[:n]*g
 def span(n):a=S[n];return a[0][0],a[-1][0]+a[-1][1]
 v={k:fade(lufs(load(k),-17)) for k in('v0','v1','v2','v3','v4','v5','v9')}
-put(V,v['v0'],span('open')[0]+.4)
+put(V,v['v0'],span('open')[0]+.9)
 for i in range(1,6):put(V,v[f'v{i}'],span(f'card{i}')[0]+.5)
 put(V,v['v9'],span('end')[0]+.5)
 c=lufs(load('calls'),-17);w=json.load(open('aud/asr.json'))['calls']
@@ -46,7 +46,7 @@ for i in range(1,6):bed(pj,span(f'card{i}')[0],span(f'demo{i}')[1],-37)
 bed(pj,*q,-35)
 for i in range(1,5):bed(rm,*span(f'ex{i}'),-46)
 bed(rm,span('ex5')[0],span('fin')[1],-46)
-t=np.arange(int(.0833*SR))/SR;put(X,fade(np.sin(2*np.pi*1000*t).astype(np.float32),.002,.002),6.0,.18)
+t=np.arange(int(.0833*SR))/SR;put(X,fade(np.sin(2*np.pi*1000*t).astype(np.float32),.002,.002),4.0,.18)
 s2=load('step2');hits=[1.032,1.836,2.669,3.438,4.276,5.106,5.908];H=[]
 for h in hits:
     x=s2[int((h-.02)*SR):int((h+.30)*SR)];H.append(fade(x/np.abs(x).max(),.004,.12))
