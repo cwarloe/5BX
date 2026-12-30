@@ -34,7 +34,9 @@ Clip prompts: [ROBBIE_FLOW_PLAYBOOK.md](ROBBIE_FLOW_PLAYBOOK.md). Scripts, narra
 ## Revised cut (storyboard stage, December 30, 2026)
 
 Charles asked for changes before posting, and for a **storyboard before any new render**. The cut above is no longer the one to post.
-- Title card first, then a 5-second countdown, then short clips of the five exercises in workout order.
+- 5-second countdown, then the title card for 8 seconds (countdown first is the period order), then short clips of the five exercises in workout order.
+- Ending follows the 1959 film: he looks pleased, the title card returns, and "The End" appears over it before a fade to black.
+- "Chart 1", not "Chart One", on every card and the thumbnail.
 - Exercise cards say only "Chart 1" and the exercise name. No card says "Robbie"; the narrator introduces him.
 - `board.py` builds the storyboard and flipbook (`C1_Robbie_Storyboard_v2_TEST.html`) from still frames. **Render only after he approves it.** Do this first for Chart 2.
 

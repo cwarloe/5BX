@@ -20,8 +20,8 @@ if __name__=='__main__':
         n=len(S)+1;cv2.imwrite(f'{SB}{n:02d}.jpg',cv2.resize(img,(960,540),interpolation=cv2.INTER_AREA),[1,84]);S.append(dict(n=n,sec=sec,t=t[0],d=d,title=title,see=see,hear=hear,tag=tag));t[0]+=d
     O='Opening'
     tc=cv2.cvtColor(cv2.imread('C1_YouTube_Thumbnail_Robbie.png'),cv2.COLOR_BGR2GRAY).astype(np.float32)-16
-    add(O,film(tc,31),5,'Title card','Your card in black and white, now the very first thing on screen.','Brass fanfare.','MOVED')
-    for n in(5,4,3,2,1):add(O,count(n),1,f'Countdown {n}','Film leader, one second per number.','Projector noise'+(', one beep.' if n==1 else '.'),'SHORTER')
+    for n in(5,4,3,2,1):add(O,count(n),1,f'Countdown {n}','Film leader, one second per number.','Projector noise'+(', one beep.' if n==1 else '.'),'FIRST')
+    add(O,film(tc,31),8,'Title card','Your thumbnail in black and white, on screen for 8 seconds instead of 5.','Brass fanfare, which is 8 seconds long.','LONGER')
     r=at('p2_round.mp4',20.1)
     for i,(im,nm,h) in enumerate(((L[1][50],'Toe touching',"“Eleven minutes a day. That's all it takes!”"),(L[2][75],'Partial sit-up','“No fancy equipment. No gymnasium membership.”'),(L[3][150],'Leg raise','“Just you, a patch of floor, and a little get-up-and-go.”'),(L[4][25],'Knee push-up','“These are the Five Basic Exercises…”'),(r,'Running in place','“…and this is Chart One, where everybody begins.”'))):
         add(O,M(im,40+i),3.46,f'Clip {i+1}: {nm}','Short moving clip, in workout order.',h,'NEW ORDER')
@@ -43,8 +43,9 @@ if __name__=='__main__':
     add(X,at('p2_round.mp4',81.1),4*9.72,'Ten jumps, each round','Foot slides on the first jump only.','“Ten jumps! Switch those feet!” “And back to the run!”')
     X='Finish'
     add(X,at('p_fin.mp4',5.),dd['fin'],'Tired finish','He slows, catches his breath and smiles.','“And rest.” Music ends.')
-    e=t0['end'];add(X,at(FILM,e+4),dd['end']-3,'Closing card','“Well done. Same time tomorrow.”','“And there you have it! … Same time tomorrow?”')
-    add(X,at(FILM,e+9.7),3,'The End','End card.','Last bars of the theme.')
+    z=at('p_fin.mp4',5.8);add(X,M(z,80),6.2,'He looks pleased with his finish','The picture turns black and white and holds on his smile.','“And there you have it! Five exercises, eleven minutes. Well done, Robbie! And well done, you.”','NEW')
+    add(X,film(tc,81),3,'Title card returns','Slow dissolve from Robbie to the 5BX card.','“Same time tomorrow?”','NEW')
+    te=text([('THE END','BoldCond',230,214,245)],tc*.38);add(X,film(te,82),8,'“The End” over the card','The words appear over the card, then it fades to black.','Theme finishes. Room for YouTube end-screen links.','NEW')
     json.dump(S,open('aud/board.json','w'));print(len(S),'frames; film length %d:%02d'%divmod(round(t[0]),60))
     f=lambda x:'%d:%02d'%divmod(int(x+.001),60)
     I=[ 'data:image/jpeg;base64,'+base64.b64encode(open(f'{SB}{s["n"]:02d}.jpg','rb').read()).decode() for s in S]

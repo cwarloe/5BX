@@ -16,7 +16,7 @@ bg=bg*(1-m)+np.clip((x-128)*1.08+134,0,255)*m
 im=Image.fromarray(cv2.cvtColor(bg.clip(0,255).astype(np.uint8),cv2.COLOR_BGR2RGB));d=ImageDraw.Draw(im)
 navy=(24,34,66);red=(196,40,32);cream=(250,240,214)
 d.text((28,212),'5BX',font=ft('Bold',400),fill=red,anchor='lm',stroke_width=8,stroke_fill=red)
-d.text((40,480),'CHART ONE',font=ft('BoldCond',150),fill=navy,anchor='lm',stroke_width=3,stroke_fill=navy)
+d.text((38,478),'CHART 1',font=ft('BoldCond',196),fill=navy,anchor='lm',stroke_width=3,stroke_fill=navy)
 d.rectangle((0,600,W,H),fill=navy);d.text((40,660),'11-MINUTE FOLLOW-ALONG WORKOUT',font=ft('BoldCond',68),fill=cream,anchor='lm')
 o=np.asarray(im).astype(np.float32)+GR[0][...,None]*.35;Image.fromarray(o.clip(0,255).astype(np.uint8)).save('C1_YouTube_Thumbnail_Robbie.png')
 im.resize((246,138)).save('aud/th_s.png')
