@@ -1,5 +1,7 @@
 # Robbie 1961 and William 1980 — kit-matched pose review notes
 
+**Robbie video production: start with [ROBBIE_FILM_WORKFLOW.md](ROBBIE_FILM_WORKFLOW.md)** (how the accepted Chart 1 film was made, and what to change for Chart 2).
+
 **Updated:** 2026-12-12 (Boise local time) · **Status:** working TEST review guidance, not an approval of stills or generated video.
 
 ## Non-negotiable production insight: kit boundaries control motion inputs

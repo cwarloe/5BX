@@ -1,7 +1,8 @@
 # Robbie 1961: Flow playbook (start here for Chart 2)
 
-**Updated:** 2026-12-30 · **Status:** TEST. Charles reviewed these takes as they were made; final acceptance of the
-finished video is his. Covers Chart 1 EX05 (run in place, 75 counts then 10 jumps) and the EX03 loop.
+**Updated:** 2026-12-30 · **Status:** Charles accepted the finished Chart 1 film on December 30, 2026 ("Fantastic. Good to go."). Not yet published.
+This page covers the clip prompts for EX05 (75 counts, then 10 jumps) and the EX03 loop.
+**For the whole process, from stills to finished film with sound, see [ROBBIE_FILM_WORKFLOW.md](ROBBIE_FILM_WORKFLOW.md).**
 
 ## The short version
 

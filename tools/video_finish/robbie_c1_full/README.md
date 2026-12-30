@@ -1,4 +1,6 @@
-# Robbie Chart 1: full film (TEST, not owner-approved)
+# Robbie Chart 1: full film (accepted by Charles December 30, 2026; not yet published)
+
+Full process and lessons: [ROBBIE_FILM_WORKFLOW.md](../../../photo-traveler/ROBBIE_FILM_WORKFLOW.md)
 
 Order: 8-to-3 countdown leader, title cards, black-and-white opening under narration, then for each exercise a card,
 a black-and-white demonstration under narration, and a cut to colour on "begin!". Ends on the tired finish and an end card.
@@ -18,7 +20,7 @@ EX05 change: `../robbie_c1_ex05/round2.py` pins the planted rear foot so it slid
 
 ## Audio (ElevenLabs flow "Robbie Chart 1 - 5BX film audio")
 
-Status 2026-12-30: downloaded, mixed, first full version built (14:03). TEST, not owner-approved.
+Status 2026-12-30: downloaded, mixed, first full version built (14:03).
 `steps.py` tracks foot heights (first pass only), `steps2.py` turns them into landing times, `mix.py` writes `aud/mix.wav`.
 `aud/asr.json` (word times from `faster-whisper`) is used to cut the coach calls apart and to place the look-at-camera shot on "Say hello to Robbie".
 

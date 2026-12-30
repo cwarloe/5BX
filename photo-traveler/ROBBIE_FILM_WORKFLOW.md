@@ -1,0 +1,76 @@
+# How the Robbie Chart 1 film was made (repeat this for Chart 2)
+
+**Finished:** December 30, 2026 · **File:** `C1_FULL_Robbie_Chart1_TEST.mp4`, 14:03, 1280x720, 60 fps
+**Owner decision:** accepted by Charles on December 30, 2026: "Fantastic. Good to go." Not posted to YouTube yet, so the project stays v1.x under [VERSIONING.md](../VERSIONING.md).
+
+Clip prompts: [ROBBIE_FLOW_PLAYBOOK.md](ROBBIE_FLOW_PLAYBOOK.md). Scripts, narration, music prompts and sound levels: [robbie_c1_full](../tools/video_finish/robbie_c1_full/README.md).
+
+## Workflow, in order
+
+1. **Reuse first.** List the approved stills and loops, then generate only what is missing.
+2. **Make stills** in Google Flow, editing one good still into each pose so face, kit and gym match.
+3. **Animate** in Flow with a start and an end image, one movement per clip, camera locked.
+4. **Make each exercise loop.** The first and last frames must match closely enough to repeat unseen.
+5. **Join clips on exact frames.** If two clips do not meet, generate a short transition between the real last frame and the real first frame.
+6. **Fix motion, not pixels.** Time jumps against real gravity, and pin planted feet so they do not glide.
+7. **Get exercise times** from `data/5bx-charts.json`, and round to whole repetitions.
+8. **Write the narration** from the chart's own instructions. Use the 1959 film for structure and tone only; the wording is ours.
+9. **Generate audio** in ElevenLabs: narration, opening theme, exercise music, run music, sound effects.
+10. **Transcribe the narration** to check every word and get word times. Those times set the length of each demonstration and place key shots.
+11. **Build the picture**, then the sound mix, then join them without re-encoding the picture.
+12. **Check:** still frames across the whole film, sound level by section, and a transcript of the finished mix.
+13. **Charles watches it** at full speed with sound and decides.
+
+## Film structure
+
+| Part | Picture | Sound |
+|---|---|---|
+| Countdown, 8 s | Our own 8-to-3 film leader (the 1959 upload has none) | Projector, one beep |
+| Titles, 8.5 s | "Robbie in Chart One", then a multiple exposure of his own poses | Brass fanfare |
+| Opening, about 32 s | Black-and-white clips; he looks at the camera on "Say hello to Robbie" | Narration over theme |
+| Each exercise | Card, black-and-white demonstration, cut to colour right after "begin!" | Instructions, then music and coach calls |
+| End, 17 s | Tired finish, "Well done", "The End" | Closing line, last bars of the theme |
+
+## What worked
+
+- **Black and white for teaching, colour for doing.** The cut tells the viewer when to start.
+- **The narrator:** ElevenLabs "Andrew - Fifties Announcer", short friendly sentences. Every line was used from its first take.
+- **Period sound with a plain job:** theme for the opening, light tune for exercises 1-4, big band building through the run.
+- **Coach calls** at halfway, ten seconds left, rest, the ten jumps, back to the run and last round.
+- **Footsteps placed from his actual foot landings**, kept quiet.
+- **Original pixels.** The plain render beat the upscaled one, which looked waxy.
+- **A standing start and a tired finish**, so he does not begin or end mid-stride.
+- **Foot slide on the first jump only.** One slip looks real; the same slip every time looks like a loop.
+- **A short picture-only preview** before the full build.
+
+## Fix next time
+
+### White flash by his face during the jumps
+Charles saw it in the finished film and chose not to redo it.
+
+**Likely cause:** the jump clip had him at a slightly different size, so he was cut out, scaled to 0.91 and placed on the run's gym. Near the top of a jump his head crosses the bright window, and scraps of the original clip's window came along with the cut-out: a bright sliver beside his jaw and thin lines above his hair, for a few frames. Clear examples are at 81.83 s and 82.88 s of `p2_round.mp4`; the jump section repeats, so the flash does too.
+
+**Prevention, best first:**
+1. Generate jumps from a start frame taken from the run clip, so size and background already match and no cut-out is needed.
+2. Frame the shot with plain wall, not a window or lamp, behind his head at the **top** of the jump.
+3. If a cut-out is unavoidable, enlarge the head area and look at **every** frame at each jump peak. Remove anything not attached to him, and trim the edge where it crosses the window.
+
+Our check used stills several frames apart, so it missed this. Fast movement needs every frame checked.
+
+### Smaller notes
+- Exercises 2-4 reuse parts of one tune. Consider a second tune for Chart 2.
+- 28 of the 146 run steps per round were placed by even spacing because the far foot was hard to track.
+- Do not use automatic loudness (`loudnorm`) on the final mix; it flattened voice against music. Use the fixed level in the script README.
+- The picture build should run alone. Other heavy work at the same time ran out of memory and stopped it.
+
+## Cost
+
+- **ElevenLabs:** about 5,700 credits for all narration, music and effects.
+- **Google Flow:** the four EX05 clips were 9, 9, 15 and 15 credits; stills were free.
+
+## Chart 2 setup
+
+- Allow `elevenlabsusercontent.com` in claude.ai Settings > Capabilities (done December 30, 2026).
+- Audio originals are in the ElevenLabs flow "Robbie Chart 1 - 5BX film audio".
+- Keep the same narrator, countdown, card style and music family so the charts feel like one series.
+- **Open question for Charles:** the generation preflight in `CLAUDE.md` is written for Mark v1.6. Robbie needs his own version or a recorded exception before new paid clips.
