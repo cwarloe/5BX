@@ -25,7 +25,7 @@ arr=np.load('aud/figs.npy').astype(np.float32);figs=[(m,x,1.) for m,x in arr]
 seg('leader',leader);seg('title',lambda o:cards(o,figs))
 L={i:loop(i) for i in(1,2,3,4)}
 N=int(round((dur(0,34)+1)*24))
-shots=[L[1][:120],grab('p2_round.mp4',10,96),L[4][10:110],L[3][:100],grab('p_intro.mp4',.2,150),L[2][:130],grab('p2_round.mp4',80,96),L[1][20:]]
+shots=[L[1][:110],grab('p2_round.mp4',10,96),L[4][10:110],L[3][:100],grab('p_intro.mp4',.2,150),L[2][:130],grab('p2_round.mp4',80,96),L[1][20:]]
 op=[x for s in shots for x in s];op=(op+op)[:N];seg('open',lambda o:mono(o,op,5000))
 for i,(name,mins,est) in enumerate(EX,1):
     D=int(round((dur(i,est)+LEADIN-CARD+.15)*24))
@@ -36,7 +36,7 @@ for i,(name,mins,est) in enumerate(EX,1):
         demo=grab('p2_round.mp4',20,a)+grab('p2_round.mp4',79.5,b)+grab('p2_round.mp4',30,D-a-b)
     seg(f'card{i}',lambda o:excard(o,i,name,mins,still));seg(f'demo{i}',lambda o:mono(o,demo,6000+i*1000))
     if i<5:
-        o=Out(f'aud/g_loop{i}.mp4')
+        o=Out(f'aud/g_loop{i}.mp4',15)
         # two repeats so 24->60 cadence closes on a whole frame count
         for x in L[i]*2:o.put(x)
         o.close();d2=o.n/60;r=max(1,round(secs[i-1]/d2)) if full else 1

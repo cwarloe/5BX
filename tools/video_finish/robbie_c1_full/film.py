@@ -18,8 +18,8 @@ def film(g,i,k=1.):
 def bw(x):
     g=cv2.cvtColor(x,cv2.COLOR_BGR2GRAY).astype(np.float32)/255;return np.clip((g-.5)*1.12+.5,0,1)*235+8
 class Out:
-    def __init__(s,f,fps=60):
-        s.p=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr24 -s 1280x720 -r 60 -i - -c:v libx264 -preset veryfast -crf 15 -pix_fmt yuv420p -video_track_timescale 15360 {f}'.split(),stdin=subprocess.PIPE);s.t=0;s.n=0
+    def __init__(s,f,crf=20):
+        s.p=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr24 -s 1280x720 -r 60 -i - -c:v libx264 -preset veryfast -crf {crf} -pix_fmt yuv420p -video_track_timescale 15360 {f}'.split(),stdin=subprocess.PIPE);s.t=0;s.n=0
     def put(s,x): # one 24fps frame, nearest-repeated to 60
         s.t+=1;k=round(s.t*2.5)-s.n;b=x.tobytes()
         for _ in range(k):s.p.stdin.write(b)

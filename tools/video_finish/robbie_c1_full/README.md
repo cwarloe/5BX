@@ -18,8 +18,17 @@ EX05 change: `../robbie_c1_ex05/round2.py` pins the planted rear foot so it slid
 
 ## Audio (ElevenLabs flow "Robbie Chart 1 - 5BX film audio")
 
-Status 2026-12-30: generated, not yet heard or mixed. The cloud workspace cannot reach `elevenlabsusercontent.com`,
-so the files must be downloaded by the owner or the host allowed.
+Status 2026-12-30: downloaded, mixed, first full version built (14:03). TEST, not owner-approved.
+`steps.py` tracks foot heights (first pass only), `steps2.py` turns them into landing times, `mix.py` writes `aud/mix.wav`.
+`aud/asr.json` (word times from `faster-whisper`) is used to cut the coach calls apart and to place the look-at-camera shot on "Say hello to Robbie".
+
+Final join (keep the level fixed; `loudnorm` switched to dynamic mode and flattened voice against music):
+`ffmpeg -i aud/pic_full.mp4 -i aud/mix.wav -map 0:v -map 1:a -c:v copy -af "volume=9.5dB,alimiter=limit=0.8:attack=4:release=80:level=false,aresample=48000" -c:a aac -b:a 160k -ac 2 -movflags +faststart out.mp4`
+
+Levels: voice -17 dB, opening music -19, exercise music -24, music drops 10 dB under the voice, projector -37 under black-and-white film, gym tone -46, steps about -23, jump landings -18.
+Step sounds: 146 run steps per round, 28 of them placed by even spacing where the far foot could not be tracked; the 10 jump landings were read from the foot-height graph.
+Cloud sessions need `elevenlabsusercontent.com` allowed under claude.ai Settings > Capabilities to fetch audio. Do not run plotting code from a folder holding a file named `six.py`.
+
 Voice: "Andrew - Fifties Announcer" `p0Gik0TBCfzjohLCb7Mr`, model `eleven_v4`. All wording is original; the 1959 film was used for structure only.
 
 - **Opening (v0):** Eleven minutes a day. That's all it takes! No fancy equipment. No gymnasium membership. Just you, a patch of floor, and a little get-up-and-go. These are the Five Basic Exercises, and this is Chart One, where everybody begins. Say hello to Robbie. Now, Robbie's no champion athlete. He's a beginner, the same as you! So follow along at your own pace. And if you run short of breath, why, just ease up, and carry on when you're ready. All set? Then let's begin!
