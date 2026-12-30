@@ -11,7 +11,7 @@ finished video is his. Covers Chart 1 EX05 (run in place, 75 counts then 10 jump
 4. **Describe poses and movement in plain words.** Never the booklet's exercise names.
 5. **Ask for texture:** skin, hair, fabric, sweat. The sharpest clip was the one prompt that did.
 6. **Say "normal real-life speed"** for jumps, then measure the fall and retime if needed.
-7. **Upscale last**, once timing and joins are settled.
+7. **Then stop.** Keep the original pixels. No AI upscaling and no painted-on sweat: Charles rejected that version as waxy.
 
 ## Prompts that worked (verbatim)
 
@@ -72,7 +72,8 @@ same frames twice, with and without the skin, hair and fabric wording.
 | Trusting Gemini's "you have the full set" | The EX03 loop still had the old shirt with no navy collar | Check the frames of every finished loop |
 | Generated jumps at the speed they came | He fell at 40-66% of real gravity and looked slow-motion | Measure, then retime (below) |
 | Full-strength flush in post | Looked like sunburn and tinted the wall | Cheeks mostly, about 75% strength at most |
-| 1080p download in Flow for Gemini uploads | Only offered for clips generated in Flow | Generate in Flow, or upscale locally |
+| AI upscale to 1080p (Real-ESRGAN), still background, sweat added in post | **Rejected by Charles, December 30:** less real, smoothed, waxy, and worse resolution to the eye | Render from the original clips (`plain.py`). For more detail, generate it that way |
+| 1080p download in Flow for Gemini uploads | Only offered for clips generated in Flow | Generate in Flow. Its own 1080p option is untested here; compare one clip with Charles before using it |
 
 ## Finishing steps
 
@@ -85,16 +86,16 @@ result at 60 fps avoids dropping frames.
 
 **Keep the shoe slip.** Charles likes the small slide when his feet switch: canvas high-tops on a gym floor.
 
-**1080p.** The camera never moves, so upscale the empty gym once and Robbie frame by frame, then combine. This gives
-clips from different tools the same look. About 2.6 s per frame on two CPU cores.
+**Resolution.** Deliver at the clips' own 720p. `runsr.py`, `sweat.py` and `final.py` are kept only as a record of
+the rejected version.
 
 **Visible watermark.** Google lets you turn it off for new images and videos: Gemini **Settings > Media Watermark**.
 Here the spot was filled with real floor from the finish clip, which came out without the mark. This does not remove
 Google's invisible SynthID mark. Editing with ffmpeg may drop the file's Content Credentials, so say the video is
 AI-made wherever that matters.
 
-**Effort.** EX05 is the last exercise on the chart. He should start slightly flushed and build from there. Post-processing
-can add flush, sheen and damp hair, but generating him that way looks better.
+**Effort.** EX05 is the last exercise on the chart. He should start slightly flushed and build from there. Generate
+him that way. Adding flush and sheen in post was part of the rejected version.
 
 ## Chart 2 plan
 

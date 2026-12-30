@@ -13,9 +13,10 @@ the numbers. The method and prompts are in
 | `intro.py`, `intro2.py`, `intro_edit.py` | Standing intro: color match, cut out a wrong glance, join to the run-in |
 | `finish_clip.py` | Color-matches the tired finish and takes clean floor from it |
 | `measure_gravity.py` | Fits a parabola to each jump and compares it with real gravity |
-| `dump.py`, `srnet.py`, `runsr.py` | Upscale each distinct frame once (Real-ESRGAN `realesr-general-x4v3`, CPU) |
-| `sweat.py` | Tracks face and collar; adds flush, sheen and damp hair at a chosen strength |
-| `final.py` | Puts him on the upscaled background, retimes the jumps, ramps the sweat, writes 1080p60 |
+| **`plain.py`** | **Use this one.** Renders intro, round and finish from the original pixels: joins, jump timing and the watermark spot only |
+| `dump.py`, `srnet.py`, `runsr.py` | *Rejected look, kept for the record.* Upscale each distinct frame once (Real-ESRGAN `realesr-general-x4v3`, CPU) |
+| `sweat.py` | *Rejected look.* Tracks face and collar; adds flush, sheen and damp hair at a chosen strength |
+| `final.py` | *Rejected look.* Puts him on the upscaled background, retimes the jumps, ramps the sweat, writes 1080p60 |
 
 Needs `opencv-python-headless`, `numpy`, `scipy`, `torch`, `rembg` and `../gemini_loop.py` in the same folder.
 Model weights (not committed): the `realesr-general-x4v3.pth` and `realesr-general-wdn-x4v3.pth` files from the
