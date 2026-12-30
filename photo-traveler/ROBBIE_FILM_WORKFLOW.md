@@ -31,6 +31,13 @@ Clip prompts: [ROBBIE_FLOW_PLAYBOOK.md](ROBBIE_FLOW_PLAYBOOK.md). Scripts, narra
 | Each exercise | Card, black-and-white demonstration, cut to colour right after "begin!" | Instructions, then music and coach calls |
 | End, 17 s | Tired finish, "Well done", "The End" | Closing line, last bars of the theme |
 
+## Revised cut (storyboard stage, December 30, 2026)
+
+Charles asked for changes before posting, and for a **storyboard before any new render**. The cut above is no longer the one to post.
+- Title card first, then a 5-second countdown, then short clips of the five exercises in workout order.
+- Exercise cards say only "Chart 1" and the exercise name. No card says "Robbie"; the narrator introduces him.
+- `board.py` builds the storyboard and flipbook (`C1_Robbie_Storyboard_v2_TEST.html`) from still frames. **Render only after he approves it.** Do this first for Chart 2.
+
 ## What worked
 
 - **Black and white for teaching, colour for doing.** The cut tells the viewer when to start.
