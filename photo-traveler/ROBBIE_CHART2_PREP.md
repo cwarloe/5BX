@@ -136,6 +136,22 @@ Standing: 0.51 and 0.50. The feet-first camera angle shortens the thigh, which m
 - **Slimmer legs without regenerating:** `slim.py` narrows the legs with one fixed warp for every frame. It works only because the camera and his legs stay still. Run `slimrun.py`.
 - **Exercise 1 jerk:** in the small lift, his hands went from full speed to a stop and back. `ex1smooth.py` slows and eases it. It does not flatten his back. That needs a new clip from the flat-back still.
 
+### Build check against real boys (December 31)
+
+Estimates only: single frames, hand-read edges, front width plus side depth treated as an oval, and an assumed height of 171 cm. Allow about 10% either way. Medians are from CDC Advance Data 361 (1999-2002), ages 14 / 15. No 1960s girth table was found; boys then were probably leaner.
+
+| | Robbie | Median 14 / 15 |
+|---|---|---|
+| Thigh, just below the shorts, Chart 1 sit-up | 47 cm | 48.5 / 49.6 (measured higher up, at mid-thigh) |
+| Same, Chart 2 sit-up | 48 cm | |
+| Calf | 35-36 cm | 35.6 / 35.8 |
+| Upper arm | 27 cm | 27.0 / 27.6 |
+| Waist, over clothing | 76 cm | 75.0 / 76.4 |
+
+- His size is ordinary. **The muscle definition in the legs is what reads as trained**, most of all in the Chart 2 sit-up.
+- Slimming previews: Chart 1 `slim1.py` (thigh 0.54 of head height, about 43 cm). Chart 2 `slim.py` at 1.0 (0.55, 43 cm) or 1.45 (0.50, 41 cm). Charles leans toward 1.45. Not final.
+- Prompt wording for new stills: "slim, average teenage build, soft untrained legs with no visible muscle definition, legs the same thickness as in the attached standing picture".
+
 ## Storyboard
 
 `tools/video_finish/robbie_c2_full/board2.py` builds `C2_Robbie_Storyboard_TEST.html` (47 frames, about 13:39). Run `thumb2.py` first for the title card. Both use the helper scripts in `robbie_c1_full` and a `c2/` folder of stills.
