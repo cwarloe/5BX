@@ -94,6 +94,7 @@ Robbie looks like a real person, so answer **Yes** to the AI question in YouTube
 
 ## Chart 2 setup
 
+- **Stills and draft narration: [ROBBIE_CHART2_PREP.md](ROBBIE_CHART2_PREP.md)**
 - Allow `elevenlabsusercontent.com` in claude.ai Settings > Capabilities (done December 30, 2026).
 - Audio originals are in the ElevenLabs flow "Robbie Chart 1 - 5BX film audio".
 - Keep the same narrator, countdown, card style and music family so the charts feel like one series.
