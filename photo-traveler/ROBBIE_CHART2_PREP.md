@@ -56,6 +56,20 @@ Booklet: "Feet astride, arms upward. Touch floor and press (bounce) once then st
 - All earlier bend stills, including `Gemini_Generated_Image_695762cd290ef5a9.jpeg`, have a rounded back and are replaced.
 - Still wording that gave a flat back: "folded forward from his hip joints with a long, flat back. From his tailbone to the back of his head is one straight line ... His hips are pushed back behind his heels ... His chest is open and his shoulders are drawn back ... His knees have a slight, soft bend. His neck is in line with his back."
 
+### Exercise 1 stills now in Flow (saved as versions of `C2_EX01_1_arms_up.jpg`, 0 credits)
+
+| Version | Pose | Use |
+|---|---|---|
+| Original | Arms up | Yes |
+| First edit | Flat-back fold, hands at the lower shins | **Yes** |
+| Second edit | Asked to go lower; reached the floor but his back rounded again | No |
+| Third edit | Lean back of a few degrees, chin slightly raised | **Yes.** Replaces `C2_EX01_3_back_bend.jpg`, which leaned too far |
+
+- Charles prefers **making stills in Flow** (free, high resolution) even when Gemini makes the video.
+- The back bend is small: "just a bend back before the movement is completed."
+- Gemini cannot make video in a chat that has been editing images. Start a new chat and attach the finished stills.
+- Gemini suggested one Flow clip from arms up to the fold with the whole repetition in the prompt. That cannot work, because the clip must end on the fold. Use two clips: arms up to fold, then fold to lean back.
+
 ## Do not alter the Flow page
 
 On December 30 Flow refused a generation ("unusual activity", human check would not load) after the page had been changed by script to enlarge a picture. Zoom with screenshots only. If that message appears, stop and let Charles run it.
