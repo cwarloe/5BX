@@ -168,6 +168,15 @@ Estimates only: single frames, hand-read edges, front width plus side depth trea
 - Flow's 3-second clips are slow for this movement. Playing them about 1.35 times faster looks natural.
 - If Gemini seems stuck on "generating", refresh the page.
 
+### Draft 2 Exercise 1 rejected by Charles; redone as `ex1v4.py` (TEST, waiting for him)
+
+- **Why it failed:** the lean-back came from a different clip. His face, head size and arms changed at the top ("almost a body transformation").
+- **Rule: never join two different clips while he is standing or moving.** Pin both clips to one picture and meet there. Now `Teenage_boy_standing_up_0e5afcef.mp4` (floor to lean-back) and `Teenage_boy_folding_forward_17872a2c.mp4` (lean-back to floor) meet at `C2_EX01_3_back_bend.jpg`. 12 credits each, 60 in total for Chart 2.
+- **Check joins with big close-ups in order (`big.py`), not a small contact sheet.** The small sheet hid this problem.
+- **Do not speed clips up by blending frames.** Fast hands get a double image. `ex1v4.py` holds real frames on a 60 fps timeline instead.
+- His upper back still rounds briefly on the way down. A second take with firmer wording was refused by Flow ("unusual activity", refund promised). We stopped there. The prompt is in `receipt_EX01_lean_to_floor_take2.json`.
+- The film is not rebuilt yet. `chart2.py` expects a 24 fps `L1.mp4`; this clip is 60 fps, so handle it like `round5.mp4`.
+
 ## Storyboard
 
 `tools/video_finish/robbie_c2_full/board2.py` builds `C2_Robbie_Storyboard_TEST.html` (47 frames, about 13:39). Run `thumb2.py` first for the title card. Both use the helper scripts in `robbie_c1_full` and a `c2/` folder of stills.
