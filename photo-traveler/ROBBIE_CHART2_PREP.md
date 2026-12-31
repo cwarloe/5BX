@@ -70,6 +70,23 @@ Booklet: "Feet astride, arms upward. Touch floor and press (bounce) once then st
 - Gemini cannot make video in a chat that has been editing images. Start a new chat and attach the finished stills.
 - Gemini suggested one Flow clip from arms up to the fold with the whole repetition in the prompt. That cannot work, because the clip must end on the fold. Use two clips: arms up to fold, then fold to lean back.
 
+### Exercise 1 result (TEST, waiting for Charles's final look)
+
+Charles suggested reusing the rejected Gemini clip. It worked: `gemini_generated_video_b1430e5e.mp4` has a real floor touch with bent knees before and after the hop. `ex1cut.py` removes the hop and gives exactly two touches with a small lift between them and a small lean back. Forward frames only, about 7.3 s a repetition. **Check a rejected clip frame by frame before generating a new one.**
+
+- Exact order: 6-38, 69-75, 91-98, 67-75, 91-155, 188-222, then back to 6, with short blended joins.
+- First version read as three or four touches because of a near-touch before the join and a dip while he paused at the bottom. Both were cut.
+- Also made in Flow, not used yet: floor touch with a flat back, knees about halfway to a squat, hands 61/63 (correct size). It is the fifth version of `C2_EX01_1_arms_up.jpg`.
+- Narration line 1 re-recorded: "bounce" became "lift up a little". The first recording was also approved.
+
+### Kit check
+
+`C2_EX04_1_top.jpg` had a low-top near shoe. Fixed in Flow (version 2, 0 credits). Check collar, sleeve rings and high-tops on every still before animating.
+
+### Sending Flow stills to Gemini
+
+Download at 2K from Flow. The file syncs to Drive "Downloads" in under a minute. In a new Gemini chat choose + > Add from Drive and paste the Drive link. **Wait until the picture itself shows before sending.**
+
 ## Do not alter the Flow page
 
 On December 30 Flow refused a generation ("unusual activity", human check would not load) after the page had been changed by script to enlarge a picture. Zoom with screenshots only. If that message appears, stop and let Charles run it.
