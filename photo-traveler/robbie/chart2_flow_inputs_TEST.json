@@ -115,6 +115,12 @@
    "end": "EX04_top",
    "seconds": 6,
    "max_credits": 24
+  },
+  "EX04_rep_deep": {
+   "start": "EX04_top",
+   "end": "EX04_top",
+   "seconds": 6,
+   "max_credits": 24
   }
  }
 }
