@@ -1,14 +1,54 @@
 {
- "character": "Robbie 1961", "chart": 2, "status": "TEST",
- "approval": "Charles, December 30, 2026, in chat: generate in Gemini or Flow, up to about 200 Flow credits tonight.",
+ "character": "Robbie 1961",
+ "chart": 2,
+ "status": "TEST",
+ "approval": "Charles, December 30, 2026, in chat: generate in Gemini or Flow, up to about 200 Flow credits tonight. December 31, 2026: use Flow credits as needed, but no video just for the sake of it.",
  "budget_credits": 200,
  "flow_project": "f9b5de99-0f31-4509-bd85-7f67e488dc36",
  "stills": {
-  "EX02_sitting": {"flow_name": "C2_EX02_3_sitting.jpg", "drive_id": "1tf1JCdgKHUdv36YTRxrHCU20KNHX0qOW", "sha256": "3724684120a3bc9f40653730ca6bb6255b8dfa589587530c65a1edbeecfe257d"},
-  "EX02_lying": {"flow_name": "C2_EX02_2_halfway.jpg, version 2", "drive_id": "13L05JFHB8SJCw8rL5CW4viALd1QM63hQ", "sha256": "25abe9eeab502d9ec9f8401ccb797c9c70953cc2ff0222d92d5190fb47e240e8"}
+  "EX02_sitting": {
+   "flow_name": "C2_EX02_3_sitting.jpg",
+   "drive_id": "1tf1JCdgKHUdv36YTRxrHCU20KNHX0qOW",
+   "sha256": "3724684120a3bc9f40653730ca6bb6255b8dfa589587530c65a1edbeecfe257d"
+  },
+  "EX02_lying": {
+   "flow_name": "C2_EX02_2_halfway.jpg, version 2",
+   "drive_id": "13L05JFHB8SJCw8rL5CW4viALd1QM63hQ",
+   "sha256": "25abe9eeab502d9ec9f8401ccb797c9c70953cc2ff0222d92d5190fb47e240e8"
+  },
+  "EX01_arms_up": {
+   "flow_name": "C2_EX01_1_arms_up.jpg, version 1",
+   "sha256": "ec21c167cf5238a42d6c88034f33ba7bf7fb0256508748fc23ff6424a6de45f8"
+  },
+  "EX01_flat_touch": {
+   "flow_name": "C2_EX01_1_arms_up.jpg, version 5",
+   "sha256": "9a465f7613db33ddcf7cda0f094c9311189de378f4dda1c13be4774a43d57aa0"
+  }
  },
  "clips": {
-  "EX02_down": {"start": "EX02_sitting", "end": "EX02_lying", "seconds": 3, "max_credits": 15},
-  "EX02_up": {"start": "EX02_lying", "end": "EX02_sitting", "seconds": 3, "max_credits": 15}
+  "EX02_down": {
+   "start": "EX02_sitting",
+   "end": "EX02_lying",
+   "seconds": 3,
+   "max_credits": 15
+  },
+  "EX02_up": {
+   "start": "EX02_lying",
+   "end": "EX02_sitting",
+   "seconds": 3,
+   "max_credits": 15
+  },
+  "EX01_down": {
+   "start": "EX01_arms_up",
+   "end": "EX01_flat_touch",
+   "seconds": 3,
+   "max_credits": 15
+  },
+  "EX01_up": {
+   "start": "EX01_flat_touch",
+   "end": "EX01_arms_up",
+   "seconds": 3,
+   "max_credits": 15
+  }
  }
 }
