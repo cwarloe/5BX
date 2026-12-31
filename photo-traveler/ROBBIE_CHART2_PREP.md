@@ -38,6 +38,14 @@ Charles spotted that Robbie looked stretched when touching the floor. Measured a
 
 The arms were right and the hands were long: the model stretches fingers to reach a target. About 60 px is realistic for his height. Ask for more knee bend, say "his arms, hands and fingers stay exactly the same length and size", and measure before approving. If his hands seem to grow in the clip, remake this still with a deeper bend.
 
+## Clip wording: poses, not energetic verbs
+
+Charles, December 30: describe the poses, and leave out words that exaggerate the movement. He asked to try Gemini first because it is included in his plan.
+
+- Exercise 1, Gemini take 1 asked for "a small springy bounce" between the floor touches. **Robbie hopped.** The booklet's "press (bounce) once" means reaching down a second time with both feet planted.
+- Take 2 wording: "Staying folded over, he raises only his shoulders and arms slightly, so his fingertips lift about a hand's width off the floor, then he smoothly reaches down and presses his fingertips to the floor a second time. ... his hips and knees stay still, and the soles of both shoes stay flat on the floor."
+- Avoid: bounce, springy, spring, hop, snap, swing. Give a position, a distance and what stays still.
+
 ## Do not alter the Flow page
 
 On December 30 Flow refused a generation ("unusual activity", human check would not load) after the page had been changed by script to enlarge a picture. Zoom with screenshots only. If that message appears, stop and let Charles run it.
