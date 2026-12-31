@@ -39,3 +39,15 @@ Read this before making or joining exercise clips. It applies to 5BX charts, oth
 6. Compare leg and arm size with the standing picture before animating a new pose.
 
 Results on Chart 2 (one-step change of the empty room): Exercise 1 about 3 before, 0.01 before saving and under 0.2 in the four-rep file; sit-up 0.87 to 0.02; back extension 0.81 to 0.02; push-up 0.44 to 0.02.
+
+## Showing effort: slowing down, shaking, facial flush (Dec 31, TEST)
+
+Worked on Robbie's Chart 2 push-ups (`robbie_c2_full/ex4v2.py`). Reusable for any character or workout.
+
+- Make two pairs of clips: a clean pair and a tired pair. Pin all of them to the same bottom picture, so clean can change to tired there without a visible join.
+- Tired wording that worked: "arms tremble slightly, his hips follow a moment behind his shoulders and sway a little from side to side... slow, small and realistic, like a beginner near the end of his set."
+- Pace shows tiredness better than sweat. Push-ups went from 4.5 s each to 7.7 s; the total stays 60 s. The count only needs to fall within the chart's range.
+- For a slow, controlled movement, the clean "down" clip played backwards is a good "up". The separate Flow "up" clip lifted a hand and was not used.
+- Facial flush is a colour change in editing, not a new picture: track the cheek, tint only skin, and raise it slowly. Keep the peak for the end of the workout.
+- He covers part of the mat in every frame, so the empty-room picture has a ghost there. Mark that whole area "never seen empty" so the ghost is not pasted in.
+- Flow refused the tired bottom picture twice with a generic error. It was not needed.

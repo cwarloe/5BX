@@ -202,3 +202,6 @@ New background tune, 130 s: "Light 1950s exercise-film background music, a jaunt
 - **5:** And now, the big one! Exercise number five: running in place. Six minutes. Lift your feet about four inches, and count each time your left foot lands. At seventy-five, stop for ten jumps. Jump your feet apart and swing your arms out, just above your shoulders. Jump back together, and that's one! Then it's right back to the run. Here we go!
 - **Calls:** Halfway there! Keep it steady. / Ten seconds to go! / And rest. / Ten jumps! Out, and in! / And back to the run! / Last round! Finish strong!
 - **Close:** And there you have it! Chart Two, all eleven minutes of it. Fine work, Robbie! And fine work, you. Same time tomorrow?
+
+### Exercise 4, deeper push-up (Dec 31, TEST, waiting for Charles)
+Four Flow clips, 42 credits (Chart 2 total 102). Chest reaches the mat; 11 push-ups in 60 s, slowing from 4.5 s to 7.7 s, with shake and gradual facial flush. Idea from Charles: carry the flush across the whole workout, strongest at the end of the run and the hands-on-knees finish.
