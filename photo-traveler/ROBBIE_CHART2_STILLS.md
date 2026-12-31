@@ -59,3 +59,26 @@ Google Flow, project "Robbie 1961 5BX", image edit with Nano Banana, 2K, 0 credi
 ## Video joins this sets up (for later, Flow start and end frames)
 EX01: P01 → P02 → P01 → P03 → P01. EX02: P01 ↔ P02. EX03: P01 palms-under ↔ P02 lift. EX04: P02 chest down ↔ P01 arms straight. EX05: P01 stand → P03 run (loop) → P01 stand → P02 jump out ↔ P01.
 Each clip uses frames from one anchor, so no cut-out or rescaling is needed (the Chart 1 white-flash cause).
+
+## Review of Charles's Dec 30 evening drafts (checked 2026-12-31)
+
+Flow outputs are named after their **source** file, not the result (for example `C2_EX01_1_arms_up…` is a floor touch). Rename by what the picture shows.
+
+| File in Drive Downloads | Shows | Verdict |
+| --- | --- | --- |
+| `C2_EX01_1_arms_up.jpg_b92c6ec1` | Floor touch, knees soft, fingertips at the floor, wall-bar gym, same framing as `C2_EX01_P01` | **Keep** as the floor touch |
+| `C2_EX02_2_halfway.jpg_e77993b0` | Lying flat, legs straight, bench gym | **Keep** as the lying start. Not a halfway frame |
+| `C2_EX03_1_face_down.jpg_ed205043` | Face down, hands beside the hips | **Redo**: palms must be under the thighs |
+| `C2_EX04_1_top.jpg_b5ea793b` | Arms straight on toes, same mat and framing as the EX03 still | **Keep** as the top |
+| `C2_EX05_4_jump_start.jpg_0d162acb` | Feet together, arms down, light flush, wall-bar gym | **Keep** |
+| `C2_EX05_5_jump_out.jpg_f2ee053e` | Feet apart, arms straight out at about shoulder height, same framing as jump start | **Keep** |
+| `Teenage_boy_sitting_up_on_7f32aa3e.mp4` + `Teenage_boy_lying_on_mat_e02246a0.mp4` | 3 s each, lie to sit and sit to lie, full upright, legs nearly straight | **Keep** (pair) |
+| `gemini_generated_video_941c1c49.mp4` | 10 s, two full sit-ups from seated | **Keep** |
+| `gemini_generated_video_4bd8e818.mp4` | 10 s, rises only about halfway | **Reject** for Chart 2 (partial sit-up) |
+| `gemini_generated_video_b1430e5e.mp4` | 10 s, arms up, floor touch, small backward lean | **Keep** |
+| `gemini_generated_video_f1f5694f.mp4` | 10 s, head, chest and both legs lift together; hands beside thighs | **Check**: movement right, hands not under thighs |
+| `gemini_generated_video_854fb7fc.mp4` | 10 s, full push-ups on toes; chest close to mat, touch not seen | **Check** |
+| `gemini_generated_video_c7dba99b.mp4` | 10 s, run in place, wall-bar gym; looks fresh; visible Gemini mark bottom right | **Check**: not tired yet |
+
+Still missing: looks-at-camera still, tired-finish clip, jump clip between the two jump stills, and (if wanted) palms-under back extension.
+Rebuilt storyboard: `tools/video_finish/robbie_c2_full/C2_Robbie_Storyboard_v2_TEST.html` (5 placeholders left, down from 15).
