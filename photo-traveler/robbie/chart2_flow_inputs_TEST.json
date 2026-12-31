@@ -23,6 +23,10 @@
   "EX01_flat_touch": {
    "flow_name": "C2_EX01_1_arms_up.jpg, version 5",
    "sha256": "9a465f7613db33ddcf7cda0f094c9311189de378f4dda1c13be4774a43d57aa0"
+  },
+  "EX01_lean_back": {
+   "flow_name": "C2_EX01_3_back_bend.jpg",
+   "sha256": "b09cc9b82ecde2c226fb5066dfbf0c9d25baf7797243105f9b4462a2a7dc2af0"
   }
  },
  "clips": {
@@ -48,6 +52,18 @@
    "start": "EX01_flat_touch",
    "end": "EX01_arms_up",
    "seconds": 3,
+   "max_credits": 15
+  },
+  "EX01_floor_to_lean": {
+   "start": "EX01_flat_touch",
+   "end": "EX01_lean_back",
+   "seconds": 4,
+   "max_credits": 15
+  },
+  "EX01_lean_to_floor": {
+   "start": "EX01_lean_back",
+   "end": "EX01_flat_touch",
+   "seconds": 4,
    "max_credits": 15
   }
  }
