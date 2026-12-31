@@ -1,6 +1,6 @@
 # Robbie Chart 2: stills and narration prep
 
-**Updated:** 2026-12-30 · **Status:** TEST. Script approved by Charles and narration generated December 30, 2026. Storyboard built and **waiting for his approval**. No video made.
+**Updated:** 2026-12-31 · **Status:** TEST. Full film built (13:59, `C2_FULL_Robbie_Chart2_TEST.mp4`). **Waiting for Charles to watch it.** Not posted.
 
 Source stills: Drive folder [UPLOAD TO FLOW - Robbie Chart 2 stills](https://drive.google.com/drive/folders/1XJfsvLWKUw_tgrIgh4mJfILfUBobjX1U) (16 files, `C2_EX01_1_arms_up.jpg` and so on).
 Edits are saved as the newest version of each picture in the Flow project "Robbie 1961 5BX". Nano Banana 3, 2K, 0 credits each.
@@ -91,20 +91,32 @@ Download at 2K from Flow. The file syncs to Drive "Downloads" in under a minute.
 
 On December 30 Flow refused a generation ("unusual activity", human check would not load) after the page had been changed by script to enlarge a picture. Zoom with screenshots only. If that message appears, stop and let Charles run it.
 
-## Draft clip list (not approved, nothing generated)
+## Clips used (18 Flow credits in total)
 
-Estimate from Chart 1's price of 3 credits a second at 720p (3 s = 9 credits). Confirm the price in Flow before each clip.
+| Exercise | Source | Made in | How it was cut |
+|---|---|---|---|
+| 1 Toe touch | `gemini_generated_video_b1430e5e.mp4` | Gemini | `ex1cut.py`, `c2build14.py`: hop removed, two floor touches |
+| 2 Sit-up | `Teenage_boy_lying_on_mat_e02246a0.mp4`, `Teenage_boy_sitting_up_on_7f32aa3e.mp4` | Flow, 9 credits each | `c2build2.py`: up, then down |
+| 3 Back extension | `gemini_generated_video_f1f5694f.mp4` | Gemini | `c2build3.py`: both reps |
+| 4 Push-up | `gemini_generated_video_854fb7fc.mp4` | Gemini | `c2build14.py`: both reps |
+| 5 Run and jumps | Chart 1 run + `gemini_generated_video_c7dba99b.mp4` | Gemini | `round5.py`: 75 counts, three jumps repeated to ten, back to the run |
 
-| Exercise | Clips, start to end still | Credits |
-|---|---|---|
-| 1 | arms up to floor; floor (one bounce) to back bend; back bend to arms up | 27 |
-| 2 | lying to sitting; sitting to lying | 18 |
-| 3 | face down to raised; raised to face down | 18 |
-| 4 | top to chest on mat; chest on mat to top | 18 |
-| 5 | run to feet together; jump out; jump in; feet together to run | 36 |
-| **Total** | **13 clips, no retakes** | **117** |
+All source clips are in Charles's Downloads and synced to Drive. Build order: `c2build*.py`, `round5.py`, `thumb2.py`, `chart2.py`, `mix2.py`, then the ffmpeg join in ROBBIE_FILM_WORKFLOW.md, then `qa2.py`.
 
-The run itself, the standing intro and the tired finish are reused from Chart 1.
+### What the clips taught us
+
+- **Start from a picture where his face is clear.** The sit-up started from the lying picture came back as a different, younger boy. Rejected: `4bd8e818`.
+- **Gemini stops short of a pose it cannot see.** Starting from the sitting picture kept his face but he never lay flat. Rejected: `941c1c49`. Flow with both end pictures fixed it first time.
+- **Use Gemini for movements that start and end in one pose. Use Flow when both ends must be exact.**
+- **One clip can hold the whole transition.** Starting Exercise 5 from a real run frame (`C1_EX05_T1_START_run_Robbie.png`) gave run, jumps and run again at one size. The Chart 2 jump stills show him about 5% smaller, so they were not used in the video.
+- Say "teenage boy" and "same face, age, hair, height and build".
+- Turn on Create video if the Videos label is missing under the prompt.
+
+### Known differences from the booklet
+
+- Exercise 1: his upper back still rounds a little at the floor. A flat-back still exists in Flow if it needs redoing.
+- Exercise 3: his hands are beside his thighs, not under them as the narration says.
+- Exercise 5 runs about 6:20 so that every round keeps its full count.
 
 ## Storyboard
 

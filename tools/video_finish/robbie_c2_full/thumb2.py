@@ -2,17 +2,17 @@ from seg import *
 from matte_fn import mt
 R=lambda n:cv2.resize(cv2.imread(f'c2/{n}'),(W,H),interpolation=cv2.INTER_AREA)
 import sys
-MAIN=sys.argv[1] if len(sys.argv)>1 else 'N_EX05_out.png'   # swap for the full-size still when it is available
+MAIN=sys.argv[1] if len(sys.argv)>1 else 'F_EX05_out.jpg'   # swap for the full-size still when it is available
 S=1.02
 def cut(fr,dx,dy=0,s=S):
     m=cv2.GaussianBlur(mt(fr).astype(np.float32)/255,(0,0),.8);A=np.float32([[s,0,dx],[0,s,dy]])
     return cv2.warpAffine(m,A,(W,H),flags=cv2.INTER_CUBIC).clip(0,1)[...,None],cv2.warpAffine(fr,A,(W,H),flags=cv2.INTER_CUBIC).astype(np.float32)
 bg=np.zeros((H,W,3),np.float32);bg[:]=(186,220,236)          # warm cream, BGR
 g=np.exp(-(((xx-980)/420)**2+((yy-330)/380)**2))[...,None];bg=bg+(255-bg)*g*.55
-for fr,dx,op in((R('flow/C2_EX01_1_arms_up.jpg'),420,.34),(R('N_EX01_touch.png'),150,.34)):
+for fr,dx,op in((R('flow/C2_EX01_1_arms_up.jpg'),420,.34),(R('F_EX01_flat.jpg'),150,.34)):
     m,x=cut(fr,dx,-14)
-    if 0:
-        k=((m[...,0]>.5)).astype(np.uint8);k=cv2.dilate(cv2.morphologyEx(k,cv2.MORPH_OPEN,np.ones((17,17))),np.ones((9,9)));m=m*cv2.GaussianBlur(k.astype(np.float32),(0,0),1.5)[...,None]
+    k=cv2.morphologyEx((m[...,0]>.4).astype(np.uint8),cv2.MORPH_OPEN,cv2.getStructuringElement(2,(9,9)));n,lb,st,_=cv2.connectedComponentsWithStats(k)
+    k=cv2.dilate((lb==1+st[1:,4].argmax()).astype(np.uint8),np.ones((11,11)));m=m*cv2.GaussianBlur(k.astype(np.float32),(0,0),1.5)[...,None]
     b=np.repeat(bw(x.clip(0,255).astype(np.uint8))[...,None],3,2)*np.float32([.86,.96,1.03]);bg=bg*(1-m*op)+b*m*op
 m,x=cut(R(MAIN),345,-14);k=(m[...,0]>.5).astype(np.uint8);n,lb,st,_=cv2.connectedComponentsWithStats(k);k=cv2.dilate((lb==1+st[1:,4].argmax()).astype(np.uint8),np.ones((5,5)));m=m*k[...,None];sh=cv2.GaussianBlur(np.roll(m[...,0],(8,10),(0,1)),(0,0),9)[...,None];bg=bg*(1-.22*sh)
 bg=bg*(1-m)+np.clip((x-128)*1.08+134,0,255)*m
