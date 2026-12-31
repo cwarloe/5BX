@@ -1,6 +1,6 @@
 # Robbie Chart 2: stills and narration prep
 
-**Updated:** 2026-12-31 · **Status:** TEST. Full film built (13:59, `C2_FULL_Robbie_Chart2_TEST.mp4`). **Waiting for Charles to watch it.** Not posted.
+**Updated:** 2026-12-31 · **Status:** TEST. Draft 2 built (14:02, `C2_FULL_Robbie_Chart2_TEST.mp4`). **Waiting for Charles to watch it.** Not posted.
 
 Source stills: Drive folder [UPLOAD TO FLOW - Robbie Chart 2 stills](https://drive.google.com/drive/folders/1XJfsvLWKUw_tgrIgh4mJfILfUBobjX1U) (16 files, `C2_EX01_1_arms_up.jpg` and so on).
 Edits are saved as the newest version of each picture in the Flow project "Robbie 1961 5BX". Nano Banana 3, 2K, 0 credits each.
@@ -151,6 +151,22 @@ Estimates only: single frames, hand-read edges, front width plus side depth trea
 - His size is ordinary. **The muscle definition in the legs is what reads as trained**, most of all in the Chart 2 sit-up.
 - Slimming previews: Chart 1 `slim1.py` (thigh 0.54 of head height, about 43 cm). Chart 2 `slim.py` at 1.0 (0.55, 43 cm) or 1.45 (0.50, 41 cm). Charles leans toward 1.45. Not final.
 - Prompt wording for new stills: "slim, average teenage build, soft untrained legs with no visible muscle definition, legs the same thickness as in the attached standing picture".
+
+## Draft 2 (December 31): waiting for Charles
+
+`C2_FULL_Robbie_Chart2_TEST.mp4`, 14:02. TEST, not posted. Flow credits for Chart 2 so far: 36.
+
+- **Exercise 1 remade with a flat back** (`ex1v3.py`). Flow clips `Teenage_boy_bending_forward_917619f9.mp4` (down) and `Teenage_boy_standing_up_3e3e4d1a.mp4` (up), 9 credits each, both preflight PASS. The two touches come from Gemini `3c69febf`, the small lean from Gemini `b1430e5e`. One rep is 8.6 s, so 14 reps in two minutes, the booklet's D- count.
+- **Exercise 2** uses `slim.py` at 1.45 (Charles leaned toward the slimmest).
+- **Exercise 3** keeps the clip. The narration now says "hands down by your thighs" and "clear of the mat". One Flow edit to put his palms under his thighs barely changed the hand, so it was dropped. This differs from the booklet, which puts the palms under the thighs.
+
+### What we learned
+
+- **Gemini with one bent-over picture invents a different standing boy** (face, height, longer shorts). Adding standing pictures as a follow-up in the same chat did not fix it: rejected `c36d75c8`. The movement was right both times.
+- **Fix: pin both ends in Flow.** Then use only the parts of the Gemini clip near its starting picture, where he is still himself.
+- **Flow's picker offers only the selected version of a picture.** To use two versions of one picture, hover the version in the history and choose "Save to projects". It becomes its own picture.
+- Flow's 3-second clips are slow for this movement. Playing them about 1.35 times faster looks natural.
+- If Gemini seems stuck on "generating", refresh the page.
 
 ## Storyboard
 
