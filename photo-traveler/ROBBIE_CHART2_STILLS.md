@@ -82,3 +82,10 @@ Flow outputs are named after their **source** file, not the result (for example 
 
 Still missing: looks-at-camera still, tired-finish clip, jump clip between the two jump stills, and (if wanted) palms-under back extension.
 Rebuilt storyboard: `tools/video_finish/robbie_c2_full/C2_Robbie_Storyboard_v2_TEST.html` (5 placeholders left, down from 15).
+
+## Robbie's build for Charts 1-2 (Charles, December 31)
+
+Charles: in Charts 1 and 2 Robbie is not yet in shape. Not fat; "probably a little bit tipped to the scrawny side", which is why he starts working out as he hits puberty. He is not already a fit athlete.
+
+The size check is already done on `robbie-gemini-loop-lessons` (`ROBBIE_CHART2_PREP.md`, "Build check against real boys"): his thigh, calf, arm and waist sit at the median for 14-15 (CDC 1999-2002 survey). Size is not the problem; the visible muscle definition is what reads as trained, mostly in the sit-ups.
+For new stills and clips: aim slightly below the median (thigh about 0.50-0.55 of his head height on screen, as when standing), and ask for "slim, slightly skinny teenage build, soft untrained legs and arms with no visible muscle definition".
