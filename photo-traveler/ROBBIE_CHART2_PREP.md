@@ -204,4 +204,4 @@ New background tune, 130 s: "Light 1950s exercise-film background music, a jaunt
 - **Close:** And there you have it! Chart Two, all eleven minutes of it. Fine work, Robbie! And fine work, you. Same time tomorrow?
 
 ### Exercise 4, deeper push-up (Dec 31, TEST, waiting for Charles)
-Four Flow clips, 42 credits (Chart 2 total 102). Chest reaches the mat; 11 push-ups in 60 s, slowing from 4.5 s to 7.7 s, with shake and gradual facial flush. Idea from Charles: carry the flush across the whole workout, strongest at the end of the run and the hands-on-knees finish.
+Four Flow clips, 42 credits (Chart 2 total 102). Second version: chest reaches the mat, hands and toes planted, 11 push-ups in 60 s with three recovery pauses, struggle only on the last one, gradual facial flush. Idea from Charles: carry the flush across the whole workout, strongest at the end of the run and the hands-on-knees finish.

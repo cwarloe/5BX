@@ -2,7 +2,8 @@
 60 s, 11 push-ups, slowing. Face flush grows with time (colour only, cheeks tracked)."""
 import json,sys
 from steady_join import *
-C={k:load(f'c2/EX04_{k}.mp4') for k in('down','down_tired','up_tired')}
+import pickle
+C={k:pickle.load(open(f'c2/planted_{k}.pkl','rb')) for k in('down','down_tired','up_tired')}
 J=Join(C,(150,1100))
 hull=np.zeros((H,W),np.uint8);cv2.fillPoly(hull,[np.array([(245,110),(530,110),(780,235),(1040,310),(1040,500),(570,610),(310,570),(245,480)])],1)
 J.never=hull>0                                   # he covers part of the mat in every frame, so never paste the room picture there
@@ -35,22 +36,25 @@ D=[(f,p) for f,p in zip(X['down'],K['down'])];DT=list(zip(X['down_tired'],K['dow
 def join(A,B,n):return [(f,A[1]*(1-(i+1)/(n+1))+B[1]*(i+1)/(n+1)) for i,f in enumerate(J.blend(A[0],B[0],n))]
 S=[];jn=[];reps=[]
 def add(F,sec):S.append((F,sec))
-clean=lambda s:(add(D,s*.5),add(D[::-1][1:],s*.5))
-for s in(4.5,)*5+(5.0,):reps.append(s);clean(s)
-def mix(a,sa,sb):
-    prev=S[-1][0][-1];
-    if a is DT:add(join(prev,a[1],6),.15);a=a[1:]
-    add(a,sa);add(join(a[-1],UT[1],6),.15);add(UT[1:],sb);reps.append(round(sa+sb+.3,1))
-mix(D,2.45,3.0);mix(DT,2.85,2.95);mix(DT,3.0,3.1);mix(DT,3.3,3.3);mix(DT,3.7,3.7)
-tot=sum(s for _,s in S);k=60/tot;print('push-ups',len(reps),reps,'raw total',round(tot,2))
+TOP=D[0:11]
+def clean(s,r=.5):add(D,s*r);add(D[::-1][1:],s*(1-r));reps.append(s)
+def rest(sec,n=1):                               # breathes at the top: a small, slow, real head-and-shoulder movement, arms straight
+    for _ in range(n):add(TOP,sec/n/2);add(TOP[::-1][1:],sec/n/2)
+def hard(sa,sb):                                 # clean way down, real struggle on the way up
+    add(D,sa);add(join(D[-1],UT[1],6),.15);add(UT[1:],sb);reps.append(round(sa+sb+.15,1))
+for s in(4.3,4.3,4.4,4.5,4.8):clean(s)
+rest(1.8);clean(4.6);clean(4.8);clean(5.3)
+rest(2.6);clean(5.2);clean(5.8,.47)
+prev=D[0];rest(1.6);add(D,2.9);add(join(D[-1],UT[1],6),.15);add(UT[1:],4.2);reps.append(7.2)
+tot=sum(s for _,s in S);k=60/tot if len(sys.argv)<2 else 1;print('push-ups',len(reps),reps,'raw total',round(tot,2))
 seq=[]
 for F,s in S:
     n=max(1,round(s*k*60));seq+=[F[min(int((i+.5)*len(F)/n),len(F)-1)] for i in range(n)]
-N=len(seq);out='c2/L4_v2.mp4'
+N=len(seq);out='c2/L4_v3.mp4'
 p=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r 60 -i - -c:v libx264 -crf 14 -g 9000 -sc_threshold 0 -pix_fmt yuv420p -movflags +faststart {out}'.split(),stdin=subprocess.PIPE)
 pr=None;st=[];bg=[];rim=(~J.never)
 for i,(f,c) in enumerate(seq):
-    t=i/N;y=flush(f,c,-.25+1.0*t**1.3);p.stdin.write(y.tobytes())
+    t=i/N;y=flush(f,c,-.25+1.05*t**1.15);p.stdin.write(y.tobytes())
     if pr is not None and f is not pf:st.append((J.d(y,pr),i));bg.append((float(np.abs(y.astype(float)-pr)[rim].mean()),i))
     pr=y;pf=f
 p.stdin.close();assert p.wait()==0

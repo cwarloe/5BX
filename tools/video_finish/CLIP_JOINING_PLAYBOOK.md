@@ -42,7 +42,7 @@ Results on Chart 2 (one-step change of the empty room): Exercise 1 about 3 befor
 
 ## Showing effort: slowing down, shaking, facial flush (Dec 31, TEST)
 
-Worked on Robbie's Chart 2 push-ups (`robbie_c2_full/ex4v2.py`). Reusable for any character or workout.
+Worked on Robbie's Chart 2 push-ups (`robbie_c2_full/ex4v3.py`). Reusable for any character or workout.
 
 - Make two pairs of clips: a clean pair and a tired pair. Pin all of them to the same bottom picture, so clean can change to tired there without a visible join.
 - Tired wording that worked: "arms tremble slightly, his hips follow a moment behind his shoulders and sway a little from side to side... slow, small and realistic, like a beginner near the end of his set."
@@ -51,3 +51,15 @@ Worked on Robbie's Chart 2 push-ups (`robbie_c2_full/ex4v2.py`). Reusable for an
 - Facial flush is a colour change in editing, not a new picture: track the cheek, tint only skin, and raise it slowly. Keep the peak for the end of the workout.
 - He covers part of the mat in every frame, so the empty-room picture has a ghost there. Mark that whole area "never seen empty" so the ghost is not pasted in.
 - Flow refused the tired bottom picture twice with a generic error. It was not needed.
+
+### Planted hands and feet (Charles caught this, Dec 31)
+
+- **Fault:** toes slid back on the way down and forward on the way up. A planted foot cannot slide forward in a push-up. Hands slid too.
+- **Cause:** the pinned "top" and "bottom" pictures had the toes 20-25 px and the hands 12-18 px apart, so every clip had to slide them.
+- **Prevent it:** before making any clip, lay the start and end pictures over each other. Every hand, foot or knee that stays on the floor must be in the same spot in both. Fix the picture first.
+- **Repair it:** `feet1.py` (cut-out and toe tracks), `hands1.py`, then `plant.py`. It moves only the person, spreads the shift up the limb, and fills the gap with real floor from other frames. Sliding went from about 22 px to about 2 px.
+- Playing a clip backwards is only believable when the hands and feet are planted.
+
+### Natural effort rhythm (Charles, Dec 31)
+
+Do not make the last third uniformly hard. Use: steady, short pause at the top to gather himself, a few good ones, longer pause, a couple slower, pause, then only the last one or two really hard. Flush and pace carry the rest. Use the struggle clip once or twice, never as a loop.
