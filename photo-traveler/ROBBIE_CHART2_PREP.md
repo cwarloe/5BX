@@ -1,6 +1,6 @@
 # Robbie Chart 2: stills and narration prep
 
-**Updated:** 2026-12-31 · **Status:** TEST. Draft 2 built (14:02, `C2_FULL_Robbie_Chart2_TEST.mp4`). **Waiting for Charles to watch it.** Not posted.
+**Updated:** 2026-12-31 · **Status:** TEST. Draft 3 built (14:02, `C2_FULL_Robbie_Chart2_TEST.mp4`). **Waiting for Charles to watch it.** Not posted.
 
 Source stills: Drive folder [UPLOAD TO FLOW - Robbie Chart 2 stills](https://drive.google.com/drive/folders/1XJfsvLWKUw_tgrIgh4mJfILfUBobjX1U) (16 files, `C2_EX01_1_arms_up.jpg` and so on).
 Edits are saved as the newest version of each picture in the Flow project "Robbie 1961 5BX". Nano Banana 3, 2K, 0 credits each.
@@ -176,6 +176,10 @@ Estimates only: single frames, hand-read edges, front width plus side depth trea
 - **Do not speed clips up by blending frames.** Fast hands get a double image. `ex1v4.py` holds real frames on a 60 fps timeline instead.
 - His upper back still rounds briefly on the way down. A second take with firmer wording was refused by Flow ("unusual activity", refund promised). We stopped there. The prompt is in `receipt_EX01_lean_to_floor_take2.json`.
 - The film is not rebuilt yet. `chart2.py` expects a 24 fps `L1.mp4`; this clip is 60 fps, so handle it like `round5.mp4`.
+
+### Exercise 1, next version: `ex1v5.py` (TEST, waiting for Charles)
+
+He saw a shift, a colour change and a background flash as the hands leave the floor. Causes and fixes are in the [clip-joining playbook](../tools/video_finish/CLIP_JOINING_PLAYBOOK.md). One rep is 7.93 s, 15 in two minutes. The other exercises were steadied with the same tool. Draft 3 of the full film (14:02) uses all of them. Flow credits for Chart 2: 60.
 
 ## Storyboard
 

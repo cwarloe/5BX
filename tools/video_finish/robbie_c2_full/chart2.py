@@ -19,7 +19,7 @@ def grab(f,a,n):
 ad=lambda n:float(subprocess.check_output(f'ffprobe -v error -show_entries format=duration -of csv=p=0 aud2/{n}.mp3',shell=True))
 flen=lambda f:float(subprocess.check_output(f'ffprobe -v error -show_entries format=duration -of csv=p=0 {f}',shell=True))
 tc=cv2.cvtColor(cv2.imread('C2_YouTube_Thumbnail_Robbie_DRAFT.png'),cv2.COLOR_BGR2GRAY).astype(np.float32)-16
-L={i:frames(f'c2/L{i}.mp4') for i in(1,2,3,4)};RJ='c2/round5.mp4';info=json.load(open('c2/round5.json'))
+L={i:frames(f'c2/L{i}_s.mp4') for i in(2,3,4)};L60=frames('c2/L1_v5.mp4');L[1]=[L60[min(round(i*2.5),len(L60)-1)] for i in range(round(len(L60)/2.5))];RJ='c2/round5_s.mp4';info=json.load(open('c2/round5.json'))
 secs=json.load(open('/home/claude/5bx/data/5bx-charts.json'))['timing']['secondsPerExercise']
 shutil.copy('aud/h_leader.mp4','c2a/leader.mp4');cat('leader','leader.mp4',flen('c2a/leader.mp4'))
 seg('title',lambda o:[o.put(film(fade(tc,i,192,8,8),400+i)) for i in range(192)])
@@ -36,17 +36,24 @@ for i in range(1,6):
     seg(f'card{i}',lambda o:card(o,i));D=round((ad(f'v{i}')+.65-3.25)*24)
     if i<5:
         dm=cyc(L[i],0,D);seg(f'demo{i}',lambda o:[o.put(film(bw(x),1000*i+k,.75)) for k,x in enumerate(dm)])
-        o=Out(f'c2a/loop{i}.mp4',15);[o.put(x) for x in L[i]];o.close();d=o.n/60;r=max(1,round(secs[i-1]/d));print(N[i-1],r,'loops',round(r*d,1))
-        for _ in range(r):cat(f'ex{i}',f'loop{i}.mp4',d)
+        n1=len(L60)/60 if i==1 else len(L[i])/24;r=max(1,round(secs[i-1]/n1));o=Out(f'c2a/loop{i}.mp4',15);print(N[i-1],r,'reps loop',round(r*n1,1))
+        for q in range(r):                                  # one continuous take: no step at each restart
+            t0=t+o.n/60
+            if i==1:
+                for x in L60:o.p.stdin.write(x.tobytes());o.n+=1
+            else:
+                for x in L[i]:o.put(x)
+            man.append([f'ex{i}',round(t0,3),round(n1,3)])
+        o.close();parts.append(f'loop{i}.mp4');t+=o.n/60
     else:
         a=int(D*.36);js=info['js'];b=D-a
         dm=grab(RJ,20,a)+grab(RJ,js-1.2,b);dm+=grab(RJ,20,D-len(dm)) if len(dm)<D else []
         seg('demo5',lambda o:[o.put(film(bw(x),7000+k,.75)) for k,x in enumerate(dm)])
-        [shutil.copy(f'c2/{f}.mp4',f'c2a/{f}.mp4') for f in('intro5','fin5')]
-        shutil.copy(RJ,'c2a/round5.mp4');rd=flen(RJ);I5=flen('c2/intro5.mp4');cat('ex5','intro5.mp4',I5)
+        [shutil.copy(f'c2/{f}_s.mp4',f'c2a/{f}.mp4') for f in('intro5','fin5')]
+        shutil.copy(RJ,'c2a/round5.mp4');rd=flen(RJ);I5=flen('c2/intro5_s.mp4');cat('ex5','intro5.mp4',I5)
         q=round((secs[4]-I5)/rd);print('rounds',q,round(q*rd+I5,1))
         for _ in range(q):cat('ex5','round5.mp4',rd)
-        cat('fin','fin5.mp4',flen('c2/fin5.mp4'))
+        cat('fin','fin5.mp4',flen('c2/fin5_s.mp4'))
 def end(o):
     c=last.astype(np.float32);s=bw(last);te=text([('THE END','BoldCond',230,214,245)],tc*.38);v9=ad('v9');n=round((v9+8)*24);a0=round((v9-1.9)*24);a1=a0+72
     for i in range(n):
