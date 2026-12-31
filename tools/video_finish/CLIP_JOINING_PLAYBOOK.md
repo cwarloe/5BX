@@ -42,7 +42,7 @@ Results on Chart 2 (one-step change of the empty room): Exercise 1 about 3 befor
 
 ## Showing effort: slowing down, shaking, facial flush (Dec 31, TEST)
 
-Worked on Robbie's Chart 2 push-ups (`robbie_c2_full/ex4v4.py`). Reusable for any character or workout.
+Worked on Robbie's Chart 2 push-ups (`robbie_c2_full/ex4v5.py`). Reusable for any character or workout.
 
 - Tired wording that worked: "arms tremble slightly, his hips follow a moment behind his shoulders and sway a little from side to side... slow, small and realistic, like a beginner near the end of his set."
 - Pace shows tiredness better than sweat. Push-ups went from 4.5 s each to 7.7 s; the total stays 60 s. The count only needs to fall within the chart's range.
@@ -63,3 +63,11 @@ Worked on Robbie's Chart 2 push-ups (`robbie_c2_full/ex4v4.py`). Reusable for an
 ### Natural effort rhythm (Charles, Dec 31)
 
 Do not make the last third uniformly hard. Use: steady, short pause at the top to gather himself, a few good ones, longer pause, a couple slower, pause, then only the last one or two really hard. Flush and pace carry the rest. Use the struggle clip once or twice, never as a loop.
+
+### Never stretch footage to show tiredness (Charles, Dec 31)
+
+- **Fault:** normal-speed push-ups and breaths were stretched 15-35% for the tired middle section. Charles saw it at once: "it literally looks like you are slowing the video down."
+- **What works:** generate the slower behaviour and play it at true speed. Use 8 s clips, same picture at both ends: "takes two breaths... then does one full, deep push-up" and "looks down at the mat and takes three breaths to gather himself... then looks forward and does one". Add "Everything happens at normal real-life speed."
+- Tiredness comes from the pauses between repetitions, not from slower film.
+- "Taking a little longer on the way up" gave two shallow dips instead of one push-up. Not used.
+- New clips can bring a flickering shine on the floor. Hold any floor he never touches still (`floor` in `ex4v5.py`).

@@ -204,5 +204,5 @@ New background tune, 130 s: "Light 1950s exercise-film background music, a jaunt
 - **Close:** And there you have it! Chart Two, all eleven minutes of it. Fine work, Robbie! And fine work, you. Same time tomorrow?
 
 ### Exercise 4, deeper push-up (Dec 31, TEST, waiting for Charles)
-Third version, `ex4v4.py`: three one-clip full push-ups (rep, rep_deep, rep_hard), each pinned to EX04_top at both ends, 54 credits (Chart 2 total 156). 11 push-ups in 60 s, three breathing pauses, struggle only on the last one, gradual facial flush. The first version slid the feet; the second was planted in editing and shimmered. Both were rejected.
+Fourth version, `ex4v5.py`: opening five and the last effort are the parts Charles approved in version three. The middle is new true-speed footage (mid_rest, mid_rest_long). 11 push-ups in 60 s. Chart 2 total 228 credits. mid_slow was made but not used (too shallow). Earlier versions rejected: 1 slid the feet, 2 shimmered, 3 stretched the middle.
 Idea from Charles: carry the flush across the whole workout, strongest at the end of the run and the hands-on-knees finish.
