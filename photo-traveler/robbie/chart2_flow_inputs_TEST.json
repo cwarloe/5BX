@@ -121,6 +121,24 @@
    "end": "EX04_top",
    "seconds": 6,
    "max_credits": 24
+  },
+  "EX04_mid_rest": {
+   "start": "EX04_top",
+   "end": "EX04_top",
+   "seconds": 8,
+   "max_credits": 30
+  },
+  "EX04_mid_slow": {
+   "start": "EX04_top",
+   "end": "EX04_top",
+   "seconds": 8,
+   "max_credits": 30
+  },
+  "EX04_mid_rest_long": {
+   "start": "EX04_top",
+   "end": "EX04_top",
+   "seconds": 8,
+   "max_credits": 30
   }
  }
 }
