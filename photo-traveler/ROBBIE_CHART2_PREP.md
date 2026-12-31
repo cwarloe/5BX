@@ -9,7 +9,7 @@ Edits are saved as the newest version of each picture in the Flow project "Robbi
 
 | Still edited in Flow | Change | Takes |
 |---|---|---|
-| `C2_EX01_2_bend` | Fingertips on the floor in front of the shoes | 1 |
+| `C2_EX01_2_bend` | Fingertips on the floor in front of the shoes. **Use `Gemini_Generated_Image_695762cd290ef5a9.jpeg`** (made in Gemini by Charles), not version 2 of this picture, whose hands are too long | 2 |
 | `C2_EX02_2_halfway` | Lies flat on his back. **This new version replaces `C2_EX02_1_lying`,** whose framing did not match the other two | 1 |
 | `C2_EX03_1_face_down` | Navy collar added | 1 |
 | `C2_EX04_3_bottom` | Chest on the mat | 1 |
@@ -26,6 +26,36 @@ Edits are saved as the newest version of each picture in the Flow project "Robbi
 - For arm height, name a body part: "fingertips at the height of his mouth" worked. "Slightly higher than his shoulders" came out level with the top of his head.
 - To match framing, edit the neighboring pose from the same exercise instead of fixing the odd one out.
 - Flow cannot read from Drive. Files must be downloaded, then uploaded with the + menu.
+
+## Check hand size on every reaching pose
+
+Charles spotted that Robbie looked stretched when touching the floor. Measured at 1280 px wide, same camera, by hand, about 4 px either way (left / right arm):
+
+| | Arms up | First touch | Chosen touch |
+|---|---|---|---|
+| Sleeve to wrist | 145 / 137 | 142 / 134 | 140 / 133 |
+| Wrist to fingertip | 56 / 52 | 74 / 68 | 72 / 65 |
+
+The arms were right and the hands were long: the model stretches fingers to reach a target. About 60 px is realistic for his height. Ask for more knee bend, say "his arms, hands and fingers stay exactly the same length and size", and measure before approving. If his hands seem to grow in the clip, remake this still with a deeper bend.
+
+## Do not alter the Flow page
+
+On December 30 Flow refused a generation ("unusual activity", human check would not load) after the page had been changed by script to enlarge a picture. Zoom with screenshots only. If that message appears, stop and let Charles run it.
+
+## Draft clip list (not approved, nothing generated)
+
+Estimate from Chart 1's price of 3 credits a second at 720p (3 s = 9 credits). Confirm the price in Flow before each clip.
+
+| Exercise | Clips, start to end still | Credits |
+|---|---|---|
+| 1 | arms up to floor; floor (one bounce) to back bend; back bend to arms up | 27 |
+| 2 | lying to sitting; sitting to lying | 18 |
+| 3 | face down to raised; raised to face down | 18 |
+| 4 | top to chest on mat; chest on mat to top | 18 |
+| 5 | run to feet together; jump out; jump in; feet together to run | 36 |
+| **Total** | **13 clips, no retakes** | **117** |
+
+The run itself, the standing intro and the tired finish are reused from Chart 1.
 
 ## Storyboard
 
