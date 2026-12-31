@@ -36,6 +36,11 @@
   "EX04_bottom": {
    "flow_name": "C2_EX04_3_bottom.jpg",
    "sha256": "3e15b0cbd9c9ed03127119e592889fc3960039d22005a893d8797fd76def6bdc"
+  },
+  "EX04_top_tired": {
+   "flow_name": "C2_EX04_1_top.jpg, version 3",
+   "drive_id": "1W6bpnrkD0hnx8rUK8rNZkoLXH28tv4aX",
+   "sha256": "439c9699efdd5258af854feb7748904ca87e3fafa11d0fc21f1589de3f7b10c5"
   }
  },
  "clips": {
@@ -85,6 +90,18 @@
    "start": "EX04_bottom",
    "end": "EX04_top",
    "seconds": 3,
+   "max_credits": 15
+  },
+  "EX04_up_tired": {
+   "start": "EX04_bottom",
+   "end": "EX04_top_tired",
+   "seconds": 4,
+   "max_credits": 15
+  },
+  "EX04_down_tired": {
+   "start": "EX04_top_tired",
+   "end": "EX04_bottom",
+   "seconds": 4,
    "max_credits": 15
   }
  }
