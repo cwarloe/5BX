@@ -118,6 +118,24 @@ All source clips are in Charles's Downloads and synced to Drive. Build order: `c
 - Exercise 3: his hands are beside his thighs, not under them as the narration says.
 - Exercise 5 runs about 6:20 so that every round keeps its full count.
 
+## Charles's review of draft 1 (December 31): changes in progress, not approved
+
+He called it a good prototype, draft 1. He asked for a flatter back and less jerkiness in Exercise 1, slimmer thighs in the sit-up, and optionally palms under the thighs in Exercise 3. He should look like a 15 or 16 year old a month or two into training.
+
+**Leg size, as a share of head height in the same frame** (by hand, about 4 px either way):
+
+| | Chart 1 sit-up | Chart 2 sit-up |
+|---|---|---|
+| Thigh below the shorts | 0.64 | 0.66 |
+| Middle of the thigh | 0.52 | 0.58 |
+| Calf | 0.45 | 0.48 |
+| Hip to knee on screen | 1.85 | 1.31 |
+
+Standing: 0.51 and 0.50. The feet-first camera angle shortens the thigh, which makes it look heavy. **Chart 1's side view is the safer angle for sit-ups.** Ask for "slim, average teenage legs with little muscle definition".
+
+- **Slimmer legs without regenerating:** `slim.py` narrows the legs with one fixed warp for every frame. It works only because the camera and his legs stay still. Run `slimrun.py`.
+- **Exercise 1 jerk:** in the small lift, his hands went from full speed to a stop and back. `ex1smooth.py` slows and eases it. It does not flatten his back. That needs a new clip from the flat-back still.
+
 ## Storyboard
 
 `tools/video_finish/robbie_c2_full/board2.py` builds `C2_Robbie_Storyboard_TEST.html` (47 frames, about 13:39). Run `thumb2.py` first for the title card. Both use the helper scripts in `robbie_c1_full` and a `c2/` folder of stills.
