@@ -46,6 +46,16 @@ Charles, December 30: describe the poses, and leave out words that exaggerate th
 - Take 2 wording: "Staying folded over, he raises only his shoulders and arms slightly, so his fingertips lift about a hand's width off the floor, then he smoothly reaches down and presses his fingertips to the floor a second time. ... his hips and knees stay still, and the soles of both shoes stay flat on the floor."
 - Avoid: bounce, springy, spring, hop, snap, swing. Give a position, a distance and what stays still.
 
+## Exercise 1 form (Charles, December 30)
+
+Booklet: "Feet astride, arms upward. Touch floor and press (bounce) once then stretch upward and backward bend. Do not strain to keep knees straight."
+
+- **Safe form beats an exact floor touch.** He folds at the hips with a flat back. A rounded back is worse than missing the floor.
+- A slight knee bend is fine. Fingertips just above the floor are fine.
+- The press is barely a movement. **Do not ask the video model for it.** Generate one plain fold and return, then add the press in editing by replaying a few clean frames at the bottom (`tools/video_finish/robbie_c2_full/press.py`, about an inch).
+- All earlier bend stills, including `Gemini_Generated_Image_695762cd290ef5a9.jpeg`, have a rounded back and are replaced.
+- Still wording that gave a flat back: "folded forward from his hip joints with a long, flat back. From his tailbone to the back of his head is one straight line ... His hips are pushed back behind his heels ... His chest is open and his shoulders are drawn back ... His knees have a slight, soft bend. His neck is in line with his back."
+
 ## Do not alter the Flow page
 
 On December 30 Flow refused a generation ("unusual activity", human check would not load) after the page had been changed by script to enlarge a picture. Zoom with screenshots only. If that message appears, stop and let Charles run it.
