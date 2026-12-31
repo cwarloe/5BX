@@ -42,7 +42,7 @@ Results on Chart 2 (one-step change of the empty room): Exercise 1 about 3 befor
 
 ## Showing effort: slowing down, shaking, facial flush (Dec 31, TEST)
 
-Worked on Robbie's Chart 2 push-ups (`robbie_c2_full/ex4v5.py`). Reusable for any character or workout.
+Worked on Robbie's Chart 2 push-ups (`robbie_c2_full/ex4v6.py`). Reusable for any character or workout.
 
 - Tired wording that worked: "arms tremble slightly, his hips follow a moment behind his shoulders and sway a little from side to side... slow, small and realistic, like a beginner near the end of his set."
 - Pace shows tiredness better than sweat. Push-ups went from 4.5 s each to 7.7 s; the total stays 60 s. The count only needs to fall within the chart's range.
@@ -70,4 +70,11 @@ Do not make the last third uniformly hard. Use: steady, short pause at the top t
 - **What works:** generate the slower behaviour and play it at true speed. Use 8 s clips, same picture at both ends: "takes two breaths... then does one full, deep push-up" and "looks down at the mat and takes three breaths to gather himself... then looks forward and does one". Add "Everything happens at normal real-life speed."
 - Tiredness comes from the pauses between repetitions, not from slower film.
 - "Taking a little longer on the way up" gave two shallow dips instead of one push-up. Not used.
-- New clips can bring a flickering shine on the floor. Hold any floor he never touches still (`floor` in `ex4v5.py`).
+- New clips can bring a flickering shine on the floor. Hold any floor he never touches still (`floor` in `ex4v6.py`).
+
+### Facial flush across a whole workout (Dec 31, TEST)
+
+- `flush.py` tints skin only, around a tracked cheek. Strength 1.0 looked like rouge on the small standing face; 0.75 with a wider, softer patch looked natural.
+- Robbie Chart 2 levels, start to end: exercise 1 none; exercise 2 0 to .15; exercise 3 .15 to .30; exercise 4 .15 to .80; run .35 to .75; finish .75 to .60. Strength changes slowly, never in steps.
+- Head tracking: `head23.py` for loops where he moves a lot (followed forward and backward, then averaged); `head5.py` for standing exercises (picture matching, no drift).
+- `flush.py` has to be in the same folder as `chart2.py` when it runs.

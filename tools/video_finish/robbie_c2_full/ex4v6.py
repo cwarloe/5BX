@@ -60,11 +60,11 @@ tot=sum(s for _,s in S);k=60/tot if len(sys.argv)<2 else 1;print('push-ups',len(
 seq=[]
 for F,s in S:
     n=max(1,round(s*k*60));seq+=[F[min(int((i+.5)*len(F)/n),len(F)-1)] for i in range(n)]
-N=len(seq);out='c2/L4_v5.mp4'
+N=len(seq);out='c2/L4_v6.mp4'
 p=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r 60 -i - -c:v libx264 -crf 14 -g 9000 -sc_threshold 0 -pix_fmt yuv420p -movflags +faststart {out}'.split(),stdin=subprocess.PIPE)
 pr=None;st=[];bg=[];rim=(~J.never)
 for i,(f,c) in enumerate(seq):
-    t=i/N;y=flush(f,c,-.25+1.05*t**1.15);p.stdin.write(y.tobytes())
+    t=i/N;y=flush(f,c,.15+.65*t**1.15);p.stdin.write(y.tobytes())
     if pr is not None and f is not pf:st.append((J.d(y,pr),i));bg.append((float(np.abs(y.astype(float)-pr)[rim].mean()),i))
     pr=y;pf=f
 p.stdin.close();assert p.wait()==0
