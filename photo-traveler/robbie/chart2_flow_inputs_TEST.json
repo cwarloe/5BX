@@ -27,6 +27,15 @@
   "EX01_lean_back": {
    "flow_name": "C2_EX01_3_back_bend.jpg",
    "sha256": "b09cc9b82ecde2c226fb5066dfbf0c9d25baf7797243105f9b4462a2a7dc2af0"
+  },
+  "EX04_top": {
+   "flow_name": "C2_EX04_1_top.jpg, version 2",
+   "drive_id": "1IqGhIAlNWM1B31Z6HsESxZG3sbDJ03PA",
+   "sha256": "238cb490012500d24392fef444fb1e4ae1f4accc321b92076734efbe1fd98523"
+  },
+  "EX04_bottom": {
+   "flow_name": "C2_EX04_3_bottom.jpg",
+   "sha256": "3e15b0cbd9c9ed03127119e592889fc3960039d22005a893d8797fd76def6bdc"
   }
  },
  "clips": {
@@ -64,6 +73,18 @@
    "start": "EX01_lean_back",
    "end": "EX01_flat_touch",
    "seconds": 4,
+   "max_credits": 15
+  },
+  "EX04_down": {
+   "start": "EX04_top",
+   "end": "EX04_bottom",
+   "seconds": 3,
+   "max_credits": 15
+  },
+  "EX04_up": {
+   "start": "EX04_bottom",
+   "end": "EX04_top",
+   "seconds": 3,
    "max_credits": 15
   }
  }
