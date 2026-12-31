@@ -1,16 +1,15 @@
-"""Chart 2 EX04: deeper push-up. Clean pair = Flow 'down' played forward then backward (the 'up' clip lifts a hand, not used); tired pair = Flow up_tired / down_tired.
-60 s, 11 push-ups, slowing. Face flush grows with time (colour only, cheeks tracked)."""
+"""Chart 2 EX04: deeper push-up. Three one-clip full push-ups, each pinned to the SAME picture at both ends, so hands and toes stay planted. No body edits, nothing reversed."""
 import json,sys
 from steady_join import *
 import pickle
-C={k:pickle.load(open(f'c2/planted_{k}.pkl','rb')) for k in('down','down_tired','up_tired')}
+C={k:load(f'c2/EX04_{k}.mp4') for k in('rep','rep_deep','rep_hard')}
 J=Join(C,(150,1100))
 hull=np.zeros((H,W),np.uint8);cv2.fillPoly(hull,[np.array([(245,110),(530,110),(780,235),(1040,310),(1040,500),(570,610),(310,570),(245,480)])],1)
 J.never=hull>0                                   # he covers part of the mat in every frame, so never paste the room picture there
 X={}
 for k,v in C.items():X[k],z=J.fill([J.fix(x) for x in v]);print(k,'skips filled',z)
 # --- track the head from frame 0 with features on the head only
-E0={'down':(399,247),'down_tired':(399,247),'up_tired':(343,474)}   # near-cheek centre, first frame
+E0={k:(399,247) for k in C}   # near-cheek centre, first frame
 def track(F,c):
     P=[np.array(c,float)];p=np.array(c,float)
     for a,b in zip(F,F[1:]):
@@ -32,25 +31,28 @@ def flush(x,c,s):
     L,a,b=cv2.split(lab);skin=((L>38)&(a>5)&(a<34)&(b>6)&(b<36)).astype(np.float32);w=(w*cv2.GaussianBlur(skin,(0,0),2.2)).astype(np.float32)*s
     lab[...,1]+=8*w;lab[...,0]-=2.2*w;lab[...,2]+=1.2*w
     o=x.copy();o[y0:y0+140,x0:x0+150]=(cv2.cvtColor(lab,cv2.COLOR_LAB2BGR)*255+.5).clip(0,255).astype(np.uint8);return o
-D=[(f,p) for f,p in zip(X['down'],K['down'])];DT=list(zip(X['down_tired'],K['down_tired']));UT=list(zip(X['up_tired'],K['up_tired']))
+R={k:list(zip(X[k],K[k])) for k in X}
 def join(A,B,n):return [(f,A[1]*(1-(i+1)/(n+1))+B[1]*(i+1)/(n+1)) for i,f in enumerate(J.blend(A[0],B[0],n))]
 S=[];jn=[];reps=[]
 def add(F,sec):S.append((F,sec))
-TOP=D[0:11]
-def clean(s,r=.5):add(D,s*r);add(D[::-1][1:],s*(1-r));reps.append(s)
-def rest(sec,n=1):                               # breathes at the top: a small, slow, real head-and-shoulder movement, arms straight
-    for _ in range(n):add(TOP,sec/n/2);add(TOP[::-1][1:],sec/n/2)
-def hard(sa,sb):                                 # clean way down, real struggle on the way up
-    add(D,sa);add(join(D[-1],UT[1],6),.15);add(UT[1:],sb);reps.append(round(sa+sb+.15,1))
-for s in(4.3,4.3,4.4,4.5,4.8):clean(s)
-rest(1.8);clean(4.6);clean(4.8);clean(5.3)
-rest(2.6);clean(5.2);clean(5.8,.47)
-prev=D[0];rest(1.6);add(D,2.9);add(join(D[-1],UT[1],6),.15);add(UT[1:],4.2);reps.append(7.2)
+# every push-up plays forwards. Frames 0-14 and after 118 are his own breathing at the top: used only for the pauses
+near=lambda c,i:min(range(max(0,i-4),i+5),key=lambda j:J.d(R[c][j][0],S[-1][0][-1][0])) if S else i
+def rep(c,sec,breath_in=0,breath_out=0,lo=14,hi=118):
+    i=0 if breath_in else near(c,lo)
+    if S:add(join(S[-1][0][-1],R[c][i],5),.12)
+    if breath_in:add(R[c][0:lo],breath_in);i=lo
+    add(R[c][i:hi],sec);reps.append(sec)
+    if breath_out:add(R[c][hi:],breath_out)
+B,A,HD='rep_deep','rep','rep_hard'
+rep(B,4.3,.4);rep(A,4.3);rep(B,4.3);rep(A,4.4);rep(B,4.5,0,1.3)
+rep(A,4.5,.7);rep(B,4.6);rep(A,4.8,0,1.5)
+rep(B,4.8,.9);rep(A,5.0,0,1.5)
+rep(HD,5.3,.7,1.1,hi=122)
 tot=sum(s for _,s in S);k=60/tot if len(sys.argv)<2 else 1;print('push-ups',len(reps),reps,'raw total',round(tot,2))
 seq=[]
 for F,s in S:
     n=max(1,round(s*k*60));seq+=[F[min(int((i+.5)*len(F)/n),len(F)-1)] for i in range(n)]
-N=len(seq);out='c2/L4_v3.mp4'
+N=len(seq);out='c2/L4_v4.mp4'
 p=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r 60 -i - -c:v libx264 -crf 14 -g 9000 -sc_threshold 0 -pix_fmt yuv420p -movflags +faststart {out}'.split(),stdin=subprocess.PIPE)
 pr=None;st=[];bg=[];rim=(~J.never)
 for i,(f,c) in enumerate(seq):
@@ -58,5 +60,5 @@ for i,(f,c) in enumerate(seq):
     if pr is not None and f is not pf:st.append((J.d(y,pr),i));bg.append((float(np.abs(y.astype(float)-pr)[rim].mean()),i))
     pr=y;pf=f
 p.stdin.close();assert p.wait()==0
-print("joins at",[round(sum(s for _,s in S[:i])*k,2) for i,(F,s) in enumerate(S) if s==.15])
+print("joins at",[round(sum(s for _,s in S[:i])*k,2) for i,(F,s) in enumerate(S) if s==.12])
 print('seconds',N/60,'largest steps',sorted(st)[-6:],'background',max(bg))

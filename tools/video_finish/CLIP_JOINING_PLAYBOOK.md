@@ -42,23 +42,23 @@ Results on Chart 2 (one-step change of the empty room): Exercise 1 about 3 befor
 
 ## Showing effort: slowing down, shaking, facial flush (Dec 31, TEST)
 
-Worked on Robbie's Chart 2 push-ups (`robbie_c2_full/ex4v3.py`). Reusable for any character or workout.
+Worked on Robbie's Chart 2 push-ups (`robbie_c2_full/ex4v4.py`). Reusable for any character or workout.
 
-- Make two pairs of clips: a clean pair and a tired pair. Pin all of them to the same bottom picture, so clean can change to tired there without a visible join.
 - Tired wording that worked: "arms tremble slightly, his hips follow a moment behind his shoulders and sway a little from side to side... slow, small and realistic, like a beginner near the end of his set."
 - Pace shows tiredness better than sweat. Push-ups went from 4.5 s each to 7.7 s; the total stays 60 s. The count only needs to fall within the chart's range.
-- For a slow, controlled movement, the clean "down" clip played backwards is a good "up". The separate Flow "up" clip lifted a hand and was not used.
 - Facial flush is a colour change in editing, not a new picture: track the cheek, tint only skin, and raise it slowly. Keep the peak for the end of the workout.
 - He covers part of the mat in every frame, so the empty-room picture has a ghost there. Mark that whole area "never seen empty" so the ghost is not pasted in.
 - Flow refused the tired bottom picture twice with a generic error. It was not needed.
 
-### Planted hands and feet (Charles caught this, Dec 31)
+### Planted hands and feet: pin ONE picture at both ends (Charles caught this, Dec 31)
 
-- **Fault:** toes slid back on the way down and forward on the way up. A planted foot cannot slide forward in a push-up. Hands slid too.
-- **Cause:** the pinned "top" and "bottom" pictures had the toes 20-25 px and the hands 12-18 px apart, so every clip had to slide them.
-- **Prevent it:** before making any clip, lay the start and end pictures over each other. Every hand, foot or knee that stays on the floor must be in the same spot in both. Fix the picture first.
-- **Repair it:** `feet1.py` (cut-out and toe tracks), `hands1.py`, then `plant.py`. It moves only the person, spreads the shift up the limb, and fills the gap with real floor from other frames. Sliding went from about 22 px to about 2 px.
-- Playing a clip backwards is only believable when the hands and feet are planted.
+- **Fault:** toes slid back on the way down and forward on the way up, which a planted foot cannot do. Hands slid too.
+- **Cause:** the "top" and "bottom" pictures had the toes 20-25 px and the hands 12-18 px apart, so each clip had to slide them.
+- **What works:** one 6 s clip for one whole repetition, with the SAME picture as start and end. Describe the low point in words. Sliding fell from over 20 px to 1-4 px with no editing. It also gives real breathing at the top to use for pauses, and every clip joins every other clip.
+- **Do not repair it in editing.** Moving the feet frame by frame stopped the slide but made his heels and legs shimmer. Charles rejected it.
+- Prompt lines that helped: "the toes of both sneakers stay planted on the mat in exactly the same spots the whole time; only his ankles bend" and "until the front of his T-shirt lightly brushes the mat".
+- Make two normal takes and one hard take, and alternate the normal ones so repetitions are not identical. Do not play clips backwards.
+- **Checks:** `check_slide.py clip.mp4` measures hand and toe travel (edit the four start points for another character). For shimmer, stack one thin line across the heel over time: smooth is good, jagged is shimmer.
 
 ### Natural effort rhythm (Charles, Dec 31)
 
