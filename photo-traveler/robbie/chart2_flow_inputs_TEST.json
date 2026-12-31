@@ -3,7 +3,7 @@
  "chart": 2,
  "status": "TEST",
  "approval": "Charles, December 30, 2026, in chat: generate in Gemini or Flow, up to about 200 Flow credits tonight. December 31, 2026: use Flow credits as needed, but no video just for the sake of it.",
- "budget_credits": 200,
+ "budget_credits": 300,
  "flow_project": "f9b5de99-0f31-4509-bd85-7f67e488dc36",
  "stills": {
   "EX02_sitting": {
@@ -140,5 +140,6 @@
    "seconds": 8,
    "max_credits": 30
   }
- }
+ },
+ "budget_note": "Raised from 200 on Dec 31, 2026. Charles: 690 credits available until January 8; 'it's fine if you need or want to redo any of them 54 credits is trivial at this point.' 300 is a working limit chosen by Claude, not a figure he gave."
 }
