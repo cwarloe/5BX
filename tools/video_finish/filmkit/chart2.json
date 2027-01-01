@@ -1,0 +1,59 @@
+{
+  "chart": 2,
+  "output": "C2_FULL_Robbie_Chart2_TEST.mp4",
+  "leader": "aud/h_leader.mp4",
+  "title": {"image": "C2_YouTube_Thumbnail_Robbie_DRAFT.png", "seconds": 8, "darken": 16},
+  "opening": {
+    "voice": "aud2/v0.mp3", "voice_delay": 0.9, "after_voice": 0.6, "clips_until": 13.9,
+    "clips": [{"exercise": 1, "start": 14}, {"exercise": 2, "start": 0}, {"exercise": 3, "start": 10}, {"exercise": 4, "start": 8}, {"exercise": 5, "start": 20}],
+    "then": [{"clip": "p_intro.mp4", "start_second": 0, "frames": 190}, {"clip": "p_fin.mp4", "start_second": 0, "frames": 142}]
+  },
+  "cards": {"top_line": "CHART 2", "seconds": 3.25, "voice_delay": 0.5, "after_voice": 0.15},
+  "exercises": [
+    {"kind": "loop", "clip": "c2/L1_v5.mp4", "voice": "aud2/v1.mp3", "card_frame": 52, "demo_start_frame": 0},
+    {"kind": "loop", "clip": "c2/L2_s.mp4", "voice": "aud2/v2.mp3", "card_frame": 62, "demo_start_frame": 0,
+     "flush": {"track": "c2/cheek23.pkl", "start": 0, "end": 0.15, "patch": [26, 21]}},
+    {"kind": "loop", "clip": "c2/L3_s.mp4", "voice": "aud2/v3.mp3", "card_frame": 44, "demo_start_frame": 0,
+     "flush": {"track": "c2/cheek23.pkl", "start": 0.15, "end": 0.3, "patch": [36, 28]}},
+    {"kind": "take", "clip": "c2/L4_v6.mp4", "voice": "aud2/v4.mp3", "card_frame": 52, "demo_start_frame": 0, "demo_repeat_frames": 300},
+    {"kind": "run", "card_name": "Running in place", "intro": "c2/intro5_s.mp4", "round": "c2/round5_s.mp4", "finish": "c2/fin5_s.mp4", "voice": "aud2/v5.mp3",
+     "card_second": 20.1, "jump_start": 82.15, "jump_end": 91.56666666666666, "landings_per_jump": 2,
+     "demo": {"run_second": 20, "run_share": 0.36, "seconds_before_jumps": 1.2},
+     "flush": {"track": "c2/head5.pkl", "start": 0.35, "end": 0.75, "finish_end": 0.6, "patch": [21, 18], "shift": [5, -3]}}
+  ],
+  "ending": {"voice": "aud2/v9.mp3", "voice_delay": 0.5, "seconds_after_voice": 8, "card_before_voice_ends": 1.9},
+  "chapters": {"start": "Titles", "open": "Welcome to Chart 2", "end": "Well done"},
+  "sound": {
+    "voice_db": -17,
+    "calls": {
+      "file": "aud2/calls.mp3",
+      "clips": {"half": [0, 2.0], "ten": [2.6, 4.05], "rest": [4.75, 5.95], "jump": [6.7, 9.1], "run": [9.35, 10.85], "last": [11.3, 13.5]},
+      "each_exercise": [["half", "middle", 0], ["ten", "end", -10], ["rest", "end", -1.5]],
+      "each_round": [["jump", "jump_start", -0.9], ["run", "jump_end", -0.3]],
+      "once": [["half", "round3.start", 5], ["last", "round4.start", 5], ["rest", "fin.start", 2.0]]
+    },
+    "music": [
+      {"file": "aud/m_open.mp3", "db": -19, "from": ["title.start", 0], "to": ["demo1.end", 1.5], "fade": [0.02, 1.0]},
+      {"file": "aud/m_bed.mp3", "db": -24, "from": ["ex1.start", 0], "to": ["ex1.end", 0], "fade": [1.2, 1.5]},
+      {"file": "aud2/m_bed2.mp3", "db": -24, "from": ["card2.start", 0], "to": ["ex2.end", 0], "fade": [0.8, 1.5]},
+      {"file": "aud/m_bed.mp3", "db": -24, "from": ["card3.start", 0], "to": ["ex3.end", 0], "offset": 40, "fade": [0.8, 1.5]},
+      {"file": "aud2/m_bed2.mp3", "db": -24, "from": ["card4.start", 0], "to": ["ex4.end", 0], "offset": 44, "fade": [0.8, 1.5]},
+      {"name": "run_music", "file": "aud/m_run.mp3", "db": -24, "ends_at": ["fin.end", 0], "fade": [0.3, 0.05]},
+      {"file": "aud/m_bed.mp3", "db": -24, "from": ["card5.start", 0], "to": ["run_music.start", 0.8], "offset": 80, "fade": [0.8, 1.2]},
+      {"file": "aud/m_open.mp3", "db": -19, "from": ["end.start", 0], "to": ["end.end", 0], "last_part": true, "fade": [0.6, 0.3]}
+    ],
+    "ducking": {"db": -10, "threshold": 0.012, "hold_blocks": 80, "down": 0.12, "up": 0.035},
+    "projector": {"file": "aud/proj.mp3", "leader_db": -27, "film_db": -37, "ending_db": -35},
+    "room": {"file": "aud/room.mp3", "db": -46},
+    "beep": {"at": 4.0, "hz": 1000, "seconds": 0.0833, "gain": 0.18},
+    "steps": {"file": "aud/step2.mp3", "hits": [1.032, 1.836, 2.669, 3.438, 4.276, 5.106, 5.908], "times": "c2/steps.json",
+              "parts": {"intro": "p_intro", "round": "p2_round", "finish": "p_fin"}, "run_db": -23, "jump_db": -18, "spread_db": 1.0, "seed": 3},
+    "mix_gain": 0.5,
+    "join_filter": "volume=9.5dB,alimiter=limit=0.8:attack=4:release=80:level=false,aresample=48000"
+  },
+  "thumbnail": {
+    "main": {"image": "c2/F_EX05_out.jpg", "shift": 345},
+    "behind": [{"image": "c2/flow/C2_EX01_1_arms_up.jpg", "shift": 420, "strength": 0.34}, {"image": "c2/F_EX01_flat.jpg", "shift": 150, "strength": 0.34}],
+    "headline": "5BX", "second_line": "CHART 2", "strip": "11-MINUTE FOLLOW-ALONG WORKOUT"
+  }
+}

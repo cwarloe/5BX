@@ -23,7 +23,7 @@ def words(cfg):
     man=json.load(open(cfg['timings']));A=json.load(open(cfg['transcript']));C=cfg['calls'];I=json.load(open(cfg['run_round']));S,R,c=voice_cues(man,I);o=[]
     for i in range(1,5):
         a,b=S[f'ex{i}'];c+=[('calls:half',(a+b)/2,0,0),('calls:ten',b-10,0,0),('calls:rest',b-1.5,0,0)]
-    for t,d in R:c+=[('calls:jump',t+I['js']-.9,0,0),('calls:run',t+I['je']-.3,0,0)]
+    for k,(t,d) in enumerate(R):c+=[('calls:jump',t+I['js']-.9,0,0)]+([('calls:run',t+I['je']-.3,0,0)] if k<len(R)-1 else [])   # last round goes straight to "And rest"
     c+=[('calls:half',R[2][0]+5,0,0),('calls:last',R[3][0]+5,0,0),('calls:rest',S['fin'][0]+2,0,0)]
     for k,t,_,_ in sorted(c,key=lambda z:z[1]):
         if k[:5]=='calls':a,b=C[k[6:]];W=[(w,p-a+t,min(q,b)-a+t) for w,p,q in A['calls'] if a-.05<=p<b-.05]

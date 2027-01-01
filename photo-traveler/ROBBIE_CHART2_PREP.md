@@ -217,5 +217,8 @@ Not posted yet, so the project stays v1.x. He posts it himself.
 ### Music
 Same as Chart 1: fanfare, closing, run tune, and the background tune in exercises 1 and 3 and the run introduction. New for Chart 2: the background tune in exercises 2 and 4. Plan: keep the fanfare and narrator as the series sound, and add one new background tune per chart. ElevenLabs Music terms checked Dec 31, 2026: the Creator plan allows commercial online use without a credit line; film, TV and radio are excluded.
 
-### Small thing to fix next time
-In the last run round, "And back to the run!" comes 3.5 seconds before "And rest." Leave that call out after the final set of jumps.
+### Corrected copy
+`C2_FULL_Robbie_Chart2_Corrected_TEST.mp4` fixes two small faults in the accepted film: see `tools/video_finish/filmkit/PROOF.md`. The captions file matches the corrected copy.
+
+### Next films
+Build with `tools/video_finish/filmkit` (one settings file per film), not with the one-off `chart2.py` and `mix2.py`.
