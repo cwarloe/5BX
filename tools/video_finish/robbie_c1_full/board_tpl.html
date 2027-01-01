@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Chart 1 film storyboard (TEST)</title>
+<style>
+:root{font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:#253022;background:#e8e6d8}*{box-sizing:border-box}body{margin:0}
+.mast{background:#293828;color:#f8f3df;border-bottom:5px solid #b25127}.wrap{max-width:1500px;margin:auto;padding:20px clamp(14px,3vw,42px)}
+.brand{font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#d7cba6;font-size:.8rem}h1{font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:1.1;margin:8px 0}.mast p{margin:6px 0 0;max-width:850px;color:#e6e1d0}
+.flip{background:#fffdf5;border:1px solid #c8c7b3;border-radius:11px;padding:16px;margin:4px 0 22px}
+.stage{background:#111;border-radius:8px;height:min(62vh,760px);display:flex;align-items:center;justify-content:center}.stage img{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain}
+.cap{min-height:4.6em;padding:10px 2px 4px}.cap strong{display:block;font-size:1.1rem}.cap span{color:#4d5b48}
+.ctl{display:flex;gap:9px;flex-wrap:wrap;align-items:center}button{font:inherit;font-weight:700;padding:9px 16px;border-radius:7px;border:1px solid #30503a;background:#30503a;color:#fff;cursor:pointer}button.alt{background:#fff;color:#30503a}
+button:focus-visible,.shot:focus-visible{outline:3px solid #b85426;outline-offset:2px}.pos{margin-left:auto;font-variant-numeric:tabular-nums;color:#4d5b48}
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.chapter{grid-column:1/-1;border-top:3px solid #b65c2d;padding-top:10px;margin-top:12px;display:flex;justify-content:space-between;gap:10px;align-items:baseline}.chapter h2{margin:0;font-size:1.25rem}.chapter span{color:#5c6956;font-size:.9rem}
+.shot{background:#fff;border:1px solid #c6cfba;border-radius:8px;overflow:hidden;cursor:pointer;min-width:0}.shot.on{border-color:#b65c2d;box-shadow:0 0 0 2px #b65c2d}
+.photo{position:relative;aspect-ratio:16/9;background:#111}.photo img{width:100%;height:100%;object-fit:contain;display:block}
+.desc{padding:10px 11px 12px;font-size:.92rem}.desc strong{display:block}.desc small{color:#5c6956}.desc p{margin:5px 0 0}.hear{color:#7a3d1b}
+.lab{display:flex;gap:6px;margin-bottom:6px}.num,.tag{font-size:.78rem;padding:3px 8px;border-radius:4px;color:#fff}.num{background:#29432d}.tag{background:#a8481f}
+@media(max-width:1050px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.board{grid-template-columns:1fr}.stage{height:56vw}}
+@media print{.flip{display:none}.board{grid-template-columns:repeat(3,1fr)}.shot{break-inside:avoid}}
+</style></head><body>
+<header class="mast"><div class="wrap"><div class="brand">5BX · Chart 1 film · TEST</div><h1>Storyboard for the revised cut</h1><p>@@N@@ frames, @@LEN@@ long. Every frame is shown whole. Press Play to step through the film in order, or click any frame to jump to it.</p></div></header>
+<main class="wrap"><section class="flip" aria-label="Flipbook"><div class="stage"><img id="big" alt=""></div><div class="cap"><strong id="ct"></strong><span id="ch"></span></div>
+<div class="ctl"><button id="play">Play</button><button class="alt" id="prev">Back</button><button class="alt" id="next">Next</button><span class="pos" id="pos"></span></div></section>
+<section class="board">@@BOARD@@</section></main>
+<script>
+const D=@@DATA@@;const $=i=>document.getElementById(i);let k=0,timer=null;const shots=[...document.querySelectorAll('.shot')];
+shots.forEach((s,i)=>{s.querySelector('img').src=D[i].src;const go=()=>{stop();show(i);scrollTo({top:0,behavior:'smooth'})};s.onclick=go;s.onkeydown=e=>{if(e.key==='Enter')go()}});
+function show(i){k=(i+D.length)%D.length;const s=D[k];$('big').src=s.src;$('big').alt=s.title;$('ct').textContent=s.title;$('ch').textContent=s.hear;$('pos').textContent=s.t+'  ·  frame '+(k+1)+' of '+D.length;shots.forEach((x,j)=>x.classList.toggle('on',j===k))}
+function stop(){clearTimeout(timer);timer=null;$('play').textContent='Play'}
+function tick(){timer=setTimeout(()=>{if(k===D.length-1){stop();return}show(k+1);tick()},Math.min(D[k].d,3.5)*1000)}
+$('play').onclick=()=>{if(timer){stop()}else{if(k===D.length-1)show(0);$('play').textContent='Pause';tick()}};
+$('prev').onclick=()=>{stop();show(k-1)};$('next').onclick=()=>{stop();show(k+1)};
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')$('next').click();if(e.key==='ArrowLeft')$('prev').click()});show(0);
+</script></body></html>

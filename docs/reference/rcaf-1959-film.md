@@ -87,3 +87,8 @@ Each file is a 640-pixel-wide PNG, named with the exercise, the chart, the pose,
 | [ex2-c4-toes-10m38s0.png](rcaf-1959-stills/ex2-c4-toes-10m38s0.png) | Chart 4 sit-up, hands reaching the toes at the end of the wide arc. |
 
 The film file itself is not in this repository.
+
+## Opening and closing cards (checked in the YouTube copy, December 30, 2026)
+
+- **Opens** with about 3 seconds of film leader: a double crosshair in a circle, quick flashes of 5 and 4 with scratched lab marks between them, the crosshair again, a pattern of punched dots, then blank film. Then "The Royal Canadian Air Force presents", then the 5BX Plan picture of overlapping figures, then the National Film Board credit over that picture.
+- **Closes** with an officer holding the 5BX booklet, whose cover has the same picture. "An Official RCAF Training Film / THE END / 1959" appears over it. After a gap, a card tells viewers how to order the booklet for 35 cents.

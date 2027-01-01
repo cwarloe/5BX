@@ -1,0 +1,145 @@
+{
+ "character": "Robbie 1961",
+ "chart": 2,
+ "status": "TEST",
+ "approval": "Charles, December 30, 2026, in chat: generate in Gemini or Flow, up to about 200 Flow credits tonight. December 31, 2026: use Flow credits as needed, but no video just for the sake of it.",
+ "budget_credits": 300,
+ "flow_project": "f9b5de99-0f31-4509-bd85-7f67e488dc36",
+ "stills": {
+  "EX02_sitting": {
+   "flow_name": "C2_EX02_3_sitting.jpg",
+   "drive_id": "1tf1JCdgKHUdv36YTRxrHCU20KNHX0qOW",
+   "sha256": "3724684120a3bc9f40653730ca6bb6255b8dfa589587530c65a1edbeecfe257d"
+  },
+  "EX02_lying": {
+   "flow_name": "C2_EX02_2_halfway.jpg, version 2",
+   "drive_id": "13L05JFHB8SJCw8rL5CW4viALd1QM63hQ",
+   "sha256": "25abe9eeab502d9ec9f8401ccb797c9c70953cc2ff0222d92d5190fb47e240e8"
+  },
+  "EX01_arms_up": {
+   "flow_name": "C2_EX01_1_arms_up.jpg, version 1",
+   "sha256": "ec21c167cf5238a42d6c88034f33ba7bf7fb0256508748fc23ff6424a6de45f8"
+  },
+  "EX01_flat_touch": {
+   "flow_name": "C2_EX01_1_arms_up.jpg, version 5",
+   "sha256": "9a465f7613db33ddcf7cda0f094c9311189de378f4dda1c13be4774a43d57aa0"
+  },
+  "EX01_lean_back": {
+   "flow_name": "C2_EX01_3_back_bend.jpg",
+   "sha256": "b09cc9b82ecde2c226fb5066dfbf0c9d25baf7797243105f9b4462a2a7dc2af0"
+  },
+  "EX04_top": {
+   "flow_name": "C2_EX04_1_top.jpg, version 2",
+   "drive_id": "1IqGhIAlNWM1B31Z6HsESxZG3sbDJ03PA",
+   "sha256": "238cb490012500d24392fef444fb1e4ae1f4accc321b92076734efbe1fd98523"
+  },
+  "EX04_bottom": {
+   "flow_name": "C2_EX04_3_bottom.jpg",
+   "sha256": "3e15b0cbd9c9ed03127119e592889fc3960039d22005a893d8797fd76def6bdc"
+  },
+  "EX04_top_tired": {
+   "flow_name": "C2_EX04_1_top.jpg, version 3",
+   "drive_id": "1W6bpnrkD0hnx8rUK8rNZkoLXH28tv4aX",
+   "sha256": "439c9699efdd5258af854feb7748904ca87e3fafa11d0fc21f1589de3f7b10c5"
+  }
+ },
+ "clips": {
+  "EX02_down": {
+   "start": "EX02_sitting",
+   "end": "EX02_lying",
+   "seconds": 3,
+   "max_credits": 15
+  },
+  "EX02_up": {
+   "start": "EX02_lying",
+   "end": "EX02_sitting",
+   "seconds": 3,
+   "max_credits": 15
+  },
+  "EX01_down": {
+   "start": "EX01_arms_up",
+   "end": "EX01_flat_touch",
+   "seconds": 3,
+   "max_credits": 15
+  },
+  "EX01_up": {
+   "start": "EX01_flat_touch",
+   "end": "EX01_arms_up",
+   "seconds": 3,
+   "max_credits": 15
+  },
+  "EX01_floor_to_lean": {
+   "start": "EX01_flat_touch",
+   "end": "EX01_lean_back",
+   "seconds": 4,
+   "max_credits": 15
+  },
+  "EX01_lean_to_floor": {
+   "start": "EX01_lean_back",
+   "end": "EX01_flat_touch",
+   "seconds": 4,
+   "max_credits": 15
+  },
+  "EX04_down": {
+   "start": "EX04_top",
+   "end": "EX04_bottom",
+   "seconds": 3,
+   "max_credits": 15
+  },
+  "EX04_up": {
+   "start": "EX04_bottom",
+   "end": "EX04_top",
+   "seconds": 3,
+   "max_credits": 15
+  },
+  "EX04_up_tired": {
+   "start": "EX04_bottom",
+   "end": "EX04_top_tired",
+   "seconds": 4,
+   "max_credits": 15
+  },
+  "EX04_down_tired": {
+   "start": "EX04_top_tired",
+   "end": "EX04_bottom",
+   "seconds": 4,
+   "max_credits": 15
+  },
+  "EX04_rep": {
+   "start": "EX04_top",
+   "end": "EX04_top",
+   "seconds": 6,
+   "max_credits": 24
+  },
+  "EX04_rep_hard": {
+   "start": "EX04_top",
+   "end": "EX04_top",
+   "seconds": 6,
+   "max_credits": 24
+  },
+  "EX04_rep_deep": {
+   "start": "EX04_top",
+   "end": "EX04_top",
+   "seconds": 6,
+   "max_credits": 24
+  },
+  "EX04_mid_rest": {
+   "start": "EX04_top",
+   "end": "EX04_top",
+   "seconds": 8,
+   "max_credits": 30
+  },
+  "EX04_mid_slow": {
+   "start": "EX04_top",
+   "end": "EX04_top",
+   "seconds": 8,
+   "max_credits": 30
+  },
+  "EX04_mid_rest_long": {
+   "start": "EX04_top",
+   "end": "EX04_top",
+   "seconds": 8,
+   "max_credits": 30
+  }
+ },
+ "budget_note": "Raised from 200 on Dec 31, 2026. Charles: 690 credits available until January 8; 'it's fine if you need or want to redo any of them 54 credits is trivial at this point.' 300 is a working limit chosen by Claude, not a figure he gave."
+}

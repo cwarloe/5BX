@@ -1,5 +1,7 @@
 # Video finishing: white-background clip → looping gym video
 
+**Joining AI clips or fixing flashes and jumps: start with [CLIP_JOINING_PLAYBOOK.md](CLIP_JOINING_PLAYBOOK.md).**
+
 For current white-studio exercise edits, start with [Edit exercise videos for natural motion](NATURAL_MOTION.md). It includes the reproducible Chart 2 astride-jump example and the checks to use on other exercises.
 
 Turns a white-background exercise clip of Mark (from Flow or Grok) into a looping review MP4 on the Charles Fit Club

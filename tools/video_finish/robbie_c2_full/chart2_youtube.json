@@ -1,0 +1,129 @@
+{
+ "timings": "c2a/pic.json",
+ "transcript": "aud2/asr_final.json",
+ "run_round": "c2/round5.json",
+ "calls": {
+  "half": [
+   0,
+   2.0
+  ],
+  "ten": [
+   2.6,
+   4.05
+  ],
+  "rest": [
+   4.75,
+   5.95
+  ],
+  "jump": [
+   6.7,
+   9.1
+  ],
+  "run": [
+   9.35,
+   10.85
+  ],
+  "last": [
+   11.3,
+   13.5
+  ]
+ },
+ "caption_fixes": [
+  [
+   "Sit -Up",
+   "sit-up"
+  ],
+  [
+   "Push -Up",
+   "push-up"
+  ],
+  [
+   "Chart One",
+   "Chart 1"
+  ],
+  [
+   "Chart Two",
+   "Chart 2"
+  ],
+  [
+   "And... begin",
+   "And begin"
+  ],
+  [
+   "At 75 stop",
+   "At 75, stop"
+  ],
+  [
+   "three, the back extension.",
+   "three. The back extension."
+  ],
+  [
+   "And fine work you.",
+   "And fine work, you."
+  ],
+  [
+   "Same time tomorrow.",
+   "Same time tomorrow?"
+  ],
+  [
+   "And now the big one.",
+   "And now, the big one!"
+  ]
+ ],
+ "title": "5BX Chart 2 Follow-Along: 11-Minute Workout, No Equipment (1950s Style)",
+ "other_titles": [
+  "Finished Chart 1? 5BX Chart 2 Follow-Along Workout (11 Minutes)",
+  "5BX Plan Chart 2: Full 11-Minute Workout, No Equipment"
+ ],
+ "chapters": [
+  [
+   "leader",
+   "Countdown and titles"
+  ],
+  [
+   "open",
+   "Welcome back"
+  ],
+  [
+   "card1",
+   "Exercise 1: Toe Touching (2 minutes)"
+  ],
+  [
+   "card2",
+   "Exercise 2: Sit-Up (1 minute)"
+  ],
+  [
+   "card3",
+   "Exercise 3: Back Extension (1 minute)"
+  ],
+  [
+   "card4",
+   "Exercise 4: Push-Up (1 minute)"
+  ],
+  [
+   "card5",
+   "Exercise 5: Running in Place (6 minutes)"
+  ],
+  [
+   "fin",
+   "Well done!"
+  ]
+ ],
+ "description": "Finished Chart 1? Step up to Chart 2 of the 5BX Plan. Five exercises, eleven minutes, no equipment. Follow along with Robbie in a workout styled like a 1950s training film.\n\nNew to 5BX? Start with Chart 1: [PASTE YOUR CHART 1 LINK]\n\n5BX (Five Basic Exercises) was developed by Dr. Bill Orban for the Royal Canadian Air Force. It was made to be done almost anywhere, in just eleven minutes a day. Chart 2 keeps the same five exercises and asks a little more: full sit-ups, both legs in the back extension, and push-ups from your toes.\n\nEach exercise starts with a short black-and-white demonstration. When the picture turns to color, it's your turn!\n\nCHAPTERS\n{chapters}\n\nTIPS\n• Go by the clock, not by Robbie's count. Do as many as you can in good form, and add a few as the weeks go by.\n• Push-ups getting hard? Robbie stops to catch his breath at the top, and you can too. Drop to your knees if you need to.\n• Sit-ups: hook your feet under a chair if they lift, and let your knees bend a little.\n• Exercise 5: count each time your left foot lands. At 75, do 10 jumps, then go back to running.\n• Keep your back flat and your movements smooth. Nothing should hurt.\n\nDid you make it through all eleven minutes? Tell me how many push-ups you got. Same time tomorrow?\n\nCheck with your doctor before starting a new exercise program, especially if you have a health condition or haven't exercised in a while. Stop if you feel pain, dizziness or chest discomfort.\n\nRobbie is an AI-generated character, and the narration, music and sound effects were made with AI. This is an independent tribute, not affiliated with or endorsed by the Royal Canadian Air Force.\n\n#5BX #HomeWorkout #FollowAlong",
+ "tags": [
+  "5BX",
+  "5BX plan",
+  "5BX chart 2",
+  "five basic exercises",
+  "11 minute workout",
+  "no equipment workout",
+  "follow along workout",
+  "home workout",
+  "bodyweight workout",
+  "push ups for beginners",
+  "RCAF exercise plan",
+  "retro workout",
+  "1950s fitness"
+ ],
+ "pinned_comment": "How many push-ups did you get in your minute? Robbie managed 11, and he had to stop for breath along the way. If Chart 2 feels like too much today, go back to Chart 1 for a week and try again: [PASTE YOUR CHART 1 LINK]"
+}
