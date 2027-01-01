@@ -203,9 +203,19 @@ New background tune, 130 s: "Light 1950s exercise-film background music, a jaunt
 - **Calls:** Halfway there! Keep it steady. / Ten seconds to go! / And rest. / Ten jumps! Out, and in! / And back to the run! / Last round! Finish strong!
 - **Close:** And there you have it! Chart Two, all eleven minutes of it. Fine work, Robbie! And fine work, you. Same time tomorrow?
 
-### Exercise 4, deeper push-up (Dec 31, TEST, waiting for Charles)
+### Exercise 4, deeper push-up (accepted Dec 31)
 Fourth version, `ex4v6.py`: opening five and the last effort are the parts Charles approved in version three. The middle is new true-speed footage (mid_rest, mid_rest_long). 11 push-ups in 60 s. Chart 2 total 228 credits. mid_slow was made but not used (too shallow). Earlier versions rejected: 1 slid the feet, 2 shimmered, 3 stretched the middle.
 Idea from Charles: carry the flush across the whole workout, strongest at the end of the run and the hands-on-knees finish.
 
-### Draft 4 of the full film (Dec 31, TEST, waiting for Charles)
+### Draft 4 of the full film: ACCEPTED by Charles, Dec 31, 2026 ("This is fantastic. Let's roll with it.")
+Not posted yet, so the project stays v1.x. He posts it himself.
 14:05. Exercise 4 push-ups approved by Charles in their single-exercise version ("pretty dang awesome"); in the film only the cheek colour at the start is slightly warmer, to follow exercise 3. Gradual flush added to exercises 2, 3, 5 and the finish. Other exercises checked for stretched footage: none (about 24 new pictures a second). Joins 0.33 or less, -19.9 LUFS.
+
+### YouTube package (Dec 31)
+`tools/video_finish/youtube_pack.py` with `robbie_c2_full/chart2_youtube.json` makes the title, description, chapters, tags, pinned comment and captions from the film's own timings. Answer **Yes** to YouTube's AI question.
+
+### Music
+Same as Chart 1: fanfare, closing, run tune, and the background tune in exercises 1 and 3 and the run introduction. New for Chart 2: the background tune in exercises 2 and 4. Plan: keep the fanfare and narrator as the series sound, and add one new background tune per chart. ElevenLabs Music terms checked Dec 31, 2026: the Creator plan allows commercial online use without a credit line; film, TV and radio are excluded.
+
+### Small thing to fix next time
+In the last run round, "And back to the run!" comes 3.5 seconds before "And rest." Leave that call out after the final set of jumps.

@@ -78,3 +78,17 @@ Do not make the last third uniformly hard. Use: steady, short pause at the top t
 - Robbie Chart 2 levels, start to end: exercise 1 none; exercise 2 0 to .15; exercise 3 .15 to .30; exercise 4 .15 to .80; run .35 to .75; finish .75 to .60. Strength changes slowly, never in steps.
 - Head tracking: `head23.py` for loops where he moves a lot (followed forward and backward, then averaged); `head5.py` for standing exercises (picture matching, no drift).
 - `flush.py` has to be in the same folder as `chart2.py` when it runs.
+
+## Checks that run by script, not by opinion (Dec 31)
+
+| When | Command | Catches |
+|---|---|---|
+| Before paying for a clip | `checks/check_pictures.py start end "near toe:x,y" ...` | Hands or feet in different places in the two pictures (the cause of the sliding feet) |
+| After each clip | `check_slide.py clip.mp4` | Sliding hands and toes |
+| After each exercise | `checks/check_motion.py exercise.mp4 --edge ... --still ...` | Slowed-down footage, shimmering edges, flickering floor |
+| After the film | `robbie_c2_full/seams.py`, `qa2.py` | Visible joins, missing narration |
+| For YouTube | `youtube_pack.py` | Wrong chapter times, text over YouTube's limits, overlapping captions |
+
+Tested on Chart 2: the shimmer and floor-flicker checks fail the versions that had those faults and pass the accepted one; the speed check fails the stretched version. It also flags the accepted last push-up (about 20 pictures a second). Charles saw that one and called it natural, so a speed FAIL means "look at this part", not "reject".
+
+Still a person's call: whether he looks like himself, whether the movement looks natural, whether the form is safe, and the final yes.
